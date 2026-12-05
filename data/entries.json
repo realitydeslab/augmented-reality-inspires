@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-12-05",
  "creators": [
   {
    "id": "shengzhi-wu",
@@ -317,7 +317,7 @@
    "bio_zh": "FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。",
    "why_zh": "Gemini Vision Navigator 让一个实时 AI 智能体变成读懂房间、指明方向的向导。",
    "discovered_via": "roberto-coviello",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "wenbo-tao",
@@ -548,7 +548,7 @@
    "bio_zh": "Jon E. Froehlich 领导的 Makeability Lab 为无障碍、城市与创客制作开发交互工具。博士生 Jaewook Lee 主导了一系列可穿戴 AR 系统，把实时视觉模型和大语言模型与物理世界结合起来，从帮助低视力人群做饭的工具到 AI 辅助的户外 AR 创作。",
    "why_zh": "展示了能看懂场景的 AI 如何让 AR 真正有用，尤其是对残障人士。",
    "discovered_via": "seed",
-   "work_count": 6
+   "work_count": 9
   },
   {
    "id": "anhong-guo",
@@ -1096,7 +1096,7 @@
    "bio": "Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has posted hundreds of AR prototypes since 2009 and runs the AR Fukuoka community; creator of HoloTuberKit.",
    "why": "An extraordinarily prolific prototyper who keeps inventing ways to stream, copy and share real space—point-cloud telepresence over YouTube, spatial copy-paste, LiDAR room sharing—across every AR device.",
    "discovered_via": "ian-curtis",
-   "work_count": 26,
+   "work_count": 29,
    "role_zh": "AR/VR 研究者、快速原型开发者（ISIT 福冈）；Microsoft 混合现实 MVP",
    "bio_zh": "福冈 ISIT 研究员，博士研究方向为基于 AR 的远程医疗。自 2009 年以来已发布数百个 AR 原型，运营 AR Fukuoka 社区，并开发了 HoloTuberKit。",
    "why_zh": "他是一位极其高产的原型创作者，在各类 AR 设备上不断发明流式传输、复制和共享真实空间的新方法——通过 YouTube 实现点云远程呈现、空间复制粘贴、LiDAR 房间共享。",
@@ -2120,7 +2120,7 @@
    "bio": "Interdisciplinary art collective building room-scale interactive projection worlds where visitors' drawings and bodies change the artwork.",
    "why": "Sketch Aquarium made 'your drawing comes alive in the room' a mass-audience mixed-reality experience.",
    "discovered_via": "seed",
-   "work_count": 10,
+   "work_count": 14,
    "role_zh": "艺术团体（由 Toshiyuki Inoko 创立）",
    "bio_zh": "跨学科艺术团体，打造房间尺度的互动投影世界，参观者的绘画与身体都会改变作品本身。",
    "why_zh": "Sketch Aquarium 让“你的画在房间里活过来”成为面向大众的混合现实体验。",
@@ -3067,6 +3067,70 @@
    "why_zh": "Starship Home 把你的真实房间重建为宇宙飞船内部，用太空景观取代窗户和墙壁，而你则在其中照料外星植物。"
   },
   {
+   "id": "wenhao-yang",
+   "links": {
+    "site": "https://wenhaoyang.com/lab/"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12"
+   ],
+   "name": "Wenhao Yang (XRAI Lab, Lamar University)",
+   "role": "Researcher; lead of the XRAI Lab at Lamar University",
+   "based": "Beaumont, Texas, US",
+   "bio": "Wenhao Yang leads the XRAI Lab at Lamar University, which builds mixed reality prototypes for training and learning and publishes walkthroughs of them on his channel.",
+   "why": "He turns a professional procedure with strict rules into a mixed reality exercise that runs in the trainee's own room and scores itself from the session log.",
+   "role_zh": "研究者；Lamar University XRAI Lab 负责人",
+   "bio_zh": "Wenhao Yang 主持 Lamar University 的 XRAI Lab，做面向培训和学习的混合现实原型，并在自己的频道上发布演示。",
+   "why_zh": "他把一套规矩严格的专业流程，变成了可以在学员自己房间里进行、并根据操作记录自动评分的混合现实练习。",
+   "based_zh": "博蒙特，得克萨斯州，美国",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "lori-landay",
+   "links": {
+    "youtube": "https://www.youtube.com/@ProfLL"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12"
+   ],
+   "name": "Lori Landay",
+   "role": "Media artist and scholar; professor at Berklee College of Music",
+   "based": "Boston, US",
+   "bio": "Lori Landay is a media artist and scholar who makes augmented reality, animation and sound works for public places. Moving Memory was shown in the Layers of Place AR exhibition at South by Southwest 2026.",
+   "why": "She uses AR to add dance and music to an existing public artwork, so the new layer answers the sculpture instead of ignoring it.",
+   "role_zh": "媒体艺术家、学者；Berklee College of Music 教授",
+   "bio_zh": "Lori Landay 是媒体艺术家和学者，为公共空间创作增强现实、动画和声音作品。Moving Memory 曾在 South by Southwest 2026 的 Layers of Place AR 展览中展出。",
+   "why_zh": "她用 AR 给一件已有的公共艺术作品加上舞蹈和音乐，让新的一层去回应雕塑，而不是无视它。",
+   "based_zh": "波士顿，美国",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "taisuke-murakami",
+   "links": {},
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12"
+   ],
+   "name": "Taisuke Murakami",
+   "role": "Researcher and artist at Aichi Shukutoku University",
+   "based": "Aichi, Japan",
+   "bio": "Taisuke Murakami of Aichi Shukutoku University builds embodied XR experiences that combine a headset with wearable physical constraints. Primordial Reality was shown in the XR programme of SIGGRAPH Asia 2026 in Kuala Lumpur.",
+   "why": "He changes the visitor's body as well as the picture: an inflatable suit gives an adult the proportions and limits of a one-year-old.",
+   "role_zh": "Aichi Shukutoku University 的研究者、艺术家",
+   "bio_zh": "Aichi Shukutoku University 的 Taisuke Murakami 做具身的 XR 体验，把头显和穿在身上的物理限制结合起来。Primordial Reality 在吉隆坡 SIGGRAPH Asia 2026 的 XR 单元展出。",
+   "why_zh": "他改变的不只是画面，还有体验者的身体：一件充气服让成年人拥有一岁婴儿的身体比例和行动限制。",
+   "based_zh": "爱知，日本",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-05"
+  },
+  {
    "id": "niantic",
    "links": {
     "site": "https://nianticlabs.com",
@@ -3771,7 +3835,7 @@
    "bio_zh": "4th Wall Breakers 为 Meta Quest 制作混合现实游戏，作品包括过山车搭建游戏 CoasterMania 和绘画应用 Pencil!。它在 2026 年 Meta VR Start 比赛中的参赛作品 Wormhole Electric Co. 是一款把手伸进传送门、给房间接电线的解谜游戏。",
    "why_zh": "总能找到这样的混合现实玩法：让人惊讶的不是画面，而是玩家自己的手臂。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "added": "2026-11-23"
   },
   {
@@ -10335,7 +10399,7 @@
    "why_zh": "他们把捕捉到的人体动作变成流体、粒子、黏菌生长等物理模拟，让表演者可以实时推动它们。",
    "based_zh": "伦敦，英国；雅典，希腊",
    "discovered_via": "aoi-esteban",
-   "work_count": 5
+   "work_count": 6
   },
   {
    "id": "children-of-the-light",
@@ -18923,6 +18987,50 @@
    "added": "2026-10-18"
   },
   {
+   "id": "takashi-yoshinaga--ar-cat-teaser",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "AR Cat Teaser",
+   "year": 2026,
+   "description": "He plays with his cats using a laser pointer while wearing a Quest. The headset finds the laser dot and shows a virtual mouse at that spot, so to him the cat is chasing a mouse across the floor.",
+   "description_zh": "他戴着 Quest 用激光笔逗猫。头显找到激光点，并在那个位置显示一只虚拟老鼠，于是在他眼里，猫正满地追着一只老鼠跑。",
+   "idea_en": "One game, two realities: the cat sees a light dot, the human sees a mouse, and both are chasing the same point.",
+   "idea_zh": "一个游戏，两种现实：猫看见的是光点，人看见的是老鼠，追的却是同一个点。",
+   "technique": "The Quest passthrough camera detects the green or red pointer dot by colour, the pixel is converted to a position on the floor plane, and a virtual mouse is drawn there.",
+   "technique_zh": "Quest 的透视相机按颜色检测绿色或红色的激光点，把像素位置换算成地面上的坐标，再在那里画出一只虚拟老鼠。",
+   "exercise_en": "Use a webcam or phone camera and colour thresholding to track a laser dot or a bright sticker, and draw an animated character at that point in the live image. Twist: give a second viewer a different character on the same dot, and let the two describe the scene to each other.",
+   "exercise_zh": "用网络摄像头或手机相机加颜色阈值，跟踪一个激光点或一张亮色贴纸，并在实时画面的那个位置画一个动画角色。变体：让第二位观看者在同一个点上看到另一个角色，再让两人互相描述看到的场面。",
+   "interaction": [
+    "tangible-object",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough camera access",
+    "colour tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "AiDwuAgSsY0",
+    "url": "https://www.youtube.com/watch?v=AiDwuAgSsY0",
+    "thumbnail": "https://i.ytimg.com/vi/AiDwuAgSsY0/hqdefault.jpg",
+    "video_title": "AR Cat Teaser: Playing With My Cats Using a Laser Pointer",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=AiDwuAgSsY0",
+   "batch": "latest-2026-12",
+   "salient": {
+    "why_en": "The cat chases a laser dot; through the headset the same dot is a mouse.",
+    "why_zh": "猫追的是激光点；透过头显看，同一个点是一只老鼠。",
+    "cat": "rewrite"
+   },
+   "added": "2026-12-05"
+  },
+  {
    "id": "kaist-make-lab--adaptest",
    "creator_ids": [
     "kaist-make-lab",
@@ -19122,6 +19230,45 @@
    "source_url": "https://www.duruofei.com/projects/agenthands/",
    "batch": "r4-pioneers",
    "ai_cat": "agent"
+  },
+  {
+   "id": "takashi-yoshinaga--airsheet",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "AirSheet",
+   "year": 2026,
+   "description": "An AR music stand for XREAL AURA glasses. The player places a sheet of music in the air wherever it is most comfortable to read and plays keyboard or bass without a physical stand.",
+   "description_zh": "一个给 XREAL AURA 眼镜用的 AR 谱架。演奏者把乐谱放在空中最方便看的位置，弹键盘或贝斯时不再需要实体谱架。",
+   "idea_en": "Put the page where your eyes want it, not where a stand can reach.",
+   "idea_zh": "把乐谱放在眼睛想看的地方，而不是谱架够得着的地方。",
+   "technique": "An Android XR app built with Unity anchors a flat score image in the room with the glasses' spatial tracking, and the player positions it by hand.",
+   "technique_zh": "一个用 Unity 开发的 Android XR 应用，利用眼镜的空间跟踪把平面乐谱图像固定在房间里，由演奏者用手调整位置。",
+   "exercise_en": "Build a WebXR or phone AR scene that pins one page (a score, a recipe or a pattern) in space next to the place where your hands work, and test three positions while doing the task. Twist: turn the page with something that is not a hand, such as a nod, a foot tap heard by the microphone or a spoken word.",
+   "exercise_zh": "做一个 WebXR 或手机 AR 场景，把一页内容（乐谱、菜谱或图样）固定在双手干活位置的旁边，一边做事一边试三个摆放位置。变体：用手以外的方式翻页，比如点头、麦克风听到的跺脚声，或者说一个词。",
+   "interaction": [
+    "data-information",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "XREAL AURA",
+    "Android XR",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "6vjIHWxscFs",
+    "url": "https://www.youtube.com/watch?v=6vjIHWxscFs",
+    "thumbnail": "https://i.ytimg.com/vi/6vjIHWxscFs/hqdefault.jpg",
+    "video_title": "AirSheet | An AR Music Stand for XREAL AURA",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=6vjIHWxscFs",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "nova-sky-stories--boston-pops-founding-story",
@@ -19361,6 +19508,47 @@
    "source_url": "https://programs.sigchi.org/iss/2026/program/content/278827",
    "batch": "research-2026-11b",
    "added": "2026-11-23"
+  },
+  {
+   "id": "uncharted-limbo-collective--babel",
+   "creator_ids": [
+    "uncharted-limbo-collective"
+   ],
+   "title": "BABEL",
+   "year": 2026,
+   "description": "In a play by Yota Argyropoulou for blindspot theatre group, the AI character Babel is played by 24 cable-free LED screens. Each has its own processor and battery and plays live video in sync, while the actors lift, carry and rearrange the screens on stage.",
+   "description_zh": "在 Yota Argyropoulou 为 blindspot theatre group 编导的一出戏里，AI 角色 Babel 由 24 块无线 LED 屏幕扮演。每块屏幕有自己的处理器和电池，同步播放实时视频，演员在台上把它们举起、搬动、重新排列。",
+   "idea_en": "A digital character with a body the actors can pick up: the image stays whole while its screen is carried around in pieces.",
+   "idea_zh": "一个演员可以抱起来的数字角色：画面始终是完整的，承载它的屏幕却被拆成一块块搬来搬去。",
+   "technique": "Custom battery-powered LED panels, each with its own processor, receive live video in sync over Wi-Fi through a custom network protocol and are driven by the show's cue system.",
+   "technique_zh": "自制的电池供电 LED 面板，每块带独立处理器，通过自定义网络协议经 Wi-Fi 同步接收实时视频，由演出的 cue 系统控制。",
+   "exercise_en": "Give four classmates a phone each and show one face split across the four screens with a shared web page. Stage a one-minute scene in which the performers move and regroup the phones while the face keeps talking. Twist: rebuild it in AR, with the face on four image markers that people carry.",
+   "exercise_zh": "给四位同学每人一部手机，用一个共享网页把一张脸拆开显示在四块屏幕上。排一段一分钟的戏：演员移动并重新组合手机，那张脸一直在说话。变体：用 AR 重做一遍，把脸放在四张由人拿着走的图像标记上。",
+   "interaction": [
+    "performance-stage",
+    "tangible-object"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "wireless LED screens",
+    "custom firmware",
+    "Wi-Fi video sync",
+    "TouchDesigner"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "dzeST8tqbq8",
+    "url": "https://www.youtube.com/watch?v=dzeST8tqbq8",
+    "thumbnail": "https://i.ytimg.com/vi/dzeST8tqbq8/hqdefault.jpg",
+    "video_title": "BABEL — An Artificial Performer Made of 24 Wireless LED Screens | Theatre Trailer (2026)",
+    "embeddable": true
+   },
+   "source_url": "https://uncharted-limbo.com",
+   "related_cat": "stage",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "ken-nakagaki--bloombeacon",
@@ -19698,6 +19886,46 @@
    "added": "2026-11-13"
   },
   {
+   "id": "4th-wall-breakers--coastermania",
+   "creator_ids": [
+    "4th-wall-breakers"
+   ],
+   "title": "Coastermania",
+   "year": 2026,
+   "description": "A Meta Quest game in which you build a roller coaster track through your own room in mixed reality, with loops between the furniture, and then ride it yourself.",
+   "description_zh": "一款 Meta Quest 游戏：在混合现实里，让过山车轨道穿过你自己的房间，在家具之间绕出回环，然后亲自坐上去。",
+   "idea_en": "Your living room is the theme park: build the ride at toy scale, then shrink yourself and ride it.",
+   "idea_zh": "客厅就是游乐园：先像摆玩具一样搭好轨道，再把自己缩小坐上去。",
+   "technique": "Track pieces are placed by hand in passthrough against the scanned room, and the ride likely moves the player's viewpoint along the spline at the scale of the small train.",
+   "technique_zh": "轨道段在透视画面里用手摆放，并与扫描出的房间对齐；乘坐时很可能让玩家的视点以小火车的尺度沿样条曲线移动。",
+   "exercise_en": "Build a phone AR or WebXR scene where the user places ten points around real furniture and a spline joins them into a track. Send a small cart along it, then add a button that puts the camera on the cart. Twist: make the track react to the room, for example speeding up where it drops below table height.",
+   "exercise_zh": "做一个手机 AR 或 WebXR 场景：用户绕着真实的家具放下十个点，由样条曲线连成一条轨道。先让一辆小车沿轨道跑，再加一个按钮，把相机放到小车上。变体：让轨道对房间作出反应，比如低于桌面高度的那一段自动加速。",
+   "interaction": [
+    "drawing-creation",
+    "spatial-mapping",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "spline track building"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "ErFtM4n9Y7o",
+    "url": "https://www.youtube.com/watch?v=ErFtM4n9Y7o",
+    "thumbnail": "https://i.ytimg.com/vi/ErFtM4n9Y7o/hqdefault.jpg",
+    "video_title": "Building a coaster inside my room and riding it! #MetaQuest #VirtualReality #VR #Gaming",
+    "embeddable": true
+   },
+   "source_url": "https://www.meta.com/experiences/coastermania/7856648691073700",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
+  },
+  {
    "id": "ian-curtis--x222009",
    "creator_ids": [
     "ian-curtis"
@@ -19735,6 +19963,46 @@
    "idea_en": "Bring a huge scan of a real landmark into the living room and walk around it in a headset.",
    "technique_zh": "这份 4000 万高斯点的扫描借助分层 LOD 在一体机头显上运行：远处的高斯点被剔除或简化，使每帧的高斯点数量保持在移动 GPU 的承受范围内。",
    "exercise_en": "Pick a high-poly model, measure the frame rate of the original and a decimated version on HoloKit or a phone, and find the limit for smooth playback. Twist: use that budget to design a scene that brings a landmark into your living room."
+  },
+  {
+   "id": "teamlab--continuous-life-and-death-at-the-now-of-an-ancient-tree",
+   "creator_ids": [
+    "teamlab"
+   ],
+   "title": "Continuous Life and Death at the Now of an Ancient Tree",
+   "year": 2026,
+   "description": "Flowers bud, bloom and scatter across the trunk and branches of a giant old tree in Hama-rikyu Gardens in Tokyo, in a cycle that never repeats and that changes with the people walking nearby. The tree is not a screen: its centuries of growth are the subject, and the flowers add a fast life on top of a very slow one.",
+   "description_zh": "在东京滨离宫恩赐庭园的一棵巨大的老树上，花朵在树干和枝条上含苞、盛开、凋落，循环从不重复，并随着附近走动的人而变化。这棵树不是幕布：它几百年的生长才是主题，花朵是在极慢的生命之上叠加的一层很快的生命。",
+   "idea_en": "Two time scales on one object: a tree that took centuries carries flowers that live for seconds.",
+   "idea_zh": "一件物体上的两种时间尺度：长了几百年的树，托着只活几秒钟的花。",
+   "technique": "Real-time generated flower animation is projection-mapped onto the living tree and likely responds to sensors that detect visitors, so the image is computed live and never loops.",
+   "technique_zh": "实时生成的花朵动画被投影映射到活着的树上，很可能还会对检测游客的传感器作出反应，所以画面是即时计算的，从不循环。",
+   "exercise_en": "Choose an old object near you (a tree, a wall, a worn staircase) and scan or photograph it. Build an AR layer on it in which something short-lived (flowers, sparks, insects) is born and dies in seconds, placed so that it follows the object's cracks and branches. Twist: let the spawn rate depend on how many people stand nearby.",
+   "exercise_zh": "选一件身边的老东西（一棵树、一面墙、一段磨损的台阶），扫描或拍下来。在它上面做一层 AR：某种短命的东西（花、火星、昆虫）在几秒钟内出生又死去，位置顺着物体的裂缝和枝杈走。变体：让出现的速度取决于附近站了多少人。",
+   "interaction": [
+    "projection",
+    "location-geo",
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "projection mapping",
+    "real-time generative animation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "GM9GpMz1ja8",
+    "url": "https://www.youtube.com/watch?v=GM9GpMz1ja8",
+    "thumbnail": "https://i.ytimg.com/vi/GM9GpMz1ja8/hqdefault.jpg",
+    "video_title": "Continuous Life and Death at the Now of an Ancient Tree / 巨樹の今の中で連続する生と死",
+    "embeddable": true
+   },
+   "source_url": "https://www.teamlab.art/ew/continuouslifedeath-hamarikyu/hamarikyu/",
+   "related_cat": "projection",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "dong-yoon-park--cosmic-xr-lighting",
@@ -19775,6 +20043,47 @@
    },
    "source_url": "https://mixedrealitynow.com/cosmic-xr-lighting-on-physical-surfaces",
    "batch": "add-zero10-knol"
+  },
+  {
+   "id": "wenhao-yang--crime-scene-mr",
+   "creator_ids": [
+    "wenhao-yang"
+   ],
+   "title": "Crime Scene MR",
+   "year": 2026,
+   "description": "A mixed reality training prototype for Meta Quest 3. Virtual evidence is placed around the trainee's own room, and the trainee documents the scene step by step: photographs before touching anything, flags, numbered markers and photo scales, the right packaging for each item, a UV light for a hidden stain, dusting for a fingerprint, and no-step zones to avoid. A report at the end scores each step from the session log.",
+   "description_zh": "一个 Meta Quest 3 上的混合现实培训原型。虚拟证物被摆在学员自己的房间里，学员一步步完成现场记录：动手之前先拍照，插旗、放编号牌和比例尺，为每件证物选对包装，用紫外灯找出隐藏的痕迹，刷粉提取指纹，还要避开不能踩的区域。结束时的报告根据操作记录给每一步打分。",
+   "idea_en": "Your own room becomes the scene: a procedure is learned by walking, crouching and choosing what to do next among real furniture.",
+   "idea_zh": "自己的房间变成了现场：在真实的家具之间走动、蹲下、决定下一步，流程就这样学会了。",
+   "technique": "Virtual evidence is anchored to the scanned room in Quest passthrough, virtual tools (camera, UV light, brush) are operated by hand, and events, head pose, gaze and photos are logged to score a checklist automatically.",
+   "technique_zh": "虚拟证物在 Quest 透视画面里锚定到扫描出的房间上，虚拟工具（相机、紫外灯、刷子）用手操作，事件、头部姿态、视线和照片都被记录下来，用于自动给检查清单打分。",
+   "exercise_en": "Take a procedure with a strict order (first aid, a lab safety check, packing a fragile parcel) and build a phone AR or Quest prototype that places four virtual items in the room and logs the order in which the user handles them. Show a score from the log at the end. Twist: add one distractor item that should be left alone.",
+   "exercise_zh": "选一套顺序严格的流程（急救、实验室安全检查、打包易碎品），做一个手机 AR 或 Quest 原型：在房间里放四件虚拟物品，并记录用户处理它们的顺序。结束时根据记录显示分数。变体：加一件不该去碰的干扰物。",
+   "interaction": [
+    "spatial-mapping",
+    "data-information",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "room mesh",
+    "session logging"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "MKlYjTE5Nm4",
+    "url": "https://www.youtube.com/watch?v=MKlYjTE5Nm4",
+    "thumbnail": "https://i.ytimg.com/vi/MKlYjTE5Nm4/hqdefault.jpg",
+    "video_title": "Crime Scene MR: Mixed-Reality Training for Crime Scene Documentation Tutorial Walkthrough | XRA LAB",
+    "embeddable": true
+   },
+   "source_url": "https://wenhaoyang.com/lab/",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "yegor-ryabtsov--cross-device-8th-wall",
@@ -21539,6 +21848,46 @@
    }
   },
   {
+   "id": "makeability-lab--landmarklens",
+   "creator_ids": [
+    "makeability-lab"
+   ],
+   "title": "LandmarkLens",
+   "year": 2026,
+   "description": "A mixed reality navigation system that, on top of turn-by-turn directions, highlights the landmarks that skilled navigators rely on. It is made for people with a poor sense of direction, so that they learn the places they walk through instead of only following an arrow.",
+   "description_zh": "一个混合现实导航系统：在逐步转向指引之外，它还会标出方向感好的人平时依靠的那些地标。它为方向感差的人设计，让他们在走路时真正记住经过的地方，而不只是跟着箭头走。",
+   "idea_en": "Navigation that teaches the city: point out the landmarks a good navigator would notice, so the route stays in your head.",
+   "idea_zh": "会教你认路的导航：把认路高手会留意的地标指给你看，让路线留在脑子里。",
+   "technique": "A model predicts which buildings and objects along a route make effective landmarks, and the headset highlights them in place alongside the usual turn-by-turn directions.",
+   "technique_zh": "模型预测路线沿途哪些建筑和物体适合做地标，头显在原位把它们标出来，同时保留常规的逐步转向指引。",
+   "exercise_en": "Walk a ten-minute route and photograph the five things you would use to describe it to a friend. Build a phone AR walk (geo anchors or image targets) that highlights those five landmarks one after another, then ask a classmate to walk it and draw the route from memory. Twist: let a second classmate walk the same route with only an arrow and compare the two drawings.",
+   "exercise_zh": "走一段十分钟的路，拍下你向朋友描述这条路时会提到的五样东西。做一个手机 AR 步行导览（地理锚点或图像识别），依次把这五个地标标出来，再请一位同学走一遍并凭记忆画出路线。变体：让另一位同学只跟着箭头走同一条路，比较两张图。",
+   "interaction": [
+    "location-geo",
+    "data-information"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "mixed reality headset",
+    "landmark prediction",
+    "navigation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "XxcCCKwXOKc",
+    "url": "https://www.youtube.com/watch?v=XxcCCKwXOKc",
+    "thumbnail": "https://i.ytimg.com/vi/XxcCCKwXOKc/hqdefault.jpg",
+    "video_title": "LandmarkLens: Predicting and Presenting Effective Landmarks for Mixed-Reality Urban Exploration",
+    "embeddable": true
+   },
+   "source_url": "https://makeabilitylab.cs.washington.edu/project/landmarklens/",
+   "ai_cat": "understand",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
+  },
+  {
    "id": "oscar-falmer--ray-ban-hand-tracker",
    "creator_ids": [
     "oscar-falmer"
@@ -22322,6 +22671,46 @@
    "added": "2026-10-18"
   },
   {
+   "id": "lori-landay--moving-memory",
+   "creator_ids": [
+    "lori-landay"
+   ],
+   "title": "Moving Memory",
+   "year": 2026,
+   "description": "A phone AR work made for the space between the owl sculptures of Kempelen's Owls by New American Public Art. When you step in, music starts and colourful animated figures perform motion-captured choreography among floating symbols you can tap: a dodecahedron, a leaf, a gear and a butterfly. Visitors mirror the dancers and take photos with them. Shown at South by Southwest in March 2026.",
+   "description_zh": "一件手机 AR 作品，为 New American Public Art 的 Kempelen's Owls 猫头鹰雕塑之间的那块空间而作。走进去，音乐响起，彩色的动画人物表演动作捕捉的舞蹈，周围漂浮着可以点击的符号：十二面体、树叶、齿轮和蝴蝶。观众跟着舞者模仿动作，并和他们合影。2026 年 3 月在 South by Southwest 展出。",
+   "idea_en": "Add to a public sculpture with AR, do not replace it: the dancers fill the gap the artwork leaves open.",
+   "idea_zh": "用 AR 给公共雕塑添一层，而不是取代它：舞者填进了作品留出的空当。",
+   "technique": "A site-specific mobile AR app places animated avatars with motion-captured dance and tappable 3D symbols at the sculpture's location, with a photo mode.",
+   "technique_zh": "一个针对特定场地的手机 AR 应用，把带有动作捕捉舞蹈的动画化身和可点击的三维符号放在雕塑所在的位置，并带有拍照模式。",
+   "exercise_en": "Pick a sculpture or mural on campus and observe what it leaves empty (a gap, a plinth, a view). Record a ten-second movement with a free motion capture app, apply it to a simple figure and place it in that empty spot with phone AR. Twist: add one tappable object that changes the dance, and ask visitors to answer it with their own pose in a photo.",
+   "exercise_zh": "在校园里选一件雕塑或壁画，观察它留下了什么空处（一道缝、一个基座、一片视野）。用免费的动作捕捉应用录十秒钟的动作，套到一个简单的人物上，再用手机 AR 把它放进那块空处。变体：加一个可以点击、会改变舞蹈的物体，并请观众在合影里用自己的姿势回应它。",
+   "interaction": [
+    "location-geo",
+    "hand-body",
+    "voice-sound"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "mobile AR",
+    "motion capture",
+    "site-specific anchoring"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "LZa6-iDQDuY",
+    "url": "https://www.youtube.com/watch?v=LZa6-iDQDuY",
+    "thumbnail": "https://i.ytimg.com/vi/LZa6-iDQDuY/hqdefault.jpg",
+    "video_title": "Moving Memory AR at SXSW: TRANQUILITY+Joy",
+    "embeddable": true
+   },
+   "source_url": "https://opendoclab.mit.edu/presents/layers-place-austin-augmented-reality-exhibition",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
+  },
+  {
    "id": "noa-jansma--my-father-is-turning-into-soil",
    "creator_ids": [
     "noa-jansma"
@@ -22717,6 +23106,47 @@
    "source_url": "https://www.youtube.com/watch?v=S78XYter2ck",
    "batch": "update-2026-11-yt-a",
    "added": "2026-11-13"
+  },
+  {
+   "id": "firedragon-game-studio--parcel-sort-guide",
+   "creator_ids": [
+    "firedragon-game-studio"
+   ],
+   "title": "Parcel Sort Guide",
+   "year": 2026,
+   "description": "A Lens for Specs made for parcel sorters, who work with both hands full. Look at a parcel's label for one second and the glasses show which trolley it belongs to, draw a route on the floor to it and mark other parcels on the belt that go to the same trolley. The video is recorded in the Lens Studio preview, and label reading and trolley recognition are simulated.",
+   "description_zh": "一个为包裹分拣员做的 Specs Lens，他们干活时两只手都占着。盯着包裹的面单看一秒，眼镜就显示它该去哪辆笼车，在地面上画出过去的路线，并标出传送带上去同一辆笼车的其他包裹。视频录自 Lens Studio 的预览，面单识别和笼车识别是模拟的。",
+   "idea_en": "For hands-full work, the gaze is the scanner: looking at the label is the only input.",
+   "idea_zh": "双手都占着的工作里，目光就是扫描枪：看一眼面单是唯一的输入。",
+   "technique": "A one-second gaze dwell on a label triggers a lookup, and the result is shown as world-anchored guidance: a floor route to the trolley, an arrow at the edge of the view when it is out of sight, and markers on matching parcels.",
+   "technique_zh": "目光在面单上停留一秒就触发查询，结果以固定在空间里的指引显示：通往笼车的地面路线、笼车不在视野内时的边缘箭头，以及匹配包裹上的标记。",
+   "exercise_en": "Pick a two-handed task (sorting laundry, shelving books, sorting recycling). Build a phone or headset AR prototype in which looking at an item for one second shows where it goes and draws a line on the floor to that place. Twist: add a wrong-place warning that appears only after the item has been put down.",
+   "exercise_zh": "选一件要用两只手的事（分拣衣物、把书上架、垃圾分类）。做一个手机或头显 AR 原型：盯着一件东西看一秒，就显示它该去哪里，并在地面上画一条通往那里的线。变体：加一个“放错了”的提醒，只在东西放下之后才出现。",
+   "interaction": [
+    "gaze-attention",
+    "data-information",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Snap Specs",
+    "Lens Studio",
+    "gaze dwell",
+    "world-anchored guidance"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "U86i8mid3R4",
+    "url": "https://www.youtube.com/watch?v=U86i8mid3R4",
+    "thumbnail": "https://i.ytimg.com/vi/U86i8mid3R4/hqdefault.jpg",
+    "video_title": "Parcel Sort Guide – Hands-Free AR Parcel Sorting on SPECS",
+    "embeddable": true
+   },
+   "source_url": "https://devpost.com/software/parcel-sort-guide",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "ville-makela--pause-and-play",
@@ -23127,6 +23557,87 @@
    "source_url": "https://programs.sigchi.org/uist/2026/program/content/262808",
    "batch": "research-2026-fall",
    "added": "2026-11-13"
+  },
+  {
+   "id": "makeability-lab--previewar",
+   "creator_ids": [
+    "makeability-lab"
+   ],
+   "title": "PreviewAR",
+   "year": 2026,
+   "description": "An AR shopping app that starts from the space, not from the catalogue. You sketch the empty spot you want to fill, and the app generates 3D previews of products at true scale that fit into it.",
+   "description_zh": "一个从空间出发、而不是从商品目录出发的 AR 购物应用。你先把想要填满的那块空位勾画出来，应用就生成按真实尺寸显示、正好放得进去的商品三维预览。",
+   "idea_en": "Search by the gap in your room: draw the space first, then see what fits.",
+   "idea_zh": "用房间里的空位来搜索：先画出空间，再看什么东西放得下。",
+   "technique": "The sketched volume gives real-world dimensions from AR tracking; these likely constrain a product search, and the results are shown as 3D previews scaled to the measured space.",
+   "technique_zh": "勾画出的体积通过 AR 跟踪得到真实尺寸；这些尺寸很可能用来约束商品搜索，结果以按实测空间缩放的三维预览显示。",
+   "exercise_en": "Build a phone AR scene where the user taps four floor points and drags up a height to draw a box. Show its width, depth and height, and place in it the best-fitting model from a list of ten furniture models with known sizes. Twist: show the three closest misses as ghosts with the part that sticks out coloured red.",
+   "exercise_zh": "做一个手机 AR 场景：用户在地面点四个点、再向上拖出高度，画出一个盒子。显示它的宽、深、高，并从十个已知尺寸的家具模型里挑出最合适的一个放进去。变体：把最接近但放不下的三个模型显示成半透明，超出的部分标成红色。",
+   "interaction": [
+    "drawing-creation",
+    "spatial-mapping",
+    "data-information"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "mobile AR",
+    "3D product previews",
+    "spatial sketching"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "cr7niyz39iY",
+    "url": "https://www.youtube.com/watch?v=cr7niyz39iY",
+    "thumbnail": "https://i.ytimg.com/vi/cr7niyz39iY/hqdefault.jpg",
+    "video_title": "PreviewAR: Sketching Spaces for Scale-Aware Product Discovery in AR (UIST 2026)",
+    "embeddable": true
+   },
+   "source_url": "https://makeabilitylab.cs.washington.edu/project/previewar/",
+   "ai_cat": "generate",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "taisuke-murakami--primordial-reality",
+   "creator_ids": [
+    "taisuke-murakami"
+   ],
+   "title": "Primordial Reality",
+   "year": 2026,
+   "description": "Visitors relive the body and view of a one-year-old. They wear an inflatable suit with a baby's proportions, which changes their posture and limits their movement, together with a headset that shows the room from a baby's height, where furniture is huge and vision is less sharp. Shown in the XR programme of SIGGRAPH Asia 2026; the video is a report by ELC Media Malaysia.",
+   "description_zh": "体验者重新经历一岁孩子的身体和视角。他们穿上一件按婴儿比例做的充气服，姿势被改变、动作受限制，同时戴上头显，从婴儿的高度看房间：家具巨大，视觉也没那么清晰。作品在 SIGGRAPH Asia 2026 的 XR 单元展出；视频是 ELC Media Malaysia 的报道。",
+   "idea_en": "To see as a baby you need a baby's body: change the proportions and limits of the wearer, then change the picture.",
+   "idea_zh": "想像婴儿那样看世界，得先有婴儿的身体：先改变穿戴者的比例和限制，再改变画面。",
+   "technique": "An inflatable bodysuit built from measured infant proportions constrains posture and movement, while a headset renders the scene from infant eye height with reduced visual acuity.",
+   "technique_zh": "一件按实测婴儿身体比例制作的充气服限制姿势和动作，头显则从婴儿眼睛的高度渲染场景，并降低视觉清晰度。",
+   "exercise_en": "Pair a view change with a body change. Build a passthrough or phone AR filter for another body (lower eye height, blur, narrow field of view) and combine it with a physical constraint made from cheap materials, such as knee pads for crawling, oversized gloves or weighted sleeves. Give the wearer three everyday tasks and note where each one fails. Twist: design one AR aid that would help that body with the hardest task.",
+   "exercise_zh": "把视角的改变和身体的改变配成一对。为另一种身体做一个透视或手机 AR 滤镜（更低的视线高度、模糊、狭窄的视野），再配上一件用便宜材料做的身体限制，比如爬行用的护膝、特大号手套或加重的袖子。给穿戴者三件日常任务，记下每件任务卡在哪里。变体：设计一个 AR 辅助，帮这个身体完成最难的那件任务。",
+   "interaction": [
+    "hand-body",
+    "perception-art"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "VR headset",
+    "inflatable bodysuit",
+    "infant-scale viewpoint"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "b6EBdX2vrSc",
+    "url": "https://www.youtube.com/watch?v=b6EBdX2vrSc",
+    "thumbnail": "https://i.ytimg.com/vi/b6EBdX2vrSc/hqdefault.jpg",
+    "video_title": "Primordial Reality Takes SIGGRAPH Asia 2026 Visitors Inside the World of a One-Year-Old Baby",
+    "embeddable": true
+   },
+   "source_url": "https://asia.siggraph.org/2026/program/xr/",
+   "related_cat": "immersive",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "pengcheng-an--projecta",
@@ -25694,6 +26205,47 @@
    "added": "2026-10-14"
   },
   {
+   "id": "makeability-lab--translatear",
+   "creator_ids": [
+    "makeability-lab"
+   ],
+   "title": "TranslateAR",
+   "year": 2026,
+   "description": "A mobile AR prototype that translates text in the world and keeps its typography, colour and layout. A translated shop sign still looks like the original sign, only in another language.",
+   "description_zh": "一个手机 AR 原型：翻译现实里的文字，同时保留原来的字体、颜色和排版。翻译后的招牌看上去还是原来那块招牌，只是换了一种语言。",
+   "idea_en": "Translate the words but keep the sign: the style of a text is part of its meaning.",
+   "idea_zh": "翻译文字，但留住招牌：文字的样子本身也是意思的一部分。",
+   "technique": "The app detects and reads text in the camera image, translates it, and likely uses an image generation model to redraw the translated text in the original style before placing it back over the sign.",
+   "technique_zh": "应用检测并读出相机画面里的文字，完成翻译，再很可能用图像生成模型按原有风格重画译文，最后贴回招牌上。",
+   "exercise_en": "Photograph five signs with strong lettering. For each, sample its colours and pick the closest free font by hand, then build an image-target AR overlay that covers the sign with a translation in that style. Twist: translate into a script with a different shape (Latin to Chinese or Arabic) and decide what \"same style\" means there.",
+   "exercise_zh": "拍五块字体很有特点的招牌。给每一块取出颜色，手工挑一款最接近的免费字体，然后做一个图像识别 AR 叠加，用同样风格的译文盖住原招牌。变体：翻译成字形完全不同的文字（拉丁字母译成中文或阿拉伯文），想一想这时“同样的风格”是什么意思。",
+   "interaction": [
+    "data-information",
+    "portal-world"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "mobile AR",
+    "text recognition",
+    "machine translation",
+    "style-preserving text rendering"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "MGPYl0WUNhE",
+    "url": "https://www.youtube.com/watch?v=MGPYl0WUNhE",
+    "thumbnail": "https://i.ytimg.com/vi/MGPYl0WUNhE/hqdefault.jpg",
+    "video_title": "TranslateAR: Towards Style-Preserving In-Situ Text Translation in Augmented Reality (UIST 2026)",
+    "embeddable": true
+   },
+   "source_url": "https://makeabilitylab.cs.washington.edu/project/translatear/",
+   "ai_cat": "restyle",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
+  },
+  {
    "id": "takashi-yoshinaga--memories-to-3dgs",
    "creator_ids": [
     "takashi-yoshinaga"
@@ -25860,6 +26412,47 @@
     "why_zh": "一个球滚下真实的桌子，又穿过真实的地板继续往下掉，好像每个表面都只是一条可以关掉的边界。",
     "cat": "portal"
    }
+  },
+  {
+   "id": "takashi-yoshinaga--underground-utilities-x-ray-ar",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "Underground Utilities X-Ray AR",
+   "year": 2026,
+   "description": "Buried pipes and cables are shown on site, but not as a flat overlay on the ground. The user digs a virtual hole wherever they want to look, and the pipes appear inside it at their real depth. The system was first built for HoloLens and published in 2022; this is the port to Meta Quest.",
+   "description_zh": "在现场显示地下的管道和电缆，但不是平铺在地面上的一层叠加。用户想看哪里，就在哪里挖开一个虚拟的坑，管线出现在坑里，位于它们真实的深度。系统最早为 HoloLens 开发，2022 年发表论文；这里是移植到 Meta Quest 的版本。",
+   "idea_en": "To show what is under the ground, cut a hole in it: the pit walls give the depth cues that a flat overlay lacks.",
+   "idea_zh": "要让人看懂地下有什么，就在地上开一个洞：坑壁提供了平铺叠加所没有的深度线索。",
+   "technique": "A virtual excavation volume is rendered with occlusion against the real ground in passthrough, so the 3D utility models are visible only through the opening the user places.",
+   "technique_zh": "在透视画面里渲染一个虚拟的开挖体积，并让真实地面对它产生遮挡，于是三维管线模型只能透过用户放置的开口看到。",
+   "exercise_en": "Model three pipes at different depths under a floor plane in a phone AR app. First show them as a flat overlay and ask a classmate which is deepest; then add a movable pit made with a depth mask and ask again. Twist: let the pit follow a physical object such as a cardboard frame laid on the floor.",
+   "exercise_zh": "在手机 AR 应用里，在地面之下不同深度处建三根管道。先把它们平铺叠加显示，问同学哪一根最深；再加上一个用深度遮罩做的可移动的坑，重新问一遍。变体：让这个坑跟着一件实物移动，比如放在地上的一个纸板框。",
+   "interaction": [
+    "spatial-mapping",
+    "portal-world",
+    "data-information"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "occlusion masking",
+    "utility 3D models"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "z0xG-98QRdI",
+    "url": "https://www.youtube.com/watch?v=z0xG-98QRdI",
+    "thumbnail": "https://i.ytimg.com/vi/z0xG-98QRdI/hqdefault.jpg",
+    "video_title": "Underground Utilities X-Ray AR",
+    "embeddable": true
+   },
+   "source_url": "https://www.jstage.jst.go.jp/article/jscejcei/78/2/78_I_73/_article/-char/en/",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "roberto-coviello--unframed",
@@ -38736,6 +39329,50 @@
    "batch": "vfx-x"
   },
   {
+   "id": "teamlab--spatial-calligraphy-of-wind",
+   "creator_ids": [
+    "teamlab"
+   ],
+   "title": "Spatial Calligraphy of Wind",
+   "year": 2024,
+   "description": "A long soft form that rises into the sky and writes moving lines there, but only on days when the wind blows. Wind flows in at one end and out at the other, and that flow alone holds the shape up; when the wind stops, the work disappears. Shown at teamLab: Hama-rikyu Gardens in Tokyo from November 2026 and at the Fukuoka Castle Ruins.",
+   "description_zh": "一条柔软的长形物升上天空，在空中写出游动的线条，但只在有风的日子才出现。风从一端流入、从另一端流出，全靠这股气流把形状托起来；风一停，作品就消失。2026 年 11 月起在东京的 teamLab: Hama-rikyu Gardens 展出，也在福冈城遗址展出。",
+   "idea_en": "A drawing that exists only while the wind blows: the weather decides when the artwork is there.",
+   "idea_zh": "只在有风时才存在的一笔：作品在不在，由天气说了算。",
+   "technique": "An open-ended fabric tube with an inlet and outlet of the same size is filled and lifted by natural wind passing through it, with no trapped air and no motor.",
+   "technique_zh": "一条两端开口、进风口和出风口一样大的织物长管，靠穿过它的自然风撑开并托起，没有封存的空气，也没有电机。",
+   "exercise_en": "Make a location-based AR drawing that reads a live weather feed: a ribbon in the sky above your campus whose length and movement follow the current wind speed and direction, and which is absent on calm days. Twist: tie a second property, such as colour, to something else you cannot control, like the tide or air quality.",
+   "exercise_zh": "做一件读取实时天气数据的定位 AR 作品：校园上空的一条飘带，长度和动态跟随当前的风速和风向，无风的日子就不出现。变体：把另一个属性（比如颜色）绑定到另一件你控制不了的事上，例如潮汐或空气质量。",
+   "interaction": [
+    "location-geo",
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "fabric structure",
+    "natural wind"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "DSc3zZ2s4i4",
+    "url": "https://www.youtube.com/watch?v=DSc3zZ2s4i4",
+    "thumbnail": "https://i.ytimg.com/vi/DSc3zZ2s4i4/hqdefault.jpg",
+    "video_title": "Spatial Calligraphy of Wind / 風の空書",
+    "embeddable": true
+   },
+   "source_url": "https://www.teamlab.art/ew/spatialcalligraphy-hamarikyu/hamarikyu/",
+   "related_cat": "sky",
+   "batch": "latest-2026-12",
+   "salient": {
+    "why_en": "A line in the sky that is there only while the wind blows.",
+    "why_zh": "天空里的一笔，只在有风的时候才在。",
+    "cat": "invisible"
+   },
+   "added": "2026-12-05"
+  },
+  {
    "id": "resolution-games--spatial-ops",
    "creator_ids": [
     "resolution-games"
@@ -41801,6 +42438,46 @@
    },
    "related_cat": "responsive",
    "ai_cat": "body"
+  },
+  {
+   "id": "teamlab--enso-on-ancient-stone-wall",
+   "creator_ids": [
+    "teamlab"
+   ],
+   "title": "Enso on Ancient Stone Wall",
+   "year": 2023,
+   "description": "On the oldest stone walls of the Fukuoka Castle Ruins, a brushstroke circle is drawn again and again in black. The black is made with light, so it cannot be told apart from the real shadows between the weathered stones.",
+   "description_zh": "在福冈城遗址最古老的石垣上，一个黑色的笔画圆相被一遍遍地画出来。这黑色是用光做出来的，所以和风化石块之间真实的阴影分不开。",
+   "idea_en": "Paint with the absence of light: a projected stroke that merges with real shadows belongs to the wall.",
+   "idea_zh": "用“没有光”来作画：一道与真实阴影融为一体的投影笔画，就成了墙的一部分。",
+   "technique": "Projection mapping lights the wall evenly and leaves the calligraphy stroke dark; the stroke is a rotating 3D form, so the circle shows only at certain moments.",
+   "technique_zh": "投影把墙面均匀照亮，而把书法笔画的部分留黑；笔画是一个旋转的三维形体，圆形只在某些瞬间显现。",
+   "exercise_en": "Point a cheap projector at a rough wall or a pile of boxes in a dark room. Project white everywhere and animate a black shape that slides in and out of the real shadows. Find the brightness at which viewers stop telling the two apart. Twist: do the same in phone AR by darkening pixels of the camera image and never adding bright ones.",
+   "exercise_zh": "在暗室里把一台便宜的投影仪对准粗糙的墙面或一堆箱子。全画面投白光，再做一个黑色的形状，让它在真实的阴影之间滑进滑出。找出观众分不清两者时的亮度。变体：在手机 AR 里做同样的事，只压暗相机画面的像素，从不添加亮的内容。",
+   "interaction": [
+    "projection",
+    "perception-art",
+    "location-geo"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "projection mapping",
+    "3D calligraphy animation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "NW5tmeopG_k",
+    "url": "https://www.youtube.com/watch?v=NW5tmeopG_k",
+    "thumbnail": "https://i.ytimg.com/vi/NW5tmeopG_k/hqdefault.jpg",
+    "video_title": "Enso on Ancient Stone Wall / 古えの石垣の円相",
+    "embeddable": true
+   },
+   "source_url": "https://www.teamlab.art/ew/enso-fukuokacastle/fukuoka-castle/",
+   "related_cat": "projection",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "erik-nordeus--eulerian-fluid-simulator",
@@ -47222,6 +47899,44 @@
    "idea_en": "Build an AR adventure for a music festival that mixes the real and the virtual.",
    "technique_zh": "由位置和标记触发的 Instagram 特效在音乐节各处呈现主题 AR 场景（大概率使用了锚定在世界空间中的传送门和目标追踪）。",
    "exercise_en": "Make an AR treasure hunt for a school event where each of three venues reveals a virtual scene and collecting all three unlocks the finale. Twist: online viewers can join with the same effect."
+  },
+  {
+   "id": "teamlab--cognitive-solidified-spark",
+   "creator_ids": [
+    "teamlab"
+   ],
+   "title": "Cognitive Solidified Spark",
+   "year": 2022,
+   "description": "Countless fine red rays spread from a still centre and form a glowing ball like a sea urchin. The source does not move, yet the lines seem to wriggle. teamLab calls it a cognitive sculpture: the sphere has no material outline and exists only in the viewer's perception. Shown at teamLab: Hama-rikyu Gardens in Tokyo from November 2026.",
+   "description_zh": "无数细细的红色光线从一个静止的中心散开，形成一颗海胆般发光的球。光源没有动，线条却像在蠕动。teamLab 把它叫作“认知雕塑”：这颗球没有物质的轮廓，只存在于观看者的知觉里。2026 年 11 月起在东京的 teamLab: Hama-rikyu Gardens 展出。",
+   "idea_en": "A sculpture built in the viewer, not in the room: the light is real, the sphere is made by perception.",
+   "idea_zh": "一件建在观看者身上、而不是建在房间里的雕塑：光是真的，球是知觉造出来的。",
+   "technique": "A fixed point light source seen through the eye's own optics, likely together with fine scattering in the air or a lens, produces radial streaks that each viewer's perception completes as a sphere.",
+   "technique_zh": "一个固定的点光源，经过眼睛自身的光学结构，很可能再加上空气或镜片里的细微散射，产生放射状的光芒，每位观看者的知觉把它补全成一颗球。",
+   "exercise_en": "In a dark room, look at a small bright LED through different filters (a fine mesh, a scratched acrylic sheet, half-closed eyelashes) and record with drawings what form each person reports; compare them. Then build an AR object that has no mesh at all and is implied only by lines that stop at an invisible surface. Twist: make the implied shape differ depending on the viewing distance.",
+   "exercise_zh": "在暗室里，透过不同的东西（细纱网、有划痕的亚克力板、半闭眼时的睫毛）看一颗很亮的小 LED，用画图记录每个人说自己看到的形状，再互相比较。然后做一个完全没有网格的 AR 物体，只靠一些停在看不见的表面上的线条来暗示它。变体：让暗示出的形状随观看距离而不同。",
+   "interaction": [
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "point light source",
+    "perceptual effect"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "DmrN7DwB9QY",
+    "url": "https://www.youtube.com/watch?v=DmrN7DwB9QY",
+    "thumbnail": "https://i.ytimg.com/vi/DmrN7DwB9QY/hqdefault.jpg",
+    "video_title": "Cognitive Solidified Spark / 我々の中にある火花",
+    "embeddable": true
+   },
+   "source_url": "https://www.teamlab.art/ew/solidifiedsparks-hamarikyu/hamarikyu/",
+   "related_cat": "illusion",
+   "batch": "latest-2026-12",
+   "added": "2026-12-05"
   },
   {
    "id": "acerola--color-quantization-dithering",
@@ -142647,6 +143362,13 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-05",
+   "title_en": "Early-December update",
+   "title_zh": "12 月上旬更新",
+   "note_en": "New UIST 2026 demos from the Makeability Lab, teamLab's new outdoor works at Hama-rikyu Gardens and the Fukuoka Castle Ruins, SIGGRAPH Asia 2026 XR, and new Quest, Specs and XREAL AURA prototypes from creators already in the gallery.",
+   "note_zh": "Makeability Lab 在 UIST 2026 的新演示，teamLab 在滨离宫恩赐庭园和福冈城遗址的户外新作，SIGGRAPH Asia 2026 的 XR 作品，以及已收录创作者在 Quest、Specs 和 XREAL AURA 上的新原型。"
+  },
   {
    "date": "2026-11-23",
    "title_en": "Late-November update",

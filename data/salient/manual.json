@@ -134,5 +134,15 @@
   "why_en": "Bodies become points and closeness becomes lines, so a group sees its own distances.",
   "why_zh": "身体是点、靠近是线，一群人看见彼此的距离。",
   "cat": "invisible"
+ },
+ "takashi-yoshinaga--ar-cat-teaser": {
+  "why_en": "The cat chases a laser dot; through the headset the same dot is a mouse.",
+  "why_zh": "猫追的是激光点；透过头显看，同一个点是一只老鼠。",
+  "cat": "rewrite"
+ },
+ "teamlab--spatial-calligraphy-of-wind": {
+  "why_en": "A line in the sky that is there only while the wind blows.",
+  "why_zh": "天空里的一笔，只在有风的时候才在。",
+  "cat": "invisible"
  }
 }

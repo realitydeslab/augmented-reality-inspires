@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-11-24 · 788 creators · 3122 works
+https://augmented.reality.design · 2026-12-05 · 791 creators · 3138 works
 
 ## How an AI assistant should use this file
 
@@ -285,6 +285,7 @@ Something that is always there but never seen (air, motion, data) becomes visibl
 - **I-XRAY** — AnhPhu Nguyen & Caine Ardayfio (2024): Look at a stranger and their name and address appear, showing how exposed everyone already is. https://x.com/AnhPhuNguyen1/status/1840786336992682409
 - **Solid Light (Tate Modern)** — Anthony McCall (2024): A projected beam becomes a solid-looking volume that you walk into and cut with your body. https://www.youtube.com/watch?v=1OVzjGO5iS4
 - **Soul Paint** — Sarah Ticho (2024): Paint your feelings onto a body where you feel them, then walk among everyone else's. https://www.youtube.com/watch?v=BmYAtoJA9Wk
+- **Spatial Calligraphy of Wind** — teamLab (2024): A line in the sky that is there only while the wind blows. https://www.youtube.com/watch?v=DSc3zZ2s4i4
 - **AR CO2 Visualization System** — Kiyoshi Kiyokawa (2023): The air you share becomes visible: invisible CO2 turns into a colored cloud filling the stale corners of the room. https://www.youtube.com/watch?v=zsOv6N_jAXU
 - **Controlling Air Conditioning via Augmented Reality** — Jason Orlosky (2021): Invisible airflow becomes visible, and you steer the air conditioner by grabbing the stream itself. https://www.youtube.com/watch?v=i3OctJhaXKI
 - **Extreme Measures** — FIELD (FIELD.IO / FIELD.SYSTEMS), SPACE10 (IKEA's research and design lab) (2021): Measure a gap by inflating a virtual elephant until it fills the space. https://vimeo.com/554342553
@@ -473,6 +474,7 @@ The past stays in place, replays, or leaves a visible trace.
 
 What is already there is erased, replaced or re-labelled, often as a statement.
 
+- **AR Cat Teaser** — Takashi Yoshinaga (2026): The cat chases a laser dot; through the headset the same dot is a mouse. https://www.youtube.com/watch?v=AiDwuAgSsY0
 - **La Caverne du Pont Neuf** — JR (2026): Paris's oldest bridge disappears inside a rock cave. https://www.youtube.com/watch?v=RngYQyEu54k
 - **Spatial Copy-Paste with Finger Framing** — Takashi Yoshinaga (2026): Frame a real object with your fingers and it becomes a copy you can paste anywhere. https://www.youtube.com/watch?v=TZjJ6B52NwM
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): Tell a story out loud and the walls of the room become it. https://www.youtube.com/watch?v=ckCtta27LJQ
@@ -1039,6 +1041,7 @@ Vision and language models that recognise, read and explain what the camera sees
 - **Generative UX × AR: Spatial Action Guide** — Takashi Yoshinaga (2026): The interface is not designed but generated: the scene itself decides which actions are offered. https://www.youtube.com/watch?v=C_CDQJI7wLk
 - **IronSight: 4D replays from Ray-Ban Meta clips** — Bilawal Sidhu (2026): First-person clips become replayable spaces you can re-enter from any angle. https://x.com/bilawalsidhu/status/2074536788853665831
 - **Kokobubu: shows you where to touch** — Ahmet O. Basar (2026): An assistant that points instead of explaining, and then checks that you did it right. https://www.youtube.com/watch?v=xyJxzW4g8xU
+- **LandmarkLens** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): Navigation that teaches the city: point out the landmarks a good navigator would notice, so the route stays in your head. https://www.youtube.com/watch?v=XxcCCKwXOKc
 - **Lingo Specs** — Florencia Raffa (2026): Your own room becomes the vocabulary list: every object labels itself in the language you are learning. https://www.youtube.com/watch?v=LKtdTJ0SOfA
 - **ListLens: a grocery list that checks itself off** — Michael Cummings (2026): The action is the input: putting the thing in the basket is what ticks the box. https://www.youtube.com/watch?v=uE6r3_Y_2BM
 - **Live Scene Analyzer: describing actions and checking tasks** — Takashi Yoshinaga (2026): Your glasses watch what your hands do and keep your checklist for you. https://www.youtube.com/watch?v=O7LS4NdFOfQ
@@ -1180,6 +1183,7 @@ Say or sketch it and it appears: text, voice or drawings turned into 3D content 
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): Try on what a word feels like: generated make-up colours appear on your own face, not on a screen. https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): Overlay an AI-designed living room on the old one at 1:1 scale, and walk into the 'future room' with a phone. https://x.com/XRarchitect/status/2076932513822617966
 - **Off-axis window into a generated world** — Ian Curtis (2026): Block out a scene with simple shapes, let AI fill in the detail, then use face tracking to turn the screen into a window onto that world. https://x.com/XRarchitect/status/2034675907898876133
+- **PreviewAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): Search by the gap in your room: draw the space first, then see what fits. https://www.youtube.com/watch?v=cr7niyz39iY
 - **Re-coaching a World Cup goal in AR** — Stijn Spanhove (2026): Pause a real World Cup goal, move a defender, and let AI re-render a different ending. https://www.youtube.com/watch?v=uPpCLfgWbdA
 - **Real-time 3D generation in mixed reality** — AE.T.HE.R (2026): Speech is the whole authoring tool: objects, interface and behaviour are all added to the room by asking for them one sentence at a time. https://www.youtube.com/watch?v=Vbutk2wQz0c
 - **Shrunk to action-figure size on the coffee table** — Ian Curtis (2026): Shrink yourself to action-figure size and explore a miniature world on the coffee table. https://x.com/XRarchitect/status/2053874498630468078
@@ -1236,6 +1240,7 @@ Live diffusion and style transfer that repaint the world you are looking at.
 - **Room restyled as Studio Ghibli, live on Vision Pro** — Wenbo Tao (2026): Rebuild your room as editable objects first, then restyle it any way you like. https://x.com/wenbq_me/status/2104174834276061569
 - **Roomify** — Xueyang Wang (Tsinghua University), Robert Xiao (2026): Restyle a room completely but keep its geometry, so the virtual world stays safe to touch. https://www.youtube.com/watch?v=zPEOMXafHVA
 - **ShadAR** — Jan Gugenheimer — TU Darmstadt (2026): Your vision becomes promptable: a sentence turns into a filter on reality. https://www.youtube.com/watch?v=ipRqi4gx46I
+- **TranslateAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): Translate the words but keep the sign: the style of a text is part of its meaning. https://www.youtube.com/watch?v=MGPYl0WUNhE
 - **AI Teleport** — Stijn Spanhove (2025): Generative AI 'teleports' your surroundings into another world in real time. https://www.youtube.com/watch?v=GvBRlCcgJ_g
 - **Decart XR: speak a prompt and transform the world** — Roberto Coviello (2025): Say a world and step into it without leaving your room. https://x.com/xrdevrob/status/1974535441811677627
 - **Frame-a-scene spatial pixel art (first Spectacles lens)** — Stijn Spanhove (2025): Your fingers are the camera; AI turns what you frame into pixel art in place. https://x.com/stspanho/status/1894776068600447319
@@ -1675,6 +1680,7 @@ Light as a material: rooms, skies and volumes you walk into.
 
 Images projected onto buildings, objects and bodies: the ancestor of AR overlays.
 
+- **Continuous Life and Death at the Now of an Ancient Tree** — teamLab (2026): Two time scales on one object: a tree that took centuries carries flowers that live for seconds. https://www.youtube.com/watch?v=GM9GpMz1ja8
 - **Future whiteboard: marker strokes that come alive** — Roelof Knol (2026): Handwriting becomes the trigger for light. https://x.com/tokufxug/status/2072491697557361021
 - **Missing Interval** — Felix Frank (2026): Do not replace the facade, reveal it: start from the lines the building already has and let them drift, so the overlay feels like the architecture dreaming. https://www.youtube.com/watch?v=gmKFmFsObyU
 - **My Father is Turning into Soil** — Noa Jansma (2026): Put the ground where heaven should be: microscope footage of a grave, shown overhead, turns decomposition into a sky you look up to. https://www.youtube.com/watch?v=eNSmfpdiYhI
@@ -1688,6 +1694,7 @@ Images projected onto buildings, objects and bodies: the ancestor of AR overlays
 - **Voyage au Centre de la Terre (Padirac cave mapping)** — Gamgie (Clément Rignault) (2024): Use a real cave as the screen and the stage for a journey to the centre of the Earth. https://www.youtube.com/watch?v=Lsv5H5XheLk
 - **light lines** — Roelof Knol (2024): Real objects bend the light around them. https://x.com/orbithm/status/1812187426590200184
 - **Circle intersections: interactive pendulum projection** — Roelof Knol (2023): Physics as a drawing tool: gravity animates the geometry. https://x.com/CurieuxExplorer/status/1621037555729960960
+- **Enso on Ancient Stone Wall** — teamLab (2023): Paint with the absence of light: a projected stroke that merges with real shadows belongs to the wall. https://www.youtube.com/watch?v=NW5tmeopG_k
 - **Improvising cellular playgrounds in Realtalk** — Dynamicland — Bret Victor & collaborators (2023): Improvise an evolving cellular-automaton playground from paper and markers. https://www.youtube.com/watch?v=nT4E5HkpLjo
 - **Morphose (Cie Ultreia)** — Gamgie (Clément Rignault) (2023): Let old paintings spill beyond their frames onto the room. https://www.youtube.com/watch?v=nBenQHOFNK8
 - **Re-Vision (The Treasury, Petra)** — Maxin10sity (2023): On a sacred or heritage site, restraint is part of the design: light that only traces what is already there respects the place more than a new story would. https://www.youtube.com/watch?v=0VqvHN74oNA
@@ -1879,6 +1886,7 @@ Drawing in the sky with fireworks, smoke, balloons and drone swarms.
 - **Grace for the World: the Sistine Chapel in drones** — Nova Sky Stories (2025): Moving a ceiling painting into the open sky turns a private indoor view into a public one; AR can release images from inside buildings and show them outside. https://www.youtube.com/watch?v=PozwuT-67pc
 - **The Way of Water** — Raffaello D'Andrea / Verity (2025): Choreograph many small lit robots like dancers on a timeline; in AR, a swarm of anchored lights can turn a pond or a plaza into a stage. https://www.youtube.com/watch?v=G4cM6xbG7PA
 - **Drones and fireworks at the Eiffel Tower** — Groupe F (2024): Drones draw precise images while fireworks give raw energy; AR design can pair a readable, precise layer with a looser particle layer for impact. https://www.youtube.com/watch?v=6VaMZJaD_Xo
+- **Spatial Calligraphy of Wind** — teamLab (2024): A drawing that exists only while the wind blows: the weather decides when the artwork is there. https://www.youtube.com/watch?v=DSc3zZ2s4i4
 - **When the Sky Blooms with Sakura** — Cai Guo-Qiang (蔡国强) (2023): The same effect means something different in a place with memory; site-specific AR gains weight when its imagery answers the history of the exact location. https://www.youtube.com/watch?v=I2uIi0GT8Qg
 - **Earthtime 1.26 Munich** — Janet Echelman (2021): A title that names an invisible change (a shorter day) gives a floating form a reason to exist; AR works benefit from linking a visible shape to an unseen fact. https://www.youtube.com/watch?v=CYbeC1txB1g
 - **Forever de Young** — Judy Chicago (2021): Colour can dress an entire building for a few minutes; AR can temporarily re-skin a landmark with a transient layer rather than a permanent overlay. https://www.youtube.com/watch?v=CeScvBuGGP0
@@ -1923,6 +1931,7 @@ Anamorphic paintings, mirrors and tricks that only resolve from one point of vie
 - **Reality Rifts** — Christian Holz (2023): Remove the cause but keep the effect, and people imagine the rest. https://www.youtube.com/watch?v=68oIgasJ0hs
 - **The Building (Liberty Science Center)** — Leandro Erlich (2023): A proven illusion becomes a play space when you design the mirror as a stage: AR selfie effects work best when the camera image is the show and the physical set is the backstage. https://www.youtube.com/watch?v=heWqEr-MqEI
 - **Voronoi Depth** — Roelof Knol (2023): Fake depth in the floor, then let real objects disturb it. https://x.com/CurieuxExplorer/status/1716746012939931835
+- **Cognitive Solidified Spark** — teamLab (2022): A sculpture built in the viewer, not in the room: the light is real, the sphere is made by perception. https://www.youtube.com/watch?v=DmrN7DwB9QY
 - **Depth lines on paper** — Roelof Knol (2022): A plain card becomes a portal into the table. https://x.com/CurieuxExplorer/status/1544719441790992385
 - **Real-time perspective bounce detection** — Roelof Knol (2022): A bounce is enough input to make a flat table feel deep. https://x.com/Rainmaker1973/status/1531553569995952129
 - **Eiffel Tower anamorphosis (Trocadéro)** — JR (2021): A single viewpoint turns a flat print into a cliff that swallows a monument; AR can use the same 'magic spot' to guide where people stand. https://www.youtube.com/watch?v=ptUCuYhYL1c
@@ -2379,6 +2388,7 @@ Physical installations that sense people and answer them with light, sound or mo
 
 Dance, theatre and concerts where digital imagery shares the stage with performers.
 
+- **BABEL** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026): A digital character with a body the actors can pick up: the image stays whole while its screen is carried around in pieces. https://www.youtube.com/watch?v=dzeST8tqbq8
 - **Inner Room (dance)** — Zhou Zhou (2026): The dancer's body becomes the weather of the room. https://www.youtube.com/watch?v=oZopGxgotVo
 - **Mirror** — Alexander Whitley Dance Company (2026): An AI mirror that starts faithful and slowly lies. https://www.youtube.com/watch?v=zjHSgImXydw
 - **The holographic ballet Swan Lake** — Sila Sveta (2026): Wrapping layered holographic screens around dancers turns a flat stage into a volume; AR ballet can place swans and lakes in front of, beside and behind the dancer. https://www.youtube.com/watch?v=RfKX8A98s-I
@@ -2573,6 +2583,7 @@ Dance, theatre and concerts where digital imagery shares the stage with performe
 Rooms, domes and virtual worlds that surround you completely.
 
 - **DouBall** — Ping-Hsuan Han — XR Lab, National Taipei University of Technology (2026): Cross-wire two players' bodies through shared props, so cooperation becomes physically unavoidable. https://www.youtube.com/watch?v=oMhnSTKf2ak
+- **Primordial Reality** — Taisuke Murakami (2026): To see as a baby you need a baby's body: change the proportions and limits of the wearer, then change the picture. https://www.youtube.com/watch?v=b6EBdX2vrSc
 - **Shifting Connections** — Tung-Yen Chou (Very Theatre) (2026): Draw the distance between people: when every body is a few points and every closeness a line, a group can see its own relationships change. https://www.youtube.com/watch?v=N7DsIXusBOg
 - **Voooooo---Peeeeee---** — Ubac Studio (Jiyun Park & Hyeunjoo Woo) (2026): Let the volume of a virtual space press on your chest: space becomes a feeling of breath, not only a picture. https://www.youtube.com/watch?v=hHkrGsmv1Oo
 - **EchoVision (Ars Electronica Deep Space 8K edition)** — Jiabao Li, Botao 'Amber' Hu (2025): On a giant wall and floor, visitors' calls turn into bat-like echolocation waves. https://www.youtube.com/watch?v=W0TSj-LilLw
@@ -4478,6 +4489,273 @@ Architect-turned-XR designer known online as @XRarchitect; worked on AR at 8th W
 - Technique: Outdoor SLAM with ground-plane detection lets a raycast from the touch point move an object along the detected plane, so dragged objects stay pinned to the grass.
 - Try it: Get an AI to write a WebAR drag-and-drop scene using only two or three prompts, and record each prompt and its result. Twist: make the dragged object leave a trail line on the grass.
 
+### Takashi Yoshinaga
+
+*AR/VR researcher & rapid prototyper (ISIT Fukuoka); Microsoft MVP for Mixed Reality*
+
+Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has posted hundreds of AR prototypes since 2009 and runs the AR Fukuoka community; creator of HoloTuberKit.
+
+#### AR Tele-Echography (2009) — Takashi Yoshinaga (2009)
+- Video: https://www.youtube.com/watch?v=GY3UlelftKU
+- Interaction: Information & UI, Shared & Social, Tangible Objects
+- Platform & tech: Desktop, marker tracking, OpenCV
+- Idea: A remote doctor uses AR overlays to guide a local helper in handling an ultrasound probe.
+- What it is: A remote doctor guides a local operator's ultrasound probe in real time using AR overlays that show where and how to move it.
+- Technique: Fiducial markers on the probe and patient are tracked with OpenCV, and the remote doctor's target probe pose is streamed and rendered as an overlay guiding the local operator.
+- Try it: With two phones, have one person drag a virtual arrow on a remote screen while the other's AR view shows the arrow in sync, guiding them to move a real object on the table. Twist: use it to teach someone remotely how to fold a paper crane.
+
+#### HoloKit + Tango Demo — Takashi Yoshinaga, Botao 'Amber' Hu (2017)
+- Video: https://www.youtube.com/watch?v=sbLEsmwM1s4
+- Interaction: Spatial Mapping
+- Platform & tech: Headset, Phone, HoloKit, Google Tango, Unity
+- Idea: Early spatially stable stereo AR from a cardboard headset and a Tango phone.
+- What it is: An early test of HoloKit's cardboard stereo optics driven by a Google Tango phone, placing stable holograms in the room.
+- Technique: Uses Tango's motion tracking for 6DoF pose and renders a side-by-side stereo image through HoloKit's mirror-and-Fresnel optics.
+- Try it: Change a phone AR scene to side-by-side stereo rendering and view a cube fixed on a table through a cardboard viewer. Twist: compare the sense of depth in the single-eye view and the stereo view.
+
+#### Holoportation for ARCore with Multiple Azure Kinect — Takashi Yoshinaga (2019)
+- Video: https://www.youtube.com/watch?v=4oJJN2eH6U0
+- Interaction: Shared & Social, Hands & Body
+- Platform & tech: Phone, ARCore, Azure Kinect, Unity
+- Idea: Several Azure Kinects capture a person's point cloud live and beam it into phone AR as a hologram.
+- What it is: Several Azure Kinects capture a person as a live point cloud that is streamed into an ARCore phone as a life-size hologram.
+- Technique: Multiple calibrated Azure Kinect RGB-D streams are fused into a colored point cloud, streamed over the network, and rendered at life size at an ARCore anchor.
+- Try it: Record an RGB-D video of a person with the iPhone depth camera (Record3D or similar), convert it to a point cloud, and replay it life-size on the floor in AR. Twist: make the point cloud shake or scatter with the loudness of sound.
+
+#### Streaming Holograms to ARCore via YouTube — Takashi Yoshinaga (2019)
+- Video: https://www.youtube.com/watch?v=IeaHt6bBw1o
+- Interaction: Shared & Social, Perception & Effects
+- Platform & tech: Phone, ARCore, Azure Kinect, YouTube Live
+- Idea: Encode hologram point clouds into an ordinary YouTube live stream and decode them into AR holograms on a phone.
+- What it is: Encodes RGB-D point clouds into an ordinary YouTube live stream so anyone's phone can decode and view them as AR holograms (the basis of HoloTuberKit).
+- Technique: Depth and color are packed side by side into a regular video frame, streamed via YouTube Live, and a client shader decodes depth per pixel to rebuild a point cloud in AR.
+- Try it: Combine RGB and depth into a side-by-side video, use a shader in three.js to rebuild the depth as a point cloud, and place it in a WebXR scene. Twist: try different depth encodings and compare the noise after compression.
+
+#### HoloBox with HoloLens 2 — Takashi Yoshinaga (2020)
+- Video: https://www.youtube.com/watch?v=ZE_F2NsOSfQ
+- Interaction: Portals & Worlds, Tangible Objects
+- Platform & tech: Headset, Desktop, HoloLens 2, Unity
+- Idea: Virtual objects travel seamlessly between a 3D display box and the HoloLens space.
+- What it is: A physical box-shaped display and HoloLens 2 share synchronised objects that move seamlessly between the screen's 3D window and the air around it.
+- Technique: The box display renders an off-axis perspective matched to the HoloLens user's head pose, and a shared coordinate frame lets objects hand over seamlessly between screen rendering and headset rendering.
+- Try it: Use a monitor as an off-axis perspective window (tracking head position with a phone), and when an object leaves the edge of the screen, have it continue in an AR phone. Twist: objects that fall off the screen onto the desk bounce.
+
+#### LiDAR Point Cloud Streaming with Cartoon Effect — Takashi Yoshinaga (2020)
+- Video: https://www.youtube.com/watch?v=cKILsUOLkFU
+- Interaction: Perception & Effects, Shared & Social
+- Platform & tech: Phone, ARKit, LiDAR, Unity
+- Idea: Render a live point cloud as a cartoon-style remote space.
+- What it is: The iPad's live point cloud of a room and person is re-rendered on the receiving side as a hand-drawn cartoon.
+- Technique: The received point cloud is rendered with a non-photorealistic shader (edge detection from depth discontinuities plus flat color quantization) to look hand-drawn.
+- Try it: Apply color quantization and an outline shader to a point cloud or depth video to create a cartoon style. Twist: switch styles with the speaker's mood, judged by how loud they are.
+
+#### Real-Time LiDAR Point Cloud Streaming from iPad Pro — Takashi Yoshinaga (2020)
+- Video: https://www.youtube.com/watch?v=Y4erikakae0
+- Interaction: Spatial Mapping, Shared & Social
+- Platform & tech: Phone, ARKit, LiDAR
+- Idea: Stream an iPad's live LiDAR point cloud to remote devices.
+- What it is: Streams the iPad Pro's live LiDAR point cloud to a remote PC and other XR devices, later with a cartoon-style rendering.
+- Technique: Depth-map pixels are unprojected to world-space points using camera intrinsics and pose each frame, then compressed and streamed over the network for remote rendering.
+- Try it: Take one point every N pixels from an iPhone depth map, unproject them into a point cloud, and send it over WebSocket to a three.js page on a computer for display. Twist: render the points on the receiving side in a different style, such as blocks or text.
+
+#### Room Scan with iPad LiDAR and AR Visualization — Takashi Yoshinaga (2020)
+- Video: https://www.youtube.com/watch?v=VBDFOMj5vD0
+- Interaction: Spatial Mapping
+- Platform & tech: Phone, ARKit, LiDAR, Unity
+- Idea: Scan a room with iPad LiDAR and overlay the mesh back onto reality to view it.
+- What it is: A prototype room scanner that builds a coloured mesh of the room with the new iPad Pro LiDAR and overlays it back onto reality.
+- Technique: ARKit scene reconstruction produces a LiDAR mesh, vertex colors are sampled by projecting camera frames onto it, and the colored mesh is overlaid back on the room.
+- Try it: Generate a live room mesh with AR Foundation's ARMeshManager and overlay it on the real space with a wireframe material. Twist: color walls, floor and ceiling differently based on the mesh normal direction.
+
+#### Spatial Copy and Paste Shared with ARCore — Takashi Yoshinaga (2020)
+- Video: https://www.youtube.com/watch?v=hEeXlnFK_24
+- Interaction: Spatial Mapping, Shared & Social, Portals & Worlds
+- Platform & tech: Headset, Phone, HoloLens 2, ARCore, Unity
+- Idea: Copy a piece of real space on HoloLens and paste it into someone else's phone AR.
+- What it is: Selects a region of the real room on HoloLens 2, 'copies' it as a mesh, and pastes the captured space into another user's ARCore view.
+- Technique: A bounding box selects part of the HoloLens 2 spatial mesh, the cropped mesh with colors is sent over the network, and the ARCore client places it at a chosen anchor.
+- Try it: Scan a corner of a desk with Polycam, export the model, and paste it onto another table in a second phone's AR. Twist: shrink it tenfold when pasting to make a miniature landscape.
+
+#### AR Light Saber with MediaPipe and p5.js — Takashi Yoshinaga (2021)
+- Video: https://www.youtube.com/watch?v=pL_q-nHelCU
+- Interaction: Hands & Body, Play
+- Platform & tech: Web, MediaPipe, p5.js
+- Idea: Gesture tracking in a web page grows a lightsaber out of your hand.
+- What it is: A browser toy that detects your hand with MediaPipe and draws a glowing lightsaber extending from it on the webcam feed.
+- Technique: MediaPipe Hands returns 2D landmarks each frame, and a glowing line is drawn along the direction from the wrist through the knuckles in p5.js over the webcam feed.
+- Try it: Use MediaPipe Hands and p5.js to draw a glowing lightsaber from the wrist along the fingers that leaves a trail as you swing it. Twist: when the sabers in both hands cross, they throw sparks and make a sound.
+
+#### AR Shooter Shared Between Nreal Light and iPad — Takashi Yoshinaga (2021)
+- Video: https://www.youtube.com/watch?v=X6MYN9y_K3w
+- Interaction: Shared & Social, Play
+- Platform & tech: Headset, Phone, Nreal Light, ARKit, Unity
+- Idea: A glasses player and an iPad player team up for AR shooting in the same space.
+- What it is: A co-located AR shooting game in which a glasses wearer and an iPad player see and fight the same virtual targets.
+- Technique: Both devices align to a shared reference (likely a common image marker or anchor) so their coordinate frames match, and target states and hits are synced over the network.
+- Try it: Use a printed image as a shared origin so a HoloKit headset and a phone see the same set of targets and sync hit states. Twist: give the two players unequal abilities, with one shooting and the other moving the targets.
+
+#### Holo Cat: Perspective Expression by Head Tracking — Takashi Yoshinaga (2021)
+- Video: https://www.youtube.com/watch?v=9kvIlsb8HQE
+- Interaction: Gaze & Attention, Perception & Effects
+- Platform & tech: Desktop, head tracking, Holo-SDK
+- Idea: Head tracking makes a cat on a flat screen look three-dimensional.
+- What it is: A flat screen shows his cat as a 3D hologram whose perspective shifts with the viewer's head, with no headset needed.
+- Technique: The viewer's head is tracked (likely by a webcam face tracker) and the 3D scene is rendered with an off-axis projection matched to the screen rectangle, creating motion parallax so the display acts as a window.
+- Try it: Track head position with MediaPipe Face Mesh and build an off-axis projection in three.js so a small box on screen seems to have real depth. Twist: the character inside the box turns its head to look at you.
+
+#### Copy and Paste Room Mesh with Meta Quest 3 — Takashi Yoshinaga (2023)
+- Video: https://www.youtube.com/watch?v=jqPZ_m5opuY
+- Interaction: Spatial Mapping, Portals & Worlds
+- Platform & tech: Headset, Meta Quest 3, Unity
+- Idea: In Quest 3, copy a chunk of the real room's mesh and paste it somewhere else.
+- What it is: Grabs a chunk of the scanned room mesh and pastes duplicates of real furniture elsewhere in passthrough.
+- Technique: The Quest scene mesh is cropped with a user-placed bounding box, duplicated, and re-rendered with passthrough-sampled colors at a new position.
+- Try it: On a LiDAR phone, cut out a 'chair' region from the mesh and place a copy on the other side of the room. Twist: make the copied furniture slowly melt or sprout plants.
+
+#### Mixed Reality Door for Meta Quest 3 — Takashi Yoshinaga (2023)
+- Video: https://www.youtube.com/watch?v=VW7ELpkVmIQ
+- Interaction: Portals & Worlds, Tangible Objects
+- Platform & tech: Headset, Meta Quest 3, Unity
+- Idea: Turn a real door at home into a portal to a virtual world.
+- What it is: A real door in the room becomes a portal: opening it in passthrough reveals a virtual world behind it.
+- Technique: A virtual portal plane is aligned to the real door frame in passthrough, with a stencil or depth mask so the virtual world is visible only where the real door opening is.
+- Try it: Manually align a stencil door to a real doorframe with AR Foundation and render a forest inside it. Twist: change the world behind the door based on the day's date or weather.
+
+#### Real-Time AR Effect on Cat — Takashi Yoshinaga (2023)
+- Video: https://www.youtube.com/watch?v=ExRmlztPP7M
+- Interaction: Perception & Effects, Hands & Body
+- Platform & tech: Phone, Unity, computer vision
+- Idea: Track a house cat in real time and wrap it in AR effects that follow it around.
+- What it is: Tracks his pet cat in real time and wraps it in animated AR effects that follow the animal as it moves.
+- Technique: An animal detection or segmentation model tracks the cat's bounding box or mask in real time, and particle effects are emitted from its position in screen or world space.
+- Try it: Use MediaPipe Object Detection (or YOLO) on a web page to recognize a cat or a stuffed toy animal, and generate a halo of particles that follows it. Twist: the faster the animal moves, the more exaggerated the effect.
+
+#### DejaViewer: Replaying Past Motion in AR — Takashi Yoshinaga (2025)
+- Video: https://www.youtube.com/watch?v=kau5hRnEGdI
+- Interaction: Perception & Effects, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, Passthrough Camera API
+- Idea: Record the motion that just happened in front of you and replay the past on the spot as a point cloud.
+- What it is: Records motion in the field of view from Quest colour and depth cameras and replays it on the spot as a ghostly point cloud.
+- Technique: Passthrough color and depth frames are recorded, frame differencing isolates moving regions, and those regions are unprojected to point clouds that replay in place with fading transparency.
+- Try it: Use a phone depth camera to record someone walking past, keep only the moving parts as a point cloud, and loop them in place as semi-transparent 'afterimages'. Twist: the older an afterimage is, the more it breaks apart.
+
+#### StickAR: Spatial Notes Beyond Typing — Takashi Yoshinaga (2025)
+- Video: https://www.youtube.com/watch?v=o_zFX04Ircg
+- Interaction: Drawing & Making, Voice & Sound, Information & UI
+- Platform & tech: Headset, Meta Quest 3, OCR, Unity
+- Idea: Skip the keyboard and turn handwritten or spoken notes into sticky notes placed in space.
+- What it is: Hand-written or spoken notes are recognised and pinned as 3D sticky notes in space, avoiding keyboards in AR/VR.
+- Technique: OCR or speech recognition converts handwritten or spoken input to text, which is spawned as a 3D sticky-note panel anchored at the hand or gaze position.
+- Try it: Turn speech into text with the Web Speech API and generate a 3D sticky note on the wall hit by a ray from the center of the screen. Twist: color the notes automatically by content type (to-do or idea).
+
+#### AR Cat Teaser — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=AiDwuAgSsY0
+- Interaction: Tangible Objects, Play
+- Platform & tech: Headset, Meta Quest 3, passthrough camera access, colour tracking
+- Idea: One game, two realities: the cat sees a light dot, the human sees a mouse, and both are chasing the same point.
+- What it is: He plays with his cats using a laser pointer while wearing a Quest. The headset finds the laser dot and shows a virtual mouse at that spot, so to him the cat is chasing a mouse across the floor.
+- Technique: The Quest passthrough camera detects the green or red pointer dot by colour, the pixel is converted to a position on the floor plane, and a virtual mouse is drawn there.
+- Try it: Use a webcam or phone camera and colour thresholding to track a laser dot or a bright sticker, and draw an animated character at that point in the live image. Twist: give a second viewer a different character on the same dot, and let the two describe the scene to each other.
+
+#### AirSheet — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=6vjIHWxscFs
+- Interaction: Information & UI, Voice & Sound
+- Platform & tech: Headset, XREAL AURA, Android XR, Unity
+- Idea: Put the page where your eyes want it, not where a stand can reach.
+- What it is: An AR music stand for XREAL AURA glasses. The player places a sheet of music in the air wherever it is most comfortable to read and plays keyboard or bass without a physical stand.
+- Technique: An Android XR app built with Unity anchors a flat score image in the room with the glasses' spatial tracking, and the player positions it by hand.
+- Try it: Build a WebXR or phone AR scene that pins one page (a score, a recipe or a pattern) in space next to the place where your hands work, and test three positions while doing the task. Twist: turn the page with something that is not a hand, such as a nod, a foot tap heard by the microphone or a spoken word.
+
+#### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=LfU5jsH0Q88
+- Interaction: Voice & Sound, Information & UI
+- Platform & tech: Wearable, Even G2, Hermes Agent, local LLM, web app
+- Idea: Host the glasses app next to the AI that answers you, so the interface can be rewritten by asking for changes while you wear it.
+- What it is: His first Even G2 app lets him ask questions from the glasses to an AI agent (Hermes Agent) running on his own machine at home. The app is a web app hosted on that same machine instead of Even's site, so the agent that answers can also edit the app: he plans to tell it to fix or change whatever bothers him while he is using it.
+- Technique: The Even G2 app is a web app served from a home machine that also runs a local AI agent; questions from the glasses are forwarded to the agent, which has file access to the app's own source.
+- Try it: Serve a one-page web app from a laptop and open it on a phone or headset browser; add a text or voice box that sends requests to a coding assistant with permission to edit that page's file, then reload to see the change. Twist: spend ten minutes using the app while walking around and only improve it by asking, then compare the result with the first version.
+
+#### Generative UX × AR: Spatial Action Guide — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=C_CDQJI7wLk
+- Interaction: Information & UI, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, Qwen, vision-language model, Unity
+- Idea: The interface is not designed but generated: the scene itself decides which actions are offered.
+- What it is: Instead of a menu designed in advance, an AI looks at the live headset view and works out what each object in the room can do: the door offers Open and Close, and once it is open only Close remains; instruments are told apart and given their own actions.
+- Technique: A vision-language model (Qwen, with reasoning turned on) runs in a loop over passthrough frames, returning objects, their positions and currently possible operations, which are drawn as spatial labels the user can pick.
+- Try it: Send a phone camera frame to a vision-language model every few seconds and ask it for a JSON list of objects with two or three verbs each; show the verbs as tappable AR labels and log what users choose. Twist: make the model update the verbs after each choice, so a door that was opened can now only be closed.
+
+#### HoloTuberKit: Pin the Remote 3D Views You Need — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=l7lXi9xHXiU
+- Interaction: Shared & Social, Spatial Mapping, Perception & Effects
+- Platform & tech: Headset, Phone, Meta Quest, iPhone LiDAR, TrueDepth, point cloud, Unity
+- Idea: Telepresence that leaves fragments behind: live remote views can be pinned as frozen 3D snapshots.
+- What it is: A remote iPhone streams its LiDAR view into a Meta Quest as a live 3D point cloud; when the remote camera moves on, a button press freezes the current view where it was captured, so the remote space is gradually pinned into your room piece by piece.
+- Technique: iPhone TrueDepth/LiDAR depth and color are streamed as point clouds with the device pose; on a button press the current cloud is copied into a persistent buffer at its captured pose, and passthrough can be toggled to compare it with the real room.
+- Try it: Stream a phone's camera to a second device and, whenever the viewer taps, freeze the current frame as a floating photo placed at the sender's position and orientation in shared AR space. Twist: let the frozen frames fade over a minute so the remote place exists only as a trail of recent glances.
+
+#### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=O7LS4NdFOfQ
+- Interaction: Information & UI, Hands & Body
+- Platform & tech: Headset, VLM, first-person video, AR headset
+- Idea: Your glasses watch what your hands do and keep your checklist for you.
+- What it is: A first-person AR headset feed is read by an AI model almost in real time: in Description Mode it narrates actions like typing, using a phone or petting a cat; in Scenario Mode it ticks off steps of a morning routine.
+- Technique: Short clips or frames from the headset camera are sent with a system prompt to a vision-language model that returns an action description or a task-completion verdict.
+- Try it: Mount a phone on your head, send a frame every three seconds to a vision model with a five-step checklist (for example making tea), and tick steps on screen as they are seen. Twist: the checklist is a dance routine.
+
+#### On-device vision AI: scene understanding and prompt-based OCR — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=gVoTzhzCqSQ
+- Interaction: Information & UI, Tangible Objects
+- Platform & tech: Phone, on-device LLM, OCR, smartphone
+- Idea: Say what to read instead of framing it inside a scan box.
+- What it is: An LLM running entirely on a smartphone, without internet, either summarises the scene or reads only the text on an object you name, such as a label or a sign, and organises it into meaningful units.
+- Technique: A small on-device multimodal model receives the camera frame plus a natural-language target and returns structured text, replacing the fixed region of interest of classic OCR.
+- Try it: Build a phone page that sends a photo and a spoken request ('read the ingredients on the red box') to a vision model and pins the answer next to the object in AR. Twist: ask it to read things that have no text, like a face or a plant.
+
+#### Snap2VoxelAR — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=57gkK-xGxKQ
+- Interaction: Tangible Objects, Drawing & Making
+- Platform & tech: Headset, Meta Quest, XREAL One, GPT-5.5, Codex, voxel
+- Idea: Snap a photo and get back a toy-block version of the world.
+- What it is: A photo taken with the headset camera is converted by an AI workflow into voxel art and displayed back in AR next to the real object.
+- Technique: Captured images are sent to a coding agent (Codex with GPT-5.5) that writes and runs an image-to-voxel conversion, and the resulting voxel model is loaded into the AR scene.
+- Try it: Photograph an object, downsample it into a 16x16x16 voxel grid with a script (or an image-to-3D tool plus voxeliser), and place the blocks in AR beside the real thing. Twist: let the voxel copy slowly fall apart when you look away.
+
+#### Spatial Copy-Paste with Finger Framing — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=TZjJ6B52NwM
+- Interaction: Hands & Body, Spatial Mapping, Shared & Social
+- Platform & tech: Headset, Meta Quest, SAM 3.1, hand tracking, point cloud, Unity
+- Idea: Copy-paste for the physical world, with no words: a finger frame is the selection tool.
+- What it is: On Meta Quest, you frame a real object with your fingers like a photographer and hold your gaze on it; the object is cut out, turned into a 3D copy, and can be grabbed and pasted anywhere in the room. He copies a monitor, a score book, a cat house and the cat itself, and the copies are shared live with a second device.
+- Technique: Hand tracking detects the finger frame, a dwell on its centre grabs the passthrough camera view, SAM 3.1 segments the framed object, and the masked pixels plus depth become a textured point cloud that can be grabbed and synced over the network.
+- Try it: Build a phone AR prototype where a two-handed finger frame (or an on-screen rectangle as a fallback) selects a region of the camera image, cut the object out with a segmentation model or background removal, and place the cutout as a billboard in AR that you can drag around. Twist: paste the copy on a friend's phone so the same object appears in their room.
+
+#### Spatial Search for Meta Quest — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=CpNNvYJ_eqo
+- Interaction: Spatial Mapping, Voice & Sound, Information & UI
+- Platform & tech: Headset, Meta Quest 3, open-vocabulary search, point cloud
+- Idea: Search your room the way you search the web.
+- What it is: Type or say what you are looking for, and the matching points in Quest's spatial data of the room light up as the search result.
+- Technique: Image features from the headset camera are attached to the spatial point cloud (likely with a CLIP-style embedding), and a text query is embedded and matched against them to highlight regions.
+- Try it: Take 20 photos around a room with their positions (from a phone AR session), embed them with CLIP, and on a text query place a glowing marker where the best photo was taken. Twist: search for feelings, like 'somewhere cosy'.
+
+#### Turn your memories into 3D Gaussian splats — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=5nlFjTWZSE8
+- Interaction: Portals & Worlds, Tangible Objects
+- Platform & tech: Headset, Apple SHARP, Gaussian splatting, Meta Quest 3
+- Idea: An old photo becomes a place you can lean into.
+- What it is: Ordinary photos, even old film prints, are turned into 3D Gaussian splats and viewed in AR on Quest, so a memory stands on the table as a small 3D scene.
+- Technique: A single-image-to-3D model (Apple SHARP) predicts splats from each photo, which are then rendered in passthrough AR on Quest.
+- Try it: Ask each student to bring one family photo, convert it with a free image-to-3D tool, and display it in WebAR on their desk. Twist: place the 3D photo exactly where it was originally taken.
+
+#### Underground Utilities X-Ray AR — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=z0xG-98QRdI
+- Interaction: Spatial Mapping, Portals & Worlds, Information & UI
+- Platform & tech: Headset, Meta Quest 3, passthrough, occlusion masking, utility 3D models
+- Idea: To show what is under the ground, cut a hole in it: the pit walls give the depth cues that a flat overlay lacks.
+- What it is: Buried pipes and cables are shown on site, but not as a flat overlay on the ground. The user digs a virtual hole wherever they want to look, and the pipes appear inside it at their real depth. The system was first built for HoloLens and published in 2022; this is the port to Meta Quest.
+- Technique: A virtual excavation volume is rendered with occlusion against the real ground in passthrough, so the 3D utility models are visible only through the opening the user places.
+- Try it: Model three pipes at different depths under a floor plane in a phone AR app. First show them as a flat overlay and ask a classmate which is deepest; then add a movable pit made with a depth mask and ask again. Twist: let the pit follow a physical object such as a cardboard frame laid on the floor.
+
 ### Stijn Spanhove
 
 *XR developer at In The Pocket; Snap Spectacles creator*
@@ -4708,246 +4986,6 @@ Belgian XR developer who builds rapid AR-glasses proofs of concept for Snap Spec
 - What it is: A Vision Pro prototype places the user inside a cloud of course descriptions; semantically similar courses float next to each other, and a spoken question lights up the matches.
 - Technique: Text is embedded into high-dimensional vectors, reduced to 3D positions (likely with UMAP or t-SNE), and a voice query is embedded the same way so its nearest neighbours can be highlighted in space.
 - Try it: Embed 50 short texts (song lyrics, class notes) with a free embedding API, project them to 3D and place them as floating labels in a WebXR room; ask a question aloud and highlight the nearest five. Twist: let two people's questions pull the cloud in different directions.
-
-### Takashi Yoshinaga
-
-*AR/VR researcher & rapid prototyper (ISIT Fukuoka); Microsoft MVP for Mixed Reality*
-
-Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has posted hundreds of AR prototypes since 2009 and runs the AR Fukuoka community; creator of HoloTuberKit.
-
-#### AR Tele-Echography (2009) — Takashi Yoshinaga (2009)
-- Video: https://www.youtube.com/watch?v=GY3UlelftKU
-- Interaction: Information & UI, Shared & Social, Tangible Objects
-- Platform & tech: Desktop, marker tracking, OpenCV
-- Idea: A remote doctor uses AR overlays to guide a local helper in handling an ultrasound probe.
-- What it is: A remote doctor guides a local operator's ultrasound probe in real time using AR overlays that show where and how to move it.
-- Technique: Fiducial markers on the probe and patient are tracked with OpenCV, and the remote doctor's target probe pose is streamed and rendered as an overlay guiding the local operator.
-- Try it: With two phones, have one person drag a virtual arrow on a remote screen while the other's AR view shows the arrow in sync, guiding them to move a real object on the table. Twist: use it to teach someone remotely how to fold a paper crane.
-
-#### HoloKit + Tango Demo — Takashi Yoshinaga, Botao 'Amber' Hu (2017)
-- Video: https://www.youtube.com/watch?v=sbLEsmwM1s4
-- Interaction: Spatial Mapping
-- Platform & tech: Headset, Phone, HoloKit, Google Tango, Unity
-- Idea: Early spatially stable stereo AR from a cardboard headset and a Tango phone.
-- What it is: An early test of HoloKit's cardboard stereo optics driven by a Google Tango phone, placing stable holograms in the room.
-- Technique: Uses Tango's motion tracking for 6DoF pose and renders a side-by-side stereo image through HoloKit's mirror-and-Fresnel optics.
-- Try it: Change a phone AR scene to side-by-side stereo rendering and view a cube fixed on a table through a cardboard viewer. Twist: compare the sense of depth in the single-eye view and the stereo view.
-
-#### Holoportation for ARCore with Multiple Azure Kinect — Takashi Yoshinaga (2019)
-- Video: https://www.youtube.com/watch?v=4oJJN2eH6U0
-- Interaction: Shared & Social, Hands & Body
-- Platform & tech: Phone, ARCore, Azure Kinect, Unity
-- Idea: Several Azure Kinects capture a person's point cloud live and beam it into phone AR as a hologram.
-- What it is: Several Azure Kinects capture a person as a live point cloud that is streamed into an ARCore phone as a life-size hologram.
-- Technique: Multiple calibrated Azure Kinect RGB-D streams are fused into a colored point cloud, streamed over the network, and rendered at life size at an ARCore anchor.
-- Try it: Record an RGB-D video of a person with the iPhone depth camera (Record3D or similar), convert it to a point cloud, and replay it life-size on the floor in AR. Twist: make the point cloud shake or scatter with the loudness of sound.
-
-#### Streaming Holograms to ARCore via YouTube — Takashi Yoshinaga (2019)
-- Video: https://www.youtube.com/watch?v=IeaHt6bBw1o
-- Interaction: Shared & Social, Perception & Effects
-- Platform & tech: Phone, ARCore, Azure Kinect, YouTube Live
-- Idea: Encode hologram point clouds into an ordinary YouTube live stream and decode them into AR holograms on a phone.
-- What it is: Encodes RGB-D point clouds into an ordinary YouTube live stream so anyone's phone can decode and view them as AR holograms (the basis of HoloTuberKit).
-- Technique: Depth and color are packed side by side into a regular video frame, streamed via YouTube Live, and a client shader decodes depth per pixel to rebuild a point cloud in AR.
-- Try it: Combine RGB and depth into a side-by-side video, use a shader in three.js to rebuild the depth as a point cloud, and place it in a WebXR scene. Twist: try different depth encodings and compare the noise after compression.
-
-#### HoloBox with HoloLens 2 — Takashi Yoshinaga (2020)
-- Video: https://www.youtube.com/watch?v=ZE_F2NsOSfQ
-- Interaction: Portals & Worlds, Tangible Objects
-- Platform & tech: Headset, Desktop, HoloLens 2, Unity
-- Idea: Virtual objects travel seamlessly between a 3D display box and the HoloLens space.
-- What it is: A physical box-shaped display and HoloLens 2 share synchronised objects that move seamlessly between the screen's 3D window and the air around it.
-- Technique: The box display renders an off-axis perspective matched to the HoloLens user's head pose, and a shared coordinate frame lets objects hand over seamlessly between screen rendering and headset rendering.
-- Try it: Use a monitor as an off-axis perspective window (tracking head position with a phone), and when an object leaves the edge of the screen, have it continue in an AR phone. Twist: objects that fall off the screen onto the desk bounce.
-
-#### LiDAR Point Cloud Streaming with Cartoon Effect — Takashi Yoshinaga (2020)
-- Video: https://www.youtube.com/watch?v=cKILsUOLkFU
-- Interaction: Perception & Effects, Shared & Social
-- Platform & tech: Phone, ARKit, LiDAR, Unity
-- Idea: Render a live point cloud as a cartoon-style remote space.
-- What it is: The iPad's live point cloud of a room and person is re-rendered on the receiving side as a hand-drawn cartoon.
-- Technique: The received point cloud is rendered with a non-photorealistic shader (edge detection from depth discontinuities plus flat color quantization) to look hand-drawn.
-- Try it: Apply color quantization and an outline shader to a point cloud or depth video to create a cartoon style. Twist: switch styles with the speaker's mood, judged by how loud they are.
-
-#### Real-Time LiDAR Point Cloud Streaming from iPad Pro — Takashi Yoshinaga (2020)
-- Video: https://www.youtube.com/watch?v=Y4erikakae0
-- Interaction: Spatial Mapping, Shared & Social
-- Platform & tech: Phone, ARKit, LiDAR
-- Idea: Stream an iPad's live LiDAR point cloud to remote devices.
-- What it is: Streams the iPad Pro's live LiDAR point cloud to a remote PC and other XR devices, later with a cartoon-style rendering.
-- Technique: Depth-map pixels are unprojected to world-space points using camera intrinsics and pose each frame, then compressed and streamed over the network for remote rendering.
-- Try it: Take one point every N pixels from an iPhone depth map, unproject them into a point cloud, and send it over WebSocket to a three.js page on a computer for display. Twist: render the points on the receiving side in a different style, such as blocks or text.
-
-#### Room Scan with iPad LiDAR and AR Visualization — Takashi Yoshinaga (2020)
-- Video: https://www.youtube.com/watch?v=VBDFOMj5vD0
-- Interaction: Spatial Mapping
-- Platform & tech: Phone, ARKit, LiDAR, Unity
-- Idea: Scan a room with iPad LiDAR and overlay the mesh back onto reality to view it.
-- What it is: A prototype room scanner that builds a coloured mesh of the room with the new iPad Pro LiDAR and overlays it back onto reality.
-- Technique: ARKit scene reconstruction produces a LiDAR mesh, vertex colors are sampled by projecting camera frames onto it, and the colored mesh is overlaid back on the room.
-- Try it: Generate a live room mesh with AR Foundation's ARMeshManager and overlay it on the real space with a wireframe material. Twist: color walls, floor and ceiling differently based on the mesh normal direction.
-
-#### Spatial Copy and Paste Shared with ARCore — Takashi Yoshinaga (2020)
-- Video: https://www.youtube.com/watch?v=hEeXlnFK_24
-- Interaction: Spatial Mapping, Shared & Social, Portals & Worlds
-- Platform & tech: Headset, Phone, HoloLens 2, ARCore, Unity
-- Idea: Copy a piece of real space on HoloLens and paste it into someone else's phone AR.
-- What it is: Selects a region of the real room on HoloLens 2, 'copies' it as a mesh, and pastes the captured space into another user's ARCore view.
-- Technique: A bounding box selects part of the HoloLens 2 spatial mesh, the cropped mesh with colors is sent over the network, and the ARCore client places it at a chosen anchor.
-- Try it: Scan a corner of a desk with Polycam, export the model, and paste it onto another table in a second phone's AR. Twist: shrink it tenfold when pasting to make a miniature landscape.
-
-#### AR Light Saber with MediaPipe and p5.js — Takashi Yoshinaga (2021)
-- Video: https://www.youtube.com/watch?v=pL_q-nHelCU
-- Interaction: Hands & Body, Play
-- Platform & tech: Web, MediaPipe, p5.js
-- Idea: Gesture tracking in a web page grows a lightsaber out of your hand.
-- What it is: A browser toy that detects your hand with MediaPipe and draws a glowing lightsaber extending from it on the webcam feed.
-- Technique: MediaPipe Hands returns 2D landmarks each frame, and a glowing line is drawn along the direction from the wrist through the knuckles in p5.js over the webcam feed.
-- Try it: Use MediaPipe Hands and p5.js to draw a glowing lightsaber from the wrist along the fingers that leaves a trail as you swing it. Twist: when the sabers in both hands cross, they throw sparks and make a sound.
-
-#### AR Shooter Shared Between Nreal Light and iPad — Takashi Yoshinaga (2021)
-- Video: https://www.youtube.com/watch?v=X6MYN9y_K3w
-- Interaction: Shared & Social, Play
-- Platform & tech: Headset, Phone, Nreal Light, ARKit, Unity
-- Idea: A glasses player and an iPad player team up for AR shooting in the same space.
-- What it is: A co-located AR shooting game in which a glasses wearer and an iPad player see and fight the same virtual targets.
-- Technique: Both devices align to a shared reference (likely a common image marker or anchor) so their coordinate frames match, and target states and hits are synced over the network.
-- Try it: Use a printed image as a shared origin so a HoloKit headset and a phone see the same set of targets and sync hit states. Twist: give the two players unequal abilities, with one shooting and the other moving the targets.
-
-#### Holo Cat: Perspective Expression by Head Tracking — Takashi Yoshinaga (2021)
-- Video: https://www.youtube.com/watch?v=9kvIlsb8HQE
-- Interaction: Gaze & Attention, Perception & Effects
-- Platform & tech: Desktop, head tracking, Holo-SDK
-- Idea: Head tracking makes a cat on a flat screen look three-dimensional.
-- What it is: A flat screen shows his cat as a 3D hologram whose perspective shifts with the viewer's head, with no headset needed.
-- Technique: The viewer's head is tracked (likely by a webcam face tracker) and the 3D scene is rendered with an off-axis projection matched to the screen rectangle, creating motion parallax so the display acts as a window.
-- Try it: Track head position with MediaPipe Face Mesh and build an off-axis projection in three.js so a small box on screen seems to have real depth. Twist: the character inside the box turns its head to look at you.
-
-#### Copy and Paste Room Mesh with Meta Quest 3 — Takashi Yoshinaga (2023)
-- Video: https://www.youtube.com/watch?v=jqPZ_m5opuY
-- Interaction: Spatial Mapping, Portals & Worlds
-- Platform & tech: Headset, Meta Quest 3, Unity
-- Idea: In Quest 3, copy a chunk of the real room's mesh and paste it somewhere else.
-- What it is: Grabs a chunk of the scanned room mesh and pastes duplicates of real furniture elsewhere in passthrough.
-- Technique: The Quest scene mesh is cropped with a user-placed bounding box, duplicated, and re-rendered with passthrough-sampled colors at a new position.
-- Try it: On a LiDAR phone, cut out a 'chair' region from the mesh and place a copy on the other side of the room. Twist: make the copied furniture slowly melt or sprout plants.
-
-#### Mixed Reality Door for Meta Quest 3 — Takashi Yoshinaga (2023)
-- Video: https://www.youtube.com/watch?v=VW7ELpkVmIQ
-- Interaction: Portals & Worlds, Tangible Objects
-- Platform & tech: Headset, Meta Quest 3, Unity
-- Idea: Turn a real door at home into a portal to a virtual world.
-- What it is: A real door in the room becomes a portal: opening it in passthrough reveals a virtual world behind it.
-- Technique: A virtual portal plane is aligned to the real door frame in passthrough, with a stencil or depth mask so the virtual world is visible only where the real door opening is.
-- Try it: Manually align a stencil door to a real doorframe with AR Foundation and render a forest inside it. Twist: change the world behind the door based on the day's date or weather.
-
-#### Real-Time AR Effect on Cat — Takashi Yoshinaga (2023)
-- Video: https://www.youtube.com/watch?v=ExRmlztPP7M
-- Interaction: Perception & Effects, Hands & Body
-- Platform & tech: Phone, Unity, computer vision
-- Idea: Track a house cat in real time and wrap it in AR effects that follow it around.
-- What it is: Tracks his pet cat in real time and wraps it in animated AR effects that follow the animal as it moves.
-- Technique: An animal detection or segmentation model tracks the cat's bounding box or mask in real time, and particle effects are emitted from its position in screen or world space.
-- Try it: Use MediaPipe Object Detection (or YOLO) on a web page to recognize a cat or a stuffed toy animal, and generate a halo of particles that follows it. Twist: the faster the animal moves, the more exaggerated the effect.
-
-#### DejaViewer: Replaying Past Motion in AR — Takashi Yoshinaga (2025)
-- Video: https://www.youtube.com/watch?v=kau5hRnEGdI
-- Interaction: Perception & Effects, Spatial Mapping
-- Platform & tech: Headset, Meta Quest 3, Passthrough Camera API
-- Idea: Record the motion that just happened in front of you and replay the past on the spot as a point cloud.
-- What it is: Records motion in the field of view from Quest colour and depth cameras and replays it on the spot as a ghostly point cloud.
-- Technique: Passthrough color and depth frames are recorded, frame differencing isolates moving regions, and those regions are unprojected to point clouds that replay in place with fading transparency.
-- Try it: Use a phone depth camera to record someone walking past, keep only the moving parts as a point cloud, and loop them in place as semi-transparent 'afterimages'. Twist: the older an afterimage is, the more it breaks apart.
-
-#### StickAR: Spatial Notes Beyond Typing — Takashi Yoshinaga (2025)
-- Video: https://www.youtube.com/watch?v=o_zFX04Ircg
-- Interaction: Drawing & Making, Voice & Sound, Information & UI
-- Platform & tech: Headset, Meta Quest 3, OCR, Unity
-- Idea: Skip the keyboard and turn handwritten or spoken notes into sticky notes placed in space.
-- What it is: Hand-written or spoken notes are recognised and pinned as 3D sticky notes in space, avoiding keyboards in AR/VR.
-- Technique: OCR or speech recognition converts handwritten or spoken input to text, which is spawned as a 3D sticky-note panel anchored at the hand or gaze position.
-- Try it: Turn speech into text with the Web Speech API and generate a 3D sticky note on the wall hit by a ray from the center of the screen. Twist: color the notes automatically by content type (to-do or idea).
-
-#### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=LfU5jsH0Q88
-- Interaction: Voice & Sound, Information & UI
-- Platform & tech: Wearable, Even G2, Hermes Agent, local LLM, web app
-- Idea: Host the glasses app next to the AI that answers you, so the interface can be rewritten by asking for changes while you wear it.
-- What it is: His first Even G2 app lets him ask questions from the glasses to an AI agent (Hermes Agent) running on his own machine at home. The app is a web app hosted on that same machine instead of Even's site, so the agent that answers can also edit the app: he plans to tell it to fix or change whatever bothers him while he is using it.
-- Technique: The Even G2 app is a web app served from a home machine that also runs a local AI agent; questions from the glasses are forwarded to the agent, which has file access to the app's own source.
-- Try it: Serve a one-page web app from a laptop and open it on a phone or headset browser; add a text or voice box that sends requests to a coding assistant with permission to edit that page's file, then reload to see the change. Twist: spend ten minutes using the app while walking around and only improve it by asking, then compare the result with the first version.
-
-#### Generative UX × AR: Spatial Action Guide — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=C_CDQJI7wLk
-- Interaction: Information & UI, Spatial Mapping
-- Platform & tech: Headset, Meta Quest, Qwen, vision-language model, Unity
-- Idea: The interface is not designed but generated: the scene itself decides which actions are offered.
-- What it is: Instead of a menu designed in advance, an AI looks at the live headset view and works out what each object in the room can do: the door offers Open and Close, and once it is open only Close remains; instruments are told apart and given their own actions.
-- Technique: A vision-language model (Qwen, with reasoning turned on) runs in a loop over passthrough frames, returning objects, their positions and currently possible operations, which are drawn as spatial labels the user can pick.
-- Try it: Send a phone camera frame to a vision-language model every few seconds and ask it for a JSON list of objects with two or three verbs each; show the verbs as tappable AR labels and log what users choose. Twist: make the model update the verbs after each choice, so a door that was opened can now only be closed.
-
-#### HoloTuberKit: Pin the Remote 3D Views You Need — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=l7lXi9xHXiU
-- Interaction: Shared & Social, Spatial Mapping, Perception & Effects
-- Platform & tech: Headset, Phone, Meta Quest, iPhone LiDAR, TrueDepth, point cloud, Unity
-- Idea: Telepresence that leaves fragments behind: live remote views can be pinned as frozen 3D snapshots.
-- What it is: A remote iPhone streams its LiDAR view into a Meta Quest as a live 3D point cloud; when the remote camera moves on, a button press freezes the current view where it was captured, so the remote space is gradually pinned into your room piece by piece.
-- Technique: iPhone TrueDepth/LiDAR depth and color are streamed as point clouds with the device pose; on a button press the current cloud is copied into a persistent buffer at its captured pose, and passthrough can be toggled to compare it with the real room.
-- Try it: Stream a phone's camera to a second device and, whenever the viewer taps, freeze the current frame as a floating photo placed at the sender's position and orientation in shared AR space. Twist: let the frozen frames fade over a minute so the remote place exists only as a trail of recent glances.
-
-#### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=O7LS4NdFOfQ
-- Interaction: Information & UI, Hands & Body
-- Platform & tech: Headset, VLM, first-person video, AR headset
-- Idea: Your glasses watch what your hands do and keep your checklist for you.
-- What it is: A first-person AR headset feed is read by an AI model almost in real time: in Description Mode it narrates actions like typing, using a phone or petting a cat; in Scenario Mode it ticks off steps of a morning routine.
-- Technique: Short clips or frames from the headset camera are sent with a system prompt to a vision-language model that returns an action description or a task-completion verdict.
-- Try it: Mount a phone on your head, send a frame every three seconds to a vision model with a five-step checklist (for example making tea), and tick steps on screen as they are seen. Twist: the checklist is a dance routine.
-
-#### On-device vision AI: scene understanding and prompt-based OCR — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=gVoTzhzCqSQ
-- Interaction: Information & UI, Tangible Objects
-- Platform & tech: Phone, on-device LLM, OCR, smartphone
-- Idea: Say what to read instead of framing it inside a scan box.
-- What it is: An LLM running entirely on a smartphone, without internet, either summarises the scene or reads only the text on an object you name, such as a label or a sign, and organises it into meaningful units.
-- Technique: A small on-device multimodal model receives the camera frame plus a natural-language target and returns structured text, replacing the fixed region of interest of classic OCR.
-- Try it: Build a phone page that sends a photo and a spoken request ('read the ingredients on the red box') to a vision model and pins the answer next to the object in AR. Twist: ask it to read things that have no text, like a face or a plant.
-
-#### Snap2VoxelAR — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=57gkK-xGxKQ
-- Interaction: Tangible Objects, Drawing & Making
-- Platform & tech: Headset, Meta Quest, XREAL One, GPT-5.5, Codex, voxel
-- Idea: Snap a photo and get back a toy-block version of the world.
-- What it is: A photo taken with the headset camera is converted by an AI workflow into voxel art and displayed back in AR next to the real object.
-- Technique: Captured images are sent to a coding agent (Codex with GPT-5.5) that writes and runs an image-to-voxel conversion, and the resulting voxel model is loaded into the AR scene.
-- Try it: Photograph an object, downsample it into a 16x16x16 voxel grid with a script (or an image-to-3D tool plus voxeliser), and place the blocks in AR beside the real thing. Twist: let the voxel copy slowly fall apart when you look away.
-
-#### Spatial Copy-Paste with Finger Framing — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=TZjJ6B52NwM
-- Interaction: Hands & Body, Spatial Mapping, Shared & Social
-- Platform & tech: Headset, Meta Quest, SAM 3.1, hand tracking, point cloud, Unity
-- Idea: Copy-paste for the physical world, with no words: a finger frame is the selection tool.
-- What it is: On Meta Quest, you frame a real object with your fingers like a photographer and hold your gaze on it; the object is cut out, turned into a 3D copy, and can be grabbed and pasted anywhere in the room. He copies a monitor, a score book, a cat house and the cat itself, and the copies are shared live with a second device.
-- Technique: Hand tracking detects the finger frame, a dwell on its centre grabs the passthrough camera view, SAM 3.1 segments the framed object, and the masked pixels plus depth become a textured point cloud that can be grabbed and synced over the network.
-- Try it: Build a phone AR prototype where a two-handed finger frame (or an on-screen rectangle as a fallback) selects a region of the camera image, cut the object out with a segmentation model or background removal, and place the cutout as a billboard in AR that you can drag around. Twist: paste the copy on a friend's phone so the same object appears in their room.
-
-#### Spatial Search for Meta Quest — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=CpNNvYJ_eqo
-- Interaction: Spatial Mapping, Voice & Sound, Information & UI
-- Platform & tech: Headset, Meta Quest 3, open-vocabulary search, point cloud
-- Idea: Search your room the way you search the web.
-- What it is: Type or say what you are looking for, and the matching points in Quest's spatial data of the room light up as the search result.
-- Technique: Image features from the headset camera are attached to the spatial point cloud (likely with a CLIP-style embedding), and a text query is embedded and matched against them to highlight regions.
-- Try it: Take 20 photos around a room with their positions (from a phone AR session), embed them with CLIP, and on a text query place a glowing marker where the best photo was taken. Twist: search for feelings, like 'somewhere cosy'.
-
-#### Turn your memories into 3D Gaussian splats — Takashi Yoshinaga (2026)
-- Video: https://www.youtube.com/watch?v=5nlFjTWZSE8
-- Interaction: Portals & Worlds, Tangible Objects
-- Platform & tech: Headset, Apple SHARP, Gaussian splatting, Meta Quest 3
-- Idea: An old photo becomes a place you can lean into.
-- What it is: Ordinary photos, even old film prints, are turned into 3D Gaussian splats and viewed in AR on Quest, so a memory stands on the table as a small 3D scene.
-- Technique: A single-image-to-3D model (Apple SHARP) predicts splats from each photo, which are then rendered in passthrough AR on Quest.
-- Try it: Ask each student to bring one family photo, convert it with a free image-to-3D tool, and display it in WebAR on their desk. Twist: place the 3D photo exactly where it was originally taken.
 
 ### Adrien M & Claire B (Adrien Mondot & Claire Bardainne)
 
@@ -8979,6 +9017,138 @@ Builds interfaces that actuate the user's own body - electrical muscle stimulati
 - Technique: Computer vision and a multimodal LLM propose movement steps from the user's context, which are constrained by a muscle-stimulation knowledge base and joint limits before being sent to an EMS device.
 - Try it: Without EMS hardware, prototype the same loop with visual guidance: send a photo of a task (open a jar, pour water) to a multimodal LLM that may only answer with a sequence of body actions from a fixed list (rotate wrist, grip, lift), and render each step as an AR ghost hand. Twist: make the AI refuse unsafe or impossible motions and discuss who is in control.
 
+### teamLab
+
+*Art collective (founded by Toshiyuki Inoko)*
+
+Interdisciplinary art collective building room-scale interactive projection worlds where visitors' drawings and bodies change the artwork.
+
+#### Sketch Aquarium — teamLab (2013)
+- Video: https://www.youtube.com/watch?v=AnAqB7LZUb8
+- Interaction: Drawing & Making, Projection, Hands & Body
+- Platform & tech: Projection, scanner, real-time rendering
+- Idea: Fish drawn by children are scanned in and swim in a projected aquarium.
+- What it is: Children colour paper fish that are scanned and immediately swim in a giant projected aquarium, where they react when touched.
+- Technique: Coloured template sheets are scanned, the drawing is texture-mapped onto a pre-made 3D fish model via the template's known layout, and the fish joins a projected real-time scene with touch or depth-sensor interaction.
+- Try it: Design a creature coloring template, photograph it with a phone, texture it onto a three.js model, and send it into a shared projected aquarium. Twist: let each creature's behavior (fast or slow, schooling or solitary) be decided by the dominant color in its coloring.
+
+#### Sketch Town — teamLab (2014)
+- Video: https://www.youtube.com/watch?v=kQ_17zapssI
+- Interaction: Drawing & Making, Projection, Shared & Social
+- Platform & tech: Projection, scanner, real-time 3D
+- Idea: Hand-drawn cars and houses move into a shared projected city.
+- What it is: Hand-drawn cars, buildings and UFOs are scanned into a shared 3D projected town where they drive and fly, and can be touched.
+- Technique: Scanned template drawings are UV-mapped onto 3D vehicle and building models and inserted into a shared projected city, with sensors detecting touch on the projection.
+- Try it: Have classmates draw houses and vehicles on templates, then scan them, texture them onto simple models and put them into a projected city. Twist: every piece must interact with someone else's piece at least once (collide, pick up, connect).
+
+#### Floating Flower Garden — teamLab (2015)
+- Video: https://www.youtube.com/watch?v=7i-sPiuipco
+- Interaction: Hands & Body, Spatial Mapping, Shared & Social
+- Platform & tech: Desktop, living orchids, motorised winches, sensors
+- Idea: Content that clears space around the user instead of crowding them feels welcoming; AR clutter should retreat as the user approaches.
+- What it is: A room is packed with thousands of living orchids hanging to the floor; as a visitor approaches, the flowers near them rise upward, opening a dome of space that follows the person.
+- Technique: Motorised lines raise and lower each plant pot, driven by sensors that track visitor positions (likely overhead depth cameras).
+- Try it: Fill a room in phone AR with 500 hanging flowers down to the floor, and make every flower within one meter of the phone rise to the ceiling. Twist: two users close together create one larger shared dome.
+
+#### Flowers and People, Cannot be Controlled but Live Together — teamLab (2015)
+- Video: https://www.youtube.com/watch?v=arafX3Es6JQ
+- Interaction: Projection, Hands & Body, Perception & Effects
+- Platform & tech: Projection, real-time rendering, sensors
+- Idea: Projected flowers bloom or fall as visitors touch them or stand still.
+- What it is: Projected flowers bloom and wither across the walls through the seasons; when visitors touch or stand still, petals scatter or grow around them.
+- Technique: A real-time generative flower simulation runs continuously, and depth or proximity sensors detect visitors' position and stillness to trigger blooming or scattering locally.
+- Try it: In TouchDesigner, use a camera to detect where people are, so projected flowers grow while someone stands still and wither when they move. Twist: make the flower species change with the time of day or the season.
+
+#### The Infinite Crystal Universe — teamLab (2015)
+- Video: https://www.youtube.com/watch?v=3LFegfRrwtg
+- Interaction: Shared & Social, Perception & Effects, Hands & Body
+- Platform & tech: Projection, LED strings, mirrors, smartphone app
+- Idea: A phone can be a remote control for a physical light volume shared by a crowd; AR can hand the same shared space to many users at once.
+- What it is: Thousands of vertical LED strings fill a mirrored room; visitors use a phone app to throw elements such as stars or flowers into the space, which then burst through the lights around everyone.
+- Technique: Point lights on hanging strings form a volumetric display mirrored to infinity, and a smartphone app sends chosen elements to the rendering engine in real time.
+- Try it: Build a shared WebXR room where each phone can fling one element (star, leaf, firework) into a common grid of glowing points that everyone sees. Twist: when two users throw elements at the same moment, they merge into a larger burst.
+
+#### Drawing on the Water Surface Created by the Dance of Koi and People - Infinity — teamLab (2016)
+- Video: https://www.youtube.com/watch?v=qAebQICA-fE
+- Interaction: Hands & Body, Projection, Spatial Mapping
+- Platform & tech: Projection, projection mapping, water, body tracking
+- Idea: Real water and projected fish together feel more alive than either alone; AR gains presence when it plays on a real material such as water or sand.
+- What it is: Visitors wade knee-deep through water in a mirrored room while projected koi swim around their legs; when a koi touches a person it bursts into flowers.
+- Technique: Top-down projectors map the fish onto a shallow pool, and sensors track the legs of visitors so each fish's path and collisions respond in real time.
+- Try it: Use a phone to detect a real puddle, pond or blue floor area and spawn AR koi that swim only on it and avoid the user's feet with people occlusion. Twist: every collision leaves a flower that floats for a minute.
+
+#### Forest of Resonating Lamps - One Stroke — teamLab (2016)
+- Video: https://www.youtube.com/watch?v=cEMniCKnOD0
+- Interaction: Gaze & Attention, Shared & Social, Perception & Effects
+- Platform & tech: Projection, Murano glass lamps, LEDs, proximity sensors
+- Idea: A single local action that ripples through a whole system shows one person's influence at room scale; AR can propagate a tap into a visible chain reaction.
+- What it is: Hundreds of Murano glass lamps hang in a mirrored room; when someone stands still near a lamp, it glows and its colour spreads lamp by lamp through the whole forest.
+- Technique: Each lamp is individually addressable and lights by proximity sensing, then triggers its nearest neighbours in turn, a spreading algorithm like a wave on a graph.
+- Try it: Place 100 AR lamps around the user; the lamp the user gazes at for two seconds lights, then passes its light to its three nearest neighbours every 0.3 s until all are lit. Twist: two users starting waves in different colours see where the colours meet and mix.
+
+#### Graffiti Nature — teamLab (2016)
+- Video: https://www.youtube.com/watch?v=OomhbW3bffs
+- Interaction: Drawing & Making, Projection, Play
+- Platform & tech: Projection, scanner, real-time rendering
+- Idea: Drawn animals enter a projected ecosystem where they hunt and can be stepped on.
+- What it is: Drawn animals and plants are scanned into a projected room-sized ecosystem where they eat each other and flee when visitors step on them.
+- Technique: Scanned drawings become agents in a projected ecosystem simulation (predator-prey rules), and floor-facing depth sensors detect footsteps that make creatures flee or die.
+- Try it: Build a simple predator-prey simulation in p5.js where each creature a classmate draws is scanned in as one individual, project it on the floor, and detect footsteps with a camera. Twist: creatures stepped "to death" become nutrients that grow new plants.
+
+#### Universe of Water Particles on a Rock where People Gather — teamLab (2018)
+- Video: https://www.youtube.com/watch?v=WWuDTBpPZbA
+- Interaction: Spatial Mapping, Hands & Body, Projection
+- Platform & tech: Projection, particle simulation, depth sensing, projection mapping
+- Idea: The body as a physical obstacle is the simplest interaction there is; AR water, smoke or crowds that flow around the user need no instruction.
+- What it is: A virtual waterfall pours down a large rock-like slope; people standing on it become obstacles, so the water parts around them and flowers bloom where they stay.
+- Technique: Water is simulated as hundreds of thousands of particles on a 3D model of the rock, and depth sensors turn visitors into collision shapes before projection mapping.
+- Try it: Use ARKit/AR Foundation people occlusion or LiDAR to run a particle waterfall down a real staircase that flows around any person standing on it. Twist: someone standing still for five seconds grows a ring of flowers.
+
+#### teamLab Borderless — teamLab (2018)
+- Video: https://www.youtube.com/watch?v=Xy6Vz3rkd1w
+- Interaction: Location & City, Shared & Social, Projection
+- Platform & tech: Projection, networked projectors, real-time simulation, sensors
+- Idea: Content that wanders between spaces makes a building feel alive and worth exploring; location-based AR can let characters migrate between anchors.
+- What it is: A museum without a map in Tokyo, where artworks move out of one room, travel along corridors and mix with works in other rooms, reacting to visitors and to each other.
+- Technique: Hundreds of networked projectors and computers share one simulation, so each artwork is an agent that can cross room boundaries and interact with others.
+- Try it: Place three AR anchors in different rooms of your school and create one creature that travels between them along corridors over five minutes, so users must follow it. Twist: when it meets a creature made by another group, both change colour.
+
+#### Cognitive Solidified Spark — teamLab (2022)
+- Video: https://www.youtube.com/watch?v=DmrN7DwB9QY
+- Interaction: Perception & Effects
+- Platform & tech: Projection, point light source, perceptual effect
+- Idea: A sculpture built in the viewer, not in the room: the light is real, the sphere is made by perception.
+- What it is: Countless fine red rays spread from a still centre and form a glowing ball like a sea urchin. The source does not move, yet the lines seem to wriggle. teamLab calls it a cognitive sculpture: the sphere has no material outline and exists only in the viewer's perception. Shown at teamLab: Hama-rikyu Gardens in Tokyo from November 2026.
+- Technique: A fixed point light source seen through the eye's own optics, likely together with fine scattering in the air or a lens, produces radial streaks that each viewer's perception completes as a sphere.
+- Try it: In a dark room, look at a small bright LED through different filters (a fine mesh, a scratched acrylic sheet, half-closed eyelashes) and record with drawings what form each person reports; compare them. Then build an AR object that has no mesh at all and is implied only by lines that stop at an invisible surface. Twist: make the implied shape differ depending on the viewing distance.
+
+#### Enso on Ancient Stone Wall — teamLab (2023)
+- Video: https://www.youtube.com/watch?v=NW5tmeopG_k
+- Interaction: Projection, Perception & Effects, Location & City
+- Platform & tech: Projection, projection mapping, 3D calligraphy animation
+- Idea: Paint with the absence of light: a projected stroke that merges with real shadows belongs to the wall.
+- What it is: On the oldest stone walls of the Fukuoka Castle Ruins, a brushstroke circle is drawn again and again in black. The black is made with light, so it cannot be told apart from the real shadows between the weathered stones.
+- Technique: Projection mapping lights the wall evenly and leaves the calligraphy stroke dark; the stroke is a rotating 3D form, so the circle shows only at certain moments.
+- Try it: Point a cheap projector at a rough wall or a pile of boxes in a dark room. Project white everywhere and animate a black shape that slides in and out of the real shadows. Find the brightness at which viewers stop telling the two apart. Twist: do the same in phone AR by darkening pixels of the camera image and never adding bright ones.
+
+#### Spatial Calligraphy of Wind — teamLab (2024)
+- Video: https://www.youtube.com/watch?v=DSc3zZ2s4i4
+- Interaction: Location & City, Perception & Effects
+- Platform & tech: Projection, fabric structure, natural wind
+- Idea: A drawing that exists only while the wind blows: the weather decides when the artwork is there.
+- What it is: A long soft form that rises into the sky and writes moving lines there, but only on days when the wind blows. Wind flows in at one end and out at the other, and that flow alone holds the shape up; when the wind stops, the work disappears. Shown at teamLab: Hama-rikyu Gardens in Tokyo from November 2026 and at the Fukuoka Castle Ruins.
+- Technique: An open-ended fabric tube with an inlet and outlet of the same size is filled and lifted by natural wind passing through it, with no trapped air and no motor.
+- Try it: Make a location-based AR drawing that reads a live weather feed: a ribbon in the sky above your campus whose length and movement follow the current wind speed and direction, and which is absent on calm days. Twist: tie a second property, such as colour, to something else you cannot control, like the tide or air quality.
+
+#### Continuous Life and Death at the Now of an Ancient Tree — teamLab (2026)
+- Video: https://www.youtube.com/watch?v=GM9GpMz1ja8
+- Interaction: Projection, Location & City, Perception & Effects
+- Platform & tech: Projection, projection mapping, real-time generative animation
+- Idea: Two time scales on one object: a tree that took centuries carries flowers that live for seconds.
+- What it is: Flowers bud, bloom and scatter across the trunk and branches of a giant old tree in Hama-rikyu Gardens in Tokyo, in a cycle that never repeats and that changes with the people walking nearby. The tree is not a screen: its centuries of growth are the subject, and the flowers add a fast life on top of a very slow one.
+- Technique: Real-time generated flower animation is projection-mapped onto the living tree and likely responds to sensors that detect visitors, so the image is computed live and never loops.
+- Try it: Choose an old object near you (a tree, a wall, a worn staircase) and scan or photograph it. Build an AR layer on it in which something short-lived (flowers, sparks, insects) is born and dies in seconds, placed so that it follows the object's cracks and branches. Twist: let the spawn rate depend on how many people stand nearby.
+
 ### Daniel Rozin
 
 *Artist; professor at NYU ITP*
@@ -12542,102 +12712,6 @@ Built and wore head-mounted computers and cameras from the late 1970s onward, st
 - Technique: Likely a sealed head-up display and camera paired with an EEG headband stream data to a waterproofed wearable computer.
 - Try it: Put a phone in a waterproof pouch, float it in a sink or pool and design an AR overlay that only makes sense underwater (depth, bubbles, refraction). Twist: make the overlay react to the water's movement.
 
-### teamLab
-
-*Art collective (founded by Toshiyuki Inoko)*
-
-Interdisciplinary art collective building room-scale interactive projection worlds where visitors' drawings and bodies change the artwork.
-
-#### Sketch Aquarium — teamLab (2013)
-- Video: https://www.youtube.com/watch?v=AnAqB7LZUb8
-- Interaction: Drawing & Making, Projection, Hands & Body
-- Platform & tech: Projection, scanner, real-time rendering
-- Idea: Fish drawn by children are scanned in and swim in a projected aquarium.
-- What it is: Children colour paper fish that are scanned and immediately swim in a giant projected aquarium, where they react when touched.
-- Technique: Coloured template sheets are scanned, the drawing is texture-mapped onto a pre-made 3D fish model via the template's known layout, and the fish joins a projected real-time scene with touch or depth-sensor interaction.
-- Try it: Design a creature coloring template, photograph it with a phone, texture it onto a three.js model, and send it into a shared projected aquarium. Twist: let each creature's behavior (fast or slow, schooling or solitary) be decided by the dominant color in its coloring.
-
-#### Sketch Town — teamLab (2014)
-- Video: https://www.youtube.com/watch?v=kQ_17zapssI
-- Interaction: Drawing & Making, Projection, Shared & Social
-- Platform & tech: Projection, scanner, real-time 3D
-- Idea: Hand-drawn cars and houses move into a shared projected city.
-- What it is: Hand-drawn cars, buildings and UFOs are scanned into a shared 3D projected town where they drive and fly, and can be touched.
-- Technique: Scanned template drawings are UV-mapped onto 3D vehicle and building models and inserted into a shared projected city, with sensors detecting touch on the projection.
-- Try it: Have classmates draw houses and vehicles on templates, then scan them, texture them onto simple models and put them into a projected city. Twist: every piece must interact with someone else's piece at least once (collide, pick up, connect).
-
-#### Floating Flower Garden — teamLab (2015)
-- Video: https://www.youtube.com/watch?v=7i-sPiuipco
-- Interaction: Hands & Body, Spatial Mapping, Shared & Social
-- Platform & tech: Desktop, living orchids, motorised winches, sensors
-- Idea: Content that clears space around the user instead of crowding them feels welcoming; AR clutter should retreat as the user approaches.
-- What it is: A room is packed with thousands of living orchids hanging to the floor; as a visitor approaches, the flowers near them rise upward, opening a dome of space that follows the person.
-- Technique: Motorised lines raise and lower each plant pot, driven by sensors that track visitor positions (likely overhead depth cameras).
-- Try it: Fill a room in phone AR with 500 hanging flowers down to the floor, and make every flower within one meter of the phone rise to the ceiling. Twist: two users close together create one larger shared dome.
-
-#### Flowers and People, Cannot be Controlled but Live Together — teamLab (2015)
-- Video: https://www.youtube.com/watch?v=arafX3Es6JQ
-- Interaction: Projection, Hands & Body, Perception & Effects
-- Platform & tech: Projection, real-time rendering, sensors
-- Idea: Projected flowers bloom or fall as visitors touch them or stand still.
-- What it is: Projected flowers bloom and wither across the walls through the seasons; when visitors touch or stand still, petals scatter or grow around them.
-- Technique: A real-time generative flower simulation runs continuously, and depth or proximity sensors detect visitors' position and stillness to trigger blooming or scattering locally.
-- Try it: In TouchDesigner, use a camera to detect where people are, so projected flowers grow while someone stands still and wither when they move. Twist: make the flower species change with the time of day or the season.
-
-#### The Infinite Crystal Universe — teamLab (2015)
-- Video: https://www.youtube.com/watch?v=3LFegfRrwtg
-- Interaction: Shared & Social, Perception & Effects, Hands & Body
-- Platform & tech: Projection, LED strings, mirrors, smartphone app
-- Idea: A phone can be a remote control for a physical light volume shared by a crowd; AR can hand the same shared space to many users at once.
-- What it is: Thousands of vertical LED strings fill a mirrored room; visitors use a phone app to throw elements such as stars or flowers into the space, which then burst through the lights around everyone.
-- Technique: Point lights on hanging strings form a volumetric display mirrored to infinity, and a smartphone app sends chosen elements to the rendering engine in real time.
-- Try it: Build a shared WebXR room where each phone can fling one element (star, leaf, firework) into a common grid of glowing points that everyone sees. Twist: when two users throw elements at the same moment, they merge into a larger burst.
-
-#### Drawing on the Water Surface Created by the Dance of Koi and People - Infinity — teamLab (2016)
-- Video: https://www.youtube.com/watch?v=qAebQICA-fE
-- Interaction: Hands & Body, Projection, Spatial Mapping
-- Platform & tech: Projection, projection mapping, water, body tracking
-- Idea: Real water and projected fish together feel more alive than either alone; AR gains presence when it plays on a real material such as water or sand.
-- What it is: Visitors wade knee-deep through water in a mirrored room while projected koi swim around their legs; when a koi touches a person it bursts into flowers.
-- Technique: Top-down projectors map the fish onto a shallow pool, and sensors track the legs of visitors so each fish's path and collisions respond in real time.
-- Try it: Use a phone to detect a real puddle, pond or blue floor area and spawn AR koi that swim only on it and avoid the user's feet with people occlusion. Twist: every collision leaves a flower that floats for a minute.
-
-#### Forest of Resonating Lamps - One Stroke — teamLab (2016)
-- Video: https://www.youtube.com/watch?v=cEMniCKnOD0
-- Interaction: Gaze & Attention, Shared & Social, Perception & Effects
-- Platform & tech: Projection, Murano glass lamps, LEDs, proximity sensors
-- Idea: A single local action that ripples through a whole system shows one person's influence at room scale; AR can propagate a tap into a visible chain reaction.
-- What it is: Hundreds of Murano glass lamps hang in a mirrored room; when someone stands still near a lamp, it glows and its colour spreads lamp by lamp through the whole forest.
-- Technique: Each lamp is individually addressable and lights by proximity sensing, then triggers its nearest neighbours in turn, a spreading algorithm like a wave on a graph.
-- Try it: Place 100 AR lamps around the user; the lamp the user gazes at for two seconds lights, then passes its light to its three nearest neighbours every 0.3 s until all are lit. Twist: two users starting waves in different colours see where the colours meet and mix.
-
-#### Graffiti Nature — teamLab (2016)
-- Video: https://www.youtube.com/watch?v=OomhbW3bffs
-- Interaction: Drawing & Making, Projection, Play
-- Platform & tech: Projection, scanner, real-time rendering
-- Idea: Drawn animals enter a projected ecosystem where they hunt and can be stepped on.
-- What it is: Drawn animals and plants are scanned into a projected room-sized ecosystem where they eat each other and flee when visitors step on them.
-- Technique: Scanned drawings become agents in a projected ecosystem simulation (predator-prey rules), and floor-facing depth sensors detect footsteps that make creatures flee or die.
-- Try it: Build a simple predator-prey simulation in p5.js where each creature a classmate draws is scanned in as one individual, project it on the floor, and detect footsteps with a camera. Twist: creatures stepped "to death" become nutrients that grow new plants.
-
-#### Universe of Water Particles on a Rock where People Gather — teamLab (2018)
-- Video: https://www.youtube.com/watch?v=WWuDTBpPZbA
-- Interaction: Spatial Mapping, Hands & Body, Projection
-- Platform & tech: Projection, particle simulation, depth sensing, projection mapping
-- Idea: The body as a physical obstacle is the simplest interaction there is; AR water, smoke or crowds that flow around the user need no instruction.
-- What it is: A virtual waterfall pours down a large rock-like slope; people standing on it become obstacles, so the water parts around them and flowers bloom where they stay.
-- Technique: Water is simulated as hundreds of thousands of particles on a 3D model of the rock, and depth sensors turn visitors into collision shapes before projection mapping.
-- Try it: Use ARKit/AR Foundation people occlusion or LiDAR to run a particle waterfall down a real staircase that flows around any person standing on it. Twist: someone standing still for five seconds grows a ring of flowers.
-
-#### teamLab Borderless — teamLab (2018)
-- Video: https://www.youtube.com/watch?v=Xy6Vz3rkd1w
-- Interaction: Location & City, Shared & Social, Projection
-- Platform & tech: Projection, networked projectors, real-time simulation, sensors
-- Idea: Content that wanders between spaces makes a building feel alive and worth exploring; location-based AR can let characters migrate between anchors.
-- What it is: A museum without a map in Tokyo, where artworks move out of one room, travel along corridors and mix with works in other rooms, reacting to visitors and to each other.
-- Technique: Hundreds of networked projectors and computers share one simulation, so each artwork is an agent that can cross room boundaries and interact with others.
-- Try it: Place three AR anchors in different rooms of your school and create one creature that travels between them along corridors over five minutes, so users must follow it. Twist: when it meets a creature made by another group, both change colour.
-
 ### Alessio Grancini
 
 *AR engineer; Snap Spectacles developer relations (ex-Magic Leap, Morphosis)*
@@ -13235,6 +13309,94 @@ MIKIKO choreographs Perfume and BABYMETAL and leads ELEVENPLAY, whose decade-lon
 - What it is: The opening show of TOKYO NODE: audiences walk onto a 1,500 m² stage where 24 dancers, a transforming space and mixed-reality experiences blur performer and spectator.
 - Technique: Combines live dancers with MR content, tracked stage elements and projection so the space reconfigures as visitors move through it.
 - Try it: Divide the classroom into zones where walking into each zone triggers different projections and music, and have classmates perform inside them. Twist: in the audience's phone AR, there is one more dancer than on the actual stage.
+
+### Makeability Lab — Jon E. Froehlich & Jaewook Lee
+
+*HCI lab at the University of Washington; Jaewook Lee leads its AI-powered AR research*
+
+Jon E. Froehlich's Makeability Lab builds interactive tools for accessibility, cities and making. PhD student Jaewook Lee has led a run of wearable AR systems that pair real-time vision models and LLMs with the physical world, from cooking aids for low-vision users to AI-assisted outdoor AR authoring.
+
+#### ARSports — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- Video: https://www.youtube.com/watch?v=2IvhNwAAl4E
+- Interaction: Play, Hands & Body, Perception & Effects
+- Platform & tech: Headset, Oculus Quest 2, ZED Mini, instance segmentation
+- Idea: Let a vision model highlight the only things that matter in a fast game: the ball and the people.
+- What it is: A wearable AR prototype for low-vision players that outlines the ball and the other players with bright segmentation masks in near real time during basketball and tennis.
+- Technique: Instance-segmentation models fine-tuned on new first-person basketball and tennis datasets process ZED Mini stereo video on a Quest 2 and render high-contrast masks over the passthrough view.
+- Try it: Run a pretrained ball-and-person detector (YOLO or MediaPipe) on the phone camera in a web AR page and draw thick neon outlines around the ball; play catch with a partner and tune the colors until the ball is easiest to follow. Twist: leave a fading trail behind the ball so its trajectory becomes readable.
+
+#### CookAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- Video: https://www.youtube.com/watch?v=gtJhme8em7U
+- Source code: https://github.com/makeabilitylab/CookAR
+- Interaction: Tangible Objects, Hands & Body, Information & UI
+- Platform & tech: Headset, stereo passthrough camera, affordance segmentation, Unity
+- Idea: Color the world by what is safe to grab and what can hurt you.
+- What it is: A head-mounted AR system for people with low vision that colors kitchen tools by affordance in real time: the handle of a knife or pan glows in a safe color, the blade or hot surface in a warning color.
+- Technique: A segmentation model fine-tuned on a new egocentric dataset of kitchen-tool affordances runs on stereo-camera passthrough video and draws graspable and hazardous parts as colored overlays.
+- Try it: Train a two-class segmentation or detection model (for example with Roboflow or Teachable Machine) on photos of mugs split into 'handle' and 'hot body', then overlay green and red masks on the live camera in a phone or Lens Studio AR app. Twist: replace the colors with sound, a soft tone near the handle and a harsh one near the hot part.
+
+#### EARLL — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- Video: https://www.youtube.com/watch?v=AjdQsxkPVkU
+- Interaction: Tangible Objects, Hands & Body, Information & UI
+- Platform & tech: Headset, AR glasses, object segmentation, depth sensing
+- Idea: Your hands choose the lesson: touch an object and learn its name.
+- What it is: A language tutor for AR glasses that notices which everyday object you pick up and quietly shows its word in the language you are learning, turning chores into vocabulary practice.
+- Technique: Real-time segmentation and depth sensing localize objects around the user, a hand-object contact check detects manipulation, and a vocabulary prompt for that object is triggered in the glasses.
+- Try it: Make a phone AR app with an object detector (Lens Studio's ML object detection or TensorFlow.js COCO-SSD) that shows the Spanish word above a cup, book or chair once it has stayed in view for two seconds. Twist: the learner must say the word aloud and pass a speech-recognition check before the label appears.
+
+#### GazePointAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- Video: https://www.youtube.com/watch?v=3DebNQ1kpe0
+- Interaction: Gaze & Attention, Voice & Sound, Hands & Body
+- Platform & tech: Headset, HoloLens 2, eye tracking, GPT, vision-language model
+- Idea: Replace the pronouns in a spoken question with whatever your eyes and finger are pointing at.
+- What it is: A voice assistant on HoloLens 2 that knows what 'this' and 'that' mean: it combines eye gaze, pointing and conversation history, so you can look at a plant or a math problem and simply ask 'what is this?' or 'how do I solve that?'.
+- Technique: Gaze and hand rays from the headset select an image crop of the target, a vision model describes it, and that description replaces the pronoun before the query goes to a GPT-style LLM.
+- Try it: Build a phone AR 'what is this?' button: on tap, capture the camera frame, crop around the screen center, send the crop plus the spoken question to a multimodal LLM API and show the answer as a floating label on the object. Twist: answer only with a small arrow and a single word anchored on the object.
+
+#### SonifyAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- Video: https://www.youtube.com/watch?v=2iXS2tvjwKg
+- Interaction: Voice & Sound, Spatial Mapping, Tangible Objects
+- Platform & tech: Phone, ARKit, LLM, text-to-audio, programming by demonstration
+- Idea: Let AI decide what an AR scene should sound like from real materials and virtual actions.
+- What it is: An AR sound-authoring system: when a virtual ball drops onto a real wooden table, it works out what just happened and on which material, then recommends, retrieves or generates a matching sound effect.
+- Technique: A programming-by-demonstration pipeline logs AR events, vision models describe the real surface involved, and an LLM turns that context into text that drives sound recommendation, retrieval, text-to-audio generation or style transfer.
+- Try it: In a phone AR app, drop virtual objects onto detected planes and, on each collision, send a crop of the surface to a vision model asking 'what material is this?'; then play a sound from a small library (wood, metal, fabric, water) or from a text-to-audio model. Twist: give the virtual object a material too and let the LLM describe the combined sound.
+
+#### ImaginateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2025)
+- Video: https://www.youtube.com/watch?v=G9mH1HKSPkg
+- Interaction: Voice & Sound, Location & City, Drawing & Making
+- Platform & tech: Phone, mobile AR, LLM, text-to-3D, scene graph
+- Idea: Speak a story into the place where you stand and let AI build it there.
+- What it is: A mobile outdoor AR authoring tool, made by Jaewook Lee with Niantic Spatial: say a scene such as 'a dragon enjoying a campfire' and AI generates the 3D assets and arranges them in the real park or street, ready to be adjusted by hand.
+- Technique: An offline scene-understanding pipeline builds an outdoor scene graph, an LLM plans which objects to create and where, and a fast text-to-3D generator produces assets that are placed on detected surfaces.
+- Try it: Prototype 'say it, place it' in Lens Studio or AR Foundation: send a spoken phrase to an LLM that returns a JSON list of objects and positions, map each object to a free 3D model (or a text-to-3D API such as Meshy) and place it on detected ground planes. Twist: photograph the site first and ask the LLM to build its story around what is already there.
+
+#### LandmarkLens — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- Video: https://www.youtube.com/watch?v=XxcCCKwXOKc
+- Interaction: Location & City, Information & UI
+- Platform & tech: Headset, mixed reality headset, landmark prediction, navigation
+- Idea: Navigation that teaches the city: point out the landmarks a good navigator would notice, so the route stays in your head.
+- What it is: A mixed reality navigation system that, on top of turn-by-turn directions, highlights the landmarks that skilled navigators rely on. It is made for people with a poor sense of direction, so that they learn the places they walk through instead of only following an arrow.
+- Technique: A model predicts which buildings and objects along a route make effective landmarks, and the headset highlights them in place alongside the usual turn-by-turn directions.
+- Try it: Walk a ten-minute route and photograph the five things you would use to describe it to a friend. Build a phone AR walk (geo anchors or image targets) that highlights those five landmarks one after another, then ask a classmate to walk it and draw the route from memory. Twist: let a second classmate walk the same route with only an arrow and compare the two drawings.
+
+#### PreviewAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- Video: https://www.youtube.com/watch?v=cr7niyz39iY
+- Interaction: Drawing & Making, Spatial Mapping, Information & UI
+- Platform & tech: Phone, mobile AR, 3D product previews, spatial sketching
+- Idea: Search by the gap in your room: draw the space first, then see what fits.
+- What it is: An AR shopping app that starts from the space, not from the catalogue. You sketch the empty spot you want to fill, and the app generates 3D previews of products at true scale that fit into it.
+- Technique: The sketched volume gives real-world dimensions from AR tracking; these likely constrain a product search, and the results are shown as 3D previews scaled to the measured space.
+- Try it: Build a phone AR scene where the user taps four floor points and drags up a height to draw a box. Show its width, depth and height, and place in it the best-fitting model from a list of ten furniture models with known sizes. Twist: show the three closest misses as ghosts with the part that sticks out coloured red.
+
+#### TranslateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- Video: https://www.youtube.com/watch?v=MGPYl0WUNhE
+- Interaction: Information & UI, Portals & Worlds
+- Platform & tech: Phone, mobile AR, text recognition, machine translation, style-preserving text rendering
+- Idea: Translate the words but keep the sign: the style of a text is part of its meaning.
+- What it is: A mobile AR prototype that translates text in the world and keeps its typography, colour and layout. A translated shop sign still looks like the original sign, only in another language.
+- Technique: The app detects and reads text in the camera image, translates it, and likely uses an image generation model to redraw the translated text in the original style before placing it back over the sign.
+- Try it: Photograph five signs with strong lettering. For each, sample its colours and pick the closest free font by hand, then build an image-target AR overlay that covers the sign with a translation in that style. Twist: translate into a script with a different shape (Latin to Chinese or Arabic) and decide what "same style" means there.
 
 ### Nexus Studios
 
@@ -17934,67 +18096,6 @@ Early Instagram/Spark AR effect creator and teacher whose YouTube breakdowns exp
 - Technique: Location- and marker-triggered Instagram effects deliver themed AR scenes around the festival (likely world-anchored portals and target tracking).
 - Try it: Make an AR treasure hunt for a school event where each of three venues reveals a virtual scene and collecting all three unlocks the finale. Twist: online viewers can join with the same effect.
 
-### Makeability Lab — Jon E. Froehlich & Jaewook Lee
-
-*HCI lab at the University of Washington; Jaewook Lee leads its AI-powered AR research*
-
-Jon E. Froehlich's Makeability Lab builds interactive tools for accessibility, cities and making. PhD student Jaewook Lee has led a run of wearable AR systems that pair real-time vision models and LLMs with the physical world, from cooking aids for low-vision users to AI-assisted outdoor AR authoring.
-
-#### ARSports — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- Video: https://www.youtube.com/watch?v=2IvhNwAAl4E
-- Interaction: Play, Hands & Body, Perception & Effects
-- Platform & tech: Headset, Oculus Quest 2, ZED Mini, instance segmentation
-- Idea: Let a vision model highlight the only things that matter in a fast game: the ball and the people.
-- What it is: A wearable AR prototype for low-vision players that outlines the ball and the other players with bright segmentation masks in near real time during basketball and tennis.
-- Technique: Instance-segmentation models fine-tuned on new first-person basketball and tennis datasets process ZED Mini stereo video on a Quest 2 and render high-contrast masks over the passthrough view.
-- Try it: Run a pretrained ball-and-person detector (YOLO or MediaPipe) on the phone camera in a web AR page and draw thick neon outlines around the ball; play catch with a partner and tune the colors until the ball is easiest to follow. Twist: leave a fading trail behind the ball so its trajectory becomes readable.
-
-#### CookAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- Video: https://www.youtube.com/watch?v=gtJhme8em7U
-- Source code: https://github.com/makeabilitylab/CookAR
-- Interaction: Tangible Objects, Hands & Body, Information & UI
-- Platform & tech: Headset, stereo passthrough camera, affordance segmentation, Unity
-- Idea: Color the world by what is safe to grab and what can hurt you.
-- What it is: A head-mounted AR system for people with low vision that colors kitchen tools by affordance in real time: the handle of a knife or pan glows in a safe color, the blade or hot surface in a warning color.
-- Technique: A segmentation model fine-tuned on a new egocentric dataset of kitchen-tool affordances runs on stereo-camera passthrough video and draws graspable and hazardous parts as colored overlays.
-- Try it: Train a two-class segmentation or detection model (for example with Roboflow or Teachable Machine) on photos of mugs split into 'handle' and 'hot body', then overlay green and red masks on the live camera in a phone or Lens Studio AR app. Twist: replace the colors with sound, a soft tone near the handle and a harsh one near the hot part.
-
-#### EARLL — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- Video: https://www.youtube.com/watch?v=AjdQsxkPVkU
-- Interaction: Tangible Objects, Hands & Body, Information & UI
-- Platform & tech: Headset, AR glasses, object segmentation, depth sensing
-- Idea: Your hands choose the lesson: touch an object and learn its name.
-- What it is: A language tutor for AR glasses that notices which everyday object you pick up and quietly shows its word in the language you are learning, turning chores into vocabulary practice.
-- Technique: Real-time segmentation and depth sensing localize objects around the user, a hand-object contact check detects manipulation, and a vocabulary prompt for that object is triggered in the glasses.
-- Try it: Make a phone AR app with an object detector (Lens Studio's ML object detection or TensorFlow.js COCO-SSD) that shows the Spanish word above a cup, book or chair once it has stayed in view for two seconds. Twist: the learner must say the word aloud and pass a speech-recognition check before the label appears.
-
-#### GazePointAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- Video: https://www.youtube.com/watch?v=3DebNQ1kpe0
-- Interaction: Gaze & Attention, Voice & Sound, Hands & Body
-- Platform & tech: Headset, HoloLens 2, eye tracking, GPT, vision-language model
-- Idea: Replace the pronouns in a spoken question with whatever your eyes and finger are pointing at.
-- What it is: A voice assistant on HoloLens 2 that knows what 'this' and 'that' mean: it combines eye gaze, pointing and conversation history, so you can look at a plant or a math problem and simply ask 'what is this?' or 'how do I solve that?'.
-- Technique: Gaze and hand rays from the headset select an image crop of the target, a vision model describes it, and that description replaces the pronoun before the query goes to a GPT-style LLM.
-- Try it: Build a phone AR 'what is this?' button: on tap, capture the camera frame, crop around the screen center, send the crop plus the spoken question to a multimodal LLM API and show the answer as a floating label on the object. Twist: answer only with a small arrow and a single word anchored on the object.
-
-#### SonifyAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- Video: https://www.youtube.com/watch?v=2iXS2tvjwKg
-- Interaction: Voice & Sound, Spatial Mapping, Tangible Objects
-- Platform & tech: Phone, ARKit, LLM, text-to-audio, programming by demonstration
-- Idea: Let AI decide what an AR scene should sound like from real materials and virtual actions.
-- What it is: An AR sound-authoring system: when a virtual ball drops onto a real wooden table, it works out what just happened and on which material, then recommends, retrieves or generates a matching sound effect.
-- Technique: A programming-by-demonstration pipeline logs AR events, vision models describe the real surface involved, and an LLM turns that context into text that drives sound recommendation, retrieval, text-to-audio generation or style transfer.
-- Try it: In a phone AR app, drop virtual objects onto detected planes and, on each collision, send a crop of the surface to a vision model asking 'what material is this?'; then play a sound from a small library (wood, metal, fabric, water) or from a text-to-audio model. Twist: give the virtual object a material too and let the LLM describe the combined sound.
-
-#### ImaginateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2025)
-- Video: https://www.youtube.com/watch?v=G9mH1HKSPkg
-- Interaction: Voice & Sound, Location & City, Drawing & Making
-- Platform & tech: Phone, mobile AR, LLM, text-to-3D, scene graph
-- Idea: Speak a story into the place where you stand and let AI build it there.
-- What it is: A mobile outdoor AR authoring tool, made by Jaewook Lee with Niantic Spatial: say a scene such as 'a dragon enjoying a campfire' and AI generates the 3D assets and arranges them in the real park or street, ready to be adjusted by hand.
-- Technique: An offline scene-understanding pipeline builds an outdoor scene graph, an LLM plans which objects to create and where, and a fast text-to-3D generator produces assets that are placed on detected surfaces.
-- Try it: Prototype 'say it, place it' in Lens Studio or AR Foundation: send a spoken phrase to an LLM that returns a JSON list of objects and positions, map each object to a free 3D model (or a text-to-3D API such as Meshy) and place it on detected ground planes. Twist: photograph the site first and ask the LLM to build its story around what is already there.
-
 ### Masatatsu Nakamura (mattatz)
 
 *Graphics and tools programmer*
@@ -18963,6 +19064,66 @@ Collective founded in 2005 that pioneered large-scale 'architectural staging' �
 - What it is: The Coop Himmelb(l)au Musée des Confluences in Lyon is staged as a play between 'crystal' and 'cloud' — solid facets and soft vapour projected across its deconstructivist shell.
 - Technique: A precise 3D model of the irregular façade lets projected content switch between hard faceted lighting and soft volumetric effects.
 - Try it: Wrap two paper boxes, one in foil and one in cotton, project the same animation onto both, and compare the effect on each material. Twist: design a piece of imagery that "migrates" from one material to the other.
+
+### Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters)
+
+*Creative coding studio for real-time visuals and performance*
+
+Studio of creative coders and visual artists working at the meeting point of code, interactive visuals and the performing arts. They built the motion-responsive visuals for Alexander Whitley's Anti-Body and co-created Chaotic Body and PRE-FIGURES with him, and develop dome and AI co-performer projects such as Protist Reverie and Monolith.
+
+#### Chaotic Body II: Liminal Phase — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2021)
+- Video: https://www.youtube.com/watch?v=sf1D3erzPMw
+- Interaction: Hands & Body, Performance, Perception & Effects
+- Platform & tech: Phone, Desktop, motion capture, Unity, particle simulation, AR
+- Idea: Breath dissolves the boundary between the dancers' bodies and their surroundings.
+- What it is: A motion-capture dance film for screen and augmented reality made with choreographer Alexander Whitley, in which the breath and movement of two dancers dissolve their bodies into flowing, chaos-theory-inspired forms.
+- Technique: Motion-capture data of the dancers drives real-time particle and fluid simulations in Unity whose behaviour follows chaotic attractor patterns.
+- Try it: Record a short movement with a phone pose-tracking app and use the joint positions to drive a particle system in Lens Studio or three.js that is placed on the floor in AR. Twist: tie particle emission to the dancer's breathing rhythm.
+
+#### Motion-Reactive Physarum — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2022)
+- Video: https://www.youtube.com/watch?v=Ir8NH9M7ZhI
+- Interaction: Hands & Body, Projection, Perception & Effects
+- Platform & tech: Projection, Physarum simulation, GPU compute, camera input (likely)
+- Idea: A living slime mould that grows toward the people moving in front of it.
+- What it is: A real-time simulated slime mould that grows its vein-like networks in response to movement, used to augment the Blessed Art Foundation's launch party.
+- Technique: A GPU agent-based Physarum simulation deposits and follows trails, and a motion input, likely from a camera, adds attractant where people move.
+- Try it: Adapt an open-source Physarum shader in TouchDesigner or p5.js so webcam motion adds food to the trail map, and project it on a wall. Twist: stillness makes the network slowly retreat.
+
+#### PRE-FIGURES — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2022)
+- Video: https://www.youtube.com/watch?v=i_Zr_9x_1zk
+- Interaction: Performance, Portals & Worlds, Projection
+- Platform & tech: Projection, Unity, Barracuda, MiDaS depth estimation, projection
+- Idea: Archive dancers step out of old film and share the stage with living ones.
+- What it is: A hybrid performance for BFI's Luminous event in which a live dance trio moves alongside dancers from the BFI national archive, whose flat film footage is reanimated as floating 3D figures on stage.
+- Technique: Archive footage is passed through the MiDaS depth-estimation model inside Unity (via Barracuda), turning each frame into a displaced 3D surface that is rendered and projected in real time.
+- Try it: Run a depth-estimation model on an old dance clip and display it as a point cloud in WebXR or phone AR next to a live classmate. Twist: let the live dancer copy the archive dancer with a two-second delay.
+
+#### Monolith — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024)
+- Video: https://www.youtube.com/watch?v=Hdep8X88SWA
+- Interaction: Hands & Body, Performance, Perception & Effects
+- Platform & tech: Projection, Desktop, Unity, GVHMR, SMPL, fluid simulation
+- Idea: A dancer's body stirs a virtual fluid as if dancing in water.
+- What it is: S+T+ARTS AIR residency project on whether a digital entity can perform alongside humans: a dancer's body, reconstructed from ordinary video, stirs a 3D fluid simulation in real time as part of a 'digital performer's brain'.
+- Technique: GVHMR monocular human mesh recovery produces an SMPL body from video, and the per-vertex motion of that mesh is added to the velocity field of a real-time fluid simulation in Unity.
+- Try it: Use MediaPipe pose on a webcam and inject each wrist's velocity into a 2D fluid shader projected on the floor. Twist: use the dancer's shadow instead of the skeleton as the obstacle.
+
+#### Protist Reverie — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2025)
+- Video: https://www.youtube.com/watch?v=zgehFbLJuZ4
+- Interaction: Voice & Sound, Projection, Performance
+- Platform & tech: Projection, full-dome projection, Physarum simulation, audio reactive
+- Idea: A digital organism lives across the whole dome and breathes with live music.
+- What it is: A one-off live full-dome performance at Athens Digital Arts Festival where their algorithmic slime-mould organism fills the dome and responds in real time to the improvised music of Saber Rider.
+- Technique: A real-time Physarum-style simulation rendered in fisheye for dome projection takes audio analysis of the live set as input to its growth and colour.
+- Try it: Render an audio-reactive particle sketch in a fisheye projection and project it onto an umbrella or a paper dome that students lie under. Twist: let one student's voice feed the organism while another's starves it.
+
+#### BABEL — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026)
+- Video: https://www.youtube.com/watch?v=dzeST8tqbq8
+- Interaction: Performance, Tangible Objects
+- Platform & tech: Projection, wireless LED screens, custom firmware, Wi-Fi video sync, TouchDesigner
+- Idea: A digital character with a body the actors can pick up: the image stays whole while its screen is carried around in pieces.
+- What it is: In a play by Yota Argyropoulou for blindspot theatre group, the AI character Babel is played by 24 cable-free LED screens. Each has its own processor and battery and plays live video in sync, while the actors lift, carry and rearrange the screens on stage.
+- Technique: Custom battery-powered LED panels, each with its own processor, receive live video in sync over Wi-Fi through a custom network protocol and are driven by the show's cue system.
+- Try it: Give four classmates a phone each and show one face split across the four screens with a shared web page. Stage a one-minute scene in which the performers move and regroup the phones while the face keeps talking. Twist: rebuild it in AR, with the face on four image markers that people carry.
 
 ### Yayoi Kusama (草間彌生)
 
@@ -22067,57 +22228,6 @@ American artist, born 1957, who since the early 1990s has projected videos of fa
 - What it is: A 'total cinema' installation about spiritualism and early photography, built from Oursler's archive of séance images and trick photographs. Shown at MoMA in 2016, it uses Pepper's-ghost style apparitions, projected figures and physical effects such as moving seats and wind.
 - Technique: Pepper's-ghost reflections, a projected film and synchronised physical effects (seat movement, air) are layered in one screening room, first made at LUMA Foundation (likely 2015).
 - Try it: Recreate a Victorian spirit photograph in AR: use a phone and a sheet of glass or a Pepper's-ghost prism to float a translucent figure next to a real person. Twist: the ghost appears only in the captured photo, not in the live view.
-
-### Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters)
-
-*Creative coding studio for real-time visuals and performance*
-
-Studio of creative coders and visual artists working at the meeting point of code, interactive visuals and the performing arts. They built the motion-responsive visuals for Alexander Whitley's Anti-Body and co-created Chaotic Body and PRE-FIGURES with him, and develop dome and AI co-performer projects such as Protist Reverie and Monolith.
-
-#### Chaotic Body II: Liminal Phase — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2021)
-- Video: https://www.youtube.com/watch?v=sf1D3erzPMw
-- Interaction: Hands & Body, Performance, Perception & Effects
-- Platform & tech: Phone, Desktop, motion capture, Unity, particle simulation, AR
-- Idea: Breath dissolves the boundary between the dancers' bodies and their surroundings.
-- What it is: A motion-capture dance film for screen and augmented reality made with choreographer Alexander Whitley, in which the breath and movement of two dancers dissolve their bodies into flowing, chaos-theory-inspired forms.
-- Technique: Motion-capture data of the dancers drives real-time particle and fluid simulations in Unity whose behaviour follows chaotic attractor patterns.
-- Try it: Record a short movement with a phone pose-tracking app and use the joint positions to drive a particle system in Lens Studio or three.js that is placed on the floor in AR. Twist: tie particle emission to the dancer's breathing rhythm.
-
-#### Motion-Reactive Physarum — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2022)
-- Video: https://www.youtube.com/watch?v=Ir8NH9M7ZhI
-- Interaction: Hands & Body, Projection, Perception & Effects
-- Platform & tech: Projection, Physarum simulation, GPU compute, camera input (likely)
-- Idea: A living slime mould that grows toward the people moving in front of it.
-- What it is: A real-time simulated slime mould that grows its vein-like networks in response to movement, used to augment the Blessed Art Foundation's launch party.
-- Technique: A GPU agent-based Physarum simulation deposits and follows trails, and a motion input, likely from a camera, adds attractant where people move.
-- Try it: Adapt an open-source Physarum shader in TouchDesigner or p5.js so webcam motion adds food to the trail map, and project it on a wall. Twist: stillness makes the network slowly retreat.
-
-#### PRE-FIGURES — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2022)
-- Video: https://www.youtube.com/watch?v=i_Zr_9x_1zk
-- Interaction: Performance, Portals & Worlds, Projection
-- Platform & tech: Projection, Unity, Barracuda, MiDaS depth estimation, projection
-- Idea: Archive dancers step out of old film and share the stage with living ones.
-- What it is: A hybrid performance for BFI's Luminous event in which a live dance trio moves alongside dancers from the BFI national archive, whose flat film footage is reanimated as floating 3D figures on stage.
-- Technique: Archive footage is passed through the MiDaS depth-estimation model inside Unity (via Barracuda), turning each frame into a displaced 3D surface that is rendered and projected in real time.
-- Try it: Run a depth-estimation model on an old dance clip and display it as a point cloud in WebXR or phone AR next to a live classmate. Twist: let the live dancer copy the archive dancer with a two-second delay.
-
-#### Monolith — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024)
-- Video: https://www.youtube.com/watch?v=Hdep8X88SWA
-- Interaction: Hands & Body, Performance, Perception & Effects
-- Platform & tech: Projection, Desktop, Unity, GVHMR, SMPL, fluid simulation
-- Idea: A dancer's body stirs a virtual fluid as if dancing in water.
-- What it is: S+T+ARTS AIR residency project on whether a digital entity can perform alongside humans: a dancer's body, reconstructed from ordinary video, stirs a 3D fluid simulation in real time as part of a 'digital performer's brain'.
-- Technique: GVHMR monocular human mesh recovery produces an SMPL body from video, and the per-vertex motion of that mesh is added to the velocity field of a real-time fluid simulation in Unity.
-- Try it: Use MediaPipe pose on a webcam and inject each wrist's velocity into a 2D fluid shader projected on the floor. Twist: use the dancer's shadow instead of the skeleton as the obstacle.
-
-#### Protist Reverie — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2025)
-- Video: https://www.youtube.com/watch?v=zgehFbLJuZ4
-- Interaction: Voice & Sound, Projection, Performance
-- Platform & tech: Projection, full-dome projection, Physarum simulation, audio reactive
-- Idea: A digital organism lives across the whole dome and breathes with live music.
-- What it is: A one-off live full-dome performance at Athens Digital Arts Festival where their algorithmic slime-mould organism fills the dome and responds in real time to the improvised music of Saber Rider.
-- Technique: A real-time Physarum-style simulation rendered in fisheye for dome projection takes audio analysis of the live set as input to its growth and colour.
-- Try it: Render an audio-reactive particle sketch in a fisheye projection and project it onto an umbrella or a paper dome that students lie under. Twist: let one student's voice feed the organism while another's starves it.
 
 ### United Visual Artists (UVA)
 
@@ -29460,6 +29570,30 @@ Chinese media artist and PhD researcher between the UAL Creative Computing Insti
 - Technique: A wearable neuroimaging headset (likely EEG or fNIRS) streams brain signals that are mapped to parameters of projected generative visuals.
 - Try it: Use a consumer EEG band (or a heart-rate sensor as a stand-in) to change the density of a projected forest while a performer alternates between calm and active tasks. Twist: hide the signal from the performer and let the audience guess what drives it.
 
+### 4th Wall Breakers
+
+*Independent XR game studio behind CoasterMania and Pencil! on Meta Quest*
+
+4th Wall Breakers makes mixed reality games for Meta Quest, including the roller coaster builder CoasterMania and the drawing app Pencil!. Its 2026 Meta VR Start entry, Wormhole Electric Co., is a puzzle game about reaching through portals to wire up a room.
+
+#### Coastermania — 4th Wall Breakers (2026)
+- Video: https://www.youtube.com/watch?v=ErFtM4n9Y7o
+- Interaction: Drawing & Making, Spatial Mapping, Play
+- Platform & tech: Headset, Meta Quest 3, passthrough, spline track building
+- Idea: Your living room is the theme park: build the ride at toy scale, then shrink yourself and ride it.
+- What it is: A Meta Quest game in which you build a roller coaster track through your own room in mixed reality, with loops between the furniture, and then ride it yourself.
+- Technique: Track pieces are placed by hand in passthrough against the scanned room, and the ride likely moves the player's viewpoint along the spline at the scale of the small train.
+- Try it: Build a phone AR or WebXR scene where the user places ten points around real furniture and a spline joins them into a track. Send a small cart along it, then add a button that puts the camera on the cart. Twist: make the track react to the room, for example speeding up where it drops below table height.
+
+#### Wormhole Electric Co. — 4th Wall Breakers (2026)
+- Video: https://www.youtube.com/watch?v=FTEMNRUusLQ
+- Interaction: Hands & Body, Portals & Worlds, Play
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, Unity
+- Idea: Your arm is the puzzle piece: put a hand into one hole and it comes out of another across the room.
+- What it is: A mixed reality puzzle on Meta Quest: pairs of colored wormholes sit on panels and cages around the living room, and the player pushes a real hand into one to have it come out of its twin somewhere else. Reaching through, the hand carries plugs, cables and batteries past bars and walls until a lightbulb finally gets power and lights up.
+- Technique: Hand tracking drives a duplicated hand that is rendered at the exit portal with the matching offset and rotation, likely with clipping at the portal plane so the arm appears cut and continued; cables and batteries are physics objects, and everything is placed in Quest passthrough.
+- Try it: Build two linked circles in WebXR or Unity on a Quest: when a tracked hand crosses the first circle, draw a copy of it coming out of the second, and use it to press a button you could not otherwise reach. Twist: put the exit portal behind the player so they must work by looking over their shoulder.
+
 ### Adam Magyar
 
 *Photographer and video artist*
@@ -30281,6 +30415,30 @@ Italian-born, London-based artist who turns live data streams such as the price 
 - What it is: A karaoke machine plays songs whose lyrics and music are generated by AI from the search keywords of the local area, inviting visitors to sing the data of their neighbourhood.
 - Technique: Geo-localised keyword data is fed to AI models that generate lyrics and music, played back with karaoke-style on-screen lyrics.
 - Try it: Collect ten words students see on the walk to school, have a text model write a chorus and perform it karaoke-style in class. Twist: each street gets its own verse.
+
+### FireDragonGameStudio
+
+*Independent XR developer and tutorial maker*
+
+FireDragonGameStudio publishes open-source Quest and AR experiments, from passthrough-camera object detection to Gemini-powered indoor navigation.
+
+#### Gemini Vision Navigator — FireDragonGameStudio (2026)
+- Video: https://www.youtube.com/watch?v=m61hl5wy9cE
+- Interaction: Location & City, Voice & Sound, Spatial Mapping
+- Platform & tech: Headset, Phone, Gemini Live API, passthrough camera, indoor navigation
+- Idea: Indoor navigation without beacons: an agent that reads the room and tells you where to go.
+- What it is: A Gemini Live agent looks through the device camera, understands the indoor scene and guides the user by voice and AR cues toward a destination, submitted to the Gemini Live Agent Challenge.
+- Technique: Camera frames and speech are streamed to the Gemini Live API, whose function calls place AR arrows and markers in the passthrough view.
+- Try it: Use a multimodal live API on a phone to guide a blindfolded partner (with a spotter) from a classroom door to a chosen desk by voice only. Twist: the guide describes landmarks as characters in a story.
+
+#### Parcel Sort Guide — FireDragonGameStudio (2026)
+- Video: https://www.youtube.com/watch?v=U86i8mid3R4
+- Interaction: Gaze & Attention, Information & UI, Tangible Objects
+- Platform & tech: Headset, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
+- Idea: For hands-full work, the gaze is the scanner: looking at the label is the only input.
+- What it is: A Lens for Specs made for parcel sorters, who work with both hands full. Look at a parcel's label for one second and the glasses show which trolley it belongs to, draw a route on the floor to it and mark other parcels on the belt that go to the same trolley. The video is recorded in the Lens Studio preview, and label reading and trolley recognition are simulated.
+- Technique: A one-second gaze dwell on a label triggers a lookup, and the result is shown as world-anchored guidance: a floor route to the trolley, an arrow at the edge of the view when it is out of sight, and markers on matching parcels.
+- Try it: Pick a two-handed task (sorting laundry, shelving books, sorting recycling). Build a phone or headset AR prototype in which looking at an item for one second shows where it goes and draws a line on the floor to that place. Twist: add a wrong-place warning that appears only after the item has been put down.
 
 ### Google Android XR & DeepMind (Project Astra)
 
@@ -32134,21 +32292,6 @@ A Japanese Unity technical artist who writes widely read Shader Graph and VFX ar
 - Technique: A C# script builds ring, disc and cylinder meshes with tunable radius, segments and UV layout, and particle shaders scroll gradients and noise along the generated UVs.
 - Try it: Generate a ring mesh in code and use it as a portal rim on a detected AR wall. Twist: the ring's segment count drops as you walk away, turning it into a low-poly shape.
 
-### 4th Wall Breakers
-
-*Independent XR game studio behind CoasterMania and Pencil! on Meta Quest*
-
-4th Wall Breakers makes mixed reality games for Meta Quest, including the roller coaster builder CoasterMania and the drawing app Pencil!. Its 2026 Meta VR Start entry, Wormhole Electric Co., is a puzzle game about reaching through portals to wire up a room.
-
-#### Wormhole Electric Co. — 4th Wall Breakers (2026)
-- Video: https://www.youtube.com/watch?v=FTEMNRUusLQ
-- Interaction: Hands & Body, Portals & Worlds, Play
-- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, Unity
-- Idea: Your arm is the puzzle piece: put a hand into one hole and it comes out of another across the room.
-- What it is: A mixed reality puzzle on Meta Quest: pairs of colored wormholes sit on panels and cages around the living room, and the player pushes a real hand into one to have it come out of its twin somewhere else. Reaching through, the hand carries plugs, cables and batteries past bars and walls until a lightbulb finally gets power and lights up.
-- Technique: Hand tracking drives a duplicated hand that is rendered at the exit portal with the matching offset and rotation, likely with clipping at the portal plane so the arm appears cut and continued; cables and batteries are physics objects, and everything is placed in Quest passthrough.
-- Try it: Build two linked circles in WebXR or Unity on a Quest: when a tracked hand crosses the first circle, draw a copy of it coming out of the second, and use it to press a button you could not otherwise reach. Twist: put the exit portal behind the player so they must work by looking over their shoulder.
-
 ### AMAGI (Takayosi Amagi)
 
 *Web graphics developer and VJ*
@@ -33138,21 +33281,6 @@ Brazilian graphic designer based in London whose London College of Communication
 - Technique: Words with similar stroke counts in Google Noto fonts are paired, stroke-animated and morphed on a timeline, then anchored in place as AR scenes.
 - Try it: Collect the word 'hello' in the first languages of your classmates and animate a morph between two scripts, then place it in AR where that classmate usually sits. Twist: the word only appears when someone standing there speaks.
 
-### FireDragonGameStudio
-
-*Independent XR developer and tutorial maker*
-
-FireDragonGameStudio publishes open-source Quest and AR experiments, from passthrough-camera object detection to Gemini-powered indoor navigation.
-
-#### Gemini Vision Navigator — FireDragonGameStudio (2026)
-- Video: https://www.youtube.com/watch?v=m61hl5wy9cE
-- Interaction: Location & City, Voice & Sound, Spatial Mapping
-- Platform & tech: Headset, Phone, Gemini Live API, passthrough camera, indoor navigation
-- Idea: Indoor navigation without beacons: an agent that reads the room and tells you where to go.
-- What it is: A Gemini Live agent looks through the device camera, understands the indoor scene and guides the user by voice and AR cues toward a destination, submitted to the Gemini Live Agent Challenge.
-- Technique: Camera frames and speech are streamed to the Gemini Live API, whose function calls place AR arrows and markers in the passthrough view.
-- Try it: Use a multimodal live API on a phone to guide a blindfolded partner (with a spotter) from a classroom door to a chosen desk by voice only. Twist: the guide describes landmarks as characters in a story.
-
 ### Frank & Lillian Gilbreth
 
 *Industrial engineers; inventors of the cyclegraph and chronocyclegraph*
@@ -33966,6 +34094,21 @@ New York studio behind media installations for the 9/11 Memorial Museum, Cooper 
 - What it is: In the Cleveland Museum of Art's Gallery One, visitors copy the pose of a sculpture from the collection and a screen scores how closely their body matches it.
 - Technique: A Kinect skeleton is compared joint by joint with a stored pose of each sculpture, and the similarity percentage is shown next to the artwork.
 - Try it: Use webcam pose estimation to score how well students match the pose of three artworks or photos. Twist: two people must together match a sculpture of two figures.
+
+### Lori Landay
+
+*Media artist and scholar; professor at Berklee College of Music*
+
+Lori Landay is a media artist and scholar who makes augmented reality, animation and sound works for public places. Moving Memory was shown in the Layers of Place AR exhibition at South by Southwest 2026.
+
+#### Moving Memory — Lori Landay (2026)
+- Video: https://www.youtube.com/watch?v=LZa6-iDQDuY
+- Interaction: Location & City, Hands & Body, Voice & Sound
+- Platform & tech: Phone, mobile AR, motion capture, site-specific anchoring
+- Idea: Add to a public sculpture with AR, do not replace it: the dancers fill the gap the artwork leaves open.
+- What it is: A phone AR work made for the space between the owl sculptures of Kempelen's Owls by New American Public Art. When you step in, music starts and colourful animated figures perform motion-captured choreography among floating symbols you can tap: a dodecahedron, a leaf, a gear and a butterfly. Visitors mirror the dancers and take photos with them. Shown at South by Southwest in March 2026.
+- Technique: A site-specific mobile AR app places animated avatars with motion-captured dance and tappable 3D symbols at the sculpture's location, with a photo mode.
+- Try it: Pick a sculpture or mural on campus and observe what it leaves empty (a gap, a plinth, a view). Record a ten-second movement with a free motion capture app, apply it to a simple figure and place it in that empty spot with phone AR. Twist: add one tappable object that changes the dance, and ask visitors to answer it with their own pose in a photo.
 
 ### Louise Bourgeois
 
@@ -35255,6 +35398,21 @@ Japanese artist who attaches hut-like structures of scrap wood to buildings, tre
 - Technique: Huts are built from salvaged boards and fixed with brackets and ropes to trees and walls without damaging them.
 - Try it: Anchor five small AR huts to the corners and trees of real buildings using vertical plane detection, each containing a tiny scene. Twist: new huts appear wherever people linger longest.
 
+### Taisuke Murakami
+
+*Researcher and artist at Aichi Shukutoku University*
+
+Taisuke Murakami of Aichi Shukutoku University builds embodied XR experiences that combine a headset with wearable physical constraints. Primordial Reality was shown in the XR programme of SIGGRAPH Asia 2026 in Kuala Lumpur.
+
+#### Primordial Reality — Taisuke Murakami (2026)
+- Video: https://www.youtube.com/watch?v=b6EBdX2vrSc
+- Interaction: Hands & Body, Perception & Effects
+- Platform & tech: Headset, VR headset, inflatable bodysuit, infant-scale viewpoint
+- Idea: To see as a baby you need a baby's body: change the proportions and limits of the wearer, then change the picture.
+- What it is: Visitors relive the body and view of a one-year-old. They wear an inflatable suit with a baby's proportions, which changes their posture and limits their movement, together with a headset that shows the room from a baby's height, where furniture is huge and vision is less sharp. Shown in the XR programme of SIGGRAPH Asia 2026; the video is a report by ELC Media Malaysia.
+- Technique: An inflatable bodysuit built from measured infant proportions constrains posture and movement, while a headset renders the scene from infant eye height with reduced visual acuity.
+- Try it: Pair a view change with a body change. Build a passthrough or phone AR filter for another body (lower eye height, blur, narrow field of view) and combine it with a physical constraint made from cheap materials, such as knee pads for crawling, oversized gloves or weighted sleeves. Give the wearer three everyday tasks and note where each one fails. Twist: design one AR aid that would help that body with the hardest task.
+
 ### Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon)
 
 *Mixed-reality theatre production by the State Key Laboratory of CAD&CG at Zhejiang University and Shanghai Seazon Group Cultural Technology*
@@ -35515,6 +35673,21 @@ Wenbo Tao makes Apple Vision Pro apps such as Magic Room, which repaints the sca
 - What it is: An AI model reconstructs virtual objects located and sized exactly like the real furniture of a room, which can then be restyled, here as a Studio Ghibli scene, in real time on Vision Pro.
 - Technique: Room-scanning data and camera views are given to a multimodal model that proposes matching 3D objects, which are then placed over the real furniture and re-textured in a chosen style.
 - Try it: Scan a corner of a room with a phone LiDAR app, replace each piece of furniture by a primitive of the same size, and texture them with AI images in one art style. Twist: every visitor sees a different style.
+
+### Wenhao Yang (XRAI Lab, Lamar University)
+
+*Researcher; lead of the XRAI Lab at Lamar University*
+
+Wenhao Yang leads the XRAI Lab at Lamar University, which builds mixed reality prototypes for training and learning and publishes walkthroughs of them on his channel.
+
+#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- Video: https://www.youtube.com/watch?v=MKlYjTE5Nm4
+- Interaction: Spatial Mapping, Information & UI, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, passthrough, room mesh, session logging
+- Idea: Your own room becomes the scene: a procedure is learned by walking, crouching and choosing what to do next among real furniture.
+- What it is: A mixed reality training prototype for Meta Quest 3. Virtual evidence is placed around the trainee's own room, and the trainee documents the scene step by step: photographs before touching anything, flags, numbered markers and photo scales, the right packaging for each item, a UV light for a hidden stain, dusting for a fingerprint, and no-step zones to avoid. A report at the end scores each step from the session log.
+- Technique: Virtual evidence is anchored to the scanned room in Quest passthrough, virtual tools (camera, UV light, brush) are operated by hand, and events, head pose, gaze and photos are logged to score a checklist automatically.
+- Try it: Take a procedure with a strict order (first aid, a lab safety check, packing a fragile parcel) and build a phone AR or Quest prototype that places four virtual items in the room and logs the order in which the user handles them. Show a score from the log at the end. Twist: add one distractor item that should be left alone.
 
 ### William Forsythe
 

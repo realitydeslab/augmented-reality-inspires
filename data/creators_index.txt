@@ -1,6 +1,6 @@
 1024-architecture | 1024 Architecture (François Wunschel & Pier Schneider) | 7 works
 3hund | 3hund (Friedrich van Schoor & Tarek Mawad) / Glowing Atoms | 5 works
-4th-wall-breakers | 4th Wall Breakers | 1 works
+4th-wall-breakers | 4th Wall Breakers | 2 works
 8th-wall | 8th Wall (Erik Murphy-Chutorian) | 3 works
 aaron-sherwood | Aaron Sherwood | 1 works
 abe-davis | Abe Davis — Cornell University | 1 works
@@ -218,7 +218,7 @@ fernanda-de-la-torre | Fernanda De La Torre (LLMR, with Microsoft) | 1 works
 field-io | FIELD (FIELD.IO / FIELD.SYSTEMS) | 5 works
 figmin-xr | Figmin XR (Overlay) | 9 works
 filipe-peregrino | Filipe Peregrino | 1 works
-firedragon-game-studio | FireDragonGameStudio | 1 works
+firedragon-game-studio | FireDragonGameStudio | 2 works
 florencia-raffa | Florencia Raffa | 3 works
 florentijn-hofman | Florentijn Hofman | 5 works
 foofwa-d-imobilite | Foofwa d'Imobilité | 1 works
@@ -415,6 +415,7 @@ liz-west | Liz West | 2 works
 local-projects | Local Projects | 1 works
 loona-inc | Loóna (Sergey Gonchar, Andrew Yanchurevich, Dmitry Doryn, Eugene Nevgen) | 1 works
 lorenzo-quinn | Lorenzo Quinn | 2 works
+lori-landay | Lori Landay | 1 works
 louise-bourgeois | Louise Bourgeois | 1 works
 lucas-rizzotto | Lucas Rizzotto | 10 works
 ludwig-sidenmark | Ludwig Sidenmark & Haoyu Wang | 1 works
@@ -425,7 +426,7 @@ luxloop | Luxloop | 1 works
 maarten-baas | Maarten Baas | 4 works
 madeline-gannon | Madeline Gannon | 2 works
 magic-leap-studios | Magic Leap Studios | 7 works
-makeability-lab | Makeability Lab — Jon E. Froehlich & Jaewook Lee | 6 works
+makeability-lab | Makeability Lab — Jon E. Froehlich & Jaewook Lee | 9 works
 malyawka | MalyaWka (Pavel) | 1 works
 maotik | MAOTIK (Mathieu Le Sourd) | 1 works
 mar-gonzalez-franco | Mar Gonzalez-Franco | 10 works
@@ -682,16 +683,17 @@ supermassive-games | Supermassive Games | 2 works
 sutu | Sutu (Stuart Campbell) | 1 works
 table-connect | Table Connect | 1 works
 tadashi-kawamata | Tadashi Kawamata (川俣正) | 1 works
+taisuke-murakami | Taisuke Murakami | 1 works
 taixu-dreamscape | Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon) | 1 works
 takahiro-horikawa | Takahiro "Poly" Horikawa | 1 works
-takashi-yoshinaga | Takashi Yoshinaga | 26 works
+takashi-yoshinaga | Takashi Yoshinaga | 29 works
 takis | Takis | 3 works
 tamiko-thiel | Tamiko Thiel | 17 works
 tasuku-takahashi | Tasuku Takahashi | 9 works
 tatsuo-miyajima | Tatsuo Miyajima (宮島達男) | 3 works
 tatsuro-ogata | Tatsuro Ogata (llcheesell) | 1 works
 tatzu-nishi | Tatzu Nishi | 2 works
-teamlab | teamLab | 10 works
+teamlab | teamLab | 14 works
 teehan-lax-labs | Teehan+Lax Labs | 3 works
 tender-claws | Tender Claws (Samantha Gorman & Danny Cannizzaro) | 1 works
 thad-starner | Thad Starner | 9 works
@@ -730,7 +732,7 @@ tung-yen-chou | Tung-Yen Chou (Very Theatre) | 1 works
 ubac-studio | Ubac Studio (Jiyun Park & Hyeunjoo Woo) | 1 works
 ugo-rondinone | Ugo Rondinone | 3 works
 ujoo-limheeyoung | UJOO+LIMHEEYOUNG (우주+림희영) | 1 works
-uncharted-limbo-collective | Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) | 5 works
+uncharted-limbo-collective | Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) | 6 works
 united-visual-artists | United Visual Artists (UVA) | 5 works
 unity-vfx-graph-team | Unity Visual Effect Graph team (Thomas Iché, Julien Fryer, Vlad Neykov and the Unity Demo Team) | 3 works
 universal-everything | Universal Everything (Matt Pyke) | 12 works
@@ -749,6 +751,7 @@ walt-disney-imagineering | Walt Disney Imagineering (Haunted Mansion team: Yale 
 walter-de-maria | Walter De Maria | 3 works
 wayne-piekarski | Wayne Piekarski | 4 works
 wenbo-tao | Wenbo Tao | 1 works
+wenhao-yang | Wenhao Yang (XRAI Lab, Lamar University) | 1 works
 will-pappenheimer | Will Pappenheimer | 20 works
 william-forsythe | William Forsythe | 1 works
 wingnut-ar | Wingnut AR (Peter Jackson, Alasdair Coull) | 1 works

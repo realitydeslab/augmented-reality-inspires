@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-05",
+   "title_en": "Early-December update",
+   "title_zh": "12 月上旬更新",
+   "note_en": "New UIST 2026 demos from the Makeability Lab, teamLab's new outdoor works at Hama-rikyu Gardens and the Fukuoka Castle Ruins, SIGGRAPH Asia 2026 XR, and new Quest, Specs and XREAL AURA prototypes from creators already in the gallery.",
+   "note_zh": "Makeability Lab 在 UIST 2026 的新演示，teamLab 在滨离宫恩赐庭园和福冈城遗址的户外新作，SIGGRAPH Asia 2026 的 XR 作品，以及已收录创作者在 Quest、Specs 和 XREAL AURA 上的新原型。",
+   "batches": [
+    "latest-2026-12"
+   ]
+  },
+  {
    "date": "2026-11-23",
    "title_en": "Late-November update",
    "title_zh": "11 月下旬更新",

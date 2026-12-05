@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-11-24 · 788 位创作者 · 3122 件作品
+https://augmented.reality.design · 2026-12-05 · 791 位创作者 · 3138 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -285,6 +285,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 - **I-XRAY** — AnhPhu Nguyen & Caine Ardayfio (2024): 看一眼陌生人，他的名字和住址就浮现出来，揭示每个人早已暴露到什么程度。 https://x.com/AnhPhuNguyen1/status/1840786336992682409
 - **Solid Light (Tate Modern)** — Anthony McCall (2024): 投影光束变成看似实体的空间，你走进去，用身体把它切开。 https://www.youtube.com/watch?v=1OVzjGO5iS4
 - **Soul Paint** — Sarah Ticho (2024): 把情绪画在身体上你感受到它的位置，再走进其他人画出的身体之间。 https://www.youtube.com/watch?v=BmYAtoJA9Wk
+- **Spatial Calligraphy of Wind** — teamLab (2024): 天空里的一笔，只在有风的时候才在。 https://www.youtube.com/watch?v=DSc3zZ2s4i4
 - **AR CO2 Visualization System** — Kiyoshi Kiyokawa (2023): 让共享的空气看得见：无形的二氧化碳变成彩色的云，填满房间里不通风的角落。 https://www.youtube.com/watch?v=zsOv6N_jAXU
 - **Controlling Air Conditioning via Augmented Reality** — Jason Orlosky (2021): 让看不见的气流显形，直接抓住气流就能控制空调吹的方向。 https://www.youtube.com/watch?v=i3OctJhaXKI
 - **Extreme Measures** — FIELD (FIELD.IO / FIELD.SYSTEMS), SPACE10 (IKEA's research and design lab) (2021): 把一头虚拟大象吹胀到塞满空隙，用它来量空间有多大。 https://vimeo.com/554342553
@@ -473,6 +474,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 把已经存在的东西抹去、替换或重新标注，往往带着观点。
 
+- **AR Cat Teaser** — Takashi Yoshinaga (2026): 猫追的是激光点；透过头显看，同一个点是一只老鼠。 https://www.youtube.com/watch?v=AiDwuAgSsY0
 - **La Caverne du Pont Neuf** — JR (2026): 巴黎最古老的桥消失在一座岩洞里。 https://www.youtube.com/watch?v=RngYQyEu54k
 - **Spatial Copy-Paste with Finger Framing** — Takashi Yoshinaga (2026): 用手指框住一个真实物体，它就变成可以随处粘贴的副本。 https://www.youtube.com/watch?v=TZjJ6B52NwM
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): 把故事讲出来，房间的墙就变成故事本身。 https://www.youtube.com/watch?v=ckCtta27LJQ
@@ -1039,6 +1041,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Generative UX × AR: Spatial Action Guide** — Takashi Yoshinaga (2026): 界面不是设计出来的，而是生成出来的：由眼前的场景决定能做哪些操作。 https://www.youtube.com/watch?v=C_CDQJI7wLk
 - **IronSight: 4D replays from Ray-Ban Meta clips** — Bilawal Sidhu (2026): 第一人称片段变成可以从任意角度重新进入的回放空间。 https://x.com/bilawalsidhu/status/2074536788853665831
 - **Kokobubu: shows you where to touch** — Ahmet O. Basar (2026): 一个用“指”代替“讲解”的助手，而且还会检查你有没有做对。 https://www.youtube.com/watch?v=xyJxzW4g8xU
+- **LandmarkLens** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): 会教你认路的导航：把认路高手会留意的地标指给你看，让路线留在脑子里。 https://www.youtube.com/watch?v=XxcCCKwXOKc
 - **Lingo Specs** — Florencia Raffa (2026): 你自己的房间就是单词表：每件物品都用你正在学的语言给自己贴上标签。 https://www.youtube.com/watch?v=LKtdTJ0SOfA
 - **ListLens: a grocery list that checks itself off** — Michael Cummings (2026): 动作本身就是输入：把东西放进篮子，就等于打了勾。 https://www.youtube.com/watch?v=uE6r3_Y_2BM
 - **Live Scene Analyzer: describing actions and checking tasks** — Takashi Yoshinaga (2026): 眼镜看着你的手在做什么，替你打勾完成清单。 https://www.youtube.com/watch?v=O7LS4NdFOfQ
@@ -1180,6 +1183,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): 试戴一个词的感觉：生成的妆容颜色直接出现在你自己的脸上，而不是屏幕上。 https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): 把 AI 设计的新客厅以 1:1 叠在旧客厅上，用手机走进“未来的房间”。 https://x.com/XRarchitect/status/2076932513822617966
 - **Off-axis window into a generated world** — Ian Curtis (2026): 先用简单体块搭场景，再用 AI 生成细节，最后用人脸追踪把屏幕变成通往世界的窗。 https://x.com/XRarchitect/status/2034675907898876133
+- **PreviewAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): 用房间里的空位来搜索：先画出空间，再看什么东西放得下。 https://www.youtube.com/watch?v=cr7niyz39iY
 - **Re-coaching a World Cup goal in AR** — Stijn Spanhove (2026): 暂停真实世界杯进球，挪动防守球员，让AI重渲染另一种结局。 https://www.youtube.com/watch?v=uPpCLfgWbdA
 - **Real-time 3D generation in mixed reality** — AE.T.HE.R (2026): 说话就是全部的创作工具：物体、界面和行为，都靠一句一句地“要”出来，加进房间里。 https://www.youtube.com/watch?v=Vbutk2wQz0c
 - **Shrunk to action-figure size on the coffee table** — Ian Curtis (2026): 把自己缩小成手办大小，在茶几上的迷你世界里探险。 https://x.com/XRarchitect/status/2053874498630468078
@@ -1236,6 +1240,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Room restyled as Studio Ghibli, live on Vision Pro** — Wenbo Tao (2026): 先把房间重建成可编辑的物体，再随心所欲地改画风。 https://x.com/wenbq_me/status/2104174834276061569
 - **Roomify** — Xueyang Wang (Tsinghua University), Robert Xiao (2026): 彻底改换房间的风格，却保留它的几何结构，让虚拟世界依然可以安全触碰。 https://www.youtube.com/watch?v=zPEOMXafHVA
 - **ShadAR** — Jan Gugenheimer — TU Darmstadt (2026): 视觉可以被“提示”：一句话就变成现实的滤镜。 https://www.youtube.com/watch?v=ipRqi4gx46I
+- **TranslateAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): 翻译文字，但留住招牌：文字的样子本身也是意思的一部分。 https://www.youtube.com/watch?v=MGPYl0WUNhE
 - **AI Teleport** — Stijn Spanhove (2025): 用生成式AI实时把周围环境'传送'成另一种世界。 https://www.youtube.com/watch?v=GvBRlCcgJ_g
 - **Decart XR: speak a prompt and transform the world** — Roberto Coviello (2025): 说出一个世界，不出房间就走进去。 https://x.com/xrdevrob/status/1974535441811677627
 - **Frame-a-scene spatial pixel art (first Spectacles lens)** — Stijn Spanhove (2025): 手指就是相机，AI 把你框住的东西就地变成像素画。 https://x.com/stspanho/status/1894776068600447319
@@ -1675,6 +1680,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 
 投射到建筑、物体和身体上的影像：AR 叠加的前身。
 
+- **Continuous Life and Death at the Now of an Ancient Tree** — teamLab (2026): 一件物体上的两种时间尺度：长了几百年的树，托着只活几秒钟的花。 https://www.youtube.com/watch?v=GM9GpMz1ja8
 - **Future whiteboard: marker strokes that come alive** — Roelof Knol (2026): 手写成为触发光的开关。 https://x.com/tokufxug/status/2072491697557361021
 - **Missing Interval** — Felix Frank (2026): 不要替换立面，而是让它显形：从建筑本来就有的线条出发，再让它们慢慢漂移，叠加的影像就像建筑自己在做梦。 https://www.youtube.com/watch?v=gmKFmFsObyU
 - **My Father is Turning into Soil** — Noa Jansma (2026): 把地下放到天堂该在的位置：墓土的显微影像被放到头顶，分解就成了一片需要仰望的天空。 https://www.youtube.com/watch?v=eNSmfpdiYhI
@@ -1688,6 +1694,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Voyage au Centre de la Terre (Padirac cave mapping)** — Gamgie (Clément Rignault) (2024): 把真实的溶洞当作屏幕和舞台，演一场“地心游记”。 https://www.youtube.com/watch?v=Lsv5H5XheLk
 - **light lines** — Roelof Knol (2024): 真实的物体让光绕着它弯曲。 https://x.com/orbithm/status/1812187426590200184
 - **Circle intersections: interactive pendulum projection** — Roelof Knol (2023): 把物理当作绘图工具：由重力来驱动几何图形。 https://x.com/CurieuxExplorer/status/1621037555729960960
+- **Enso on Ancient Stone Wall** — teamLab (2023): 用“没有光”来作画：一道与真实阴影融为一体的投影笔画，就成了墙的一部分。 https://www.youtube.com/watch?v=NW5tmeopG_k
 - **Improvising cellular playgrounds in Realtalk** — Dynamicland — Bret Victor & collaborators (2023): 用纸和马克笔即兴搭出会演化的细胞自动机游乐场。 https://www.youtube.com/watch?v=nT4E5HkpLjo
 - **Morphose (Cie Ultreia)** — Gamgie (Clément Rignault) (2023): 让老画溢出画框，漫到整个房间。 https://www.youtube.com/watch?v=nBenQHOFNK8
 - **Re-Vision (The Treasury, Petra)** — Maxin10sity (2023): 在神圣或遗产场所，克制本身就是设计的一部分：只勾勒原有结构的光，比讲一个新故事更尊重这个地方。 https://www.youtube.com/watch?v=0VqvHN74oNA
@@ -1879,6 +1886,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Grace for the World: the Sistine Chapel in drones** — Nova Sky Stories (2025): 把天顶画搬到露天的天空，就把室内的私密观看变成了公共观看；AR 也可以把建筑内部的图像释放出来，展示在建筑外面。 https://www.youtube.com/watch?v=PozwuT-67pc
 - **The Way of Water** — Raffaello D'Andrea / Verity (2025): 像给舞者编舞一样，在时间轴上编排一群发光的小机器人；在 AR 里，一群锚定在场地上的光点也能把池塘或广场变成舞台。 https://www.youtube.com/watch?v=G4cM6xbG7PA
 - **Drones and fireworks at the Eiffel Tower** — Groupe F (2024): 无人机画出精确的图像，烟火带来原始的能量；AR 设计也可以把一层清晰可读的内容和一层松散的粒子效果搭配起来，增强冲击力。 https://www.youtube.com/watch?v=6VaMZJaD_Xo
+- **Spatial Calligraphy of Wind** — teamLab (2024): 只在有风时才存在的一笔：作品在不在，由天气说了算。 https://www.youtube.com/watch?v=DSc3zZ2s4i4
 - **When the Sky Blooms with Sakura** — Cai Guo-Qiang (蔡国强) (2023): 同样的效果放在有记忆的地方，意义就不同了；场地特定的 AR，当它的图像回应这个地点的历史时，才会有分量。 https://www.youtube.com/watch?v=I2uIi0GT8Qg
 - **Earthtime 1.26 Munich** — Janet Echelman (2021): 一个点出看不见的变化（一天变短了）的标题，给漂浮的形体一个存在的理由；AR 作品也会因为把可见的形状和看不见的事实联系起来而更有力量。 https://www.youtube.com/watch?v=CYbeC1txB1g
 - **Forever de Young** — Judy Chicago (2021): 颜色能在几分钟里给整座建筑穿上外衣；AR 也可以用短暂的一层临时改变地标的外观，而不是永久覆盖它。 https://www.youtube.com/watch?v=CeScvBuGGP0
@@ -1923,6 +1931,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Reality Rifts** — Christian Holz (2023): 去掉原因、保留结果，人们会自己想象出其余部分。 https://www.youtube.com/watch?v=68oIgasJ0hs
 - **The Building (Liberty Science Center)** — Leandro Erlich (2023): 当你把镜子当成舞台来设计，一个成熟的幻象就变成了游戏空间：AR 自拍效果最好的时候，是摄像头画面才是演出，而实体场景只是后台。 https://www.youtube.com/watch?v=heWqEr-MqEI
 - **Voronoi Depth** — Roelof Knol (2023): 在地板上伪造出深度，再让真实物体去扰动它。 https://x.com/CurieuxExplorer/status/1716746012939931835
+- **Cognitive Solidified Spark** — teamLab (2022): 一件建在观看者身上、而不是建在房间里的雕塑：光是真的，球是知觉造出来的。 https://www.youtube.com/watch?v=DmrN7DwB9QY
 - **Depth lines on paper** — Roelof Knol (2022): 一张普通卡片变成通往桌子内部的入口。 https://x.com/CurieuxExplorer/status/1544719441790992385
 - **Real-time perspective bounce detection** — Roelof Knol (2022): 一次弹跳就足以让平坦的桌面显得有纵深。 https://x.com/Rainmaker1973/status/1531553569995952129
 - **Eiffel Tower anamorphosis (Trocadéro)** — JR (2021): 一个特定视点把平面印刷品变成吞噬纪念碑的悬崖；AR 也可以用同样的“魔法点”引导人们站在哪里。 https://www.youtube.com/watch?v=ptUCuYhYL1c
@@ -2379,6 +2388,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 
 数字影像与表演者同台的舞蹈、剧场和演出。
 
+- **BABEL** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026): 一个演员可以抱起来的数字角色：画面始终是完整的，承载它的屏幕却被拆成一块块搬来搬去。 https://www.youtube.com/watch?v=dzeST8tqbq8
 - **Inner Room (dance)** — Zhou Zhou (2026): 舞者的身体成为整个房间的天气。 https://www.youtube.com/watch?v=oZopGxgotVo
 - **Mirror** — Alexander Whitley Dance Company (2026): 一面起初忠实、后来慢慢说谎的 AI 镜子。 https://www.youtube.com/watch?v=zjHSgImXydw
 - **The holographic ballet Swan Lake** — Sila Sveta (2026): 把多层全息屏环绕在舞者四周，把平面舞台变成了一个立体空间；AR 芭蕾可以把天鹅和湖放在舞者的前、旁、后。 https://www.youtube.com/watch?v=RfKX8A98s-I
@@ -2573,6 +2583,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 把你完全包围起来的房间、穹顶和虚拟世界。
 
 - **DouBall** — Ping-Hsuan Han — XR Lab, National Taipei University of Technology (2026): 通过共用的道具把两个玩家的身体“交叉接线”，让合作在物理上无法回避。 https://www.youtube.com/watch?v=oMhnSTKf2ak
+- **Primordial Reality** — Taisuke Murakami (2026): 想像婴儿那样看世界，得先有婴儿的身体：先改变穿戴者的比例和限制，再改变画面。 https://www.youtube.com/watch?v=b6EBdX2vrSc
 - **Shifting Connections** — Tung-Yen Chou (Very Theatre) (2026): 把人与人之间的距离画出来：当每个身体只是几个点、每一次靠近都是一条线，一群人就能看见自己的关系在变化。 https://www.youtube.com/watch?v=N7DsIXusBOg
 - **Voooooo---Peeeeee---** — Ubac Studio (Jiyun Park & Hyeunjoo Woo) (2026): 让虚拟空间的体积压在你的胸口：空间不只是画面，而是一种呼吸的感觉。 https://www.youtube.com/watch?v=hHkrGsmv1Oo
 - **EchoVision (Ars Electronica Deep Space 8K edition)** — Jiabao Li, Botao 'Amber' Hu (2025): 在巨大的墙面和地面上，把观众的叫声变成蝙蝠的回声定位波 https://www.youtube.com/watch?v=W0TSj-LilLw
@@ -4478,6 +4489,273 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 关键技术: 户外 SLAM 结合地平面检测，从触摸点发出射线，使物体沿检测到的平面移动，被拖动的物体始终贴在草地上。
 - 课堂练习: 只用两三条提示词让 AI 写出一个 WebAR 拖拽场景，记录每条提示词和结果；变体：让被拖动的物体在草地上留下一条轨迹线。
 
+### Takashi Yoshinaga
+
+*AR/VR 研究者、快速原型开发者（ISIT 福冈）；Microsoft 混合现实 MVP*
+
+福冈 ISIT 研究员，博士研究方向为基于 AR 的远程医疗。自 2009 年以来已发布数百个 AR 原型，运营 AR Fukuoka 社区，并开发了 HoloTuberKit。
+
+#### AR Tele-Echography (2009) — Takashi Yoshinaga (2009)
+- 视频: https://www.youtube.com/watch?v=GY3UlelftKU
+- 交互类型: 信息与界面, 多人与社交, 实体物件
+- 平台与技术: 桌面, marker tracking, OpenCV
+- 创意点子: 远程医生用 AR 叠加指引本地人员操作超声探头。
+- 作品内容: 远程医生借助 AR 叠加信息，实时指导本地操作者移动超声探头，显示应该往哪里、以何种方式移动。
+- 关键技术: 用 OpenCV 追踪探头和患者身上的基准标记，远程医生设定的目标探头位姿被实时传输过来，并渲染为叠加画面来引导本地操作者。
+- 课堂练习: 用两台手机，一人在远端屏幕上拖动虚拟箭头，另一人的 AR 画面中同步显示箭头指引他移动桌上的真实物体；变体：用于远程教别人叠一只纸鹤。
+
+#### HoloKit + Tango Demo — Takashi Yoshinaga, Botao 'Amber' Hu (2017)
+- 视频: https://www.youtube.com/watch?v=sbLEsmwM1s4
+- 交互类型: 空间理解
+- 平台与技术: 头显, 手机, HoloKit, Google Tango, Unity
+- 创意点子: 用纸盒头显+Tango手机实现早期空间稳定的立体AR。
+- 作品内容: 用 Google Tango 手机驱动 HoloKit 纸板立体光学系统的早期测试，在房间中放置了稳定的全息影像。
+- 关键技术: 利用 Tango 的运动追踪获取 6DoF 位姿，并通过 HoloKit 的反射镜与菲涅尔透镜光学系统呈现左右并排的立体图像。
+- 课堂练习: 把手机AR场景改为左右分屏立体渲染，放入纸盒眼镜观看一个固定在桌上的方块；变化：比较单眼画面与立体画面的深度感。
+
+#### Holoportation for ARCore with Multiple Azure Kinect — Takashi Yoshinaga (2019)
+- 视频: https://www.youtube.com/watch?v=4oJJN2eH6U0
+- 交互类型: 多人与社交, 手势与身体
+- 平台与技术: 手机, ARCore, Azure Kinect, Unity
+- 创意点子: 多台 Azure Kinect 实时捕捉真人点云，传送到手机 AR 里成为全息人。
+- 作品内容: 多台 Azure Kinect 把一个人捕捉成实时点云，串流到 ARCore 手机上，呈现为真人大小的全息影像。
+- 关键技术: 把多台经过标定的 Azure Kinect RGB-D 数据流融合成彩色点云，通过网络串流，并在 ARCore 锚点处以真人尺寸渲染。
+- 课堂练习: 用 iPhone 的深度相机（Record3D 等）录一段人的 RGB-D 视频，转为点云在 AR 地面上以真人大小回放；变体：让点云随声音大小抖动或散开。
+
+#### Streaming Holograms to ARCore via YouTube — Takashi Yoshinaga (2019)
+- 视频: https://www.youtube.com/watch?v=IeaHt6bBw1o
+- 交互类型: 多人与社交, 感知与视觉艺术
+- 平台与技术: 手机, ARCore, Azure Kinect, YouTube Live
+- 创意点子: 把全息点云编码进普通 YouTube 直播，用手机解码成 AR 全息影像。
+- 作品内容: 把 RGB-D 点云编码进普通的 YouTube 直播，任何人的手机都能解码并以 AR 全息影像观看（这是 HoloTuberKit 的基础）。
+- 关键技术: 深度和颜色左右并排打包进普通视频帧，通过 YouTube Live 串流，客户端着色器逐像素解码深度，在 AR 中重建点云。
+- 课堂练习: 把一段 RGB 和深度拼接成左右并排的视频，在 three.js 中用着色器把深度还原成点云并放到 WebXR 场景中；变体：尝试不同深度编码方式，比较压缩后的噪点。
+
+#### HoloBox with HoloLens 2 — Takashi Yoshinaga (2020)
+- 视频: https://www.youtube.com/watch?v=ZE_F2NsOSfQ
+- 交互类型: 传送门与世界替换, 实体物件
+- 平台与技术: 头显, 桌面, HoloLens 2, Unity
+- 创意点子: 虚拟物体在立体显示盒与 HoloLens 空间之间无缝穿梭。
+- 作品内容: 一个实体盒状显示器与 HoloLens 2 共享同步的物体，这些物体可以在屏幕的三维窗口与周围空气之间无缝穿梭。
+- 关键技术: 盒状显示器按照 HoloLens 用户的头部位姿渲染匹配的离轴透视，共享坐标系则让物体在屏幕渲染与头显渲染之间无缝交接。
+- 课堂练习: 用一台显示器做离轴透视窗口（用手机追踪头部位置），物体离开屏幕边缘时在 AR 手机中接着出现；变体：物体从屏幕“掉”到桌上会弹跳。
+
+#### LiDAR Point Cloud Streaming with Cartoon Effect — Takashi Yoshinaga (2020)
+- 视频: https://www.youtube.com/watch?v=cKILsUOLkFU
+- 交互类型: 感知与视觉艺术, 多人与社交
+- 平台与技术: 手机, ARKit, LiDAR, Unity
+- 创意点子: 把实时点云渲染成卡通风格的远程空间。
+- 作品内容: iPad 实时采集的房间和人物点云，在接收端被重新渲染成手绘风格的卡通画面。
+- 关键技术: 接收到的点云使用非真实感着色器渲染（根据深度不连续处做边缘检测，再进行平涂色彩量化），呈现手绘效果。
+- 课堂练习: 对一段点云或深度视频加色阶量化和描边着色器，做出卡通风格；变体：让风格随说话人的情绪（音量高低）切换。
+
+#### Real-Time LiDAR Point Cloud Streaming from iPad Pro — Takashi Yoshinaga (2020)
+- 视频: https://www.youtube.com/watch?v=Y4erikakae0
+- 交互类型: 空间理解, 多人与社交
+- 平台与技术: 手机, ARKit, LiDAR
+- 创意点子: 把 iPad LiDAR 实时点云直播给远端设备。
+- 作品内容: 把 iPad Pro 实时的 LiDAR 点云传输到远程 PC 和其他 XR 设备上，后来还加入了卡通风格的渲染。
+- 关键技术: 每一帧利用相机内参和位姿，把深度图像素反投影为世界空间中的点，然后压缩并通过网络传输，在远端渲染。
+- 课堂练习: 从 iPhone 深度图中每 N 个像素取一个点反投影成点云，通过 WebSocket 发送到电脑上的 three.js 页面显示；变体：接收端把点渲染成不同风格（如方块或文字）。
+
+#### Room Scan with iPad LiDAR and AR Visualization — Takashi Yoshinaga (2020)
+- 视频: https://www.youtube.com/watch?v=VBDFOMj5vD0
+- 交互类型: 空间理解
+- 平台与技术: 手机, ARKit, LiDAR, Unity
+- 创意点子: 用 iPad LiDAR 扫描房间，并把网格叠回现实中查看。
+- 作品内容: 一个房间扫描原型：用新款 iPad Pro 的 LiDAR 构建房间的彩色网格，再把它叠加回现实中。
+- 关键技术: ARKit 场景重建生成 LiDAR 网格，把摄像头画面投影到网格上以采样顶点颜色，再将彩色网格叠加回房间。
+- 课堂练习: 用 AR Foundation ARMeshManager 实时生成房间网格，用线框材质叠回真实空间；变体：按网格法线方向给墙、地、天花板上不同颜色。
+
+#### Spatial Copy and Paste Shared with ARCore — Takashi Yoshinaga (2020)
+- 视频: https://www.youtube.com/watch?v=hEeXlnFK_24
+- 交互类型: 空间理解, 多人与社交, 传送门与世界替换
+- 平台与技术: 头显, 手机, HoloLens 2, ARCore, Unity
+- 创意点子: 在 HoloLens 上“复制”一块真实空间，再“粘贴”到别人的手机 AR 里。
+- 作品内容: 在 HoloLens 2 上框选真实房间中的一块区域，把它作为网格“复制”下来，再把捕捉到的空间“粘贴”到另一位用户的 ARCore 视图中。
+- 关键技术: 用包围盒选取 HoloLens 2 空间网格的一部分，把裁剪后的带颜色网格通过网络发送出去，ARCore 客户端再把它放置在选定的锚点处。
+- 课堂练习: 用 Polycam 扫描桌面一角导出模型，在另一台手机的 AR 中把它“粘贴”到另一张桌子上；变体：粘贴时把尺寸缩小十倍，做成微缩景观。
+
+#### AR Light Saber with MediaPipe and p5.js — Takashi Yoshinaga (2021)
+- 视频: https://www.youtube.com/watch?v=pL_q-nHelCU
+- 交互类型: 手势与身体, 游戏与玩法
+- 平台与技术: 网页, MediaPipe, p5.js
+- 创意点子: 网页里用手势识别，从手中长出一把光剑。
+- 作品内容: 一个浏览器小玩具：用 MediaPipe 识别你的手，并在网络摄像头画面中从手里延伸出一把发光的光剑。
+- 关键技术: MediaPipe Hands 每帧返回二维关键点，p5.js 沿着从手腕穿过指关节的方向，在摄像头画面上绘制一条发光的线。
+- 课堂练习: 用 MediaPipe Hands + p5.js 从手腕沿手指方向画一根发光光剑，挥动时留下拖影；变体：两只手的光剑相交时发出火花和声音。
+
+#### AR Shooter Shared Between Nreal Light and iPad — Takashi Yoshinaga (2021)
+- 视频: https://www.youtube.com/watch?v=X6MYN9y_K3w
+- 交互类型: 多人与社交, 游戏与玩法
+- 平台与技术: 头显, 手机, Nreal Light, ARKit, Unity
+- 创意点子: 眼镜玩家和 iPad 玩家在同一空间合作打 AR 射击。
+- 作品内容: 一款同处一地的 AR 射击游戏：戴眼镜的玩家和用 iPad 的玩家看到并攻击同一批虚拟目标。
+- 关键技术: 两台设备都对齐到一个共享参照物（大概率是同一个图像标记或锚点），使二者的坐标系一致，目标状态和命中情况通过网络同步。
+- 课堂练习: 用一张打印图片作为共同原点，让 HoloKit 头显和手机两端看到同一组靶子并同步击中状态；变体：两人能力不对称，一人射击一人移动靶子。
+
+#### Holo Cat: Perspective Expression by Head Tracking — Takashi Yoshinaga (2021)
+- 视频: https://www.youtube.com/watch?v=9kvIlsb8HQE
+- 交互类型: 注视, 感知与视觉艺术
+- 平台与技术: 桌面, head tracking, Holo-SDK
+- 创意点子: 用头部追踪让平面屏幕上的猫咪看起来立体。
+- 作品内容: 一块平面屏幕把他的猫呈现为立体全息影像，画面透视会随观者头部移动而变化，无需佩戴头显。
+- 关键技术: 追踪观者的头部（大概率使用网络摄像头面部追踪），并以与屏幕矩形匹配的离轴投影渲染三维场景，产生运动视差，让显示器像一扇窗户。
+- 课堂练习: 用 MediaPipe Face Mesh 追踪头部位置，在 three.js 中做离轴投影，让屏幕里的小盒子像真的有深度；变体：盒子里的角色会转头看向你。
+
+#### Copy and Paste Room Mesh with Meta Quest 3 — Takashi Yoshinaga (2023)
+- 视频: https://www.youtube.com/watch?v=jqPZ_m5opuY
+- 交互类型: 空间理解, 传送门与世界替换
+- 平台与技术: 头显, Meta Quest 3, Unity
+- 创意点子: 在 Quest 3 里把真实房间的一块网格复制粘贴到别处。
+- 作品内容: 抓取扫描得到的房间网格中的一块，在透视画面中把真实家具的副本粘贴到别处。
+- 关键技术: 用用户放置的包围盒裁剪 Quest 场景网格，复制后在新位置重新渲染，颜色取自透视画面的采样。
+- 课堂练习: 在 LiDAR 手机上用网格截取一块“椅子”区域并复制一份放到房间另一侧；变体：复制出的家具慢慢融化或长出植物。
+
+#### Mixed Reality Door for Meta Quest 3 — Takashi Yoshinaga (2023)
+- 视频: https://www.youtube.com/watch?v=VW7ELpkVmIQ
+- 交互类型: 传送门与世界替换, 实体物件
+- 平台与技术: 头显, Meta Quest 3, Unity
+- 创意点子: 把家里一扇真实的门变成通往虚拟世界的传送门。
+- 作品内容: 房间里一扇真实的门变成了传送门：在透视画面中打开它，门后便显露出一个虚拟世界。
+- 关键技术: 在透视画面中把一个虚拟传送门平面与真实门框对齐，并使用模板或深度遮罩，让虚拟世界只在真实门洞处可见。
+- 课堂练习: 用 AR Foundation 在一扇真实门框位置手动对齐一个 Stencil 门，门内渲染森林；变体：门后的世界根据当天日期或天气变化。
+
+#### Real-Time AR Effect on Cat — Takashi Yoshinaga (2023)
+- 视频: https://www.youtube.com/watch?v=ExRmlztPP7M
+- 交互类型: 感知与视觉艺术, 手势与身体
+- 平台与技术: 手机, Unity, computer vision
+- 创意点子: 实时追踪家猫，给它身上叠加跟随的 AR 特效。
+- 作品内容: 实时追踪他家的猫，用动态 AR 特效把它包裹起来，特效会跟随猫的移动。
+- 关键技术: 动物检测或分割模型实时追踪猫的边界框或遮罩，粒子特效从它在屏幕空间或世界空间中的位置发射出来。
+- 课堂练习: 用 MediaPipe Object Detection（或 YOLO）在网页中识别猫或宠物玩偶，在它周围生成跟随的粒子光环；变体：动物移动越快，特效越夸张。
+
+#### DejaViewer: Replaying Past Motion in AR — Takashi Yoshinaga (2025)
+- 视频: https://www.youtube.com/watch?v=kau5hRnEGdI
+- 交互类型: 感知与视觉艺术, 空间理解
+- 平台与技术: 头显, Meta Quest 3, Passthrough Camera API
+- 创意点子: 把刚才发生在眼前的动作录下来，原地以点云“回放过去”。
+- 作品内容: 利用 Quest 的彩色相机和深度相机记录视野中的动作，并在原地以幽灵般的点云回放出来。
+- 关键技术: 记录透视的彩色帧和深度帧，通过帧差分离出运动区域，再把这些区域反投影为点云，在原地以逐渐变淡的透明度回放。
+- 课堂练习: 用手机深度相机录下一段人走过的画面，只保留运动部分转成点云，在原地以半透明“残影”循环回放；变体：残影越旧越碎。
+
+#### StickAR: Spatial Notes Beyond Typing — Takashi Yoshinaga (2025)
+- 视频: https://www.youtube.com/watch?v=o_zFX04Ircg
+- 交互类型: 空间绘画与创作, 声音, 信息与界面
+- 平台与技术: 头显, Meta Quest 3, OCR, Unity
+- 创意点子: 不用键盘，把手写或语音笔记变成贴在空间里的便利贴。
+- 作品内容: 手写或口述的笔记被识别出来，以 3D 便利贴的形式钉在空间中，让人在 AR/VR 里不必再用键盘。
+- 关键技术: 通过 OCR 或语音识别把手写或语音输入转换为文字，生成一个锚定在手部或视线位置的 3D 便利贴面板。
+- 课堂练习: 用 Web Speech API 把说的话变成文字，生成一张 3D 便利贴贴在屏幕中心射线命中的墙面上；变体：便利贴颜色根据内容类型（待办/想法）自动区分。
+
+#### AR Cat Teaser — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=AiDwuAgSsY0
+- 交互类型: 实体物件, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, passthrough camera access, colour tracking
+- 创意点子: 一个游戏，两种现实：猫看见的是光点，人看见的是老鼠，追的却是同一个点。
+- 作品内容: 他戴着 Quest 用激光笔逗猫。头显找到激光点，并在那个位置显示一只虚拟老鼠，于是在他眼里，猫正满地追着一只老鼠跑。
+- 关键技术: Quest 的透视相机按颜色检测绿色或红色的激光点，把像素位置换算成地面上的坐标，再在那里画出一只虚拟老鼠。
+- 课堂练习: 用网络摄像头或手机相机加颜色阈值，跟踪一个激光点或一张亮色贴纸，并在实时画面的那个位置画一个动画角色。变体：让第二位观看者在同一个点上看到另一个角色，再让两人互相描述看到的场面。
+
+#### AirSheet — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=6vjIHWxscFs
+- 交互类型: 信息与界面, 声音
+- 平台与技术: 头显, XREAL AURA, Android XR, Unity
+- 创意点子: 把乐谱放在眼睛想看的地方，而不是谱架够得着的地方。
+- 作品内容: 一个给 XREAL AURA 眼镜用的 AR 谱架。演奏者把乐谱放在空中最方便看的位置，弹键盘或贝斯时不再需要实体谱架。
+- 关键技术: 一个用 Unity 开发的 Android XR 应用，利用眼镜的空间跟踪把平面乐谱图像固定在房间里，由演奏者用手调整位置。
+- 课堂练习: 做一个 WebXR 或手机 AR 场景，把一页内容（乐谱、菜谱或图样）固定在双手干活位置的旁边，一边做事一边试三个摆放位置。变体：用手以外的方式翻页，比如点头、麦克风听到的跺脚声，或者说一个词。
+
+#### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=LfU5jsH0Q88
+- 交互类型: 声音, 信息与界面
+- 平台与技术: 可穿戴, Even G2, Hermes Agent, local LLM, web app
+- 创意点子: 把眼镜应用和回答你的 AI 放在同一台机器上，这样戴着眼镜提要求，界面就能当场被改写。
+- 作品内容: 这是他的第一个 Even G2 应用：在眼镜上就能向家里自己电脑上运行的 AI 智能体（Hermes Agent）提问。应用本身是一个网页应用，没有放在 Even 的官方站点上，而是托管在同一台电脑上，所以回答问题的智能体也能修改这个应用：他打算一边用，一边让它把不顺手的地方当场改掉。
+- 关键技术: Even G2 应用是一个由家用电脑提供服务的网页应用，这台电脑上同时运行着本地 AI 智能体；眼镜上的提问被转发给智能体，而智能体可以直接读写这个应用自己的源代码。
+- 课堂练习: 用笔记本电脑提供一个单页网页应用，在手机或头显的浏览器里打开；加一个文字或语音输入框，把要求发给一个有权修改这个页面文件的编程助手，刷新后查看变化。变体：边走边用这个应用十分钟，只靠提要求来改进它，再和最初的版本比一比。
+
+#### Generative UX × AR: Spatial Action Guide — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=C_CDQJI7wLk
+- 交互类型: 信息与界面, 空间理解
+- 平台与技术: 头显, Meta Quest, Qwen, vision-language model, Unity
+- 创意点子: 界面不是设计出来的，而是生成出来的：由眼前的场景决定能做哪些操作。
+- 作品内容: 界面里没有提前设计好的菜单，而是由 AI 观察头显的实时画面，自己推断房间里每个物体能做什么：门会给出“打开”和“关上”两个选项，门开着时就只剩“关上”；不同乐器也会被分辨出来，各自得到对应的操作。
+- 关键技术: 一个视觉语言模型（Qwen，开启推理）在循环中不断读取透视画面，返回物体、位置以及当前可执行的操作，再以空间标签的形式显示出来供用户选择。
+- 课堂练习: 每隔几秒把手机摄像头的一帧画面发给视觉语言模型，让它返回一个 JSON 列表：每个物体配两三个动词；把这些动词做成可点击的 AR 标签，并记录用户选了什么。变体：让模型在每次选择后更新可选动词，比如门被打开以后，就只能选“关上”。
+
+#### HoloTuberKit: Pin the Remote 3D Views You Need — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=l7lXi9xHXiU
+- 交互类型: 多人与社交, 空间理解, 感知与视觉艺术
+- 平台与技术: 头显, 手机, Meta Quest, iPhone LiDAR, TrueDepth, point cloud, Unity
+- 创意点子: 会留下碎片的远程临场：把实时的远程画面钉成凝固的三维快照。
+- 作品内容: 远端的 iPhone 把 LiDAR 画面作为实时三维点云串流到 Meta Quest 上；远端摄像头移开时，按一下按钮就能把当前画面冻结在它被拍下的位置，于是远方的空间被一块一块地“钉”进你的房间。
+- 关键技术: iPhone 的 TrueDepth/LiDAR 深度和颜色连同设备位姿一起以点云形式串流；按下按钮时，当前点云按拍摄时的位姿复制进一个常驻缓存，还可以开关透视，与真实房间对比。
+- 课堂练习: 把一部手机的摄像头画面串流到另一台设备上，观看者每点一下，就把当前画面冻结成一张悬浮照片，放在共享 AR 空间中发送者当时的位置和朝向上。变体：让冻结的画面在一分钟内逐渐淡去，远方的地方只以“最近几眼”的痕迹存在。
+
+#### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=O7LS4NdFOfQ
+- 交互类型: 信息与界面, 手势与身体
+- 平台与技术: 头显, VLM, first-person video, AR headset
+- 创意点子: 眼镜看着你的手在做什么，替你打勾完成清单。
+- 作品内容: AI 模型几乎实时地读取第一人称 AR 头显画面：描述模式下讲出打字、看手机、摸猫等动作；场景模式下逐项核对晨间流程是否完成。
+- 关键技术: 把头显摄像头的短片段或帧连同系统提示发给视觉语言模型，返回动作描述或任务是否完成的判断。
+- 课堂练习: 把手机戴在头上，每三秒发送一帧给视觉模型，配一张五步清单（例如泡茶），看到一步就在屏幕上打勾。变体：清单换成一段舞蹈动作。
+
+#### On-device vision AI: scene understanding and prompt-based OCR — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=gVoTzhzCqSQ
+- 交互类型: 信息与界面, 实体物件
+- 平台与技术: 手机, on-device LLM, OCR, smartphone
+- 创意点子: 说出要读什么，而不是把它对准扫描框。
+- 作品内容: 一个完全在手机上离线运行的大语言模型：可以概括眼前场景，也可以只读取你点名的那个物体上的文字（比如标签或招牌），并整理成有意义的条目。
+- 关键技术: 小型端侧多模态模型接收摄像头画面和一句自然语言目标，返回结构化文字，取代传统 OCR 固定的识别区域。
+- 课堂练习: 做一个手机页面，把照片和一句语音请求（“读一下红盒子上的配料”）发给视觉模型，并在 AR 中把答案钉在物体旁。变体：让它“读”没有文字的东西，比如一张脸或一株植物。
+
+#### Snap2VoxelAR — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=57gkK-xGxKQ
+- 交互类型: 实体物件, 空间绘画与创作
+- 平台与技术: 头显, Meta Quest, XREAL One, GPT-5.5, Codex, voxel
+- 创意点子: 拍张照，拿回一个积木版的世界。
+- 作品内容: 用头显摄像头拍下的照片，经 AI 工作流转换成体素艺术，再在 AR 中显示在真实物体旁边。
+- 关键技术: 把拍到的图像交给编程智能体（Codex 配 GPT-5.5），由它编写并运行图像转体素的程序，生成的体素模型再载入 AR 场景。
+- 课堂练习: 给物体拍照，用脚本（或图生三维加体素化工具）降采样成 16×16×16 的体素网格，在 AR 中放在实物旁。变体：你一移开视线，体素复制品就慢慢散架。
+
+#### Spatial Copy-Paste with Finger Framing — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=TZjJ6B52NwM
+- 交互类型: 手势与身体, 空间理解, 多人与社交
+- 平台与技术: 头显, Meta Quest, SAM 3.1, hand tracking, point cloud, Unity
+- 创意点子: 不用一个字就能对现实世界“复制粘贴”：手指搭成的取景框就是选择工具。
+- 作品内容: 在 Meta Quest 上，用手指像摄影师取景那样把一个真实物体框起来，再盯着它看一会儿；这个物体就会被抠出来变成三维副本，可以用手抓起、贴到房间里的任何地方。他依次复制了显示器、乐谱、猫窝，最后连猫本身也复制了，而且这些副本会实时同步到另一台设备上。
+- 关键技术: 手部追踪识别手指搭成的取景框，注视框中心片刻即截取透视摄像头画面，由 SAM 3.1 分割出框内物体，再结合深度把抠出的像素变成带纹理的点云，可以抓取并通过网络同步。
+- 课堂练习: 做一个手机 AR 原型：用双手手指搭成的取景框（或者退而求其次，用屏幕上的矩形框）选中摄像头画面中的一块区域，用分割模型或去背景工具把物体抠出来，再把抠图作为可拖动的面片放进 AR 场景。变体：把副本“粘贴”到朋友的手机上，让同一个物体出现在对方的房间里。
+
+#### Spatial Search for Meta Quest — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=CpNNvYJ_eqo
+- 交互类型: 空间理解, 声音, 信息与界面
+- 平台与技术: 头显, Meta Quest 3, open-vocabulary search, point cloud
+- 创意点子: 像搜网页一样搜索你的房间。
+- 作品内容: 输入或说出你要找的东西，Quest 房间空间数据里匹配的点就会亮起来作为搜索结果。
+- 关键技术: 把头显摄像头的图像特征附加到空间点云上（很可能是 CLIP 类嵌入），再把文本查询编码并与之匹配，高亮相应区域。
+- 课堂练习: 用手机 AR 会话在房间里拍 20 张带位置的照片，用 CLIP 编码；输入文字查询时，在最匹配照片的拍摄位置放一个发光标记。变体：搜索感受，比如“一个温馨的角落”。
+
+#### Turn your memories into 3D Gaussian splats — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=5nlFjTWZSE8
+- 交互类型: 传送门与世界替换, 实体物件
+- 平台与技术: 头显, Apple SHARP, Gaussian splatting, Meta Quest 3
+- 创意点子: 一张旧照片变成可以探头进去看的地方。
+- 作品内容: 普通照片，甚至老胶片照片，都被转成三维高斯泼溅，在 Quest 上以 AR 方式观看，一段回忆就像小小的三维场景立在桌上。
+- 关键技术: 用单图转三维模型（Apple SHARP）从每张照片预测高斯泼溅，再在 Quest 的透视 AR 中渲染。
+- 课堂练习: 让每位同学带一张家庭照片，用免费图生三维工具转换，在课桌上用 WebAR 展示。变体：把三维照片放回它当年拍摄的地点。
+
+#### Underground Utilities X-Ray AR — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=z0xG-98QRdI
+- 交互类型: 空间理解, 传送门与世界替换, 信息与界面
+- 平台与技术: 头显, Meta Quest 3, passthrough, occlusion masking, utility 3D models
+- 创意点子: 要让人看懂地下有什么，就在地上开一个洞：坑壁提供了平铺叠加所没有的深度线索。
+- 作品内容: 在现场显示地下的管道和电缆，但不是平铺在地面上的一层叠加。用户想看哪里，就在哪里挖开一个虚拟的坑，管线出现在坑里，位于它们真实的深度。系统最早为 HoloLens 开发，2022 年发表论文；这里是移植到 Meta Quest 的版本。
+- 关键技术: 在透视画面里渲染一个虚拟的开挖体积，并让真实地面对它产生遮挡，于是三维管线模型只能透过用户放置的开口看到。
+- 课堂练习: 在手机 AR 应用里，在地面之下不同深度处建三根管道。先把它们平铺叠加显示，问同学哪一根最深；再加上一个用深度遮罩做的可移动的坑，重新问一遍。变体：让这个坑跟着一件实物移动，比如放在地上的一个纸板框。
+
 ### Stijn Spanhove
 
 *In The Pocket XR 开发者；Snap Spectacles 创作者*
@@ -4708,246 +4986,6 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 作品内容: 一个 Vision Pro 原型把用户放进由课程简介组成的点云里；语义相近的课程彼此靠近，用户说出问题，相关课程就会亮起来。
 - 关键技术: 把文本编码成高维向量，再降维成三维坐标（很可能用 UMAP 或 t-SNE），语音提问用同样方式编码，最近的邻居在空间中被高亮。
 - 课堂练习: 用免费的向量接口把 50 段短文本（歌词、课堂笔记）编码，降维到三维，在 WebXR 房间里做成漂浮标签；大声提问，高亮最近的五个。变体：让两个人的问题把点云往不同方向拉。
-
-### Takashi Yoshinaga
-
-*AR/VR 研究者、快速原型开发者（ISIT 福冈）；Microsoft 混合现实 MVP*
-
-福冈 ISIT 研究员，博士研究方向为基于 AR 的远程医疗。自 2009 年以来已发布数百个 AR 原型，运营 AR Fukuoka 社区，并开发了 HoloTuberKit。
-
-#### AR Tele-Echography (2009) — Takashi Yoshinaga (2009)
-- 视频: https://www.youtube.com/watch?v=GY3UlelftKU
-- 交互类型: 信息与界面, 多人与社交, 实体物件
-- 平台与技术: 桌面, marker tracking, OpenCV
-- 创意点子: 远程医生用 AR 叠加指引本地人员操作超声探头。
-- 作品内容: 远程医生借助 AR 叠加信息，实时指导本地操作者移动超声探头，显示应该往哪里、以何种方式移动。
-- 关键技术: 用 OpenCV 追踪探头和患者身上的基准标记，远程医生设定的目标探头位姿被实时传输过来，并渲染为叠加画面来引导本地操作者。
-- 课堂练习: 用两台手机，一人在远端屏幕上拖动虚拟箭头，另一人的 AR 画面中同步显示箭头指引他移动桌上的真实物体；变体：用于远程教别人叠一只纸鹤。
-
-#### HoloKit + Tango Demo — Takashi Yoshinaga, Botao 'Amber' Hu (2017)
-- 视频: https://www.youtube.com/watch?v=sbLEsmwM1s4
-- 交互类型: 空间理解
-- 平台与技术: 头显, 手机, HoloKit, Google Tango, Unity
-- 创意点子: 用纸盒头显+Tango手机实现早期空间稳定的立体AR。
-- 作品内容: 用 Google Tango 手机驱动 HoloKit 纸板立体光学系统的早期测试，在房间中放置了稳定的全息影像。
-- 关键技术: 利用 Tango 的运动追踪获取 6DoF 位姿，并通过 HoloKit 的反射镜与菲涅尔透镜光学系统呈现左右并排的立体图像。
-- 课堂练习: 把手机AR场景改为左右分屏立体渲染，放入纸盒眼镜观看一个固定在桌上的方块；变化：比较单眼画面与立体画面的深度感。
-
-#### Holoportation for ARCore with Multiple Azure Kinect — Takashi Yoshinaga (2019)
-- 视频: https://www.youtube.com/watch?v=4oJJN2eH6U0
-- 交互类型: 多人与社交, 手势与身体
-- 平台与技术: 手机, ARCore, Azure Kinect, Unity
-- 创意点子: 多台 Azure Kinect 实时捕捉真人点云，传送到手机 AR 里成为全息人。
-- 作品内容: 多台 Azure Kinect 把一个人捕捉成实时点云，串流到 ARCore 手机上，呈现为真人大小的全息影像。
-- 关键技术: 把多台经过标定的 Azure Kinect RGB-D 数据流融合成彩色点云，通过网络串流，并在 ARCore 锚点处以真人尺寸渲染。
-- 课堂练习: 用 iPhone 的深度相机（Record3D 等）录一段人的 RGB-D 视频，转为点云在 AR 地面上以真人大小回放；变体：让点云随声音大小抖动或散开。
-
-#### Streaming Holograms to ARCore via YouTube — Takashi Yoshinaga (2019)
-- 视频: https://www.youtube.com/watch?v=IeaHt6bBw1o
-- 交互类型: 多人与社交, 感知与视觉艺术
-- 平台与技术: 手机, ARCore, Azure Kinect, YouTube Live
-- 创意点子: 把全息点云编码进普通 YouTube 直播，用手机解码成 AR 全息影像。
-- 作品内容: 把 RGB-D 点云编码进普通的 YouTube 直播，任何人的手机都能解码并以 AR 全息影像观看（这是 HoloTuberKit 的基础）。
-- 关键技术: 深度和颜色左右并排打包进普通视频帧，通过 YouTube Live 串流，客户端着色器逐像素解码深度，在 AR 中重建点云。
-- 课堂练习: 把一段 RGB 和深度拼接成左右并排的视频，在 three.js 中用着色器把深度还原成点云并放到 WebXR 场景中；变体：尝试不同深度编码方式，比较压缩后的噪点。
-
-#### HoloBox with HoloLens 2 — Takashi Yoshinaga (2020)
-- 视频: https://www.youtube.com/watch?v=ZE_F2NsOSfQ
-- 交互类型: 传送门与世界替换, 实体物件
-- 平台与技术: 头显, 桌面, HoloLens 2, Unity
-- 创意点子: 虚拟物体在立体显示盒与 HoloLens 空间之间无缝穿梭。
-- 作品内容: 一个实体盒状显示器与 HoloLens 2 共享同步的物体，这些物体可以在屏幕的三维窗口与周围空气之间无缝穿梭。
-- 关键技术: 盒状显示器按照 HoloLens 用户的头部位姿渲染匹配的离轴透视，共享坐标系则让物体在屏幕渲染与头显渲染之间无缝交接。
-- 课堂练习: 用一台显示器做离轴透视窗口（用手机追踪头部位置），物体离开屏幕边缘时在 AR 手机中接着出现；变体：物体从屏幕“掉”到桌上会弹跳。
-
-#### LiDAR Point Cloud Streaming with Cartoon Effect — Takashi Yoshinaga (2020)
-- 视频: https://www.youtube.com/watch?v=cKILsUOLkFU
-- 交互类型: 感知与视觉艺术, 多人与社交
-- 平台与技术: 手机, ARKit, LiDAR, Unity
-- 创意点子: 把实时点云渲染成卡通风格的远程空间。
-- 作品内容: iPad 实时采集的房间和人物点云，在接收端被重新渲染成手绘风格的卡通画面。
-- 关键技术: 接收到的点云使用非真实感着色器渲染（根据深度不连续处做边缘检测，再进行平涂色彩量化），呈现手绘效果。
-- 课堂练习: 对一段点云或深度视频加色阶量化和描边着色器，做出卡通风格；变体：让风格随说话人的情绪（音量高低）切换。
-
-#### Real-Time LiDAR Point Cloud Streaming from iPad Pro — Takashi Yoshinaga (2020)
-- 视频: https://www.youtube.com/watch?v=Y4erikakae0
-- 交互类型: 空间理解, 多人与社交
-- 平台与技术: 手机, ARKit, LiDAR
-- 创意点子: 把 iPad LiDAR 实时点云直播给远端设备。
-- 作品内容: 把 iPad Pro 实时的 LiDAR 点云传输到远程 PC 和其他 XR 设备上，后来还加入了卡通风格的渲染。
-- 关键技术: 每一帧利用相机内参和位姿，把深度图像素反投影为世界空间中的点，然后压缩并通过网络传输，在远端渲染。
-- 课堂练习: 从 iPhone 深度图中每 N 个像素取一个点反投影成点云，通过 WebSocket 发送到电脑上的 three.js 页面显示；变体：接收端把点渲染成不同风格（如方块或文字）。
-
-#### Room Scan with iPad LiDAR and AR Visualization — Takashi Yoshinaga (2020)
-- 视频: https://www.youtube.com/watch?v=VBDFOMj5vD0
-- 交互类型: 空间理解
-- 平台与技术: 手机, ARKit, LiDAR, Unity
-- 创意点子: 用 iPad LiDAR 扫描房间，并把网格叠回现实中查看。
-- 作品内容: 一个房间扫描原型：用新款 iPad Pro 的 LiDAR 构建房间的彩色网格，再把它叠加回现实中。
-- 关键技术: ARKit 场景重建生成 LiDAR 网格，把摄像头画面投影到网格上以采样顶点颜色，再将彩色网格叠加回房间。
-- 课堂练习: 用 AR Foundation ARMeshManager 实时生成房间网格，用线框材质叠回真实空间；变体：按网格法线方向给墙、地、天花板上不同颜色。
-
-#### Spatial Copy and Paste Shared with ARCore — Takashi Yoshinaga (2020)
-- 视频: https://www.youtube.com/watch?v=hEeXlnFK_24
-- 交互类型: 空间理解, 多人与社交, 传送门与世界替换
-- 平台与技术: 头显, 手机, HoloLens 2, ARCore, Unity
-- 创意点子: 在 HoloLens 上“复制”一块真实空间，再“粘贴”到别人的手机 AR 里。
-- 作品内容: 在 HoloLens 2 上框选真实房间中的一块区域，把它作为网格“复制”下来，再把捕捉到的空间“粘贴”到另一位用户的 ARCore 视图中。
-- 关键技术: 用包围盒选取 HoloLens 2 空间网格的一部分，把裁剪后的带颜色网格通过网络发送出去，ARCore 客户端再把它放置在选定的锚点处。
-- 课堂练习: 用 Polycam 扫描桌面一角导出模型，在另一台手机的 AR 中把它“粘贴”到另一张桌子上；变体：粘贴时把尺寸缩小十倍，做成微缩景观。
-
-#### AR Light Saber with MediaPipe and p5.js — Takashi Yoshinaga (2021)
-- 视频: https://www.youtube.com/watch?v=pL_q-nHelCU
-- 交互类型: 手势与身体, 游戏与玩法
-- 平台与技术: 网页, MediaPipe, p5.js
-- 创意点子: 网页里用手势识别，从手中长出一把光剑。
-- 作品内容: 一个浏览器小玩具：用 MediaPipe 识别你的手，并在网络摄像头画面中从手里延伸出一把发光的光剑。
-- 关键技术: MediaPipe Hands 每帧返回二维关键点，p5.js 沿着从手腕穿过指关节的方向，在摄像头画面上绘制一条发光的线。
-- 课堂练习: 用 MediaPipe Hands + p5.js 从手腕沿手指方向画一根发光光剑，挥动时留下拖影；变体：两只手的光剑相交时发出火花和声音。
-
-#### AR Shooter Shared Between Nreal Light and iPad — Takashi Yoshinaga (2021)
-- 视频: https://www.youtube.com/watch?v=X6MYN9y_K3w
-- 交互类型: 多人与社交, 游戏与玩法
-- 平台与技术: 头显, 手机, Nreal Light, ARKit, Unity
-- 创意点子: 眼镜玩家和 iPad 玩家在同一空间合作打 AR 射击。
-- 作品内容: 一款同处一地的 AR 射击游戏：戴眼镜的玩家和用 iPad 的玩家看到并攻击同一批虚拟目标。
-- 关键技术: 两台设备都对齐到一个共享参照物（大概率是同一个图像标记或锚点），使二者的坐标系一致，目标状态和命中情况通过网络同步。
-- 课堂练习: 用一张打印图片作为共同原点，让 HoloKit 头显和手机两端看到同一组靶子并同步击中状态；变体：两人能力不对称，一人射击一人移动靶子。
-
-#### Holo Cat: Perspective Expression by Head Tracking — Takashi Yoshinaga (2021)
-- 视频: https://www.youtube.com/watch?v=9kvIlsb8HQE
-- 交互类型: 注视, 感知与视觉艺术
-- 平台与技术: 桌面, head tracking, Holo-SDK
-- 创意点子: 用头部追踪让平面屏幕上的猫咪看起来立体。
-- 作品内容: 一块平面屏幕把他的猫呈现为立体全息影像，画面透视会随观者头部移动而变化，无需佩戴头显。
-- 关键技术: 追踪观者的头部（大概率使用网络摄像头面部追踪），并以与屏幕矩形匹配的离轴投影渲染三维场景，产生运动视差，让显示器像一扇窗户。
-- 课堂练习: 用 MediaPipe Face Mesh 追踪头部位置，在 three.js 中做离轴投影，让屏幕里的小盒子像真的有深度；变体：盒子里的角色会转头看向你。
-
-#### Copy and Paste Room Mesh with Meta Quest 3 — Takashi Yoshinaga (2023)
-- 视频: https://www.youtube.com/watch?v=jqPZ_m5opuY
-- 交互类型: 空间理解, 传送门与世界替换
-- 平台与技术: 头显, Meta Quest 3, Unity
-- 创意点子: 在 Quest 3 里把真实房间的一块网格复制粘贴到别处。
-- 作品内容: 抓取扫描得到的房间网格中的一块，在透视画面中把真实家具的副本粘贴到别处。
-- 关键技术: 用用户放置的包围盒裁剪 Quest 场景网格，复制后在新位置重新渲染，颜色取自透视画面的采样。
-- 课堂练习: 在 LiDAR 手机上用网格截取一块“椅子”区域并复制一份放到房间另一侧；变体：复制出的家具慢慢融化或长出植物。
-
-#### Mixed Reality Door for Meta Quest 3 — Takashi Yoshinaga (2023)
-- 视频: https://www.youtube.com/watch?v=VW7ELpkVmIQ
-- 交互类型: 传送门与世界替换, 实体物件
-- 平台与技术: 头显, Meta Quest 3, Unity
-- 创意点子: 把家里一扇真实的门变成通往虚拟世界的传送门。
-- 作品内容: 房间里一扇真实的门变成了传送门：在透视画面中打开它，门后便显露出一个虚拟世界。
-- 关键技术: 在透视画面中把一个虚拟传送门平面与真实门框对齐，并使用模板或深度遮罩，让虚拟世界只在真实门洞处可见。
-- 课堂练习: 用 AR Foundation 在一扇真实门框位置手动对齐一个 Stencil 门，门内渲染森林；变体：门后的世界根据当天日期或天气变化。
-
-#### Real-Time AR Effect on Cat — Takashi Yoshinaga (2023)
-- 视频: https://www.youtube.com/watch?v=ExRmlztPP7M
-- 交互类型: 感知与视觉艺术, 手势与身体
-- 平台与技术: 手机, Unity, computer vision
-- 创意点子: 实时追踪家猫，给它身上叠加跟随的 AR 特效。
-- 作品内容: 实时追踪他家的猫，用动态 AR 特效把它包裹起来，特效会跟随猫的移动。
-- 关键技术: 动物检测或分割模型实时追踪猫的边界框或遮罩，粒子特效从它在屏幕空间或世界空间中的位置发射出来。
-- 课堂练习: 用 MediaPipe Object Detection（或 YOLO）在网页中识别猫或宠物玩偶，在它周围生成跟随的粒子光环；变体：动物移动越快，特效越夸张。
-
-#### DejaViewer: Replaying Past Motion in AR — Takashi Yoshinaga (2025)
-- 视频: https://www.youtube.com/watch?v=kau5hRnEGdI
-- 交互类型: 感知与视觉艺术, 空间理解
-- 平台与技术: 头显, Meta Quest 3, Passthrough Camera API
-- 创意点子: 把刚才发生在眼前的动作录下来，原地以点云“回放过去”。
-- 作品内容: 利用 Quest 的彩色相机和深度相机记录视野中的动作，并在原地以幽灵般的点云回放出来。
-- 关键技术: 记录透视的彩色帧和深度帧，通过帧差分离出运动区域，再把这些区域反投影为点云，在原地以逐渐变淡的透明度回放。
-- 课堂练习: 用手机深度相机录下一段人走过的画面，只保留运动部分转成点云，在原地以半透明“残影”循环回放；变体：残影越旧越碎。
-
-#### StickAR: Spatial Notes Beyond Typing — Takashi Yoshinaga (2025)
-- 视频: https://www.youtube.com/watch?v=o_zFX04Ircg
-- 交互类型: 空间绘画与创作, 声音, 信息与界面
-- 平台与技术: 头显, Meta Quest 3, OCR, Unity
-- 创意点子: 不用键盘，把手写或语音笔记变成贴在空间里的便利贴。
-- 作品内容: 手写或口述的笔记被识别出来，以 3D 便利贴的形式钉在空间中，让人在 AR/VR 里不必再用键盘。
-- 关键技术: 通过 OCR 或语音识别把手写或语音输入转换为文字，生成一个锚定在手部或视线位置的 3D 便利贴面板。
-- 课堂练习: 用 Web Speech API 把说的话变成文字，生成一张 3D 便利贴贴在屏幕中心射线命中的墙面上；变体：便利贴颜色根据内容类型（待办/想法）自动区分。
-
-#### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=LfU5jsH0Q88
-- 交互类型: 声音, 信息与界面
-- 平台与技术: 可穿戴, Even G2, Hermes Agent, local LLM, web app
-- 创意点子: 把眼镜应用和回答你的 AI 放在同一台机器上，这样戴着眼镜提要求，界面就能当场被改写。
-- 作品内容: 这是他的第一个 Even G2 应用：在眼镜上就能向家里自己电脑上运行的 AI 智能体（Hermes Agent）提问。应用本身是一个网页应用，没有放在 Even 的官方站点上，而是托管在同一台电脑上，所以回答问题的智能体也能修改这个应用：他打算一边用，一边让它把不顺手的地方当场改掉。
-- 关键技术: Even G2 应用是一个由家用电脑提供服务的网页应用，这台电脑上同时运行着本地 AI 智能体；眼镜上的提问被转发给智能体，而智能体可以直接读写这个应用自己的源代码。
-- 课堂练习: 用笔记本电脑提供一个单页网页应用，在手机或头显的浏览器里打开；加一个文字或语音输入框，把要求发给一个有权修改这个页面文件的编程助手，刷新后查看变化。变体：边走边用这个应用十分钟，只靠提要求来改进它，再和最初的版本比一比。
-
-#### Generative UX × AR: Spatial Action Guide — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=C_CDQJI7wLk
-- 交互类型: 信息与界面, 空间理解
-- 平台与技术: 头显, Meta Quest, Qwen, vision-language model, Unity
-- 创意点子: 界面不是设计出来的，而是生成出来的：由眼前的场景决定能做哪些操作。
-- 作品内容: 界面里没有提前设计好的菜单，而是由 AI 观察头显的实时画面，自己推断房间里每个物体能做什么：门会给出“打开”和“关上”两个选项，门开着时就只剩“关上”；不同乐器也会被分辨出来，各自得到对应的操作。
-- 关键技术: 一个视觉语言模型（Qwen，开启推理）在循环中不断读取透视画面，返回物体、位置以及当前可执行的操作，再以空间标签的形式显示出来供用户选择。
-- 课堂练习: 每隔几秒把手机摄像头的一帧画面发给视觉语言模型，让它返回一个 JSON 列表：每个物体配两三个动词；把这些动词做成可点击的 AR 标签，并记录用户选了什么。变体：让模型在每次选择后更新可选动词，比如门被打开以后，就只能选“关上”。
-
-#### HoloTuberKit: Pin the Remote 3D Views You Need — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=l7lXi9xHXiU
-- 交互类型: 多人与社交, 空间理解, 感知与视觉艺术
-- 平台与技术: 头显, 手机, Meta Quest, iPhone LiDAR, TrueDepth, point cloud, Unity
-- 创意点子: 会留下碎片的远程临场：把实时的远程画面钉成凝固的三维快照。
-- 作品内容: 远端的 iPhone 把 LiDAR 画面作为实时三维点云串流到 Meta Quest 上；远端摄像头移开时，按一下按钮就能把当前画面冻结在它被拍下的位置，于是远方的空间被一块一块地“钉”进你的房间。
-- 关键技术: iPhone 的 TrueDepth/LiDAR 深度和颜色连同设备位姿一起以点云形式串流；按下按钮时，当前点云按拍摄时的位姿复制进一个常驻缓存，还可以开关透视，与真实房间对比。
-- 课堂练习: 把一部手机的摄像头画面串流到另一台设备上，观看者每点一下，就把当前画面冻结成一张悬浮照片，放在共享 AR 空间中发送者当时的位置和朝向上。变体：让冻结的画面在一分钟内逐渐淡去，远方的地方只以“最近几眼”的痕迹存在。
-
-#### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=O7LS4NdFOfQ
-- 交互类型: 信息与界面, 手势与身体
-- 平台与技术: 头显, VLM, first-person video, AR headset
-- 创意点子: 眼镜看着你的手在做什么，替你打勾完成清单。
-- 作品内容: AI 模型几乎实时地读取第一人称 AR 头显画面：描述模式下讲出打字、看手机、摸猫等动作；场景模式下逐项核对晨间流程是否完成。
-- 关键技术: 把头显摄像头的短片段或帧连同系统提示发给视觉语言模型，返回动作描述或任务是否完成的判断。
-- 课堂练习: 把手机戴在头上，每三秒发送一帧给视觉模型，配一张五步清单（例如泡茶），看到一步就在屏幕上打勾。变体：清单换成一段舞蹈动作。
-
-#### On-device vision AI: scene understanding and prompt-based OCR — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=gVoTzhzCqSQ
-- 交互类型: 信息与界面, 实体物件
-- 平台与技术: 手机, on-device LLM, OCR, smartphone
-- 创意点子: 说出要读什么，而不是把它对准扫描框。
-- 作品内容: 一个完全在手机上离线运行的大语言模型：可以概括眼前场景，也可以只读取你点名的那个物体上的文字（比如标签或招牌），并整理成有意义的条目。
-- 关键技术: 小型端侧多模态模型接收摄像头画面和一句自然语言目标，返回结构化文字，取代传统 OCR 固定的识别区域。
-- 课堂练习: 做一个手机页面，把照片和一句语音请求（“读一下红盒子上的配料”）发给视觉模型，并在 AR 中把答案钉在物体旁。变体：让它“读”没有文字的东西，比如一张脸或一株植物。
-
-#### Snap2VoxelAR — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=57gkK-xGxKQ
-- 交互类型: 实体物件, 空间绘画与创作
-- 平台与技术: 头显, Meta Quest, XREAL One, GPT-5.5, Codex, voxel
-- 创意点子: 拍张照，拿回一个积木版的世界。
-- 作品内容: 用头显摄像头拍下的照片，经 AI 工作流转换成体素艺术，再在 AR 中显示在真实物体旁边。
-- 关键技术: 把拍到的图像交给编程智能体（Codex 配 GPT-5.5），由它编写并运行图像转体素的程序，生成的体素模型再载入 AR 场景。
-- 课堂练习: 给物体拍照，用脚本（或图生三维加体素化工具）降采样成 16×16×16 的体素网格，在 AR 中放在实物旁。变体：你一移开视线，体素复制品就慢慢散架。
-
-#### Spatial Copy-Paste with Finger Framing — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=TZjJ6B52NwM
-- 交互类型: 手势与身体, 空间理解, 多人与社交
-- 平台与技术: 头显, Meta Quest, SAM 3.1, hand tracking, point cloud, Unity
-- 创意点子: 不用一个字就能对现实世界“复制粘贴”：手指搭成的取景框就是选择工具。
-- 作品内容: 在 Meta Quest 上，用手指像摄影师取景那样把一个真实物体框起来，再盯着它看一会儿；这个物体就会被抠出来变成三维副本，可以用手抓起、贴到房间里的任何地方。他依次复制了显示器、乐谱、猫窝，最后连猫本身也复制了，而且这些副本会实时同步到另一台设备上。
-- 关键技术: 手部追踪识别手指搭成的取景框，注视框中心片刻即截取透视摄像头画面，由 SAM 3.1 分割出框内物体，再结合深度把抠出的像素变成带纹理的点云，可以抓取并通过网络同步。
-- 课堂练习: 做一个手机 AR 原型：用双手手指搭成的取景框（或者退而求其次，用屏幕上的矩形框）选中摄像头画面中的一块区域，用分割模型或去背景工具把物体抠出来，再把抠图作为可拖动的面片放进 AR 场景。变体：把副本“粘贴”到朋友的手机上，让同一个物体出现在对方的房间里。
-
-#### Spatial Search for Meta Quest — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=CpNNvYJ_eqo
-- 交互类型: 空间理解, 声音, 信息与界面
-- 平台与技术: 头显, Meta Quest 3, open-vocabulary search, point cloud
-- 创意点子: 像搜网页一样搜索你的房间。
-- 作品内容: 输入或说出你要找的东西，Quest 房间空间数据里匹配的点就会亮起来作为搜索结果。
-- 关键技术: 把头显摄像头的图像特征附加到空间点云上（很可能是 CLIP 类嵌入），再把文本查询编码并与之匹配，高亮相应区域。
-- 课堂练习: 用手机 AR 会话在房间里拍 20 张带位置的照片，用 CLIP 编码；输入文字查询时，在最匹配照片的拍摄位置放一个发光标记。变体：搜索感受，比如“一个温馨的角落”。
-
-#### Turn your memories into 3D Gaussian splats — Takashi Yoshinaga (2026)
-- 视频: https://www.youtube.com/watch?v=5nlFjTWZSE8
-- 交互类型: 传送门与世界替换, 实体物件
-- 平台与技术: 头显, Apple SHARP, Gaussian splatting, Meta Quest 3
-- 创意点子: 一张旧照片变成可以探头进去看的地方。
-- 作品内容: 普通照片，甚至老胶片照片，都被转成三维高斯泼溅，在 Quest 上以 AR 方式观看，一段回忆就像小小的三维场景立在桌上。
-- 关键技术: 用单图转三维模型（Apple SHARP）从每张照片预测高斯泼溅，再在 Quest 的透视 AR 中渲染。
-- 课堂练习: 让每位同学带一张家庭照片，用免费图生三维工具转换，在课桌上用 WebAR 展示。变体：把三维照片放回它当年拍摄的地点。
 
 ### Adrien M & Claire B (Adrien Mondot & Claire Bardainne)
 
@@ -8979,6 +9017,138 @@ Hiroshi Ishii（石井裕）的 Tangible Media Group 长期探索“Tangible Bit
 - 关键技术: 计算机视觉与多模态大语言模型根据用户情境提出动作步骤，经过肌肉电刺激知识库与关节活动范围的约束后，再发送给 EMS 设备执行。
 - 课堂练习: 没有 EMS 硬件时，可以用视觉引导来原型化同样的流程：把任务照片（拧开罐子、倒水）发给多模态大模型，要求它只能从固定动作列表（转腕、握紧、抬起）中给出动作序列，并把每一步渲染成 AR 幽灵手。变体：要求 AI 拒绝不安全或做不到的动作，并讨论究竟是谁在掌控。
 
+### teamLab
+
+*艺术团体（由 Toshiyuki Inoko 创立）*
+
+跨学科艺术团体，打造房间尺度的互动投影世界，参观者的绘画与身体都会改变作品本身。
+
+#### Sketch Aquarium — teamLab (2013)
+- 视频: https://www.youtube.com/watch?v=AnAqB7LZUb8
+- 交互类型: 空间绘画与创作, 投影增强, 手势与身体
+- 平台与技术: 投影, scanner, real-time rendering
+- 创意点子: 孩子画的鱼被扫描进投影水族馆里游动
+- 作品内容: 孩子们给纸上的鱼涂色，扫描后这些鱼立刻就在巨大的投影水族馆里游动，被触碰时还会作出反应。
+- 关键技术: 扫描涂好色的模板纸，依据模板的已知版式把画作作为纹理映射到预先做好的三维鱼模型上，让鱼加入实时投影场景，并通过触摸或深度传感器进行交互。
+- 课堂练习: 设计一张生物涂色模板，用手机拍照后把纹理贴到 three.js 模型上，让它进入投影的共享水族箱；变体：让每个生物的行为（快慢、群游或独游）由涂色中的主色决定。
+
+#### Sketch Town — teamLab (2014)
+- 视频: https://www.youtube.com/watch?v=kQ_17zapssI
+- 交互类型: 空间绘画与创作, 投影增强, 多人与社交
+- 平台与技术: 投影, scanner, real-time 3D
+- 创意点子: 手绘的车与房子进入共享的投影城市
+- 作品内容: 手绘的汽车、房屋和 UFO 被扫描进一座共享的三维投影小镇，在那里行驶、飞翔，还能被触摸。
+- 关键技术: 扫描后的模板画作通过 UV 映射贴到三维车辆和建筑模型上，放入共享的投影城市中，传感器负责检测对投影的触摸。
+- 课堂练习: 让同学在模板上画房子和车辆，扫描后贴图到简单模型上并放进投影城市；变体：规定每件作品都必须和别人的作品发生一次互动（碰撞、接送、连接）。
+
+#### Floating Flower Garden — teamLab (2015)
+- 视频: https://www.youtube.com/watch?v=7i-sPiuipco
+- 交互类型: 手势与身体, 空间理解, 多人与社交
+- 平台与技术: 桌面, living orchids, motorised winches, sensors
+- 创意点子: 为用户让出空间而不是挤压用户的内容，让人感到被接纳：AR 里的杂物应该在用户靠近时后退。
+- 作品内容: 房间里挂满数千株垂到地面的活兰花；观众靠近时，身边的花会向上升起，形成一个跟随此人移动的圆顶空间。
+- 关键技术: 电机牵引的线升降每个花盆，由追踪观众位置的传感器驱动（推测为顶部深度相机）。
+- 课堂练习: 用手机 AR 在房间里挂满 500 朵垂到地面的花，让离手机一米以内的花都升到天花板。变体：两位用户靠在一起时，会形成一个更大的共享圆顶。
+
+#### Flowers and People, Cannot be Controlled but Live Together — teamLab (2015)
+- 视频: https://www.youtube.com/watch?v=arafX3Es6JQ
+- 交互类型: 投影增强, 手势与身体, 感知与视觉艺术
+- 平台与技术: 投影, real-time rendering, sensors
+- 创意点子: 投影花朵因观众的触碰与停留而绽放或凋落
+- 作品内容: 投影出来的花朵在墙面上随四季开放又凋零；当观众触碰或静止不动时，身边的花瓣会散落或生长。
+- 关键技术: 实时生成的花朵模拟持续运行，深度或距离传感器检测观众的位置以及是否静止，在局部触发花开或花散。
+- 课堂练习: 在 TouchDesigner 中用摄像头检测人的位置，投影花朵在人静止时生长、移动时凋落；变体：让花的种类随一天中的时间或季节改变。
+
+#### The Infinite Crystal Universe — teamLab (2015)
+- 视频: https://www.youtube.com/watch?v=3LFegfRrwtg
+- 交互类型: 多人与社交, 感知与视觉艺术, 手势与身体
+- 平台与技术: 投影, LED strings, mirrors, smartphone app
+- 创意点子: 手机可以成为一群人共享的实体光体的遥控器：AR 也可以把同一个共享空间同时交给许多用户。
+- 作品内容: 成千上万串垂直的 LED 灯挂满一间镜面房间；观众用手机应用把星星或花等元素「扔」进空间，它们随即在所有人周围的灯光中炸开。
+- 关键技术: 悬挂灯串上的点光源组成体积显示，镜面让它无限延伸，手机应用把选中的元素实时发送给渲染引擎。
+- 课堂练习: 做一个共享 WebXR 房间：每部手机都能把一个元素（星星、树叶、烟花）抛进所有人都能看到的发光点阵。变体：两位用户同时抛出时，元素合并成更大的爆发。
+
+#### Drawing on the Water Surface Created by the Dance of Koi and People - Infinity — teamLab (2016)
+- 视频: https://www.youtube.com/watch?v=qAebQICA-fE
+- 交互类型: 手势与身体, 投影增强, 空间理解
+- 平台与技术: 投影, projection mapping, water, body tracking
+- 创意点子: 真实的水与投影的鱼合在一起，比任何一个单独存在都更有生气：AR 叠加在水或沙这样的真实材质上时，更有在场感。
+- 作品内容: 观众在镜面房间里蹚着没膝的水前行，投影的锦鲤在他们腿边游动；锦鲤一碰到人，就化作一片花。
+- 关键技术: 顶部投影仪把鱼映射到浅水池上，传感器追踪观众的腿，让每条鱼的路线和碰撞实时反应。
+- 课堂练习: 用手机识别真实的水洼、池塘或蓝色地面，生成只在其上游动的 AR 锦鲤，并用人物遮挡让它们避开用户的脚。变体：每次碰撞都留下一朵漂浮一分钟的花。
+
+#### Forest of Resonating Lamps - One Stroke — teamLab (2016)
+- 视频: https://www.youtube.com/watch?v=cEMniCKnOD0
+- 交互类型: 注视, 多人与社交, 感知与视觉艺术
+- 平台与技术: 投影, Murano glass lamps, LEDs, proximity sensors
+- 创意点子: 一个局部动作在整个系统中荡开，把一个人的影响放大到房间尺度：AR 也可以把一次点击传播成看得见的连锁反应。
+- 作品内容: 数百盏穆拉诺玻璃灯挂在镜面房间里；有人在某盏灯旁静止站立时，它就亮起，颜色一盏接一盏传遍整片灯林。
+- 关键技术: 每盏灯都可以单独控制，靠近感应触发亮起，再依次触发最近的相邻灯，像在图结构上传播的波。
+- 课堂练习: 在用户周围放 100 盏 AR 灯；被注视两秒的灯亮起，每 0.3 秒把光传给最近的三盏，直到全部点亮。变体：两位用户用不同颜色发起光波，看颜色在哪里相遇、混合。
+
+#### Graffiti Nature — teamLab (2016)
+- 视频: https://www.youtube.com/watch?v=OomhbW3bffs
+- 交互类型: 空间绘画与创作, 投影增强, 游戏与玩法
+- 平台与技术: 投影, scanner, real-time rendering
+- 创意点子: 画出的动物进入会被踩、会捕食的投影生态
+- 作品内容: 手绘的动物和植物被扫描进一个投影在整个房间里的生态系统，它们彼此捕食，被观众踩到时会逃开。
+- 关键技术: 扫描后的绘画成为投影生态模拟（捕食者与猎物规则）中的个体，朝向地面的深度传感器检测脚步，使生物逃跑或死亡。
+- 课堂练习: 用 p5.js 做一个简单的捕食模拟，每个同学画的生物扫描后成为其中一个个体，投影到地面并用摄像头检测脚步；变体：被踩“死”的生物会变成养分，长出新的植物。
+
+#### Universe of Water Particles on a Rock where People Gather — teamLab (2018)
+- 视频: https://www.youtube.com/watch?v=WWuDTBpPZbA
+- 交互类型: 空间理解, 手势与身体, 投影增强
+- 平台与技术: 投影, particle simulation, depth sensing, projection mapping
+- 创意点子: 把身体当作实体障碍是最简单的交互：绕着用户流动的 AR 水、烟或人群，不需要任何说明。
+- 作品内容: 一道虚拟瀑布沿着巨大的岩石状斜坡倾泻；站在上面的人成了障碍物，水流绕开他们分流，人停留处开出花来。
+- 关键技术: 水被模拟成数十万个粒子在岩石三维模型上流动，深度传感器把观众转成碰撞体，再投影映射到表面上。
+- 课堂练习: 用 ARKit/AR Foundation 的人物遮挡或 LiDAR，让一道粒子瀑布沿真实楼梯流下，并绕开站在上面的人。变体：静止站立五秒的人身边会长出一圈花。
+
+#### teamLab Borderless — teamLab (2018)
+- 视频: https://www.youtube.com/watch?v=Xy6Vz3rkd1w
+- 交互类型: 地点与城市, 多人与社交, 投影增强
+- 平台与技术: 投影, networked projectors, real-time simulation, sensors
+- 创意点子: 在不同空间之间游走的内容，让建筑显得有生命、值得探索：定位 AR 也可以让角色在不同锚点之间迁徙。
+- 作品内容: 东京一座没有地图的美术馆：作品从一个房间里走出来，沿着走廊游走，与其他房间的作品混合，对观众也对彼此作出反应。
+- 关键技术: 数百台联网的投影仪和电脑共享同一套模拟，每件作品都是一个能跨越房间边界、与其他作品互动的智能体。
+- 课堂练习: 在学校的三个房间里各设一个 AR 锚点，做一只在五分钟内沿走廊穿行于各锚点之间的生物，让用户跟着走。变体：它遇到另一组做的生物时，两者都会变色。
+
+#### Cognitive Solidified Spark — teamLab (2022)
+- 视频: https://www.youtube.com/watch?v=DmrN7DwB9QY
+- 交互类型: 感知与视觉艺术
+- 平台与技术: 投影, point light source, perceptual effect
+- 创意点子: 一件建在观看者身上、而不是建在房间里的雕塑：光是真的，球是知觉造出来的。
+- 作品内容: 无数细细的红色光线从一个静止的中心散开，形成一颗海胆般发光的球。光源没有动，线条却像在蠕动。teamLab 把它叫作“认知雕塑”：这颗球没有物质的轮廓，只存在于观看者的知觉里。2026 年 11 月起在东京的 teamLab: Hama-rikyu Gardens 展出。
+- 关键技术: 一个固定的点光源，经过眼睛自身的光学结构，很可能再加上空气或镜片里的细微散射，产生放射状的光芒，每位观看者的知觉把它补全成一颗球。
+- 课堂练习: 在暗室里，透过不同的东西（细纱网、有划痕的亚克力板、半闭眼时的睫毛）看一颗很亮的小 LED，用画图记录每个人说自己看到的形状，再互相比较。然后做一个完全没有网格的 AR 物体，只靠一些停在看不见的表面上的线条来暗示它。变体：让暗示出的形状随观看距离而不同。
+
+#### Enso on Ancient Stone Wall — teamLab (2023)
+- 视频: https://www.youtube.com/watch?v=NW5tmeopG_k
+- 交互类型: 投影增强, 感知与视觉艺术, 地点与城市
+- 平台与技术: 投影, projection mapping, 3D calligraphy animation
+- 创意点子: 用“没有光”来作画：一道与真实阴影融为一体的投影笔画，就成了墙的一部分。
+- 作品内容: 在福冈城遗址最古老的石垣上，一个黑色的笔画圆相被一遍遍地画出来。这黑色是用光做出来的，所以和风化石块之间真实的阴影分不开。
+- 关键技术: 投影把墙面均匀照亮，而把书法笔画的部分留黑；笔画是一个旋转的三维形体，圆形只在某些瞬间显现。
+- 课堂练习: 在暗室里把一台便宜的投影仪对准粗糙的墙面或一堆箱子。全画面投白光，再做一个黑色的形状，让它在真实的阴影之间滑进滑出。找出观众分不清两者时的亮度。变体：在手机 AR 里做同样的事，只压暗相机画面的像素，从不添加亮的内容。
+
+#### Spatial Calligraphy of Wind — teamLab (2024)
+- 视频: https://www.youtube.com/watch?v=DSc3zZ2s4i4
+- 交互类型: 地点与城市, 感知与视觉艺术
+- 平台与技术: 投影, fabric structure, natural wind
+- 创意点子: 只在有风时才存在的一笔：作品在不在，由天气说了算。
+- 作品内容: 一条柔软的长形物升上天空，在空中写出游动的线条，但只在有风的日子才出现。风从一端流入、从另一端流出，全靠这股气流把形状托起来；风一停，作品就消失。2026 年 11 月起在东京的 teamLab: Hama-rikyu Gardens 展出，也在福冈城遗址展出。
+- 关键技术: 一条两端开口、进风口和出风口一样大的织物长管，靠穿过它的自然风撑开并托起，没有封存的空气，也没有电机。
+- 课堂练习: 做一件读取实时天气数据的定位 AR 作品：校园上空的一条飘带，长度和动态跟随当前的风速和风向，无风的日子就不出现。变体：把另一个属性（比如颜色）绑定到另一件你控制不了的事上，例如潮汐或空气质量。
+
+#### Continuous Life and Death at the Now of an Ancient Tree — teamLab (2026)
+- 视频: https://www.youtube.com/watch?v=GM9GpMz1ja8
+- 交互类型: 投影增强, 地点与城市, 感知与视觉艺术
+- 平台与技术: 投影, projection mapping, real-time generative animation
+- 创意点子: 一件物体上的两种时间尺度：长了几百年的树，托着只活几秒钟的花。
+- 作品内容: 在东京滨离宫恩赐庭园的一棵巨大的老树上，花朵在树干和枝条上含苞、盛开、凋落，循环从不重复，并随着附近走动的人而变化。这棵树不是幕布：它几百年的生长才是主题，花朵是在极慢的生命之上叠加的一层很快的生命。
+- 关键技术: 实时生成的花朵动画被投影映射到活着的树上，很可能还会对检测游客的传感器作出反应，所以画面是即时计算的，从不循环。
+- 课堂练习: 选一件身边的老东西（一棵树、一面墙、一段磨损的台阶），扫描或拍下来。在它上面做一层 AR：某种短命的东西（花、火星、昆虫）在几秒钟内出生又死去，位置顺着物体的裂缝和枝杈走。变体：让出现的速度取决于附近站了多少人。
+
 ### Daniel Rozin
 
 *艺术家；NYU ITP 教授*
@@ -12542,102 +12712,6 @@ Snap 通过 Snapchat Lenses（2015）把面部滤镜变成了大众媒介，随�
 - 关键技术: 很可能是密封的抬头显示器和摄像头，加上脑电头带，把数据传给经过防水处理的可穿戴电脑。
 - 课堂练习: 把手机装进防水袋放进水槽或泳池，设计一个只在水下才有意义的 AR 叠加层（深度、气泡、折射）。变体：让叠加层随水的波动而变化。
 
-### teamLab
-
-*艺术团体（由 Toshiyuki Inoko 创立）*
-
-跨学科艺术团体，打造房间尺度的互动投影世界，参观者的绘画与身体都会改变作品本身。
-
-#### Sketch Aquarium — teamLab (2013)
-- 视频: https://www.youtube.com/watch?v=AnAqB7LZUb8
-- 交互类型: 空间绘画与创作, 投影增强, 手势与身体
-- 平台与技术: 投影, scanner, real-time rendering
-- 创意点子: 孩子画的鱼被扫描进投影水族馆里游动
-- 作品内容: 孩子们给纸上的鱼涂色，扫描后这些鱼立刻就在巨大的投影水族馆里游动，被触碰时还会作出反应。
-- 关键技术: 扫描涂好色的模板纸，依据模板的已知版式把画作作为纹理映射到预先做好的三维鱼模型上，让鱼加入实时投影场景，并通过触摸或深度传感器进行交互。
-- 课堂练习: 设计一张生物涂色模板，用手机拍照后把纹理贴到 three.js 模型上，让它进入投影的共享水族箱；变体：让每个生物的行为（快慢、群游或独游）由涂色中的主色决定。
-
-#### Sketch Town — teamLab (2014)
-- 视频: https://www.youtube.com/watch?v=kQ_17zapssI
-- 交互类型: 空间绘画与创作, 投影增强, 多人与社交
-- 平台与技术: 投影, scanner, real-time 3D
-- 创意点子: 手绘的车与房子进入共享的投影城市
-- 作品内容: 手绘的汽车、房屋和 UFO 被扫描进一座共享的三维投影小镇，在那里行驶、飞翔，还能被触摸。
-- 关键技术: 扫描后的模板画作通过 UV 映射贴到三维车辆和建筑模型上，放入共享的投影城市中，传感器负责检测对投影的触摸。
-- 课堂练习: 让同学在模板上画房子和车辆，扫描后贴图到简单模型上并放进投影城市；变体：规定每件作品都必须和别人的作品发生一次互动（碰撞、接送、连接）。
-
-#### Floating Flower Garden — teamLab (2015)
-- 视频: https://www.youtube.com/watch?v=7i-sPiuipco
-- 交互类型: 手势与身体, 空间理解, 多人与社交
-- 平台与技术: 桌面, living orchids, motorised winches, sensors
-- 创意点子: 为用户让出空间而不是挤压用户的内容，让人感到被接纳：AR 里的杂物应该在用户靠近时后退。
-- 作品内容: 房间里挂满数千株垂到地面的活兰花；观众靠近时，身边的花会向上升起，形成一个跟随此人移动的圆顶空间。
-- 关键技术: 电机牵引的线升降每个花盆，由追踪观众位置的传感器驱动（推测为顶部深度相机）。
-- 课堂练习: 用手机 AR 在房间里挂满 500 朵垂到地面的花，让离手机一米以内的花都升到天花板。变体：两位用户靠在一起时，会形成一个更大的共享圆顶。
-
-#### Flowers and People, Cannot be Controlled but Live Together — teamLab (2015)
-- 视频: https://www.youtube.com/watch?v=arafX3Es6JQ
-- 交互类型: 投影增强, 手势与身体, 感知与视觉艺术
-- 平台与技术: 投影, real-time rendering, sensors
-- 创意点子: 投影花朵因观众的触碰与停留而绽放或凋落
-- 作品内容: 投影出来的花朵在墙面上随四季开放又凋零；当观众触碰或静止不动时，身边的花瓣会散落或生长。
-- 关键技术: 实时生成的花朵模拟持续运行，深度或距离传感器检测观众的位置以及是否静止，在局部触发花开或花散。
-- 课堂练习: 在 TouchDesigner 中用摄像头检测人的位置，投影花朵在人静止时生长、移动时凋落；变体：让花的种类随一天中的时间或季节改变。
-
-#### The Infinite Crystal Universe — teamLab (2015)
-- 视频: https://www.youtube.com/watch?v=3LFegfRrwtg
-- 交互类型: 多人与社交, 感知与视觉艺术, 手势与身体
-- 平台与技术: 投影, LED strings, mirrors, smartphone app
-- 创意点子: 手机可以成为一群人共享的实体光体的遥控器：AR 也可以把同一个共享空间同时交给许多用户。
-- 作品内容: 成千上万串垂直的 LED 灯挂满一间镜面房间；观众用手机应用把星星或花等元素「扔」进空间，它们随即在所有人周围的灯光中炸开。
-- 关键技术: 悬挂灯串上的点光源组成体积显示，镜面让它无限延伸，手机应用把选中的元素实时发送给渲染引擎。
-- 课堂练习: 做一个共享 WebXR 房间：每部手机都能把一个元素（星星、树叶、烟花）抛进所有人都能看到的发光点阵。变体：两位用户同时抛出时，元素合并成更大的爆发。
-
-#### Drawing on the Water Surface Created by the Dance of Koi and People - Infinity — teamLab (2016)
-- 视频: https://www.youtube.com/watch?v=qAebQICA-fE
-- 交互类型: 手势与身体, 投影增强, 空间理解
-- 平台与技术: 投影, projection mapping, water, body tracking
-- 创意点子: 真实的水与投影的鱼合在一起，比任何一个单独存在都更有生气：AR 叠加在水或沙这样的真实材质上时，更有在场感。
-- 作品内容: 观众在镜面房间里蹚着没膝的水前行，投影的锦鲤在他们腿边游动；锦鲤一碰到人，就化作一片花。
-- 关键技术: 顶部投影仪把鱼映射到浅水池上，传感器追踪观众的腿，让每条鱼的路线和碰撞实时反应。
-- 课堂练习: 用手机识别真实的水洼、池塘或蓝色地面，生成只在其上游动的 AR 锦鲤，并用人物遮挡让它们避开用户的脚。变体：每次碰撞都留下一朵漂浮一分钟的花。
-
-#### Forest of Resonating Lamps - One Stroke — teamLab (2016)
-- 视频: https://www.youtube.com/watch?v=cEMniCKnOD0
-- 交互类型: 注视, 多人与社交, 感知与视觉艺术
-- 平台与技术: 投影, Murano glass lamps, LEDs, proximity sensors
-- 创意点子: 一个局部动作在整个系统中荡开，把一个人的影响放大到房间尺度：AR 也可以把一次点击传播成看得见的连锁反应。
-- 作品内容: 数百盏穆拉诺玻璃灯挂在镜面房间里；有人在某盏灯旁静止站立时，它就亮起，颜色一盏接一盏传遍整片灯林。
-- 关键技术: 每盏灯都可以单独控制，靠近感应触发亮起，再依次触发最近的相邻灯，像在图结构上传播的波。
-- 课堂练习: 在用户周围放 100 盏 AR 灯；被注视两秒的灯亮起，每 0.3 秒把光传给最近的三盏，直到全部点亮。变体：两位用户用不同颜色发起光波，看颜色在哪里相遇、混合。
-
-#### Graffiti Nature — teamLab (2016)
-- 视频: https://www.youtube.com/watch?v=OomhbW3bffs
-- 交互类型: 空间绘画与创作, 投影增强, 游戏与玩法
-- 平台与技术: 投影, scanner, real-time rendering
-- 创意点子: 画出的动物进入会被踩、会捕食的投影生态
-- 作品内容: 手绘的动物和植物被扫描进一个投影在整个房间里的生态系统，它们彼此捕食，被观众踩到时会逃开。
-- 关键技术: 扫描后的绘画成为投影生态模拟（捕食者与猎物规则）中的个体，朝向地面的深度传感器检测脚步，使生物逃跑或死亡。
-- 课堂练习: 用 p5.js 做一个简单的捕食模拟，每个同学画的生物扫描后成为其中一个个体，投影到地面并用摄像头检测脚步；变体：被踩“死”的生物会变成养分，长出新的植物。
-
-#### Universe of Water Particles on a Rock where People Gather — teamLab (2018)
-- 视频: https://www.youtube.com/watch?v=WWuDTBpPZbA
-- 交互类型: 空间理解, 手势与身体, 投影增强
-- 平台与技术: 投影, particle simulation, depth sensing, projection mapping
-- 创意点子: 把身体当作实体障碍是最简单的交互：绕着用户流动的 AR 水、烟或人群，不需要任何说明。
-- 作品内容: 一道虚拟瀑布沿着巨大的岩石状斜坡倾泻；站在上面的人成了障碍物，水流绕开他们分流，人停留处开出花来。
-- 关键技术: 水被模拟成数十万个粒子在岩石三维模型上流动，深度传感器把观众转成碰撞体，再投影映射到表面上。
-- 课堂练习: 用 ARKit/AR Foundation 的人物遮挡或 LiDAR，让一道粒子瀑布沿真实楼梯流下，并绕开站在上面的人。变体：静止站立五秒的人身边会长出一圈花。
-
-#### teamLab Borderless — teamLab (2018)
-- 视频: https://www.youtube.com/watch?v=Xy6Vz3rkd1w
-- 交互类型: 地点与城市, 多人与社交, 投影增强
-- 平台与技术: 投影, networked projectors, real-time simulation, sensors
-- 创意点子: 在不同空间之间游走的内容，让建筑显得有生命、值得探索：定位 AR 也可以让角色在不同锚点之间迁徙。
-- 作品内容: 东京一座没有地图的美术馆：作品从一个房间里走出来，沿着走廊游走，与其他房间的作品混合，对观众也对彼此作出反应。
-- 关键技术: 数百台联网的投影仪和电脑共享同一套模拟，每件作品都是一个能跨越房间边界、与其他作品互动的智能体。
-- 课堂练习: 在学校的三个房间里各设一个 AR 锚点，做一只在五分钟内沿走廊穿行于各锚点之间的生物，让用户跟着走。变体：它遇到另一组做的生物时，两者都会变色。
-
 ### Alessio Grancini
 
 *AR 工程师；Snap Spectacles 开发者关系（曾任职于 Magic Leap、Morphosis）*
@@ -13235,6 +13309,94 @@ MIKIKO 为 Perfume 和 BABYMETAL 编舞，并领导 ELEVENPLAY。舞团与 Rhizo
 - 作品内容: TOKYO NODE 的开幕演出：观众走上一座 1,500 平方米的舞台，24 位舞者、不断变化的空间与混合现实体验交织在一起，模糊了表演者与观众的边界。
 - 关键技术: 将现场舞者与 MR 内容、被追踪的舞台元素和投影结合，使空间随观众的移动而重新组合。
 - 课堂练习: 把教室分区，观众走到不同区域触发不同投影和音乐，同学在其中表演；变化：观众手机AR里看到的舞者比现场多一个。
+
+### Makeability Lab — Jon E. Froehlich & Jaewook Lee
+
+*华盛顿大学的人机交互实验室，Jaewook Lee 主导其 AI 驱动的 AR 研究*
+
+Jon E. Froehlich 领导的 Makeability Lab 为无障碍、城市与创客制作开发交互工具。博士生 Jaewook Lee 主导了一系列可穿戴 AR 系统，把实时视觉模型和大语言模型与物理世界结合起来，从帮助低视力人群做饭的工具到 AI 辅助的户外 AR 创作。
+
+#### ARSports — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- 视频: https://www.youtube.com/watch?v=2IvhNwAAl4E
+- 交互类型: 游戏与玩法, 手势与身体, 感知与视觉艺术
+- 平台与技术: 头显, Oculus Quest 2, ZED Mini, instance segmentation
+- 创意点子: 让视觉模型在快节奏比赛里只高亮最重要的东西：球和人。
+- 作品内容: 为低视力运动者打造的可穿戴 AR 原型：在篮球和网球中，近乎实时地用醒目的分割轮廓标出球和其他球员。
+- 关键技术: 在新采集的第一人称篮球与网球数据集上微调实例分割模型，处理 Quest 2 上 ZED Mini 双目视频，并在透视画面上渲染高对比度遮罩。
+- 课堂练习: 在网页 AR 页面里对手机摄像头画面运行预训练的球和人检测模型（YOLO 或 MediaPipe），给球加上粗霓虹描边；和同伴玩抛接球，调整颜色直到球最容易追踪。变体：在球身后留下渐隐的轨迹，让它的运动路线一目了然。
+
+#### CookAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- 视频: https://www.youtube.com/watch?v=gtJhme8em7U
+- 源代码: https://github.com/makeabilitylab/CookAR
+- 交互类型: 实体物件, 手势与身体, 信息与界面
+- 平台与技术: 头显, stereo passthrough camera, affordance segmentation, Unity
+- 创意点子: 按“能抓”和“会伤人”来给世界上色。
+- 作品内容: 为低视力人群设计的头戴式 AR 系统：实时按“能抓/别碰”给厨具上色——刀柄和锅柄亮成安全色，刀刃和高温表面亮成警示色。
+- 关键技术: 在新采集的第一人称厨具可供性数据集上微调分割模型，处理双目相机透视视频，把可抓握部分和危险部分绘制成彩色叠加层。
+- 课堂练习: 用 Roboflow 或 Teachable Machine 等工具，以马克杯照片训练一个区分“把手”和“杯身”的两类分割或检测模型，再在手机或 Lens Studio AR 应用里给实时画面叠加绿、红遮罩。变体：把颜色换成声音——手靠近把手时响起柔和音，靠近高温部分时响起刺耳音。
+
+#### EARLL — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- 视频: https://www.youtube.com/watch?v=AjdQsxkPVkU
+- 交互类型: 实体物件, 手势与身体, 信息与界面
+- 平台与技术: 头显, AR glasses, object segmentation, depth sensing
+- 创意点子: 让你的手来决定学哪个词：碰到什么，就学它的名字。
+- 作品内容: 一个 AR 眼镜上的语言学习助手：它会注意到你拿起了哪件日常物品，悄悄显示它在目标语言里的单词，把做家务变成背单词。
+- 关键技术: 实时分割与深度感知定位用户周围的物体，再用手与物体的接触检测判断是否被拿起，从而在眼镜中触发该物体的外语单词提示。
+- 课堂练习: 用物体检测（Lens Studio 的 ML 物体检测或 TensorFlow.js COCO-SSD）做一个手机 AR 应用：杯子、书或椅子在画面中停留两秒后，在它上方显示西班牙语单词。变体：学习者必须先大声说出这个词、通过语音识别核对，标签才会出现。
+
+#### GazePointAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- 视频: https://www.youtube.com/watch?v=3DebNQ1kpe0
+- 交互类型: 注视, 声音, 手势与身体
+- 平台与技术: 头显, HoloLens 2, eye tracking, GPT, vision-language model
+- 创意点子: 把语音提问里的代词，替换成你眼睛和手指正指着的东西。
+- 作品内容: 一个运行在 HoloLens 2 上、听得懂“这个”“那个”的语音助手：它结合眼动、手指指向和对话历史，你只要看着一盆植物或一道数学题问“这是什么？”“那个怎么解？”就能得到回答。
+- 关键技术: 头显的眼动射线与手部射线选出目标区域的图像裁切，由视觉模型生成描述并替换问句中的代词，再交给 GPT 类大语言模型回答。
+- 课堂练习: 做一个手机 AR“这是什么？”按钮：点击时截取相机画面并以屏幕中心裁切，把裁切图和语音问题一起发给多模态大模型 API，再把回答作为浮动标签贴在物体上。变体：只用一个小箭头加一个词来回答，并锚定在物体上。
+
+#### SonifyAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
+- 视频: https://www.youtube.com/watch?v=2iXS2tvjwKg
+- 交互类型: 声音, 空间理解, 实体物件
+- 平台与技术: 手机, ARKit, LLM, text-to-audio, programming by demonstration
+- 创意点子: 让 AI 根据真实材质和虚拟动作，推断 AR 场景该发出什么声音。
+- 作品内容: 一个 AR 声音创作系统：当虚拟小球落到真实木桌上时，它会判断刚刚发生了什么、撞上了什么材质，然后推荐、检索或直接生成相匹配的音效。
+- 关键技术: 通过示范编程记录 AR 事件，视觉模型描述涉及的真实表面，大语言模型把这些情境整理成文本，用于音效推荐、检索、文本生成音频或音色迁移。
+- 课堂练习: 在手机 AR 应用中让虚拟物体掉到检测平面上，每次碰撞时把表面截图发给视觉模型询问“这是什么材质？”，再从小音效库（木头、金属、布料、水）或文本生成音频模型中播放声音。变体：给虚拟物体也设定材质，让大模型描述两者相撞的组合声音。
+
+#### ImaginateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2025)
+- 视频: https://www.youtube.com/watch?v=G9mH1HKSPkg
+- 交互类型: 声音, 地点与城市, 空间绘画与创作
+- 平台与技术: 手机, mobile AR, LLM, text-to-3D, scene graph
+- 创意点子: 站在一个地方把故事说出来，让 AI 当场把它搭起来。
+- 作品内容: 一个户外手机 AR 创作工具，由 Jaewook Lee 与 Niantic Spatial 合作完成：说出一个场景，比如“一条在篝火旁惬意休息的龙”，AI 就生成三维素材并把它们摆进真实的公园或街道，你还能再用手调整。
+- 关键技术: 离线场景理解流程构建户外场景图，大语言模型规划要生成哪些物体、放在哪里，再用快速的文本生成三维方法制作素材，放到检测到的表面上。
+- 课堂练习: 在 Lens Studio 或 AR Foundation 里实现“说出来就摆出来”：把语音短语发给大语言模型，让它返回包含物体与位置的 JSON 列表，将每个物体对应到免费三维模型（或 Meshy 等文本生成三维 API），再放到检测到的地面上。变体：先给现场拍照，要求大模型围绕现场已有的东西来编故事。
+
+#### LandmarkLens — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- 视频: https://www.youtube.com/watch?v=XxcCCKwXOKc
+- 交互类型: 地点与城市, 信息与界面
+- 平台与技术: 头显, mixed reality headset, landmark prediction, navigation
+- 创意点子: 会教你认路的导航：把认路高手会留意的地标指给你看，让路线留在脑子里。
+- 作品内容: 一个混合现实导航系统：在逐步转向指引之外，它还会标出方向感好的人平时依靠的那些地标。它为方向感差的人设计，让他们在走路时真正记住经过的地方，而不只是跟着箭头走。
+- 关键技术: 模型预测路线沿途哪些建筑和物体适合做地标，头显在原位把它们标出来，同时保留常规的逐步转向指引。
+- 课堂练习: 走一段十分钟的路，拍下你向朋友描述这条路时会提到的五样东西。做一个手机 AR 步行导览（地理锚点或图像识别），依次把这五个地标标出来，再请一位同学走一遍并凭记忆画出路线。变体：让另一位同学只跟着箭头走同一条路，比较两张图。
+
+#### PreviewAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- 视频: https://www.youtube.com/watch?v=cr7niyz39iY
+- 交互类型: 空间绘画与创作, 空间理解, 信息与界面
+- 平台与技术: 手机, mobile AR, 3D product previews, spatial sketching
+- 创意点子: 用房间里的空位来搜索：先画出空间，再看什么东西放得下。
+- 作品内容: 一个从空间出发、而不是从商品目录出发的 AR 购物应用。你先把想要填满的那块空位勾画出来，应用就生成按真实尺寸显示、正好放得进去的商品三维预览。
+- 关键技术: 勾画出的体积通过 AR 跟踪得到真实尺寸；这些尺寸很可能用来约束商品搜索，结果以按实测空间缩放的三维预览显示。
+- 课堂练习: 做一个手机 AR 场景：用户在地面点四个点、再向上拖出高度，画出一个盒子。显示它的宽、深、高，并从十个已知尺寸的家具模型里挑出最合适的一个放进去。变体：把最接近但放不下的三个模型显示成半透明，超出的部分标成红色。
+
+#### TranslateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026)
+- 视频: https://www.youtube.com/watch?v=MGPYl0WUNhE
+- 交互类型: 信息与界面, 传送门与世界替换
+- 平台与技术: 手机, mobile AR, text recognition, machine translation, style-preserving text rendering
+- 创意点子: 翻译文字，但留住招牌：文字的样子本身也是意思的一部分。
+- 作品内容: 一个手机 AR 原型：翻译现实里的文字，同时保留原来的字体、颜色和排版。翻译后的招牌看上去还是原来那块招牌，只是换了一种语言。
+- 关键技术: 应用检测并读出相机画面里的文字，完成翻译，再很可能用图像生成模型按原有风格重画译文，最后贴回招牌上。
+- 课堂练习: 拍五块字体很有特点的招牌。给每一块取出颜色，手工挑一款最接近的免费字体，然后做一个图像识别 AR 叠加，用同样风格的译文盖住原招牌。变体：翻译成字形完全不同的文字（拉丁字母译成中文或阿拉伯文），想一想这时“同样的风格”是什么意思。
 
 ### Nexus Studios
 
@@ -17934,67 +18096,6 @@ Lightform 打造了 LF1/LF2 投影仪-摄像头一体设备和 Lightform Creator
 - 关键技术: 由位置和标记触发的 Instagram 特效在音乐节各处呈现主题 AR 场景（大概率使用了锚定在世界空间中的传送门和目标追踪）。
 - 课堂练习: 为学校活动做一个 AR 寻宝：三个场地各扫出一个虚拟场景，集齐解锁终章；加一个变化：线上观众也能用同一特效参与。
 
-### Makeability Lab — Jon E. Froehlich & Jaewook Lee
-
-*华盛顿大学的人机交互实验室，Jaewook Lee 主导其 AI 驱动的 AR 研究*
-
-Jon E. Froehlich 领导的 Makeability Lab 为无障碍、城市与创客制作开发交互工具。博士生 Jaewook Lee 主导了一系列可穿戴 AR 系统，把实时视觉模型和大语言模型与物理世界结合起来，从帮助低视力人群做饭的工具到 AI 辅助的户外 AR 创作。
-
-#### ARSports — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- 视频: https://www.youtube.com/watch?v=2IvhNwAAl4E
-- 交互类型: 游戏与玩法, 手势与身体, 感知与视觉艺术
-- 平台与技术: 头显, Oculus Quest 2, ZED Mini, instance segmentation
-- 创意点子: 让视觉模型在快节奏比赛里只高亮最重要的东西：球和人。
-- 作品内容: 为低视力运动者打造的可穿戴 AR 原型：在篮球和网球中，近乎实时地用醒目的分割轮廓标出球和其他球员。
-- 关键技术: 在新采集的第一人称篮球与网球数据集上微调实例分割模型，处理 Quest 2 上 ZED Mini 双目视频，并在透视画面上渲染高对比度遮罩。
-- 课堂练习: 在网页 AR 页面里对手机摄像头画面运行预训练的球和人检测模型（YOLO 或 MediaPipe），给球加上粗霓虹描边；和同伴玩抛接球，调整颜色直到球最容易追踪。变体：在球身后留下渐隐的轨迹，让它的运动路线一目了然。
-
-#### CookAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- 视频: https://www.youtube.com/watch?v=gtJhme8em7U
-- 源代码: https://github.com/makeabilitylab/CookAR
-- 交互类型: 实体物件, 手势与身体, 信息与界面
-- 平台与技术: 头显, stereo passthrough camera, affordance segmentation, Unity
-- 创意点子: 按“能抓”和“会伤人”来给世界上色。
-- 作品内容: 为低视力人群设计的头戴式 AR 系统：实时按“能抓/别碰”给厨具上色——刀柄和锅柄亮成安全色，刀刃和高温表面亮成警示色。
-- 关键技术: 在新采集的第一人称厨具可供性数据集上微调分割模型，处理双目相机透视视频，把可抓握部分和危险部分绘制成彩色叠加层。
-- 课堂练习: 用 Roboflow 或 Teachable Machine 等工具，以马克杯照片训练一个区分“把手”和“杯身”的两类分割或检测模型，再在手机或 Lens Studio AR 应用里给实时画面叠加绿、红遮罩。变体：把颜色换成声音——手靠近把手时响起柔和音，靠近高温部分时响起刺耳音。
-
-#### EARLL — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- 视频: https://www.youtube.com/watch?v=AjdQsxkPVkU
-- 交互类型: 实体物件, 手势与身体, 信息与界面
-- 平台与技术: 头显, AR glasses, object segmentation, depth sensing
-- 创意点子: 让你的手来决定学哪个词：碰到什么，就学它的名字。
-- 作品内容: 一个 AR 眼镜上的语言学习助手：它会注意到你拿起了哪件日常物品，悄悄显示它在目标语言里的单词，把做家务变成背单词。
-- 关键技术: 实时分割与深度感知定位用户周围的物体，再用手与物体的接触检测判断是否被拿起，从而在眼镜中触发该物体的外语单词提示。
-- 课堂练习: 用物体检测（Lens Studio 的 ML 物体检测或 TensorFlow.js COCO-SSD）做一个手机 AR 应用：杯子、书或椅子在画面中停留两秒后，在它上方显示西班牙语单词。变体：学习者必须先大声说出这个词、通过语音识别核对，标签才会出现。
-
-#### GazePointAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- 视频: https://www.youtube.com/watch?v=3DebNQ1kpe0
-- 交互类型: 注视, 声音, 手势与身体
-- 平台与技术: 头显, HoloLens 2, eye tracking, GPT, vision-language model
-- 创意点子: 把语音提问里的代词，替换成你眼睛和手指正指着的东西。
-- 作品内容: 一个运行在 HoloLens 2 上、听得懂“这个”“那个”的语音助手：它结合眼动、手指指向和对话历史，你只要看着一盆植物或一道数学题问“这是什么？”“那个怎么解？”就能得到回答。
-- 关键技术: 头显的眼动射线与手部射线选出目标区域的图像裁切，由视觉模型生成描述并替换问句中的代词，再交给 GPT 类大语言模型回答。
-- 课堂练习: 做一个手机 AR“这是什么？”按钮：点击时截取相机画面并以屏幕中心裁切，把裁切图和语音问题一起发给多模态大模型 API，再把回答作为浮动标签贴在物体上。变体：只用一个小箭头加一个词来回答，并锚定在物体上。
-
-#### SonifyAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2024)
-- 视频: https://www.youtube.com/watch?v=2iXS2tvjwKg
-- 交互类型: 声音, 空间理解, 实体物件
-- 平台与技术: 手机, ARKit, LLM, text-to-audio, programming by demonstration
-- 创意点子: 让 AI 根据真实材质和虚拟动作，推断 AR 场景该发出什么声音。
-- 作品内容: 一个 AR 声音创作系统：当虚拟小球落到真实木桌上时，它会判断刚刚发生了什么、撞上了什么材质，然后推荐、检索或直接生成相匹配的音效。
-- 关键技术: 通过示范编程记录 AR 事件，视觉模型描述涉及的真实表面，大语言模型把这些情境整理成文本，用于音效推荐、检索、文本生成音频或音色迁移。
-- 课堂练习: 在手机 AR 应用中让虚拟物体掉到检测平面上，每次碰撞时把表面截图发给视觉模型询问“这是什么材质？”，再从小音效库（木头、金属、布料、水）或文本生成音频模型中播放声音。变体：给虚拟物体也设定材质，让大模型描述两者相撞的组合声音。
-
-#### ImaginateAR — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2025)
-- 视频: https://www.youtube.com/watch?v=G9mH1HKSPkg
-- 交互类型: 声音, 地点与城市, 空间绘画与创作
-- 平台与技术: 手机, mobile AR, LLM, text-to-3D, scene graph
-- 创意点子: 站在一个地方把故事说出来，让 AI 当场把它搭起来。
-- 作品内容: 一个户外手机 AR 创作工具，由 Jaewook Lee 与 Niantic Spatial 合作完成：说出一个场景，比如“一条在篝火旁惬意休息的龙”，AI 就生成三维素材并把它们摆进真实的公园或街道，你还能再用手调整。
-- 关键技术: 离线场景理解流程构建户外场景图，大语言模型规划要生成哪些物体、放在哪里，再用快速的文本生成三维方法制作素材，放到检测到的表面上。
-- 课堂练习: 在 Lens Studio 或 AR Foundation 里实现“说出来就摆出来”：把语音短语发给大语言模型，让它返回包含物体与位置的 JSON 列表，将每个物体对应到免费三维模型（或 Meshy 等文本生成三维 API），再放到检测到的地面上。变体：先给现场拍照，要求大模型围绕现场已有的东西来编故事。
-
 ### Masatatsu Nakamura (mattatz)
 
 *图形与工具程序员*
@@ -18963,6 +19064,66 @@ Troika 于 2003 年在伦敦成立，作品从希思罗机场的翻片装置 Clo
 - 作品内容: Coop Himmelb(l)au 设计的里昂汇流博物馆被演绎为“水晶”与“云”之间的一场对话——坚硬的切面与柔软的雾气交替投映在其解构主义外壳上。
 - 关键技术: 依据不规则立面的精确 3D 模型，让投影内容在硬朗的切面光效与柔和的体积效果之间切换。
 - 课堂练习: 用锡纸和棉花分别包两个纸盒，投影同一段动画，比较不同材质上的效果；变化：设计一段在两种材质间“迁移”的影像。
+
+### Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters)
+
+*做实时视觉与表演的创意编程工作室*
+
+由创意程序员和视觉艺术家组成的工作室，工作在代码、互动视觉与表演艺术的交汇处。他们为 Alexander Whitley 的 Anti-Body 制作了随动作变化的视觉，并与他合作了 Chaotic Body 和 PRE-FIGURES；自己也在做球幕演出 Protist Reverie 和 AI 共演项目 Monolith。
+
+#### Chaotic Body II: Liminal Phase — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2021)
+- 视频: https://www.youtube.com/watch?v=sf1D3erzPMw
+- 交互类型: 手势与身体, 表演与舞台, 感知与视觉艺术
+- 平台与技术: 手机, 桌面, motion capture, Unity, particle simulation, AR
+- 创意点子: 呼吸溶解了舞者身体与周围环境之间的边界。
+- 作品内容: 与编舞家 Alexander Whitley 合作的动作捕捉舞蹈影片，面向屏幕与增强现实：两位舞者的呼吸和动作让身体消融成受混沌理论启发的流动形态。
+- 关键技术: 舞者的动作捕捉数据在 Unity 中驱动实时粒子和流体模拟，其运动遵循混沌吸引子的规律。
+- 课堂练习: 用手机姿态追踪应用录下一小段动作，用关节位置在 Lens Studio 或 three.js 里驱动一个粒子系统，并以 AR 方式放在地面上；变体：让粒子的喷发跟随舞者的呼吸节奏。
+
+#### Motion-Reactive Physarum — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2022)
+- 视频: https://www.youtube.com/watch?v=Ir8NH9M7ZhI
+- 交互类型: 手势与身体, 投影增强, 感知与视觉艺术
+- 平台与技术: 投影, Physarum simulation, GPU compute, camera input (likely)
+- 创意点子: 一株会朝着眼前移动的人生长的“活”黏菌。
+- 作品内容: 一个实时模拟的黏菌，会根据人的动作生长出叶脉般的网络，用来为 Blessed Art Foundation 的发布派对增添视觉。
+- 关键技术: 在 GPU 上运行的 Physarum 智能体模拟会留下并追随痕迹，而运动输入（很可能来自摄像头）在人移动的地方加入“诱食剂”。
+- 课堂练习: 在 TouchDesigner 或 p5.js 里改造一个开源的 Physarum 着色器，让摄像头捕捉到的运动向轨迹图中加入“食物”，再投影到墙上；变体：人一静止，网络就慢慢退缩。
+
+#### PRE-FIGURES — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2022)
+- 视频: https://www.youtube.com/watch?v=i_Zr_9x_1zk
+- 交互类型: 表演与舞台, 传送门与世界替换, 投影增强
+- 平台与技术: 投影, Unity, Barracuda, MiDaS depth estimation, projection
+- 创意点子: 档案影像里的舞者走出老胶片，和活着的舞者同台共舞。
+- 作品内容: 为 BFI 的 Luminous 活动创作的混合表演：现场三人舞与来自 BFI 国家档案馆的舞者同台，那些平面的影像资料被重新激活为舞台上漂浮的三维人形。
+- 关键技术: 档案影像在 Unity 中通过 Barracuda 运行 MiDaS 深度估计模型，把每一帧变成有起伏的三维曲面，并实时渲染投影。
+- 课堂练习: 用深度估计模型处理一段老舞蹈片段，在 WebXR 或手机 AR 里把它显示为点云，放在现场同学身旁；变体：让现场舞者延迟两秒模仿档案里的舞者。
+
+#### Monolith — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024)
+- 视频: https://www.youtube.com/watch?v=Hdep8X88SWA
+- 交互类型: 手势与身体, 表演与舞台, 感知与视觉艺术
+- 平台与技术: 投影, 桌面, Unity, GVHMR, SMPL, fluid simulation
+- 创意点子: 舞者的身体搅动虚拟流体，就像在水中起舞。
+- 作品内容: S+T+ARTS AIR 驻留项目，追问数字实体能否与人同台表演：从普通视频中重建出的舞者身体，作为“数字表演者大脑”的一部分，实时搅动一个三维流体模拟。
+- 关键技术: 用 GVHMR 单目人体网格重建从视频生成 SMPL 人体，再把网格每个顶点的运动叠加到 Unity 实时流体模拟的速度场中。
+- 课堂练习: 用摄像头加 MediaPipe 姿态识别，把两只手腕的速度注入投在地面的二维流体着色器；变体：用舞者的影子而不是骨架作为流体的障碍物。
+
+#### Protist Reverie — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2025)
+- 视频: https://www.youtube.com/watch?v=zgehFbLJuZ4
+- 交互类型: 声音, 投影增强, 表演与舞台
+- 平台与技术: 投影, full-dome projection, Physarum simulation, audio reactive
+- 创意点子: 一个数字生物栖息在整个穹顶上，随现场音乐呼吸。
+- 作品内容: 在 Athens Digital Arts Festival 上的一次性球幕现场演出：他们的算法黏菌生物布满整个穹顶，并实时回应 Saber Rider 的即兴音乐。
+- 关键技术: 实时的 Physarum 式模拟以鱼眼方式渲染用于球幕投影，并把现场演奏的音频分析作为其生长和色彩的输入。
+- 课堂练习: 把一个音频响应的粒子草图渲染成鱼眼投影，投到学生躺在下面的雨伞或纸穹顶上；变体：让一名学生的声音喂养这个生物，另一名学生的声音让它挨饿。
+
+#### BABEL — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026)
+- 视频: https://www.youtube.com/watch?v=dzeST8tqbq8
+- 交互类型: 表演与舞台, 实体物件
+- 平台与技术: 投影, wireless LED screens, custom firmware, Wi-Fi video sync, TouchDesigner
+- 创意点子: 一个演员可以抱起来的数字角色：画面始终是完整的，承载它的屏幕却被拆成一块块搬来搬去。
+- 作品内容: 在 Yota Argyropoulou 为 blindspot theatre group 编导的一出戏里，AI 角色 Babel 由 24 块无线 LED 屏幕扮演。每块屏幕有自己的处理器和电池，同步播放实时视频，演员在台上把它们举起、搬动、重新排列。
+- 关键技术: 自制的电池供电 LED 面板，每块带独立处理器，通过自定义网络协议经 Wi-Fi 同步接收实时视频，由演出的 cue 系统控制。
+- 课堂练习: 给四位同学每人一部手机，用一个共享网页把一张脸拆开显示在四块屏幕上。排一段一分钟的戏：演员移动并重新组合手机，那张脸一直在说话。变体：用 AR 重做一遍，把脸放在四张由人拿着走的图像标记上。
 
 ### Yayoi Kusama (草間彌生)
 
@@ -22067,57 +22228,6 @@ Daan Roosegaarde 的工作室以“技术诗意”的公共作品著称；DUNE �
 - 作品内容: 一件关于唯灵论和早期摄影的“全感官电影”装置，取材于 Oursler 收藏的降神会影像和特技照片。2016 年在 MoMA 展出，结合了佩珀尔幽灵式的幻影、投影人物以及座椅震动、吹风等实体效果。
 - 关键技术: 在一个放映室里叠加佩珀尔幽灵式反射、投影影片以及同步的实体效果（座椅运动、风），最早在 LUMA 基金会制作（推测为 2015 年）。
 - 课堂练习: 在 AR 里重现一张维多利亚时代的灵魂照片：用手机加一块玻璃或佩珀尔幽灵棱镜，让一个半透明的人影浮在真人身旁；变体：幽灵只出现在拍下的照片里，实时画面中看不到。
-
-### Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters)
-
-*做实时视觉与表演的创意编程工作室*
-
-由创意程序员和视觉艺术家组成的工作室，工作在代码、互动视觉与表演艺术的交汇处。他们为 Alexander Whitley 的 Anti-Body 制作了随动作变化的视觉，并与他合作了 Chaotic Body 和 PRE-FIGURES；自己也在做球幕演出 Protist Reverie 和 AI 共演项目 Monolith。
-
-#### Chaotic Body II: Liminal Phase — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2021)
-- 视频: https://www.youtube.com/watch?v=sf1D3erzPMw
-- 交互类型: 手势与身体, 表演与舞台, 感知与视觉艺术
-- 平台与技术: 手机, 桌面, motion capture, Unity, particle simulation, AR
-- 创意点子: 呼吸溶解了舞者身体与周围环境之间的边界。
-- 作品内容: 与编舞家 Alexander Whitley 合作的动作捕捉舞蹈影片，面向屏幕与增强现实：两位舞者的呼吸和动作让身体消融成受混沌理论启发的流动形态。
-- 关键技术: 舞者的动作捕捉数据在 Unity 中驱动实时粒子和流体模拟，其运动遵循混沌吸引子的规律。
-- 课堂练习: 用手机姿态追踪应用录下一小段动作，用关节位置在 Lens Studio 或 three.js 里驱动一个粒子系统，并以 AR 方式放在地面上；变体：让粒子的喷发跟随舞者的呼吸节奏。
-
-#### Motion-Reactive Physarum — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2022)
-- 视频: https://www.youtube.com/watch?v=Ir8NH9M7ZhI
-- 交互类型: 手势与身体, 投影增强, 感知与视觉艺术
-- 平台与技术: 投影, Physarum simulation, GPU compute, camera input (likely)
-- 创意点子: 一株会朝着眼前移动的人生长的“活”黏菌。
-- 作品内容: 一个实时模拟的黏菌，会根据人的动作生长出叶脉般的网络，用来为 Blessed Art Foundation 的发布派对增添视觉。
-- 关键技术: 在 GPU 上运行的 Physarum 智能体模拟会留下并追随痕迹，而运动输入（很可能来自摄像头）在人移动的地方加入“诱食剂”。
-- 课堂练习: 在 TouchDesigner 或 p5.js 里改造一个开源的 Physarum 着色器，让摄像头捕捉到的运动向轨迹图中加入“食物”，再投影到墙上；变体：人一静止，网络就慢慢退缩。
-
-#### PRE-FIGURES — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters), Alexander Whitley Dance Company (2022)
-- 视频: https://www.youtube.com/watch?v=i_Zr_9x_1zk
-- 交互类型: 表演与舞台, 传送门与世界替换, 投影增强
-- 平台与技术: 投影, Unity, Barracuda, MiDaS depth estimation, projection
-- 创意点子: 档案影像里的舞者走出老胶片，和活着的舞者同台共舞。
-- 作品内容: 为 BFI 的 Luminous 活动创作的混合表演：现场三人舞与来自 BFI 国家档案馆的舞者同台，那些平面的影像资料被重新激活为舞台上漂浮的三维人形。
-- 关键技术: 档案影像在 Unity 中通过 Barracuda 运行 MiDaS 深度估计模型，把每一帧变成有起伏的三维曲面，并实时渲染投影。
-- 课堂练习: 用深度估计模型处理一段老舞蹈片段，在 WebXR 或手机 AR 里把它显示为点云，放在现场同学身旁；变体：让现场舞者延迟两秒模仿档案里的舞者。
-
-#### Monolith — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024)
-- 视频: https://www.youtube.com/watch?v=Hdep8X88SWA
-- 交互类型: 手势与身体, 表演与舞台, 感知与视觉艺术
-- 平台与技术: 投影, 桌面, Unity, GVHMR, SMPL, fluid simulation
-- 创意点子: 舞者的身体搅动虚拟流体，就像在水中起舞。
-- 作品内容: S+T+ARTS AIR 驻留项目，追问数字实体能否与人同台表演：从普通视频中重建出的舞者身体，作为“数字表演者大脑”的一部分，实时搅动一个三维流体模拟。
-- 关键技术: 用 GVHMR 单目人体网格重建从视频生成 SMPL 人体，再把网格每个顶点的运动叠加到 Unity 实时流体模拟的速度场中。
-- 课堂练习: 用摄像头加 MediaPipe 姿态识别，把两只手腕的速度注入投在地面的二维流体着色器；变体：用舞者的影子而不是骨架作为流体的障碍物。
-
-#### Protist Reverie — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2025)
-- 视频: https://www.youtube.com/watch?v=zgehFbLJuZ4
-- 交互类型: 声音, 投影增强, 表演与舞台
-- 平台与技术: 投影, full-dome projection, Physarum simulation, audio reactive
-- 创意点子: 一个数字生物栖息在整个穹顶上，随现场音乐呼吸。
-- 作品内容: 在 Athens Digital Arts Festival 上的一次性球幕现场演出：他们的算法黏菌生物布满整个穹顶，并实时回应 Saber Rider 的即兴音乐。
-- 关键技术: 实时的 Physarum 式模拟以鱼眼方式渲染用于球幕投影，并把现场演奏的音频分析作为其生长和色彩的输入。
-- 课堂练习: 把一个音频响应的粒子草图渲染成鱼眼投影，投到学生躺在下面的雨伞或纸穹顶上；变体：让一名学生的声音喂养这个生物，另一名学生的声音让它挨饿。
 
 ### United Visual Artists (UVA)
 
@@ -29460,6 +29570,30 @@ Oliver Kreylos 开发了开源的 Augmented Reality Sandbox：Kinect 扫描真�
 - 关键技术: 可穿戴的脑成像头戴设备（可能是 EEG 或 fNIRS）传出脑信号，映射到投影生成影像的参数上。
 - 课堂练习: 用消费级脑电头带（或用心率传感器代替）改变投影森林的密度，让表演者在平静和活跃任务之间切换；变体：不让表演者看到信号，让观众猜是什么在驱动画面。
 
+### 4th Wall Breakers
+
+*独立 XR 游戏工作室，Meta Quest 上 CoasterMania 和 Pencil! 的开发者*
+
+4th Wall Breakers 为 Meta Quest 制作混合现实游戏，作品包括过山车搭建游戏 CoasterMania 和绘画应用 Pencil!。它在 2026 年 Meta VR Start 比赛中的参赛作品 Wormhole Electric Co. 是一款把手伸进传送门、给房间接电线的解谜游戏。
+
+#### Coastermania — 4th Wall Breakers (2026)
+- 视频: https://www.youtube.com/watch?v=ErFtM4n9Y7o
+- 交互类型: 空间绘画与创作, 空间理解, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, passthrough, spline track building
+- 创意点子: 客厅就是游乐园：先像摆玩具一样搭好轨道，再把自己缩小坐上去。
+- 作品内容: 一款 Meta Quest 游戏：在混合现实里，让过山车轨道穿过你自己的房间，在家具之间绕出回环，然后亲自坐上去。
+- 关键技术: 轨道段在透视画面里用手摆放，并与扫描出的房间对齐；乘坐时很可能让玩家的视点以小火车的尺度沿样条曲线移动。
+- 课堂练习: 做一个手机 AR 或 WebXR 场景：用户绕着真实的家具放下十个点，由样条曲线连成一条轨道。先让一辆小车沿轨道跑，再加一个按钮，把相机放到小车上。变体：让轨道对房间作出反应，比如低于桌面高度的那一段自动加速。
+
+#### Wormhole Electric Co. — 4th Wall Breakers (2026)
+- 视频: https://www.youtube.com/watch?v=FTEMNRUusLQ
+- 交互类型: 手势与身体, 传送门与世界替换, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, Unity
+- 创意点子: 你的手臂就是解谜的零件：把手伸进一个洞，它从房间另一头的洞里伸出来。
+- 作品内容: Meta Quest 上的一款混合现实解谜游戏：成对的彩色虫洞分布在客厅里的面板和笼子上，玩家把真实的手伸进其中一个，手就从另一处的孪生虫洞里伸出来。就这样隔着栏杆和墙壁，把插头、电线和电池送过去，直到灯泡终于通上电亮起来。
+- 关键技术: 手部追踪驱动一只复制出来的手，按对应的位移和旋转渲染在出口传送门处，很可能在传送门平面做了裁剪，让手臂看起来被切断又在别处接上；电线和电池是物理物体，全部放置在 Quest 的透视画面中。
+- 课堂练习: 在 Quest 上用 WebXR 或 Unity 做两个相连的圆：被追踪的手穿过第一个圆时，在第二个圆里画出一只伸出来的复制手，并用它去按一个原本够不着的按钮。变体：把出口传送门放到玩家身后，让他们只能回头看着操作。
+
 ### Adam Magyar
 
 *摄影师、影像艺术家*
@@ -30281,6 +30415,30 @@ Directive Games 用 Unreal Engine 打造了桌面多人策略游戏 The Machines
 - 作品内容: 一台卡拉 OK 机播放 AI 生成的歌曲，歌词和音乐来自当地的搜索关键词，邀请观众把自己街区的数据唱出来。
 - 关键技术: 带地理位置的关键词数据输入 AI 模型生成歌词和音乐，并以卡拉 OK 式的屏幕歌词播放。
 - 课堂练习: 收集学生上学路上看到的十个词，用文本模型写一段副歌，在课堂上以卡拉 OK 方式演唱；变体：每条街道各有一段主歌。
+
+### FireDragonGameStudio
+
+*独立 XR 开发者、教程作者*
+
+FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。
+
+#### Gemini Vision Navigator — FireDragonGameStudio (2026)
+- 视频: https://www.youtube.com/watch?v=m61hl5wy9cE
+- 交互类型: 地点与城市, 声音, 空间理解
+- 平台与技术: 头显, 手机, Gemini Live API, passthrough camera, indoor navigation
+- 创意点子: 无需信标的室内导航：一个读懂房间、告诉你往哪走的智能体。
+- 作品内容: 一个 Gemini Live 智能体通过设备摄像头观察，理解室内场景，并用语音和 AR 提示把用户引导到目的地；作品参加了 Gemini Live Agent Challenge。
+- 关键技术: 摄像头画面和语音流式发送到 Gemini Live 接口，它通过函数调用在透视画面中放置 AR 箭头和标记。
+- 课堂练习: 用手机上的多模态实时接口，只靠语音把蒙眼的同伴（旁边有人保护）从教室门口引到指定的桌子。变体：导航把地标描述成故事里的角色。
+
+#### Parcel Sort Guide — FireDragonGameStudio (2026)
+- 视频: https://www.youtube.com/watch?v=U86i8mid3R4
+- 交互类型: 注视, 信息与界面, 实体物件
+- 平台与技术: 头显, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
+- 创意点子: 双手都占着的工作里，目光就是扫描枪：看一眼面单是唯一的输入。
+- 作品内容: 一个为包裹分拣员做的 Specs Lens，他们干活时两只手都占着。盯着包裹的面单看一秒，眼镜就显示它该去哪辆笼车，在地面上画出过去的路线，并标出传送带上去同一辆笼车的其他包裹。视频录自 Lens Studio 的预览，面单识别和笼车识别是模拟的。
+- 关键技术: 目光在面单上停留一秒就触发查询，结果以固定在空间里的指引显示：通往笼车的地面路线、笼车不在视野内时的边缘箭头，以及匹配包裹上的标记。
+- 课堂练习: 选一件要用两只手的事（分拣衣物、把书上架、垃圾分类）。做一个手机或头显 AR 原型：盯着一件东西看一秒，就显示它该去哪里，并在地面上画一条通往那里的线。变体：加一个“放错了”的提醒，只在东西放下之后才出现。
 
 ### Google Android XR & DeepMind (Project Astra)
 
@@ -32134,21 +32292,6 @@ LEGO 的 Hidden Side 系列（2019）把实体积木套装与手机应用相结�
 - 关键技术: 一个 C# 脚本生成半径、分段数和 UV 布局都可调的圆环、圆盘和圆柱网格，粒子着色器沿生成的 UV 滚动渐变和噪声。
 - 课堂练习: 用代码生成一个圆环网格，把它作为检测到的 AR 墙面上的传送门边框。变体：走远时圆环的分段数减少，变成低多边形形状。
 
-### 4th Wall Breakers
-
-*独立 XR 游戏工作室，Meta Quest 上 CoasterMania 和 Pencil! 的开发者*
-
-4th Wall Breakers 为 Meta Quest 制作混合现实游戏，作品包括过山车搭建游戏 CoasterMania 和绘画应用 Pencil!。它在 2026 年 Meta VR Start 比赛中的参赛作品 Wormhole Electric Co. 是一款把手伸进传送门、给房间接电线的解谜游戏。
-
-#### Wormhole Electric Co. — 4th Wall Breakers (2026)
-- 视频: https://www.youtube.com/watch?v=FTEMNRUusLQ
-- 交互类型: 手势与身体, 传送门与世界替换, 游戏与玩法
-- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, Unity
-- 创意点子: 你的手臂就是解谜的零件：把手伸进一个洞，它从房间另一头的洞里伸出来。
-- 作品内容: Meta Quest 上的一款混合现实解谜游戏：成对的彩色虫洞分布在客厅里的面板和笼子上，玩家把真实的手伸进其中一个，手就从另一处的孪生虫洞里伸出来。就这样隔着栏杆和墙壁，把插头、电线和电池送过去，直到灯泡终于通上电亮起来。
-- 关键技术: 手部追踪驱动一只复制出来的手，按对应的位移和旋转渲染在出口传送门处，很可能在传送门平面做了裁剪，让手臂看起来被切断又在别处接上；电线和电池是物理物体，全部放置在 Quest 的透视画面中。
-- 课堂练习: 在 Quest 上用 WebXR 或 Unity 做两个相连的圆：被追踪的手穿过第一个圆时，在第二个圆里画出一只伸出来的复制手，并用它去按一个原本够不着的按钮。变体：把出口传送门放到玩家身后，让他们只能回头看着操作。
-
 ### AMAGI (Takayosi Amagi)
 
 *Web 图形开发者、VJ*
@@ -33138,21 +33281,6 @@ Fernanda De La Torre 与微软的 Cathy Mengying Fang、Han Huang、Andrzej Banb
 - 关键技术: 把 Google Noto 字体中笔画数相近的词配对，逐笔动画并在时间线上相互变形，再作为 AR 场景锚定在现场。
 - 课堂练习: 收集同学们母语里的“你好”，做一段两种文字之间的变形动画，再用 AR 放在那位同学常坐的位置；变体：只有有人站在那里说话时，这个词才会出现。
 
-### FireDragonGameStudio
-
-*独立 XR 开发者、教程作者*
-
-FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。
-
-#### Gemini Vision Navigator — FireDragonGameStudio (2026)
-- 视频: https://www.youtube.com/watch?v=m61hl5wy9cE
-- 交互类型: 地点与城市, 声音, 空间理解
-- 平台与技术: 头显, 手机, Gemini Live API, passthrough camera, indoor navigation
-- 创意点子: 无需信标的室内导航：一个读懂房间、告诉你往哪走的智能体。
-- 作品内容: 一个 Gemini Live 智能体通过设备摄像头观察，理解室内场景，并用语音和 AR 提示把用户引导到目的地；作品参加了 Gemini Live Agent Challenge。
-- 关键技术: 摄像头画面和语音流式发送到 Gemini Live 接口，它通过函数调用在透视画面中放置 AR 箭头和标记。
-- 课堂练习: 用手机上的多模态实时接口，只靠语音把蒙眼的同伴（旁边有人保护）从教室门口引到指定的桌子。变体：导航把地标描述成故事里的角色。
-
 ### Frank & Lillian Gilbreth
 
 *工业工程师；光迹摄影（cyclegraph）和计时光迹摄影（chronocyclegraph）的发明者*
@@ -33966,6 +34094,21 @@ Publicis 旗下创意公司 LePub 的新加坡办公室；其创新团队 LeGara
 - 作品内容: 在克利夫兰艺术博物馆的 Gallery One，观众模仿馆藏雕塑的姿势，屏幕会为身体与雕塑的相似度打分。
 - 关键技术: 把 Kinect 骨架与每件雕塑预存的姿势逐个关节比对，并在作品旁显示相似度百分比。
 - 课堂练习: 用摄像头姿态估计，为同学模仿三件艺术品或照片的姿势打分。变体：两个人要一起摆出一件双人雕塑的姿势。
+
+### Lori Landay
+
+*媒体艺术家、学者；Berklee College of Music 教授*
+
+Lori Landay 是媒体艺术家和学者，为公共空间创作增强现实、动画和声音作品。Moving Memory 曾在 South by Southwest 2026 的 Layers of Place AR 展览中展出。
+
+#### Moving Memory — Lori Landay (2026)
+- 视频: https://www.youtube.com/watch?v=LZa6-iDQDuY
+- 交互类型: 地点与城市, 手势与身体, 声音
+- 平台与技术: 手机, mobile AR, motion capture, site-specific anchoring
+- 创意点子: 用 AR 给公共雕塑添一层，而不是取代它：舞者填进了作品留出的空当。
+- 作品内容: 一件手机 AR 作品，为 New American Public Art 的 Kempelen's Owls 猫头鹰雕塑之间的那块空间而作。走进去，音乐响起，彩色的动画人物表演动作捕捉的舞蹈，周围漂浮着可以点击的符号：十二面体、树叶、齿轮和蝴蝶。观众跟着舞者模仿动作，并和他们合影。2026 年 3 月在 South by Southwest 展出。
+- 关键技术: 一个针对特定场地的手机 AR 应用，把带有动作捕捉舞蹈的动画化身和可点击的三维符号放在雕塑所在的位置，并带有拍照模式。
+- 课堂练习: 在校园里选一件雕塑或壁画，观察它留下了什么空处（一道缝、一个基座、一片视野）。用免费的动作捕捉应用录十秒钟的动作，套到一个简单的人物上，再用手机 AR 把它放进那块空处。变体：加一个可以点击、会改变舞蹈的物体，并请观众在合影里用自己的姿势回应它。
 
 ### Louise Bourgeois
 
@@ -35255,6 +35398,21 @@ Table Connect 是一个混合现实项目：身处两地的两个人各自用自
 - 关键技术: 小屋用回收木板搭成，用支架和绳索固定在树和墙上，而不损伤它们。
 - 课堂练习: 用竖直平面检测把五座小型 AR 小屋锚定在真实建筑的转角和树上，每座里面都有一个小场景；变体：人们停留最久的地方会长出新的小屋。
 
+### Taisuke Murakami
+
+*Aichi Shukutoku University 的研究者、艺术家*
+
+Aichi Shukutoku University 的 Taisuke Murakami 做具身的 XR 体验，把头显和穿在身上的物理限制结合起来。Primordial Reality 在吉隆坡 SIGGRAPH Asia 2026 的 XR 单元展出。
+
+#### Primordial Reality — Taisuke Murakami (2026)
+- 视频: https://www.youtube.com/watch?v=b6EBdX2vrSc
+- 交互类型: 手势与身体, 感知与视觉艺术
+- 平台与技术: 头显, VR headset, inflatable bodysuit, infant-scale viewpoint
+- 创意点子: 想像婴儿那样看世界，得先有婴儿的身体：先改变穿戴者的比例和限制，再改变画面。
+- 作品内容: 体验者重新经历一岁孩子的身体和视角。他们穿上一件按婴儿比例做的充气服，姿势被改变、动作受限制，同时戴上头显，从婴儿的高度看房间：家具巨大，视觉也没那么清晰。作品在 SIGGRAPH Asia 2026 的 XR 单元展出；视频是 ELC Media Malaysia 的报道。
+- 关键技术: 一件按实测婴儿身体比例制作的充气服限制姿势和动作，头显则从婴儿眼睛的高度渲染场景，并降低视觉清晰度。
+- 课堂练习: 把视角的改变和身体的改变配成一对。为另一种身体做一个透视或手机 AR 滤镜（更低的视线高度、模糊、狭窄的视野），再配上一件用便宜材料做的身体限制，比如爬行用的护膝、特大号手套或加重的袖子。给穿戴者三件日常任务，记下每件任务卡在哪里。变体：设计一个 AR 辅助，帮这个身体完成最难的那件任务。
+
 ### Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon)
 
 *由浙江大学 CAD&CG 全国重点实验室与 Shanghai Seazon Group Cultural Technology 联合制作的混合现实戏剧*
@@ -35515,6 +35673,21 @@ Wenbo Tao 开发 Apple Vision Pro 应用，例如用实时特效重绘房间网�
 - 作品内容: AI 模型重建出与房间真实家具位置、尺寸完全一致的虚拟物体，并能实时重新风格化，这里在 Vision Pro 上被变成吉卜力动画风格。
 - 关键技术: 把房间扫描数据和摄像头画面交给多模态模型，由它生成对应的三维物体，放在真实家具上，再按选定风格重新贴图。
 - 课堂练习: 用手机 LiDAR 应用扫描房间一角，把每件家具替换成同尺寸的基础形体，用同一画风的 AI 图像贴图。变体：每位访客看到的画风都不一样。
+
+### Wenhao Yang (XRAI Lab, Lamar University)
+
+*研究者；Lamar University XRAI Lab 负责人*
+
+Wenhao Yang 主持 Lamar University 的 XRAI Lab，做面向培训和学习的混合现实原型，并在自己的频道上发布演示。
+
+#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- 视频: https://www.youtube.com/watch?v=MKlYjTE5Nm4
+- 交互类型: 空间理解, 信息与界面, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, passthrough, room mesh, session logging
+- 创意点子: 自己的房间变成了现场：在真实的家具之间走动、蹲下、决定下一步，流程就这样学会了。
+- 作品内容: 一个 Meta Quest 3 上的混合现实培训原型。虚拟证物被摆在学员自己的房间里，学员一步步完成现场记录：动手之前先拍照，插旗、放编号牌和比例尺，为每件证物选对包装，用紫外灯找出隐藏的痕迹，刷粉提取指纹，还要避开不能踩的区域。结束时的报告根据操作记录给每一步打分。
+- 关键技术: 虚拟证物在 Quest 透视画面里锚定到扫描出的房间上，虚拟工具（相机、紫外灯、刷子）用手操作，事件、头部姿态、视线和照片都被记录下来，用于自动给检查清单打分。
+- 课堂练习: 选一套顺序严格的流程（急救、实验室安全检查、打包易碎品），做一个手机 AR 或 Quest 原型：在房间里放四件虚拟物品，并记录用户处理它们的顺序。结束时根据记录显示分数。变体：加一件不该去碰的干扰物。
 
 ### William Forsythe
 

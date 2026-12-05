@@ -168,6 +168,30 @@
   "batch": "art-2026-fall"
  },
  {
+  "name": "Inami Laboratory — Arm Materializer",
+  "why": "SIGGRAPH Asia 2026 Emerging Technologies demo that changes how the material of your own arm feels; the video has no description, so the method still needs to be read from the paper.",
+  "link": "https://www.youtube.com/watch?v=knlfm4vtWOQ",
+  "found_via": "taisuke-murakami",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Eva Almansa (Vicomtech)",
+  "why": "Controls a mobile robot with hand gestures from a mixed reality headset through a live digital twin of the lab.",
+  "link": "https://www.youtube.com/watch?v=cF-kox-_94A",
+  "found_via": "wenhao-yang",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Edson Henrique — Lumi",
+  "why": "Quest 3 mixed reality language learning with real objects at home; pronunciation is shown as animated words.",
+  "link": "https://www.youtube.com/watch?v=ttMYZqO7KPs",
+  "found_via": "wenhao-yang",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "Mike Kim — Sunpatch",
   "why": "Learn AR with SPECS hackathon (Devpost): pinch a window and a patch on the floor shows where its sunlight lands now, on Dec 21 and on Jun 21; grab the sun and drag it along its path. Very clear idea, but the video (rxpjXDP3eac) is a Lens Studio preview, not recorded on glasses; add when on-device footage exists.",
   "link": "https://www.youtube.com/watch?v=rxpjXDP3eac",
