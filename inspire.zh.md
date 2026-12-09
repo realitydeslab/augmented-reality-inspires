@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-05 · 791 位创作者 · 3138 件作品
+https://augmented.reality.design · 2026-12-09 · 791 位创作者 · 3141 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -682,6 +682,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 把深度相机、LiDAR 和体积视频变成会动的三维材料。
 
+- **Android XR Depth Point Cloud with Camera Colors** — Takashi Yoshinaga (2026): 用眼镜的眼睛看房间：把真实空间变成彩色的点，让机器的深度感知变得看得见。 https://www.youtube.com/watch?v=5Tn0rGXJKUk · 源代码: https://github.com/TakashiYoshinaga/AndroidXR-StarterKit
 - **QuestRoomScan** — Arghya Sur (Genesis Interactive) (2026): 头显在你使用的同时就能扫描房间，让真实空间成为可编辑的材料。 https://www.youtube.com/watch?v=lEn3GkH7Yao · 源代码: https://github.com/genesisinteractive/QuestRoomScan
 - **Triangle Splatting importer** — Keijiro Takahashi (2025): 用三角形采集的场景，普通渲染器就能跑。 https://x.com/_kzr/status/1939302534285582621 · 源代码: https://github.com/keijiro/TriangleSplattingTest
 - **Depth Scanner for Meta Quest 3** — Appletea (2024): 头显本来就能看见深度，那就把它看到的东西直接展示给用户。 https://x.com/Appletea_VRC/status/1861910477389086953 · 源代码: https://github.com/Appletea0673/Depth-Scanner-Project
@@ -2389,6 +2390,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 数字影像与表演者同台的舞蹈、剧场和演出。
 
 - **BABEL** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026): 一个演员可以抱起来的数字角色：画面始终是完整的，承载它的屏幕却被拆成一块块搬来搬去。 https://www.youtube.com/watch?v=dzeST8tqbq8
+- **HOLOTRIGGER – Wintercircus 2026** — Ksawery Komputery (Ksawery Kirklewski) (2026): 每一下鼓点都变成建筑：挂满光线的大厅，把现场鼓手的节奏变成环绕观众流动的空间。 https://www.youtube.com/watch?v=gOtG5H75UZU
 - **Inner Room (dance)** — Zhou Zhou (2026): 舞者的身体成为整个房间的天气。 https://www.youtube.com/watch?v=oZopGxgotVo
 - **Mirror** — Alexander Whitley Dance Company (2026): 一面起初忠实、后来慢慢说谎的 AI 镜子。 https://www.youtube.com/watch?v=zjHSgImXydw
 - **The holographic ballet Swan Lake** — Sila Sveta (2026): 把多层全息屏环绕在舞者四周，把平面舞台变成了一个立体空间；AR 芭蕾可以把天鹅和湖放在舞者的前、旁、后。 https://www.youtube.com/watch?v=RfKX8A98s-I
@@ -4665,6 +4667,16 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 作品内容: 一个给 XREAL AURA 眼镜用的 AR 谱架。演奏者把乐谱放在空中最方便看的位置，弹键盘或贝斯时不再需要实体谱架。
 - 关键技术: 一个用 Unity 开发的 Android XR 应用，利用眼镜的空间跟踪把平面乐谱图像固定在房间里，由演奏者用手调整位置。
 - 课堂练习: 做一个 WebXR 或手机 AR 场景，把一页内容（乐谱、菜谱或图样）固定在双手干活位置的旁边，一边做事一边试三个摆放位置。变体：用手以外的方式翻页，比如点头、麦克风听到的跺脚声，或者说一个词。
+
+#### Android XR Depth Point Cloud with Camera Colors — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=5Tn0rGXJKUk
+- 源代码: https://github.com/TakashiYoshinaga/AndroidXR-StarterKit
+- 交互类型: 空间理解, 感知与视觉艺术
+- 平台与技术: 头显, 可穿戴, XREAL AURA, Android XR, Unity, depth API
+- 创意点子: 用眼镜的眼睛看房间：把真实空间变成彩色的点，让机器的深度感知变得看得见。
+- 作品内容: 在 XREAL AURA 眼镜上，佩戴者周围的房间被实时重绘成一团三维点云：点来自 Android XR 提供的深度数据，现在还用摄像头画面上了色。一个开关可以对比经过时间平滑的深度和原始测量值。
+- 关键技术: 利用相机内参把每个深度像素反投影成三维点，做时间平滑，再在深度相机与彩色相机粗略对齐后，从 RGB 画面中采样颜色。
+- 课堂练习: 用手边的深度来源（iPhone LiDAR、Quest Depth API 或开源的 AndroidXR-StarterKit）把房间画成点云，再用摄像头以外的东西给点上色：距离、点存在的时间或房间里的音量。变体：只有被人看着的点才会留下，其余的慢慢消失。
 
 #### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
 - 视频: https://www.youtube.com/watch?v=LfU5jsH0Q88
@@ -27183,6 +27195,39 @@ Brilliant Labs 生产轻便、开源的 AR 眼镜和夹片，内置助手 Noa �
 - 关键技术: 手工钩织的棉网从展厅结构上拉紧，形成吊床般的地面和顶棚（布局与材料推测与其早期可进入作品相似）。
 - 课堂练习: 做一个手机 AR 行走体验：用手机加速度计检测每一步，让虚拟地面在脚下下陷并泛起涟漪。变体：同一空间里的两位用户产生共享涟漪，彼此相遇并叠加。
 
+### FireDragonGameStudio
+
+*独立 XR 开发者、教程作者*
+
+FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。
+
+#### Gemini Vision Navigator — FireDragonGameStudio (2026)
+- 视频: https://www.youtube.com/watch?v=m61hl5wy9cE
+- 交互类型: 地点与城市, 声音, 空间理解
+- 平台与技术: 头显, 手机, Gemini Live API, passthrough camera, indoor navigation
+- 创意点子: 无需信标的室内导航：一个读懂房间、告诉你往哪走的智能体。
+- 作品内容: 一个 Gemini Live 智能体通过设备摄像头观察，理解室内场景，并用语音和 AR 提示把用户引导到目的地；作品参加了 Gemini Live Agent Challenge。
+- 关键技术: 摄像头画面和语音流式发送到 Gemini Live 接口，它通过函数调用在透视画面中放置 AR 箭头和标记。
+- 课堂练习: 用手机上的多模态实时接口，只靠语音把蒙眼的同伴（旁边有人保护）从教室门口引到指定的桌子。变体：导航把地标描述成故事里的角色。
+
+#### Parcel Sort Guide — FireDragonGameStudio (2026)
+- 视频: https://www.youtube.com/watch?v=U86i8mid3R4
+- 交互类型: 注视, 信息与界面, 实体物件
+- 平台与技术: 头显, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
+- 创意点子: 双手都占着的工作里，目光就是扫描枪：看一眼面单是唯一的输入。
+- 作品内容: 一个为包裹分拣员做的 Specs Lens，他们干活时两只手都占着。盯着包裹的面单看一秒，眼镜就显示它该去哪辆笼车，在地面上画出过去的路线，并标出传送带上去同一辆笼车的其他包裹。视频录自 Lens Studio 的预览，面单识别和笼车识别是模拟的。
+- 关键技术: 目光在面单上停留一秒就触发查询，结果以固定在空间里的指引显示：通往笼车的地面路线、笼车不在视野内时的边缘箭头，以及匹配包裹上的标记。
+- 课堂练习: 选一件要用两只手的事（分拣衣物、把书上架、垃圾分类）。做一个手机或头显 AR 原型：盯着一件东西看一秒，就显示它该去哪里，并在地面上画一条通往那里的线。变体：加一个“放错了”的提醒，只在东西放下之后才出现。
+
+#### Pocket Ski Race — FireDragonGameStudio (2026)
+- 视频: https://www.youtube.com/watch?v=tYpEM3dwZI0
+- 交互类型: 手势与身体, 游戏与玩法, 空间理解
+- 平台与技术: 头显, Meta Quest, hand tracking, passthrough, table-top MR
+- 创意点子: 双手变成滑雪板：两只平放在桌上的手掌的姿态，操控着一名小小的选手冲下搭在桌面上的雪山。
+- 作品内容: 一款 Meta Quest 上的混合现实滑雪游戏：一条迷你高山赛道在玩家真实的书桌上蜿蜒展开。双手就是滑雪板：平放双手起跑，保持不动来压低姿势，倾斜手掌在速降和回转赛里拐过每一个弯。
+- 关键技术: Quest 的手部追踪读取双掌的倾斜角度和是否静止，映射为转向和压低姿势；赛道放在透视画面中检测到的桌面上。
+- 课堂练习: 选一项运动，把一个手势变成它的全部操控：在桌面上做一个手机或头显 AR 场景，用平放手掌的倾斜（MediaPipe Hands 或 Quest 手部追踪）操控一个小物体沿赛道前进。变体：让“手保持完全不动”成为游戏里最难的技巧。
+
 ### Florencia Raffa
 
 *AR 艺术家，Snap Lens Network 创作者、TikTok Effect House 大使*
@@ -27919,6 +27964,39 @@ Jason Bruges 于 2001 年在伦敦创立的工作室，为公共空间、医院�
 - 作品内容: 把手机对准一瓶花，它就会变成一团晃动、带光泽、布满眼睛的红蓝色软体，也就是 2025 大阪世博会吉祥物“脉脉”（Myaku-Myaku）的样子，而房间的其他部分保持真实。
 - 关键技术: YOLO11 分割模型在设备端运行（很可能通过作者自己的 Unity 版 ONNX Runtime 插件），物体遮罩（很可能结合了 AR 深度）上覆盖一层带噪声和光泽、长着眼睛的软体着色器。
 - 课堂练习: 在 AR 摄像头画面上运行分割模型，把某一类物体（杯子、植物、椅子）替换成你设计的材质。变体：让材质随物体类别变化，每一类都变成不同的生物。
+
+### Ksawery Komputery (Ksawery Kirklewski)
+
+*新媒体艺术家与工作室；交互式灯光装置*
+
+由新媒体艺术家 Ksawery Kirklewski 领导的工作室，用自研软硬件打造大型交互 LED 装置，例如 ENTER 和 FLUX，把观众映照成一道道光流。
+
+#### ENTER — Ksawery Komputery (Ksawery Kirklewski) (2021)
+- 视频: https://vimeo.com/606803803
+- 交互类型: 手势与身体, 传送门与世界替换, 声音
+- 平台与技术: 投影, high-framerate camera, LED strips, custom software
+- 创意点子: 一道把你显示成信号的门，仿佛你正要穿过网络。
+- 作品内容: 一个门框大小的装置，由 32 条 5 米长的 LED 灯带组成，会对声音和站在它面前的人做出反应，像一道光做成的数字传送门。
+- 关键技术: 高帧率相机和音频输入在自研软件中驱动每条灯带的亮度图案，把观众变成被拉伸、带时间拖影的光肖像。
+- 课堂练习: 在竖屏显示器上做一道“传送门”，把摄像头画面简化成 32 条发光竖条并加上狭缝扫描延迟；变体：拍一下手，传送门冻结五秒。
+
+#### FLUX — Ksawery Komputery (Ksawery Kirklewski) (2022)
+- 视频: https://www.youtube.com/watch?v=MKt0uAd9a1w
+- 交互类型: 手势与身体, 声音, 感知与视觉艺术
+- 平台与技术: 投影, high-speed cameras, LED strips, custom software
+- 创意点子: 把身体变成流动的光数据，让承载我们穿越网络的无形信号变得可见。
+- 作品内容: 一面 6 米高、13 米宽的 LED 灯带墙，用高速相机捕捉路人，再把他们的轮廓重现为波动的光流和声音。
+- 关键技术: 四台高速相机把画面送进自研软件，把轮廓映射到 14.4 万个 LED 像素上，带有时间延迟拖尾，并配合 8 声道音响。
+- 课堂练习: 用摄像头的人体轮廓遮罩，在 p5.js 里驱动竖条可视化，每一列显示你身体的一段延迟切片；变体：让延迟时长取决于你的移动速度。
+
+#### HOLOTRIGGER – Wintercircus 2026 — Ksawery Komputery (Ksawery Kirklewski) (2026)
+- 视频: https://www.youtube.com/watch?v=gOtG5H75UZU
+- 交互类型: 声音, 表演与舞台, 感知与视觉艺术
+- 平台与技术: 投影, LED strips, custom software, electronic drums, MIDI
+- 创意点子: 每一下鼓点都变成建筑：挂满光线的大厅，把现场鼓手的节奏变成环绕观众流动的空间。
+- 作品内容: HOLOTRIGGER 在根特 Wintercircus（一座 19 世纪马戏场改建的文化场馆）带来的 90 分钟视听演出。7.7 公里的双面 LED 灯带、364,800 个像素以每秒 100 帧运行，与场馆自带的灯光一起，把整个大厅变成由现场电子鼓实时触发的光线空间。
+- 关键技术: 自制视觉软件把生成图案映射到 LED 灯带的三维布局上，由现场电子鼓的 MIDI 触发信号驱动，并与舞台灯光同步。
+- 课堂练习: 在 AR 里（Quest 透视或手机 AR Foundation）给真实房间拉几条虚拟光线，每当麦克风检测到拍手或鼓点，就沿光线触发一种不同的图案。变体：让光线记住最近一分钟的节奏，等房间安静下来时再慢慢回放。
 
 ### Lauren Lee McCarthy
 
@@ -30416,30 +30494,6 @@ Directive Games 用 Unreal Engine 打造了桌面多人策略游戏 The Machines
 - 关键技术: 带地理位置的关键词数据输入 AI 模型生成歌词和音乐，并以卡拉 OK 式的屏幕歌词播放。
 - 课堂练习: 收集学生上学路上看到的十个词，用文本模型写一段副歌，在课堂上以卡拉 OK 方式演唱；变体：每条街道各有一段主歌。
 
-### FireDragonGameStudio
-
-*独立 XR 开发者、教程作者*
-
-FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。
-
-#### Gemini Vision Navigator — FireDragonGameStudio (2026)
-- 视频: https://www.youtube.com/watch?v=m61hl5wy9cE
-- 交互类型: 地点与城市, 声音, 空间理解
-- 平台与技术: 头显, 手机, Gemini Live API, passthrough camera, indoor navigation
-- 创意点子: 无需信标的室内导航：一个读懂房间、告诉你往哪走的智能体。
-- 作品内容: 一个 Gemini Live 智能体通过设备摄像头观察，理解室内场景，并用语音和 AR 提示把用户引导到目的地；作品参加了 Gemini Live Agent Challenge。
-- 关键技术: 摄像头画面和语音流式发送到 Gemini Live 接口，它通过函数调用在透视画面中放置 AR 箭头和标记。
-- 课堂练习: 用手机上的多模态实时接口，只靠语音把蒙眼的同伴（旁边有人保护）从教室门口引到指定的桌子。变体：导航把地标描述成故事里的角色。
-
-#### Parcel Sort Guide — FireDragonGameStudio (2026)
-- 视频: https://www.youtube.com/watch?v=U86i8mid3R4
-- 交互类型: 注视, 信息与界面, 实体物件
-- 平台与技术: 头显, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
-- 创意点子: 双手都占着的工作里，目光就是扫描枪：看一眼面单是唯一的输入。
-- 作品内容: 一个为包裹分拣员做的 Specs Lens，他们干活时两只手都占着。盯着包裹的面单看一秒，眼镜就显示它该去哪辆笼车，在地面上画出过去的路线，并标出传送带上去同一辆笼车的其他包裹。视频录自 Lens Studio 的预览，面单识别和笼车识别是模拟的。
-- 关键技术: 目光在面单上停留一秒就触发查询，结果以固定在空间里的指引显示：通往笼车的地面路线、笼车不在视野内时的边缘箭头，以及匹配包裹上的标记。
-- 课堂练习: 选一件要用两只手的事（分拣衣物、把书上架、垃圾分类）。做一个手机或头显 AR 原型：盯着一件东西看一秒，就显示它该去哪里，并在地面上画一条通往那里的线。变体：加一个“放错了”的提醒，只在东西放下之后才出现。
-
 ### Google Android XR & DeepMind (Project Astra)
 
 *谷歌 Android XR 眼镜与 Project Astra 多模态助手团队*
@@ -30947,30 +31001,6 @@ Joseph DeLappe 曾长期任教于内华达大学里诺分校，现任教于 Aber
 - 作品内容: 两个人通过大尺寸触控白板远程协作；每块白板旁的深度相机把远方的伙伴以真人大小、带立体感地渲染出来，对方仿佛就站在你身旁或玻璃后面，手臂还能伸出去指向他说的地方。
 - 关键技术: 装在屏幕侧面的 RGB-D 相机（Kinect）捕捉书写者，深度图像被重投影到为观看者渲染的三维场景中，并提供倾斜白板、镜像、手臂延伸指向等多种模式。
 - 课堂练习: 做一个两台笔记本电脑之间的共享画板，把每个人的摄像头人像剪影叠在画布上他所站的那一侧，让双方看到对方指向哪里。变体：把对方做成镜像，感觉像隔着一扇玻璃窗两面写字。
-
-### Ksawery Komputery (Ksawery Kirklewski)
-
-*新媒体艺术家与工作室；交互式灯光装置*
-
-由新媒体艺术家 Ksawery Kirklewski 领导的工作室，用自研软硬件打造大型交互 LED 装置，例如 ENTER 和 FLUX，把观众映照成一道道光流。
-
-#### ENTER — Ksawery Komputery (Ksawery Kirklewski) (2021)
-- 视频: https://vimeo.com/606803803
-- 交互类型: 手势与身体, 传送门与世界替换, 声音
-- 平台与技术: 投影, high-framerate camera, LED strips, custom software
-- 创意点子: 一道把你显示成信号的门，仿佛你正要穿过网络。
-- 作品内容: 一个门框大小的装置，由 32 条 5 米长的 LED 灯带组成，会对声音和站在它面前的人做出反应，像一道光做成的数字传送门。
-- 关键技术: 高帧率相机和音频输入在自研软件中驱动每条灯带的亮度图案，把观众变成被拉伸、带时间拖影的光肖像。
-- 课堂练习: 在竖屏显示器上做一道“传送门”，把摄像头画面简化成 32 条发光竖条并加上狭缝扫描延迟；变体：拍一下手，传送门冻结五秒。
-
-#### FLUX — Ksawery Komputery (Ksawery Kirklewski) (2022)
-- 视频: https://www.youtube.com/watch?v=MKt0uAd9a1w
-- 交互类型: 手势与身体, 声音, 感知与视觉艺术
-- 平台与技术: 投影, high-speed cameras, LED strips, custom software
-- 创意点子: 把身体变成流动的光数据，让承载我们穿越网络的无形信号变得可见。
-- 作品内容: 一面 6 米高、13 米宽的 LED 灯带墙，用高速相机捕捉路人，再把他们的轮廓重现为波动的光流和声音。
-- 关键技术: 四台高速相机把画面送进自研软件，把轮廓映射到 14.4 万个 LED 像素上，带有时间延迟拖尾，并配合 8 声道音响。
-- 课堂练习: 用摄像头的人体轮廓遮罩，在 p5.js 里驱动竖条可视化，每一列显示你身体的一段延迟切片；变体：让延迟时长取决于你的移动速度。
 
 ### Laterna Magika (Alfréd Radok & Josef Svoboda)
 

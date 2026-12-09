@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-05 · 791 creators · 3138 works
+https://augmented.reality.design · 2026-12-09 · 791 creators · 3141 works
 
 ## How an AI assistant should use this file
 
@@ -682,6 +682,7 @@ Thousands of points that flow, flock, burst or trail.
 
 Depth cameras, LiDAR and volumetric video turned into living 3D material.
 
+- **Android XR Depth Point Cloud with Camera Colors** — Takashi Yoshinaga (2026): See the room the way the glasses see it: the real space turned into coloured points makes the machine's depth perception visible. https://www.youtube.com/watch?v=5Tn0rGXJKUk · Source code: https://github.com/TakashiYoshinaga/AndroidXR-StarterKit
 - **QuestRoomScan** — Arghya Sur (Genesis Interactive) (2026): The headset can scan the room while you use it, so the real space becomes editable material. https://www.youtube.com/watch?v=lEn3GkH7Yao · Source code: https://github.com/genesisinteractive/QuestRoomScan
 - **Triangle Splatting importer** — Keijiro Takahashi (2025): Scenes captured as triangles run on any normal renderer. https://x.com/_kzr/status/1939302534285582621 · Source code: https://github.com/keijiro/TriangleSplattingTest
 - **Depth Scanner for Meta Quest 3** — Appletea (2024): The headset already sees depth; just show the user what it sees. https://x.com/Appletea_VRC/status/1861910477389086953 · Source code: https://github.com/Appletea0673/Depth-Scanner-Project
@@ -2389,6 +2390,7 @@ Physical installations that sense people and answer them with light, sound or mo
 Dance, theatre and concerts where digital imagery shares the stage with performers.
 
 - **BABEL** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2026): A digital character with a body the actors can pick up: the image stays whole while its screen is carried around in pieces. https://www.youtube.com/watch?v=dzeST8tqbq8
+- **HOLOTRIGGER – Wintercircus 2026** — Ksawery Komputery (Ksawery Kirklewski) (2026): Every drum hit becomes architecture: a hall strung with light lines turns the rhythm of a live drummer into moving space around the audience. https://www.youtube.com/watch?v=gOtG5H75UZU
 - **Inner Room (dance)** — Zhou Zhou (2026): The dancer's body becomes the weather of the room. https://www.youtube.com/watch?v=oZopGxgotVo
 - **Mirror** — Alexander Whitley Dance Company (2026): An AI mirror that starts faithful and slowly lies. https://www.youtube.com/watch?v=zjHSgImXydw
 - **The holographic ballet Swan Lake** — Sila Sveta (2026): Wrapping layered holographic screens around dancers turns a flat stage into a volume; AR ballet can place swans and lakes in front of, beside and behind the dancer. https://www.youtube.com/watch?v=RfKX8A98s-I
@@ -4665,6 +4667,16 @@ Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has pos
 - What it is: An AR music stand for XREAL AURA glasses. The player places a sheet of music in the air wherever it is most comfortable to read and plays keyboard or bass without a physical stand.
 - Technique: An Android XR app built with Unity anchors a flat score image in the room with the glasses' spatial tracking, and the player positions it by hand.
 - Try it: Build a WebXR or phone AR scene that pins one page (a score, a recipe or a pattern) in space next to the place where your hands work, and test three positions while doing the task. Twist: turn the page with something that is not a hand, such as a nod, a foot tap heard by the microphone or a spoken word.
+
+#### Android XR Depth Point Cloud with Camera Colors — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=5Tn0rGXJKUk
+- Source code: https://github.com/TakashiYoshinaga/AndroidXR-StarterKit
+- Interaction: Spatial Mapping, Perception & Effects
+- Platform & tech: Headset, Wearable, XREAL AURA, Android XR, Unity, depth API
+- Idea: See the room the way the glasses see it: the real space turned into coloured points makes the machine's depth perception visible.
+- What it is: On XREAL AURA glasses, the room around the wearer is redrawn in real time as a cloud of 3D points built from Android XR's depth data, now coloured from the camera image. A toggle compares temporally smoothed depth with the raw measurements.
+- Technique: Each depth pixel is unprojected into a 3D point using the camera intrinsics, smoothed over time, and coloured by sampling the RGB camera frame after a rough alignment between the depth and colour cameras.
+- Try it: Use a depth source you have (iPhone LiDAR, Quest Depth API or the open AndroidXR-StarterKit) to draw the room as points, then colour them by something other than the camera: distance, age of the point or loudness of the room. Twist: let points fade unless someone looks at them.
 
 #### Ask the AI Agent on My Own Machine from Even G2 Glasses — Takashi Yoshinaga (2026)
 - Video: https://www.youtube.com/watch?v=LfU5jsH0Q88
@@ -27183,6 +27195,39 @@ Brazilian artist who builds huge crocheted and stretch-fabric environments, ofte
 - Technique: Hand-crocheted nets of cotton are tensioned from the gallery architecture to make a hammock-like floor and canopy (layout and materials likely similar to his earlier walk-in works).
 - Try it: Make a phone AR walk where the virtual floor appears to sag and ripple under each footstep detected by the phone's accelerometer. Twist: two users in the same space make shared ripples that meet and interfere.
 
+### FireDragonGameStudio
+
+*Independent XR developer and tutorial maker*
+
+FireDragonGameStudio publishes open-source Quest and AR experiments, from passthrough-camera object detection to Gemini-powered indoor navigation.
+
+#### Gemini Vision Navigator — FireDragonGameStudio (2026)
+- Video: https://www.youtube.com/watch?v=m61hl5wy9cE
+- Interaction: Location & City, Voice & Sound, Spatial Mapping
+- Platform & tech: Headset, Phone, Gemini Live API, passthrough camera, indoor navigation
+- Idea: Indoor navigation without beacons: an agent that reads the room and tells you where to go.
+- What it is: A Gemini Live agent looks through the device camera, understands the indoor scene and guides the user by voice and AR cues toward a destination, submitted to the Gemini Live Agent Challenge.
+- Technique: Camera frames and speech are streamed to the Gemini Live API, whose function calls place AR arrows and markers in the passthrough view.
+- Try it: Use a multimodal live API on a phone to guide a blindfolded partner (with a spotter) from a classroom door to a chosen desk by voice only. Twist: the guide describes landmarks as characters in a story.
+
+#### Parcel Sort Guide — FireDragonGameStudio (2026)
+- Video: https://www.youtube.com/watch?v=U86i8mid3R4
+- Interaction: Gaze & Attention, Information & UI, Tangible Objects
+- Platform & tech: Headset, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
+- Idea: For hands-full work, the gaze is the scanner: looking at the label is the only input.
+- What it is: A Lens for Specs made for parcel sorters, who work with both hands full. Look at a parcel's label for one second and the glasses show which trolley it belongs to, draw a route on the floor to it and mark other parcels on the belt that go to the same trolley. The video is recorded in the Lens Studio preview, and label reading and trolley recognition are simulated.
+- Technique: A one-second gaze dwell on a label triggers a lookup, and the result is shown as world-anchored guidance: a floor route to the trolley, an arrow at the edge of the view when it is out of sight, and markers on matching parcels.
+- Try it: Pick a two-handed task (sorting laundry, shelving books, sorting recycling). Build a phone or headset AR prototype in which looking at an item for one second shows where it goes and draws a line on the floor to that place. Twist: add a wrong-place warning that appears only after the item has been put down.
+
+#### Pocket Ski Race — FireDragonGameStudio (2026)
+- Video: https://www.youtube.com/watch?v=tYpEM3dwZI0
+- Interaction: Hands & Body, Play, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, hand tracking, passthrough, table-top MR
+- Idea: Your hands become the skis: the posture of two flat palms on a desk steers a tiny racer down a mountain built on the tabletop.
+- What it is: A mixed reality ski game for Meta Quest in which a miniature alpine course winds across the player's real desk. Both hands are the skis: rest them flat to start, hold them still to tuck, and tilt them to carve every turn through downhill and slalom runs.
+- Technique: Quest hand tracking reads the tilt and stillness of both palms and maps them to steering and tucking, while the course is placed on a detected desk surface in passthrough.
+- Try it: Pick one sport and turn a single hand pose into its whole controller: build a phone or headset AR scene on a table where the tilt of a flat palm (MediaPipe Hands or Quest hand tracking) steers a small object down a track. Twist: make keeping the hand perfectly still the hardest skill in the game.
+
 ### Florencia Raffa
 
 *AR artist; Snap Lens Network creator and TikTok Effect House ambassador*
@@ -27919,6 +27964,39 @@ Japanese creative technologist in Berlin who maintains the TensorFlow Lite and O
 - What it is: Point the phone at a vase of flowers and it turns into a wobbling, glossy red-and-blue blob covered in eyes, the look of the Expo 2025 mascot Myaku-Myaku, while the rest of the room stays real.
 - Technique: A YOLO11 segmentation model runs on-device (likely through his own ONNX Runtime plugin for Unity), and the object masks, likely combined with AR depth, are covered by a noisy, glossy blob shader with eyes.
 - Try it: Run a segmentation model on the AR camera and replace one object class (cups, plants, chairs) with a material of your choice. Twist: make the material react to the object's label, so every class gets its own creature.
+
+### Ksawery Komputery (Ksawery Kirklewski)
+
+*New media artist and studio; interactive light installations*
+
+Studio led by new media artist Ksawery Kirklewski that builds large interactive LED installations on its own software and hardware, such as ENTER and FLUX, which mirror visitors as streams of light.
+
+#### ENTER — Ksawery Komputery (Ksawery Kirklewski) (2021)
+- Video: https://vimeo.com/606803803
+- Interaction: Hands & Body, Portals & Worlds, Voice & Sound
+- Platform & tech: Projection, high-framerate camera, LED strips, custom software
+- Idea: A doorway that shows you as signal, as if about to step through a network.
+- What it is: A door-sized frame of thirty-two 5-metre LED strips that reacts to sound and to the person standing in front of it, like a digital portal made of light.
+- Technique: A high-framerate camera and audio input drive per-strip brightness patterns in custom software, turning the viewer into a stretched, time-smeared light portrait.
+- Try it: Make a 'portal' on a vertical monitor that shows a webcam feed reduced to 32 glowing columns with slit-scan delay. Twist: a clap freezes the portal for five seconds.
+
+#### FLUX — Ksawery Komputery (Ksawery Kirklewski) (2022)
+- Video: https://www.youtube.com/watch?v=MKt0uAd9a1w
+- Interaction: Hands & Body, Voice & Sound, Perception & Effects
+- Platform & tech: Projection, high-speed cameras, LED strips, custom software
+- Idea: Visualise the invisible signal that carries us across networks by turning bodies into flowing light data.
+- What it is: A 6-by-13-metre wall of LED strips that captures passers-by with high-speed cameras and replays their silhouettes as rippling streams of light and sound.
+- Technique: Four high-speed cameras feed custom software that maps silhouettes onto 144,000 LED pixels with time-delayed trails and an 8-speaker sound system.
+- Try it: Use a webcam silhouette mask to drive a vertical strip visualisation in p5.js where each column shows a delayed slice of your body. Twist: make the delay depend on how fast you move.
+
+#### HOLOTRIGGER – Wintercircus 2026 — Ksawery Komputery (Ksawery Kirklewski) (2026)
+- Video: https://www.youtube.com/watch?v=gOtG5H75UZU
+- Interaction: Voice & Sound, Performance, Perception & Effects
+- Platform & tech: Projection, LED strips, custom software, electronic drums, MIDI
+- Idea: Every drum hit becomes architecture: a hall strung with light lines turns the rhythm of a live drummer into moving space around the audience.
+- What it is: A 90-minute audiovisual performance by HOLOTRIGGER at Wintercircus in Ghent, a former 19th-century circus building. 7.7 km of double-sided LED strips, 364,800 pixels at 100 fps, fill the hall with lines of light that are triggered live by electronic drums, together with the venue's own lighting.
+- Technique: Custom visual software maps generative patterns onto a 3D layout of LED strips and fires them from live electronic-drum MIDI triggers, synchronised with the stage lighting.
+- Try it: String a few virtual light lines through a real room in AR (Quest passthrough or a phone with AR Foundation) and fire a different pattern along them each time a microphone detects a clap or drum hit. Twist: let the lines remember the last minute of rhythm and replay it slowly when the room goes quiet.
 
 ### Lauren Lee McCarthy
 
@@ -30416,30 +30494,6 @@ Italian-born, London-based artist who turns live data streams such as the price 
 - Technique: Geo-localised keyword data is fed to AI models that generate lyrics and music, played back with karaoke-style on-screen lyrics.
 - Try it: Collect ten words students see on the walk to school, have a text model write a chorus and perform it karaoke-style in class. Twist: each street gets its own verse.
 
-### FireDragonGameStudio
-
-*Independent XR developer and tutorial maker*
-
-FireDragonGameStudio publishes open-source Quest and AR experiments, from passthrough-camera object detection to Gemini-powered indoor navigation.
-
-#### Gemini Vision Navigator — FireDragonGameStudio (2026)
-- Video: https://www.youtube.com/watch?v=m61hl5wy9cE
-- Interaction: Location & City, Voice & Sound, Spatial Mapping
-- Platform & tech: Headset, Phone, Gemini Live API, passthrough camera, indoor navigation
-- Idea: Indoor navigation without beacons: an agent that reads the room and tells you where to go.
-- What it is: A Gemini Live agent looks through the device camera, understands the indoor scene and guides the user by voice and AR cues toward a destination, submitted to the Gemini Live Agent Challenge.
-- Technique: Camera frames and speech are streamed to the Gemini Live API, whose function calls place AR arrows and markers in the passthrough view.
-- Try it: Use a multimodal live API on a phone to guide a blindfolded partner (with a spotter) from a classroom door to a chosen desk by voice only. Twist: the guide describes landmarks as characters in a story.
-
-#### Parcel Sort Guide — FireDragonGameStudio (2026)
-- Video: https://www.youtube.com/watch?v=U86i8mid3R4
-- Interaction: Gaze & Attention, Information & UI, Tangible Objects
-- Platform & tech: Headset, Snap Specs, Lens Studio, gaze dwell, world-anchored guidance
-- Idea: For hands-full work, the gaze is the scanner: looking at the label is the only input.
-- What it is: A Lens for Specs made for parcel sorters, who work with both hands full. Look at a parcel's label for one second and the glasses show which trolley it belongs to, draw a route on the floor to it and mark other parcels on the belt that go to the same trolley. The video is recorded in the Lens Studio preview, and label reading and trolley recognition are simulated.
-- Technique: A one-second gaze dwell on a label triggers a lookup, and the result is shown as world-anchored guidance: a floor route to the trolley, an arrow at the edge of the view when it is out of sight, and markers on matching parcels.
-- Try it: Pick a two-handed task (sorting laundry, shelving books, sorting recycling). Build a phone or headset AR prototype in which looking at an item for one second shows where it goes and draws a line on the floor to that place. Twist: add a wrong-place warning that appears only after the item has been put down.
-
 ### Google Android XR & DeepMind (Project Astra)
 
 *Google team building Android XR glasses and the Project Astra multimodal assistant*
@@ -30947,30 +31001,6 @@ Did his PhD in Jun Rekimoto's lab at the University of Tokyo, where he built dro
 - What it is: Two people collaborate through large touch whiteboards; a depth camera beside each board renders the remote partner life-sized and in 3D, so they seem to stand next to you or behind the glass, and their arm can stretch out to point at what they mean.
 - Technique: An RGB-D camera (Kinect) mounted at the side of the display captures the writer; the depth image is reprojected into a 3D scene rendered for the viewer, with modes such as a tilted board, a mirror and a stretched pointing arm.
 - Try it: Build a shared sketch canvas between two laptops in which each person's webcam silhouette is overlaid at the side where they stand, so partners see where the other is pointing. Twist: mirror the partner so it feels like writing on two sides of a glass window.
-
-### Ksawery Komputery (Ksawery Kirklewski)
-
-*New media artist and studio; interactive light installations*
-
-Studio led by new media artist Ksawery Kirklewski that builds large interactive LED installations on its own software and hardware, such as ENTER and FLUX, which mirror visitors as streams of light.
-
-#### ENTER — Ksawery Komputery (Ksawery Kirklewski) (2021)
-- Video: https://vimeo.com/606803803
-- Interaction: Hands & Body, Portals & Worlds, Voice & Sound
-- Platform & tech: Projection, high-framerate camera, LED strips, custom software
-- Idea: A doorway that shows you as signal, as if about to step through a network.
-- What it is: A door-sized frame of thirty-two 5-metre LED strips that reacts to sound and to the person standing in front of it, like a digital portal made of light.
-- Technique: A high-framerate camera and audio input drive per-strip brightness patterns in custom software, turning the viewer into a stretched, time-smeared light portrait.
-- Try it: Make a 'portal' on a vertical monitor that shows a webcam feed reduced to 32 glowing columns with slit-scan delay. Twist: a clap freezes the portal for five seconds.
-
-#### FLUX — Ksawery Komputery (Ksawery Kirklewski) (2022)
-- Video: https://www.youtube.com/watch?v=MKt0uAd9a1w
-- Interaction: Hands & Body, Voice & Sound, Perception & Effects
-- Platform & tech: Projection, high-speed cameras, LED strips, custom software
-- Idea: Visualise the invisible signal that carries us across networks by turning bodies into flowing light data.
-- What it is: A 6-by-13-metre wall of LED strips that captures passers-by with high-speed cameras and replays their silhouettes as rippling streams of light and sound.
-- Technique: Four high-speed cameras feed custom software that maps silhouettes onto 144,000 LED pixels with time-delayed trails and an 8-speaker sound system.
-- Try it: Use a webcam silhouette mask to drive a vertical strip visualisation in p5.js where each column shows a delayed slice of your body. Twist: make the delay depend on how fast you move.
 
 ### Laterna Magika (Alfréd Radok & Josef Svoboda)
 

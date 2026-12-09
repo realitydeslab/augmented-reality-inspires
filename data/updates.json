@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-09",
+   "title_en": "Mid-December update",
+   "title_zh": "12 月中旬更新",
+   "note_en": "New work from creators already in the gallery: Pocket Ski Race, a desk-top ski game steered with your palms on Quest, HOLOTRIGGER's LED-light drum performance at Wintercircus in Ghent, and a coloured depth point cloud on XREAL AURA.",
+   "note_zh": "已收录创作者的新作：在 Quest 上用手掌操控的桌面滑雪游戏 Pocket Ski Race，HOLOTRIGGER 在根特 Wintercircus 由鼓点触发的 LED 光线演出，以及 XREAL AURA 上的彩色深度点云。",
+   "batches": [
+    "latest-2026-12b"
+   ]
+  },
+  {
    "date": "2026-12-05",
    "title_en": "Early-December update",
    "title_zh": "12 月上旬更新",

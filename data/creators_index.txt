@@ -218,7 +218,7 @@ fernanda-de-la-torre | Fernanda De La Torre (LLMR, with Microsoft) | 1 works
 field-io | FIELD (FIELD.IO / FIELD.SYSTEMS) | 5 works
 figmin-xr | Figmin XR (Overlay) | 9 works
 filipe-peregrino | Filipe Peregrino | 1 works
-firedragon-game-studio | FireDragonGameStudio | 2 works
+firedragon-game-studio | FireDragonGameStudio | 3 works
 florencia-raffa | Florencia Raffa | 3 works
 florentijn-hofman | Florentijn Hofman | 5 works
 foofwa-d-imobilite | Foofwa d'Imobilité | 1 works
@@ -379,7 +379,7 @@ koki-ibukuro | Koki Ibukuro (asus4) | 3 works
 koo-jeong-a | Koo Jeong A | 1 works
 krunal-gediya | Krunal Gediya | 1 works
 krzysztof-wodiczko | Krzysztof Wodiczko | 4 works
-ksawery-komputery | Ksawery Komputery (Ksawery Kirklewski) | 2 works
+ksawery-komputery | Ksawery Komputery (Ksawery Kirklewski) | 3 works
 kshitij-parashar | Kshitij Kumar Parashar (with Brian Chung, Liza Karimova & Timera) | 1 works
 kuflex | Kuflex (Igor Tatarnikov & Denis Perevalov) | 4 works
 kumi-yamashita | Kumi Yamashita | 1 works
@@ -686,7 +686,7 @@ tadashi-kawamata | Tadashi Kawamata (川俣正) | 1 works
 taisuke-murakami | Taisuke Murakami | 1 works
 taixu-dreamscape | Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon) | 1 works
 takahiro-horikawa | Takahiro "Poly" Horikawa | 1 works
-takashi-yoshinaga | Takashi Yoshinaga | 29 works
+takashi-yoshinaga | Takashi Yoshinaga | 30 works
 takis | Takis | 3 works
 tamiko-thiel | Tamiko Thiel | 17 works
 tasuku-takahashi | Tasuku Takahashi | 9 works

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-09",
  "creators": [
   {
    "id": "shengzhi-wu",
@@ -317,7 +317,7 @@
    "bio_zh": "FireDragonGameStudio 发布开源的 Quest 与 AR 实验，从透视摄像头物体检测到基于 Gemini 的室内导航。",
    "why_zh": "Gemini Vision Navigator 让一个实时 AI 智能体变成读懂房间、指明方向的向导。",
    "discovered_via": "roberto-coviello",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "wenbo-tao",
@@ -1096,7 +1096,7 @@
    "bio": "Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has posted hundreds of AR prototypes since 2009 and runs the AR Fukuoka community; creator of HoloTuberKit.",
    "why": "An extraordinarily prolific prototyper who keeps inventing ways to stream, copy and share real space—point-cloud telepresence over YouTube, spatial copy-paste, LiDAR room sharing—across every AR device.",
    "discovered_via": "ian-curtis",
-   "work_count": 29,
+   "work_count": 30,
    "role_zh": "AR/VR 研究者、快速原型开发者（ISIT 福冈）；Microsoft 混合现实 MVP",
    "bio_zh": "福冈 ISIT 研究员，博士研究方向为基于 AR 的远程医疗。自 2009 年以来已发布数百个 AR 原型，运营 AR Fukuoka 社区，并开发了 HoloTuberKit。",
    "why_zh": "他是一位极其高产的原型创作者，在各类 AR 设备上不断发明流式传输、复制和共享真实空间的新方法——通过 YouTube 实现点云远程呈现、空间复制粘贴、LiDAR 房间共享。",
@@ -16092,7 +16092,7 @@
    "bio_zh": "由新媒体艺术家 Ksawery Kirklewski 领导的工作室，用自研软硬件打造大型交互 LED 装置，例如 ENTER 和 FLUX，把观众映照成一道道光流。",
    "why_zh": "他那些门框大小的灯光作品，把人的轮廓和声音实时转译成光，像是 AR 镜子的实体版本。",
    "discovered_via": "seed",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "lachlan-turczan",
@@ -19351,6 +19351,49 @@
    "batch": "ai-creators"
   },
   {
+   "id": "takashi-yoshinaga--android-xr-colored-depth-point-cloud",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "Android XR Depth Point Cloud with Camera Colors",
+   "year": 2026,
+   "description": "On XREAL AURA glasses, the room around the wearer is redrawn in real time as a cloud of 3D points built from Android XR's depth data, now coloured from the camera image. A toggle compares temporally smoothed depth with the raw measurements.",
+   "description_zh": "在 XREAL AURA 眼镜上，佩戴者周围的房间被实时重绘成一团三维点云：点来自 Android XR 提供的深度数据，现在还用摄像头画面上了色。一个开关可以对比经过时间平滑的深度和原始测量值。",
+   "idea_en": "See the room the way the glasses see it: the real space turned into coloured points makes the machine's depth perception visible.",
+   "idea_zh": "用眼镜的眼睛看房间：把真实空间变成彩色的点，让机器的深度感知变得看得见。",
+   "technique": "Each depth pixel is unprojected into a 3D point using the camera intrinsics, smoothed over time, and coloured by sampling the RGB camera frame after a rough alignment between the depth and colour cameras.",
+   "technique_zh": "利用相机内参把每个深度像素反投影成三维点，做时间平滑，再在深度相机与彩色相机粗略对齐后，从 RGB 画面中采样颜色。",
+   "exercise_en": "Use a depth source you have (iPhone LiDAR, Quest Depth API or the open AndroidXR-StarterKit) to draw the room as points, then colour them by something other than the camera: distance, age of the point or loudness of the room. Twist: let points fade unless someone looks at them.",
+   "exercise_zh": "用手边的深度来源（iPhone LiDAR、Quest Depth API 或开源的 AndroidXR-StarterKit）把房间画成点云，再用摄像头以外的东西给点上色：距离、点存在的时间或房间里的音量。变体：只有被人看着的点才会留下，其余的慢慢消失。",
+   "interaction": [
+    "spatial-mapping",
+    "perception-art"
+   ],
+   "platform": [
+    "headset",
+    "wearable"
+   ],
+   "tech": [
+    "XREAL AURA",
+    "Android XR",
+    "Unity",
+    "depth API"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "5Tn0rGXJKUk",
+    "url": "https://www.youtube.com/watch?v=5Tn0rGXJKUk",
+    "thumbnail": "https://i.ytimg.com/vi/5Tn0rGXJKUk/hqdefault.jpg",
+    "video_title": "Android XR Depth Point Cloud with Camera Colors – XREAL AURA Unity Sample",
+    "embeddable": true
+   },
+   "source_url": "https://github.com/TakashiYoshinaga/AndroidXR-StarterKit",
+   "code_url": "https://github.com/TakashiYoshinaga/AndroidXR-StarterKit",
+   "vfx_cat": "pointcloud",
+   "batch": "latest-2026-12b",
+   "added": "2026-12-09"
+  },
+  {
    "id": "dilmer-valecillos--arcade-hoops-built-with-ai",
    "creator_ids": [
     "dilmer-valecillos"
@@ -21304,6 +21347,48 @@
    "related_cat": "trace",
    "batch": "update-2026-11-yt-a",
    "added": "2026-11-13"
+  },
+  {
+   "id": "ksawery-komputery--holotrigger-wintercircus-2026",
+   "creator_ids": [
+    "ksawery-komputery"
+   ],
+   "title": "HOLOTRIGGER – Wintercircus 2026",
+   "year": 2026,
+   "description": "A 90-minute audiovisual performance by HOLOTRIGGER at Wintercircus in Ghent, a former 19th-century circus building. 7.7 km of double-sided LED strips, 364,800 pixels at 100 fps, fill the hall with lines of light that are triggered live by electronic drums, together with the venue's own lighting.",
+   "description_zh": "HOLOTRIGGER 在根特 Wintercircus（一座 19 世纪马戏场改建的文化场馆）带来的 90 分钟视听演出。7.7 公里的双面 LED 灯带、364,800 个像素以每秒 100 帧运行，与场馆自带的灯光一起，把整个大厅变成由现场电子鼓实时触发的光线空间。",
+   "idea_en": "Every drum hit becomes architecture: a hall strung with light lines turns the rhythm of a live drummer into moving space around the audience.",
+   "idea_zh": "每一下鼓点都变成建筑：挂满光线的大厅，把现场鼓手的节奏变成环绕观众流动的空间。",
+   "technique": "Custom visual software maps generative patterns onto a 3D layout of LED strips and fires them from live electronic-drum MIDI triggers, synchronised with the stage lighting.",
+   "technique_zh": "自制视觉软件把生成图案映射到 LED 灯带的三维布局上，由现场电子鼓的 MIDI 触发信号驱动，并与舞台灯光同步。",
+   "exercise_en": "String a few virtual light lines through a real room in AR (Quest passthrough or a phone with AR Foundation) and fire a different pattern along them each time a microphone detects a clap or drum hit. Twist: let the lines remember the last minute of rhythm and replay it slowly when the room goes quiet.",
+   "exercise_zh": "在 AR 里（Quest 透视或手机 AR Foundation）给真实房间拉几条虚拟光线，每当麦克风检测到拍手或鼓点，就沿光线触发一种不同的图案。变体：让光线记住最近一分钟的节奏，等房间安静下来时再慢慢回放。",
+   "interaction": [
+    "voice-sound",
+    "performance-stage",
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "LED strips",
+    "custom software",
+    "electronic drums",
+    "MIDI"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "gOtG5H75UZU",
+    "url": "https://www.youtube.com/watch?v=gOtG5H75UZU",
+    "thumbnail": "https://i.ytimg.com/vi/gOtG5H75UZU/hqdefault.jpg",
+    "video_title": "HOLOTRIGGER – Wintercircus 2026",
+    "embeddable": true
+   },
+   "source_url": "https://holotrigger.com/",
+   "related_cat": "stage",
+   "batch": "latest-2026-12b",
+   "added": "2026-12-09"
   },
   {
    "id": "nick-ross--miku-in-little-tokyo",
@@ -23477,6 +23562,47 @@
    "ai_cat": "cocreate",
    "batch": "research-2026-hci",
    "added": "2026-10-18"
+  },
+  {
+   "id": "firedragon-game-studio--pocket-ski-race",
+   "creator_ids": [
+    "firedragon-game-studio"
+   ],
+   "title": "Pocket Ski Race",
+   "year": 2026,
+   "description": "A mixed reality ski game for Meta Quest in which a miniature alpine course winds across the player's real desk. Both hands are the skis: rest them flat to start, hold them still to tuck, and tilt them to carve every turn through downhill and slalom runs.",
+   "description_zh": "一款 Meta Quest 上的混合现实滑雪游戏：一条迷你高山赛道在玩家真实的书桌上蜿蜒展开。双手就是滑雪板：平放双手起跑，保持不动来压低姿势，倾斜手掌在速降和回转赛里拐过每一个弯。",
+   "idea_en": "Your hands become the skis: the posture of two flat palms on a desk steers a tiny racer down a mountain built on the tabletop.",
+   "idea_zh": "双手变成滑雪板：两只平放在桌上的手掌的姿态，操控着一名小小的选手冲下搭在桌面上的雪山。",
+   "technique": "Quest hand tracking reads the tilt and stillness of both palms and maps them to steering and tucking, while the course is placed on a detected desk surface in passthrough.",
+   "technique_zh": "Quest 的手部追踪读取双掌的倾斜角度和是否静止，映射为转向和压低姿势；赛道放在透视画面中检测到的桌面上。",
+   "exercise_en": "Pick one sport and turn a single hand pose into its whole controller: build a phone or headset AR scene on a table where the tilt of a flat palm (MediaPipe Hands or Quest hand tracking) steers a small object down a track. Twist: make keeping the hand perfectly still the hardest skill in the game.",
+   "exercise_zh": "选一项运动，把一个手势变成它的全部操控：在桌面上做一个手机或头显 AR 场景，用平放手掌的倾斜（MediaPipe Hands 或 Quest 手部追踪）操控一个小物体沿赛道前进。变体：让“手保持完全不动”成为游戏里最难的技巧。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "passthrough",
+    "table-top MR"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "tYpEM3dwZI0",
+    "url": "https://www.youtube.com/watch?v=tYpEM3dwZI0",
+    "thumbnail": "https://i.ytimg.com/vi/tYpEM3dwZI0/hqdefault.jpg",
+    "video_title": "Pocket Ski Race - Release Trailer - AVAILABLE NOW!!!",
+    "embeddable": true
+   },
+   "source_url": "https://www.meta.com/experiences/pocket-ski-race/3431644490375045/",
+   "batch": "latest-2026-12b",
+   "added": "2026-12-09"
   },
   {
    "id": "owen-yuwono--poseidon-fft-ocean",
@@ -143362,6 +143488,13 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-09",
+   "title_en": "Mid-December update",
+   "title_zh": "12 月中旬更新",
+   "note_en": "New work from creators already in the gallery: Pocket Ski Race, a desk-top ski game steered with your palms on Quest, HOLOTRIGGER's LED-light drum performance at Wintercircus in Ghent, and a coloured depth point cloud on XREAL AURA.",
+   "note_zh": "已收录创作者的新作：在 Quest 上用手掌操控的桌面滑雪游戏 Pocket Ski Race，HOLOTRIGGER 在根特 Wintercircus 由鼓点触发的 LED 光线演出，以及 XREAL AURA 上的彩色深度点云。"
+  },
   {
    "date": "2026-12-05",
    "title_en": "Early-December update",
