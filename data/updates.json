@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-15",
+   "title_en": "15 December update",
+   "title_zh": "12 月 15 日更新",
+   "note_en": "Two lenses from Specs Hack Brussels 2026 (String Theory and The Masks), new research from ISMAR and SIGGRAPH Asia 2026 and Carnegie Mellon's audio AR for earbuds, Duo-Gram's 3D stage in a folded iPhone Duo, Daito Manabe's exhibition in Taichung, and new Quest and XREAL AURA prototypes.",
+   "note_zh": "Specs Hack Brussels 2026 的两个镜头（String Theory 和 The Masks），ISMAR、SIGGRAPH Asia 2026 的新研究和 Carnegie Mellon 给耳机做的声音 AR，Duo-Gram 在折叠的 iPhone Duo 里搭出的三维小舞台，Daito Manabe 在台中的展览，以及 Quest 和 XREAL AURA 上的新原型。",
+   "batches": [
+    "latest-2026-12c"
+   ]
+  },
+  {
    "date": "2026-12-09",
    "title_en": "Mid-December update",
    "title_zh": "12 月中旬更新",

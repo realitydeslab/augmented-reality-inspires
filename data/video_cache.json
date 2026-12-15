@@ -29008,5 +29008,133 @@
   "title": "Android XR Depth Point Cloud with Camera Colors – XREAL AURA Unity Sample",
   "author": "Takashi Yoshinaga",
   "thumbnail": "https://i.ytimg.com/vi/5Tn0rGXJKUk/hqdefault.jpg"
+ },
+ "youtube:vF7AoEsunrY": {
+  "url": "https://www.youtube.com/watch?v=vF7AoEsunrY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "vF7AoEsunrY",
+  "title": "Augmented Real-Audio Reality for HeARables",
+  "author": "Future Interfaces Group",
+  "thumbnail": "https://i.ytimg.com/vi/vF7AoEsunrY/hqdefault.jpg"
+ },
+ "youtube:-2wcH103rgE": {
+  "url": "https://www.youtube.com/watch?v=-2wcH103rgE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-2wcH103rgE",
+  "title": "Live Color Point Clouds from XREAL AURA | v2",
+  "author": "Takashi Yoshinaga",
+  "thumbnail": "https://i.ytimg.com/vi/-2wcH103rgE/hqdefault.jpg"
+ },
+ "youtube:tDJ_CngqXqA": {
+  "url": "https://www.youtube.com/watch?v=tDJ_CngqXqA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "tDJ_CngqXqA",
+  "title": "Good Vibrations at the Exploratorium",
+  "author": "Paul Friedlander",
+  "thumbnail": "https://i.ytimg.com/vi/tDJ_CngqXqA/hqdefault.jpg"
+ },
+ "youtube:7IvhMJ1nGr4": {
+  "url": "https://www.youtube.com/watch?v=7IvhMJ1nGr4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "7IvhMJ1nGr4",
+  "title": "Daito Manabe \"relational time video\" (2026)",
+  "author": "daito manabe",
+  "thumbnail": "https://i.ytimg.com/vi/7IvhMJ1nGr4/hqdefault.jpg"
+ },
+ "youtube:0FnbPG6IILk": {
+  "url": "https://www.youtube.com/watch?v=0FnbPG6IILk",
+  "ok": true,
+  "platform": "youtube",
+  "id": "0FnbPG6IILk",
+  "title": "Can You Navigate an Unfamiliar Building Without Seeing It?",
+  "author": "Zappar",
+  "thumbnail": "https://i.ytimg.com/vi/0FnbPG6IILk/hqdefault.jpg"
+ },
+ "youtube:dB3t4tAFyLI": {
+  "url": "https://www.youtube.com/watch?v=dB3t4tAFyLI",
+  "ok": true,
+  "platform": "youtube",
+  "id": "dB3t4tAFyLI",
+  "title": "Ocean Sphere | Hand-Tracked Mixed Reality Prototype",
+  "author": "Llyr ap Cenydd",
+  "thumbnail": "https://i.ytimg.com/vi/dB3t4tAFyLI/hqdefault.jpg"
+ },
+ "youtube:JAozebh7FXg": {
+  "url": "https://www.youtube.com/watch?v=JAozebh7FXg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "JAozebh7FXg",
+  "title": "The Masks",
+  "author": "Vivek Thakur",
+  "thumbnail": "https://i.ytimg.com/vi/JAozebh7FXg/hqdefault.jpg"
+ },
+ "youtube:PXP8xEvCU5o": {
+  "url": "https://www.youtube.com/watch?v=PXP8xEvCU5o",
+  "ok": true,
+  "platform": "youtube",
+  "id": "PXP8xEvCU5o",
+  "title": "String Theory",
+  "author": "Kris Pilcher",
+  "thumbnail": "https://i.ytimg.com/vi/PXP8xEvCU5o/hqdefault.jpg"
+ },
+ "youtube:TVr43nJYcGM": {
+  "url": "https://www.youtube.com/watch?v=TVr43nJYcGM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "TVr43nJYcGM",
+  "title": "Drawing From Life: Interaction Techniques for 3D Drawing From Observation in Mixed Reality",
+  "author": "Interactive Visualization Lab",
+  "thumbnail": "https://i.ytimg.com/vi/TVr43nJYcGM/hqdefault.jpg"
+ },
+ "youtube:ITjh8Wp7mLY": {
+  "url": "https://www.youtube.com/watch?v=ITjh8Wp7mLY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ITjh8Wp7mLY",
+  "title": "CAST-Table: Co-located, Around-viewable, Standing, andTabletop-space-sharing Mid-air Image",
+  "author": "電気通信大学 小泉研究室UEC Media Design Lab",
+  "thumbnail": "https://i.ytimg.com/vi/ITjh8Wp7mLY/hqdefault.jpg"
+ },
+ "youtube:cLBuHtueDeE": {
+  "url": "https://www.youtube.com/watch?v=cLBuHtueDeE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "cLBuHtueDeE",
+  "title": "A Text-Driven Dynamic Projection Mapping Makeup System for Interactive Facial Augmentation",
+  "author": "Watanabe Laboratory",
+  "thumbnail": "https://i.ytimg.com/vi/cLBuHtueDeE/hqdefault.jpg"
+ },
+ "x:2130281279275082098": {
+  "url": "https://x.com/dhaveedsc3/status/2130281279275082098",
+  "ok": true,
+  "platform": "x",
+  "id": "2130281279275082098",
+  "author": "dhavi",
+  "title": "easily the coolest thing I've seen on the iPhone Duo so far 🤯\n\n​dev u/dinoignacio built an app called Duo-Gram that uses eye tracking across the folded display to make real-time 3D holograms.\n\nreleasi",
+  "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130281173352099840/img/BekwFBheRr-cjZdV.jpg",
+  "has_video": true,
+  "date": "2026-12-08T12:40:10.000Z"
+ },
+ "youtube:Tr7BfkJIKdo": {
+  "url": "https://www.youtube.com/watch?v=Tr7BfkJIKdo",
+  "ok": true,
+  "platform": "youtube",
+  "id": "Tr7BfkJIKdo",
+  "title": "Tiny Death Match - Official Gameplay Trailer | Upload VR Showcase 2026",
+  "author": "GameTrailers",
+  "thumbnail": "https://i.ytimg.com/vi/Tr7BfkJIKdo/hqdefault.jpg"
+ },
+ "youtube:OgVS3AwaXtE": {
+  "url": "https://www.youtube.com/watch?v=OgVS3AwaXtE",
+  "ok": true,
+  "platform": "youtube",
+  "id": "OgVS3AwaXtE",
+  "title": "Origami XR is live on Meta Quest (Made with Figmin XR)",
+  "author": "Figmin XR",
+  "thumbnail": "https://i.ytimg.com/vi/OgVS3AwaXtE/hqdefault.jpg"
  }
 }

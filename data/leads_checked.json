@@ -896,6 +896,14 @@
   "status": "covered"
  },
  {
+  "name": "Koizumi Laboratory (UEC) — Ghost in the Refraction",
+  "why": "SIGGRAPH Asia 2026 poster: undistorted mid-air images inside transparent objects. No video found yet.",
+  "link": "https://www.media.lab.uec.ac.jp/",
+  "found_via": "koizumi-lab-uec",
+  "status": "covered",
+  "batch": "latest-2026-12c"
+ },
+ {
   "name": "Clay Weishaar (@wabisabi / Fake Artists)",
   "why": "Influential Spark AR / Lens creator and founder of Fake Artists studio; works live mostly on Instagram, no verified video found this round.",
   "link": "https://www.youtube.com/watch?v=UPQSdOEIH6c",
@@ -3208,6 +3216,14 @@
   "batch": "research-2026-11b"
  },
  {
+  "name": "Tomoki Noguchi & Naoya Koizumi (University of Electro-Communications) — CAST-Table",
+  "why": "SIGGRAPH Asia 2026 Emerging Technologies: a standing mid-air image on a table that people on all sides can see and reach into, next to real objects. No video yet; recheck after the conference (1–4 Dec).",
+  "link": "https://sa2026.conference-schedule.org/?post_type=page&p=15&id=emt_113&sess=sess276",
+  "found_via": "taixu-dreamscape",
+  "status": "covered",
+  "batch": "research-2026-11b"
+ },
+ {
   "name": "Taisei Goto, Toshiro Otsuka & Ryo Ishiyama (Kyushu University) — Monokko",
   "why": "SIGGRAPH Asia 2026 XR: real objects become characters you speak to and stroke, answering with AI-driven behaviour. No video found; pairs well with Object-Agent Twins.",
   "link": "https://sa2026.conference-schedule.org/?post_type=page&p=15&id=xr_206&sess=sess280",
@@ -3268,6 +3284,14 @@
   "why": "SIGGRAPH Asia 2026 Emerging Technologies: deformable immersive environments through attention-aware hand redirection. No video found yet.",
   "link": "https://sa2026.conference-schedule.org/",
   "found_via": "masahiro-ohta",
+  "status": "covered",
+  "batch": "research-2026-fall"
+ },
+ {
+  "name": "Tomoki Noguchi, Naoya Koizumi et al. (UEC) — CAST-Table",
+  "why": "SIGGRAPH Asia 2026 Emerging Technologies: co-located, walk-around mid-air images that work with tangible objects on a table. No 2026 video found yet; the Koizumi lab channel posts mid-air image demos.",
+  "link": "https://sa2026.conference-schedule.org/",
+  "found_via": "hideki-koike",
   "status": "covered",
   "batch": "research-2026-fall"
  },

@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-09 · 791 位创作者 · 3141 件作品
+https://augmented.reality.design · 2026-12-15 · 798 位创作者 · 3155 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -315,6 +315,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 声音在空间里有了位置、形状或身体。
 
 - **Sound Space (SPECS x Imogen Heap)** — Imogen Heap, Snap Inc. (Snapchat Lenses) (2026): 她身体周围的空气变成一台循环录音机，用手和声音来演奏。 https://www.youtube.com/watch?v=U3TG5PbQbXo
+- **String Theory** — Kris Pilcher (2026): 在房间里的两样东西上各捏一下，它们之间的那根弦就能弹。 https://www.youtube.com/watch?v=PXP8xEvCU5o
 - **Ultrasound VR** — Universal Everything (Matt Pyke) (2026): 绘画就是作曲：你在空中画下的每一笔都变成声音，并从你落笔的位置响起。 https://www.youtube.com/watch?v=95_WMsapSuA
 - **Audio Personas** — Sean Follmer (2025): 每个人身上都带着一段专属声音，你还没转头就能听出谁在附近。 https://www.youtube.com/watch?v=l8lis-JPIzA
 - **Sonify Anything** — Laura Schütz (2025): 虚拟的球撞到玻璃、木头还是金属，就发出对应材质的声音。 https://www.youtube.com/watch?v=tN6JE3kNUbk
@@ -404,6 +405,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 一个画框、一扇门或一个洞，通向另一个地方。
 
 - **A picture frame that is a window** — Ian Curtis (2026): 墙上的画框其实是一扇窗，往里看，墙后藏着另一个立体世界。 https://x.com/XRarchitect/status/2052418499516170377
+- **Duo-Gram** — Dino Ignacio (2026): 半折的手机变成一个转角，里面坐着一个三维物体。 https://x.com/dhaveedsc3/status/2130281279275082098
 - **Unbounded: Object–Boundary Interaction in Mixed Reality** — Zhuoyue Lyu (2026): 一个球滚下真实的桌子，又穿过真实的地板继续往下掉，好像每个表面都只是一条可以关掉的边界。 https://www.youtube.com/watch?v=FL3hmRgtYUM
 - **Wormhole Electric Co.** — 4th Wall Breakers (2026): 把手伸进一个洞，它从房间另一头的洞里伸出来。 https://www.youtube.com/watch?v=FTEMNRUusLQ
 - **Pic Seeker** — Calvin Dong (Thanh Hung Dong) (2025): 一张照片在房间里挖出一个洞，下一位玩家要找到能把它补上的真实位置。 https://vimeo.com/1134588237
@@ -1191,6 +1193,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Snap2VoxelAR** — Takashi Yoshinaga (2026): 拍张照，拿回一个积木版的世界。 https://www.youtube.com/watch?v=57gkK-xGxKQ
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): 把故事说出来，房间的墙就变成故事本身。 https://www.youtube.com/watch?v=ckCtta27LJQ
 - **Tap to launch orbs into a generated world** — Ian Curtis (2026): 把 AI 生成的 3D 世界叠在真实房间里，点一下就向其中发射光球。 https://x.com/XRarchitect/status/2077641433855795594
+- **Text2Makeup-DPM** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): 用语言描述一个妆容，它就出现在你自己的皮肤上，视线不必从脸上移到控制面板。 https://www.youtube.com/watch?v=cLBuHtueDeE
 - **Turn your memories into 3D Gaussian splats** — Takashi Yoshinaga (2026): 一张旧照片变成可以探头进去看的地方。 https://www.youtube.com/watch?v=5nlFjTWZSE8
 - **Augmented Reading (National Library Board Singapore)** — LePub Singapore (LeGarage), Snap Inc. (Snapchat Lenses) (2025): 依旧读纸质书，但让故事随着阅读的进度在书的周围显现、发出声音。 https://www.youtube.com/watch?v=5kQkCL-YKns
 - **Bringing an action figure to life in AR** — Stijn Spanhove (2025): 给玩具拍张照，它就从包装盒里走出来，成为会动的 AR 角色。 https://x.com/stspanho/status/1910708661279773101
@@ -1565,6 +1568,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 把光当作材料：可以走进去的房间、天空和光体。
 
 - **Aeolus** — Studio DRIFT (2026): 用光来画风：玻璃棒一动不动，但流动的光波让整个房间像在你身边呼吸。 https://www.youtube.com/watch?v=cmjdXM5MCRk
+- **Good Vibrations** — Paul Friedlander (2026): 一根运动的弦加上掐准时间的光，就足以在空中画出看似有实体的形状，不需要屏幕，也不需要头显。 https://www.youtube.com/watch?v=tDJ_CngqXqA
 - **SATELLITES** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2026): 雾气中一条移动的光线，就足以雕刻出一整片空间。 https://www.youtube.com/watch?v=1YHLR-DXUlM
 - **WATERLICHT** — Studio Roosegaarde (Daan Roosegaarde) (2026): 把一条看不见的水位线按真实尺度画在人们头顶的空中，海平面上升的数字就变成了一群人置身其中的体验。 https://www.youtube.com/watch?v=rMI2JHg6dLo
 - **Lucida** — Lachlan Turczan (2025): 让光变成一种可以触摸和塑形的材料。 https://www.youtube.com/watch?v=Rne2JgYM0s8
@@ -2586,6 +2590,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 
 - **DouBall** — Ping-Hsuan Han — XR Lab, National Taipei University of Technology (2026): 通过共用的道具把两个玩家的身体“交叉接线”，让合作在物理上无法回避。 https://www.youtube.com/watch?v=oMhnSTKf2ak
 - **Primordial Reality** — Taisuke Murakami (2026): 想像婴儿那样看世界，得先有婴儿的身体：先改变穿戴者的比例和限制，再改变画面。 https://www.youtube.com/watch?v=b6EBdX2vrSc
+- **RELATIONAL TIME – Life Beyond Simulation** — Daito Manabe / Rhizomatiks (2026): 一个有自己时间的房间：观众离开后作品还在继续活着，所以没有人会两次走进同一个世界。 https://www.youtube.com/watch?v=7IvhMJ1nGr4
 - **Shifting Connections** — Tung-Yen Chou (Very Theatre) (2026): 把人与人之间的距离画出来：当每个身体只是几个点、每一次靠近都是一条线，一群人就能看见自己的关系在变化。 https://www.youtube.com/watch?v=N7DsIXusBOg
 - **Voooooo---Peeeeee---** — Ubac Studio (Jiyun Park & Hyeunjoo Woo) (2026): 让虚拟空间的体积压在你的胸口：空间不只是画面，而是一种呼吸的感觉。 https://www.youtube.com/watch?v=hHkrGsmv1Oo
 - **EchoVision (Ars Electronica Deep Space 8K edition)** — Jiabao Li, Botao 'Amber' Hu (2025): 在巨大的墙面和地面上，把观众的叫声变成蝙蝠的回声定位波 https://www.youtube.com/watch?v=W0TSj-LilLw
@@ -4705,6 +4710,15 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 关键技术: iPhone 的 TrueDepth/LiDAR 深度和颜色连同设备位姿一起以点云形式串流；按下按钮时，当前点云按拍摄时的位姿复制进一个常驻缓存，还可以开关透视，与真实房间对比。
 - 课堂练习: 把一部手机的摄像头画面串流到另一台设备上，观看者每点一下，就把当前画面冻结成一张悬浮照片，放在共享 AR 空间中发送者当时的位置和朝向上。变体：让冻结的画面在一分钟内逐渐淡去，远方的地方只以“最近几眼”的痕迹存在。
 
+#### Live Color Point Clouds from XREAL AURA — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=-2wcH103rgE
+- 交互类型: 空间理解, 多人与社交
+- 平台与技术: 头显, 可穿戴, XREAL AURA, Android XR, Unity, RGB-D streaming, point cloud
+- 创意点子: 你戴着看世界的眼镜，也可以是把你所在的空间以三维形式发给别人的相机。
+- 作品内容: 把 XREAL AURA 眼镜既当显示器、又当三维相机来用。眼镜把面前场景的彩色点云连同自己的位置和朝向实时传给一台 PC 和另一台 AR 设备。把眼镜挂在显示器上，它就把主人和他的猫拍成一团三维的点；在 AR 里，他把某一刻“钉”在原地，绕着它走，从别的角度去看。
+- 关键技术: 眼镜的彩色图像和深度图被反投影成带颜色的三维点，连同设备位姿通过网络发送；接收端按真实尺寸绘制，“钉住”功能则把收到的某一帧固定在世界坐标里。
+- 课堂练习: 用手边的设备（iPhone LiDAR 加 Record3D、Quest 或 Kinect）采集一帧带颜色的深度数据，以点云形式发给第二台设备，在 AR 里按真实尺寸显示。变体：加一个“钉住”按钮，把某一刻定格在原地，让观看者可以绕着它走，而实时画面在旁边继续。
+
 #### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
 - 视频: https://www.youtube.com/watch?v=O7LS4NdFOfQ
 - 交互类型: 信息与界面, 手势与身体
@@ -5230,6 +5244,138 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 关键技术: 一套可快速搭建的巡演设备投影影像，由 Mondot 用自己的软件现场操控，很可能是随乐谱手动驱动粒子和笔刷系统。
 - 课堂练习: 选一首短钢琴曲，写一份“影像乐谱”：三种视觉行为对应三个控制旋钮，然后配合录音现场演奏影像，直到两者像一首二重奏。变体：把录音换成看不到屏幕的现场乐手。
 
+### Daito Manabe / Rhizomatiks
+
+*艺术家、程序员、DJ；Rhizomatiks 联合创始人*
+
+Daito Manabe（真锅大度）与 Rhizomatiks（与 Motoi Ishibashi、编舞家 MIKIKO / ELEVENPLAY 合作）打造融合无人机、投影、动作捕捉和 AR 转播的现场演出，包括 Perfume 的舞台表演和 2016 年里约奥运会闭幕式上的东京交接仪式。
+
+#### particles — Daito Manabe / Rhizomatiks (2011)
+- 视频: https://www.youtube.com/watch?v=OcDec4RRavA
+- 交互类型: 感知与视觉艺术, 实体物件
+- 平台与技术: 桌面, LEDs, wireless control, rail, position tracking
+- 创意点子: 给运动物体上的灯定好时机，就能画出并不存在的体积——这是视觉暂留效果的实体版本，AR 可以借助追踪物体进一步扩展。
+- 作品内容: 内置 LED 的小球沿一条大型螺旋轨道滚动，并在精确计算的时刻闪烁，于是光点在黑暗中画出漂浮的形状和残影。
+- 关键技术: 系统追踪或预测每个球在轨道上的位置，当它经过属于目标三维形状的点时，通过无线控制点亮它的 LED。
+- 课堂练习: 在 AR 中把一个虚拟灯附着在被追踪的真实滚球或玩具火车上，只在它穿过一个看不见的三维形状表面时点亮，并留下短暂的轨迹。变体：让观众用语音指令选择形状。
+
+#### Nosaj Thing 'Eclipse/Blue' music video — Daito Manabe / Rhizomatiks (2013)
+- 视频: https://www.youtube.com/watch?v=_woNBiIyOKI
+- 交互类型: 投影增强, 手势与身体, 表演与舞台
+- 平台与技术: 投影, motion capture, projection mapping, openFrameworks
+- 创意点子: 动作捕捉驱动的投影随舞者身体实时变形
+- 作品内容: 一位舞者在由动作捕捉驱动的实时投影图形中起舞，影像实时包裹着她的身体和整个空间。
+- 关键技术: 对舞者进行动作捕捉，驱动 openFrameworks 实时生成图形，投影到舞台和她的身体上；投影仪已与动作捕捉空间完成标定。
+- 课堂练习: 用 Kinect 或 MediaPipe Pose 追踪一个人，把线条和粒子投影到他身后的墙上并随动作变形；变体：让图形只在人静止时出现，动作越快画面越消散。
+
+#### Perfume at Cannes Lions — Daito Manabe / Rhizomatiks (2013)
+- 视频: https://www.youtube.com/watch?v=UbLLIhCvTQ8
+- 交互类型: 表演与舞台, 投影增强, 手势与身体
+- 平台与技术: 投影, motion capture, projection mapping, 3D scanning
+- 创意点子: 偶像团体在舞台上推动半透明幕布，实时投影与她们的动作融为一体。
+- 作品内容: Perfume 在舞台上一边表演一边推动半透明屏幕；借助动作捕捉和对场馆的三维扫描，投影实时映射到屏幕和舞者身上，舞台与虚拟空间融为一体。
+- 关键技术: 光学动作捕捉追踪移动的屏幕和舞者，场馆的三维扫描定义出一个虚拟舞台，投影仪的渲染在其中逐帧更新，确保画面始终映射在移动的表面上。
+- 课堂练习: 给一块手持白板贴上 ArUco 或 AR 标记，用摄像头追踪它的位置，投影仪把画面始终投在移动的白板上，编一段 1 分钟的舞；变体：两块板靠近时画面会从一块“流”到另一块。
+
+#### Seamless MR (hanacam test) — Daito Manabe / Rhizomatiks (2014)
+- 视频: https://www.youtube.com/watch?v=FPMkIWUTVXo
+- 交互类型: 感知与视觉艺术, 空间理解
+- 平台与技术: 桌面, camera tracking, real-time compositing
+- 创意点子: 追踪摄像机把CG无缝合成进实景的MR实验
+- 作品内容: 一次无缝混合现实影像测试：被追踪的摄像机把 CG 实时合成进实景画面。
+- 关键技术: 被追踪的摄像机（通过编码器或光学追踪）向渲染引擎实时提供位姿，引擎中的虚拟摄像机与之同步，使 CG 能无漂移地抠像并合成进实时画面。
+- 课堂练习: 用手机 ARKit 位姿作为虚拟摄像机，在 Unity 中把一个 CG 物体合成到实景视频里，并对比加与不加阴影、遮挡的真实感差异；变体：让 CG 物体只在画面边缘“偷看”，制造若隐若现的存在感。
+
+#### border (Rhizomatiks Research x ELEVENPLAY) — Daito Manabe / Rhizomatiks (2015)
+- 视频: https://www.youtube.com/watch?v=DdYw3ZZ0XLQ
+- 交互类型: 表演与舞台, 传送门与世界替换, 感知与视觉艺术
+- 平台与技术: 头显, HMD, robotic wheelchairs, motion capture
+- 创意点子: 坐着自动轮椅戴头显，真假舞者在眼前交错
+- 作品内容: 观众坐在自动轮椅上、戴着头显，眼前的画面把真人舞者和虚拟舞者混在一起，让人分不清哪些身体是真实的。
+- 关键技术: 动作捕捉系统在同一坐标系中同时追踪观众的轮椅和真人舞者，使 HMD 渲染的虚拟舞者和场景与实体舞台精确对齐。
+- 课堂练习: 用 HoloKit 或手机 AR 在教室里放一个虚拟舞者，让观看者坐在带轮椅子上被同学推着走固定路线，真人舞者和虚拟舞者交替出现；变体：观看者看不到真人舞者什么时候替换了虚拟的，事后让他猜。
+
+#### drone + AR test — Daito Manabe / Rhizomatiks (2015)
+- 视频: https://www.youtube.com/watch?v=Wvr81vk2STU
+- 交互类型: 感知与视觉艺术, 表演与舞台
+- 平台与技术: 桌面, drones, motion capture, AR compositing
+- 创意点子: 给飞行中的无人机实时叠加AR图形
+- 作品内容: 一系列测试：追踪飞行中的无人机，并实时把 AR 图形合成到它们身上，为无人机现场表演中的 AR 效果做预演。
+- 关键技术: 光学动作捕捉（例如贴在无人机上的回射标记点）获取每架无人机的 6DoF 位姿，驱动附着在其上的 CG，并合成进被追踪的摄像机画面。
+- 课堂练习: 在一个遥控小车或手持物体上贴图像标记，用 AR 图像追踪给它叠加翅膀、尾迹等图形；变体：让尾迹记录它移动的完整路径，最后形成一幅“运动绘画”。
+
+#### Dynamic VR Display — Daito Manabe / Rhizomatiks (2016)
+- 视频: https://www.youtube.com/watch?v=G7ZQ4KiX1JE
+- 交互类型: 感知与视觉艺术, 注视
+- 平台与技术: 桌面, head tracking, motion capture
+- 创意点子: 跟踪观看者头部位置实时重绘画面，让平面屏幕与实物融成立体空间。
+- 作品内容: 一套头部追踪显示装置，根据观看者眼睛的位置实时重新渲染 3D 图形，让平面屏幕与实体物体组合在一起时，看起来像一个连续的立体空间。
+- 关键技术: 头部追踪数据输入离轴（非对称视锥）投影，使每块显示屏都从观看者眼睛的位置渲染场景，让平面屏幕像是通往同一个一致 3D 空间的窗口。
+- 课堂练习: 用 MediaPipe Face Mesh 估计头部位置，在 three.js 里做离轴投影，让笔记本屏幕变成一个有深度的“窗口盒子”；变体：盒子里放一个只有从特定角度看才能拼完整的物体或文字。
+
+#### Fencing Visualized — Daito Manabe / Rhizomatiks (2016)
+- 视频: https://www.youtube.com/watch?v=h2DXCAWI8gU
+- 交互类型: 信息与界面, 表演与舞台
+- 平台与技术: 桌面, computer vision, AR broadcast
+- 创意点子: 把剑尖轨迹实时叠加在直播画面上，让看不清的击剑变得可见
+- 作品内容: 一套 AR 体育转播系统，追踪击剑剑尖并把其运动轨迹绘制在直播画面上，让观众能够看清快速的交锋。
+- 关键技术: 计算机视觉（可能是基于深度学习的多相机无标记追踪）在每一帧中定位剑尖，并把其 3D 轨迹渲染为叠加在转播画面上的拖尾。
+- 课堂练习: 用 MediaPipe Hands 或颜色追踪记录挥动一支彩色笔的轨迹，在视频上叠加渐隐的光带；变体：选一项你熟悉的快速动作（拍球、打字、翻书）做“可视化转播”。
+
+#### live AR system test — Daito Manabe / Rhizomatiks (2016)
+- 视频: https://www.youtube.com/watch?v=B-RHS6Y4Onk
+- 交互类型: 表演与舞台, 空间理解
+- 平台与技术: 桌面, camera tracking, real-time rendering
+- 创意点子: 舞台直播中虚拟图形与真实舞台锁定的实时AR系统
+- 作品内容: 一次面向舞台演出的实时 AR 系统测试，在转播摄像机移动时，虚拟图形始终锚定在实体舞台上。
+- 关键技术: 带追踪功能（编码器或光学方式）的转播摄像机把位姿和镜头数据传给实时引擎，引擎渲染出锚定在舞台上、与摄像机视角匹配的图形。
+- 课堂练习: 用一台手机做“转播机位”，在 Unity AR 中给桌面小舞台加上固定位置的虚拟灯光和布景，另一名同学在舞台上表演；变体：让虚拟布景随表演者的声音大小变化。
+
+#### Fencing tracking and visualization system — Daito Manabe / Rhizomatiks (2017)
+- 视频: https://www.youtube.com/watch?v=3W1_5io-NYQ
+- 交互类型: 信息与界面, 表演与舞台
+- 平台与技术: 桌面, computer vision, deep learning, motion capture
+- 创意点子: 把肉眼看不清的击剑剑尖轨迹实时可视化叠加在转播画面上。
+- 作品内容: 一套 AR 转播系统（与 Dentsu Lab Tokyo 合作），能检测快到肉眼无法看清的击剑剑尖，并实时叠加其运动轨迹；后续版本借助深度学习实现了无标记追踪。
+- 关键技术: 高速相机检测剑尖（最初借助标记，后来改用训练好的深度学习关键点检测器），三角测量出其 3D 位置，并在转播画面上渲染运动轨迹。
+- 课堂练习: 用手机慢动作拍一段挥羽毛球拍或擦白板的动作，用颜色追踪或 MediaPipe 手部点画出高速轨迹叠加到视频上；变体：把轨迹变成一种“书法”，比一比谁挥出的线条最好看。
+
+#### discrete figures (with Kyle McDonald) — Daito Manabe / Rhizomatiks (2018)
+- 视频: https://www.youtube.com/watch?v=hauXQQhwbgM
+- 交互类型: 表演与舞台, 手势与身体, 投影增强
+- 平台与技术: 投影, machine learning, drones, motion capture
+- 创意点子: 机器学习生成的虚拟舞者与真人同台
+- 作品内容: 一场融合舞者、无人机、投影和机器学习“生成舞者”的舞蹈演出，这些生成舞者出现在表演者身旁，也出现在他们身上。
+- 关键技术: 舞者的动作捕捉数据用于训练或驱动机器学习生成的虚拟舞者，这些舞者被渲染进投影，映射到舞台元素和无人机上，而无人机的位置在同一空间中被追踪。
+- 课堂练习: 录下一位同学的舞蹈骨骼数据，在投影里生成一个会“模仿”并逐渐走样的虚拟舞伴，与真人同台；变体：虚拟舞伴每一轮都用上一轮的偏差继续生成，看它离人多远。
+
+#### Squarepusher 'Terminal Slam' music video — Daito Manabe / Rhizomatiks (2020)
+- 视频: https://www.youtube.com/watch?v=GlhV-OKHecI
+- 交互类型: 传送门与世界替换, 地点与城市, 声音
+- 平台与技术: 头显, diminished reality, computer vision
+- 创意点子: 戴上MR眼镜，涩谷的广告被抹去并替换成音乐视觉
+- 作品内容: 透过混合现实眼镜，涩谷的广告牌和广告被抹去，替换成与音乐同步的故障风视觉（减弱现实）。
+- 关键技术: 减弱现实：分析摄像头画面以检测广告牌区域，对其进行遮罩和图像修补，再替换为与音乐同步的视觉内容，然后重新渲染到头显视野中。
+- 课堂练习: 用手机相机识别并遮住画面里的文字或 logo（颜色分割或图像追踪），用节奏驱动的故障图形填充；变体：把被遮掉的广告换成空白或天空，体验“没有广告的城市”。
+
+#### RELATIONAL TIME – Life Beyond Simulation — Daito Manabe / Rhizomatiks (2026)
+- 视频: https://www.youtube.com/watch?v=7IvhMJ1nGr4
+- 交互类型: 感知与视觉艺术, 手势与身体, 声音
+- 平台与技术: 投影, AI agents, artificial life simulation, multi-projector projection, 57-channel spatial audio
+- 创意点子: 一个有自己时间的房间：观众离开后作品还在继续活着，所以没有人会两次走进同一个世界。
+- 作品内容: Daito Manabe 在台中市立美术馆的个展（2026 年 10 月 3 日至 2027 年 1 月 3 日，策展人 Joel Kwong），三个展厅里都是不断生成的作品。A 展厅里，由 15 个 AI 智能体商议塑造的人工生态系统铺满一面宽 25 米、高 9 米的墙和地面，每晚闭馆后都会模拟出一个新的世界。B、C 展厅的影像随观众的移动实时变化，C 展厅还用到了果蝇神经元连接的图谱。71 只扬声器在三个展厅里播放 57 个声道的空间音频。
+- 关键技术: 由 AI 智能体引导的实时人工生命模拟，通过多台融合的投影机投在墙面和地面上；系统感知观众的位置（很可能用摄像头或深度传感器）来驱动影像，声音则分布在多声道扬声器阵列上。
+- 课堂练习: 在 AR 里把一个小小的人工生命群落（boids 或元胞自动机）放在真实的地面上，并把它的状态连同时间戳存下来，这样应用重新打开时会快进经过关闭期间的那段时间。变体：把人们站过的位置当作食物或障碍，让每一次到访都在第二天的世界里留下痕迹。
+
+#### Timber Timbre — Daito Manabe / Rhizomatiks (2026)
+- 视频: https://www.youtube.com/watch?v=2fwM4jq0W_s
+- 交互类型: 声音, 实体物件, 感知与视觉艺术
+- 平台与技术: 投影, modular synthesizer, plant bioelectric sensor, Claude
+- 创意点子: 植物成为演奏者：它们看不见的生物电信号，在附近人群的扰动下，变成可以听见、看见的东西。
+- 作品内容: 放在 Karimoku 家具打造的木制模块箱里的活植物“演奏”着一台模块合成器：植物电位的细微变化与观众的移动一起塑造着声音和投影画面。2026 年 10 月展出于东京 Karimoku Research Center。
+- 关键技术: 植物上的电极连接定制传感系统，其电位读数与摄像头追踪到的观众动作一起，被映射为模块合成器的控制电压和实时影像；大部分软件和箱体设计是与 Claude 合作完成的。
+- 课堂练习: 用 Makey Makey 或 Arduino 电容输入连接一盆植物，让触摸或靠近叶片时触发声音，再在手机 AR 中围绕植物显示随读数脉动的视觉效果（光环、花粉粒子）。变体：没人靠近时，让植物信号的缓慢漂移来决定节奏。
+
 ### Microsoft Research — Hrvoje Benko & Andy Wilson
 
 *Microsoft Research 雷德蒙德首席研究员（Benko 后任职于 Meta Reality Labs Research）*
@@ -5565,129 +5711,6 @@ Andy Wilson（PlayAnywhere、TouchLight、Surface）与 Hrvoje Benko 在 Microso
 - 作品内容: 与 Google 研究者合作的 IMWUT/UbiComp 2023 系统：表面覆盖回射小球的无源、无电池控制器，可以被一体式 AR 头显进行 3D 追踪。
 - 关键技术: 近红外照明让回射小球在头显相机中呈现为亮点，再通过双目三角测量恢复它们的三维位置。
 - 课堂练习: 在一根棍子上贴回射贴纸，在浏览器里用手机摄像头和闪光灯追踪亮点。变体：把它变成光剑或画笔。
-
-### Daito Manabe / Rhizomatiks
-
-*艺术家、程序员、DJ；Rhizomatiks 联合创始人*
-
-Daito Manabe（真锅大度）与 Rhizomatiks（与 Motoi Ishibashi、编舞家 MIKIKO / ELEVENPLAY 合作）打造融合无人机、投影、动作捕捉和 AR 转播的现场演出，包括 Perfume 的舞台表演和 2016 年里约奥运会闭幕式上的东京交接仪式。
-
-#### particles — Daito Manabe / Rhizomatiks (2011)
-- 视频: https://www.youtube.com/watch?v=OcDec4RRavA
-- 交互类型: 感知与视觉艺术, 实体物件
-- 平台与技术: 桌面, LEDs, wireless control, rail, position tracking
-- 创意点子: 给运动物体上的灯定好时机，就能画出并不存在的体积——这是视觉暂留效果的实体版本，AR 可以借助追踪物体进一步扩展。
-- 作品内容: 内置 LED 的小球沿一条大型螺旋轨道滚动，并在精确计算的时刻闪烁，于是光点在黑暗中画出漂浮的形状和残影。
-- 关键技术: 系统追踪或预测每个球在轨道上的位置，当它经过属于目标三维形状的点时，通过无线控制点亮它的 LED。
-- 课堂练习: 在 AR 中把一个虚拟灯附着在被追踪的真实滚球或玩具火车上，只在它穿过一个看不见的三维形状表面时点亮，并留下短暂的轨迹。变体：让观众用语音指令选择形状。
-
-#### Nosaj Thing 'Eclipse/Blue' music video — Daito Manabe / Rhizomatiks (2013)
-- 视频: https://www.youtube.com/watch?v=_woNBiIyOKI
-- 交互类型: 投影增强, 手势与身体, 表演与舞台
-- 平台与技术: 投影, motion capture, projection mapping, openFrameworks
-- 创意点子: 动作捕捉驱动的投影随舞者身体实时变形
-- 作品内容: 一位舞者在由动作捕捉驱动的实时投影图形中起舞，影像实时包裹着她的身体和整个空间。
-- 关键技术: 对舞者进行动作捕捉，驱动 openFrameworks 实时生成图形，投影到舞台和她的身体上；投影仪已与动作捕捉空间完成标定。
-- 课堂练习: 用 Kinect 或 MediaPipe Pose 追踪一个人，把线条和粒子投影到他身后的墙上并随动作变形；变体：让图形只在人静止时出现，动作越快画面越消散。
-
-#### Perfume at Cannes Lions — Daito Manabe / Rhizomatiks (2013)
-- 视频: https://www.youtube.com/watch?v=UbLLIhCvTQ8
-- 交互类型: 表演与舞台, 投影增强, 手势与身体
-- 平台与技术: 投影, motion capture, projection mapping, 3D scanning
-- 创意点子: 偶像团体在舞台上推动半透明幕布，实时投影与她们的动作融为一体。
-- 作品内容: Perfume 在舞台上一边表演一边推动半透明屏幕；借助动作捕捉和对场馆的三维扫描，投影实时映射到屏幕和舞者身上，舞台与虚拟空间融为一体。
-- 关键技术: 光学动作捕捉追踪移动的屏幕和舞者，场馆的三维扫描定义出一个虚拟舞台，投影仪的渲染在其中逐帧更新，确保画面始终映射在移动的表面上。
-- 课堂练习: 给一块手持白板贴上 ArUco 或 AR 标记，用摄像头追踪它的位置，投影仪把画面始终投在移动的白板上，编一段 1 分钟的舞；变体：两块板靠近时画面会从一块“流”到另一块。
-
-#### Seamless MR (hanacam test) — Daito Manabe / Rhizomatiks (2014)
-- 视频: https://www.youtube.com/watch?v=FPMkIWUTVXo
-- 交互类型: 感知与视觉艺术, 空间理解
-- 平台与技术: 桌面, camera tracking, real-time compositing
-- 创意点子: 追踪摄像机把CG无缝合成进实景的MR实验
-- 作品内容: 一次无缝混合现实影像测试：被追踪的摄像机把 CG 实时合成进实景画面。
-- 关键技术: 被追踪的摄像机（通过编码器或光学追踪）向渲染引擎实时提供位姿，引擎中的虚拟摄像机与之同步，使 CG 能无漂移地抠像并合成进实时画面。
-- 课堂练习: 用手机 ARKit 位姿作为虚拟摄像机，在 Unity 中把一个 CG 物体合成到实景视频里，并对比加与不加阴影、遮挡的真实感差异；变体：让 CG 物体只在画面边缘“偷看”，制造若隐若现的存在感。
-
-#### border (Rhizomatiks Research x ELEVENPLAY) — Daito Manabe / Rhizomatiks (2015)
-- 视频: https://www.youtube.com/watch?v=DdYw3ZZ0XLQ
-- 交互类型: 表演与舞台, 传送门与世界替换, 感知与视觉艺术
-- 平台与技术: 头显, HMD, robotic wheelchairs, motion capture
-- 创意点子: 坐着自动轮椅戴头显，真假舞者在眼前交错
-- 作品内容: 观众坐在自动轮椅上、戴着头显，眼前的画面把真人舞者和虚拟舞者混在一起，让人分不清哪些身体是真实的。
-- 关键技术: 动作捕捉系统在同一坐标系中同时追踪观众的轮椅和真人舞者，使 HMD 渲染的虚拟舞者和场景与实体舞台精确对齐。
-- 课堂练习: 用 HoloKit 或手机 AR 在教室里放一个虚拟舞者，让观看者坐在带轮椅子上被同学推着走固定路线，真人舞者和虚拟舞者交替出现；变体：观看者看不到真人舞者什么时候替换了虚拟的，事后让他猜。
-
-#### drone + AR test — Daito Manabe / Rhizomatiks (2015)
-- 视频: https://www.youtube.com/watch?v=Wvr81vk2STU
-- 交互类型: 感知与视觉艺术, 表演与舞台
-- 平台与技术: 桌面, drones, motion capture, AR compositing
-- 创意点子: 给飞行中的无人机实时叠加AR图形
-- 作品内容: 一系列测试：追踪飞行中的无人机，并实时把 AR 图形合成到它们身上，为无人机现场表演中的 AR 效果做预演。
-- 关键技术: 光学动作捕捉（例如贴在无人机上的回射标记点）获取每架无人机的 6DoF 位姿，驱动附着在其上的 CG，并合成进被追踪的摄像机画面。
-- 课堂练习: 在一个遥控小车或手持物体上贴图像标记，用 AR 图像追踪给它叠加翅膀、尾迹等图形；变体：让尾迹记录它移动的完整路径，最后形成一幅“运动绘画”。
-
-#### Dynamic VR Display — Daito Manabe / Rhizomatiks (2016)
-- 视频: https://www.youtube.com/watch?v=G7ZQ4KiX1JE
-- 交互类型: 感知与视觉艺术, 注视
-- 平台与技术: 桌面, head tracking, motion capture
-- 创意点子: 跟踪观看者头部位置实时重绘画面，让平面屏幕与实物融成立体空间。
-- 作品内容: 一套头部追踪显示装置，根据观看者眼睛的位置实时重新渲染 3D 图形，让平面屏幕与实体物体组合在一起时，看起来像一个连续的立体空间。
-- 关键技术: 头部追踪数据输入离轴（非对称视锥）投影，使每块显示屏都从观看者眼睛的位置渲染场景，让平面屏幕像是通往同一个一致 3D 空间的窗口。
-- 课堂练习: 用 MediaPipe Face Mesh 估计头部位置，在 three.js 里做离轴投影，让笔记本屏幕变成一个有深度的“窗口盒子”；变体：盒子里放一个只有从特定角度看才能拼完整的物体或文字。
-
-#### Fencing Visualized — Daito Manabe / Rhizomatiks (2016)
-- 视频: https://www.youtube.com/watch?v=h2DXCAWI8gU
-- 交互类型: 信息与界面, 表演与舞台
-- 平台与技术: 桌面, computer vision, AR broadcast
-- 创意点子: 把剑尖轨迹实时叠加在直播画面上，让看不清的击剑变得可见
-- 作品内容: 一套 AR 体育转播系统，追踪击剑剑尖并把其运动轨迹绘制在直播画面上，让观众能够看清快速的交锋。
-- 关键技术: 计算机视觉（可能是基于深度学习的多相机无标记追踪）在每一帧中定位剑尖，并把其 3D 轨迹渲染为叠加在转播画面上的拖尾。
-- 课堂练习: 用 MediaPipe Hands 或颜色追踪记录挥动一支彩色笔的轨迹，在视频上叠加渐隐的光带；变体：选一项你熟悉的快速动作（拍球、打字、翻书）做“可视化转播”。
-
-#### live AR system test — Daito Manabe / Rhizomatiks (2016)
-- 视频: https://www.youtube.com/watch?v=B-RHS6Y4Onk
-- 交互类型: 表演与舞台, 空间理解
-- 平台与技术: 桌面, camera tracking, real-time rendering
-- 创意点子: 舞台直播中虚拟图形与真实舞台锁定的实时AR系统
-- 作品内容: 一次面向舞台演出的实时 AR 系统测试，在转播摄像机移动时，虚拟图形始终锚定在实体舞台上。
-- 关键技术: 带追踪功能（编码器或光学方式）的转播摄像机把位姿和镜头数据传给实时引擎，引擎渲染出锚定在舞台上、与摄像机视角匹配的图形。
-- 课堂练习: 用一台手机做“转播机位”，在 Unity AR 中给桌面小舞台加上固定位置的虚拟灯光和布景，另一名同学在舞台上表演；变体：让虚拟布景随表演者的声音大小变化。
-
-#### Fencing tracking and visualization system — Daito Manabe / Rhizomatiks (2017)
-- 视频: https://www.youtube.com/watch?v=3W1_5io-NYQ
-- 交互类型: 信息与界面, 表演与舞台
-- 平台与技术: 桌面, computer vision, deep learning, motion capture
-- 创意点子: 把肉眼看不清的击剑剑尖轨迹实时可视化叠加在转播画面上。
-- 作品内容: 一套 AR 转播系统（与 Dentsu Lab Tokyo 合作），能检测快到肉眼无法看清的击剑剑尖，并实时叠加其运动轨迹；后续版本借助深度学习实现了无标记追踪。
-- 关键技术: 高速相机检测剑尖（最初借助标记，后来改用训练好的深度学习关键点检测器），三角测量出其 3D 位置，并在转播画面上渲染运动轨迹。
-- 课堂练习: 用手机慢动作拍一段挥羽毛球拍或擦白板的动作，用颜色追踪或 MediaPipe 手部点画出高速轨迹叠加到视频上；变体：把轨迹变成一种“书法”，比一比谁挥出的线条最好看。
-
-#### discrete figures (with Kyle McDonald) — Daito Manabe / Rhizomatiks (2018)
-- 视频: https://www.youtube.com/watch?v=hauXQQhwbgM
-- 交互类型: 表演与舞台, 手势与身体, 投影增强
-- 平台与技术: 投影, machine learning, drones, motion capture
-- 创意点子: 机器学习生成的虚拟舞者与真人同台
-- 作品内容: 一场融合舞者、无人机、投影和机器学习“生成舞者”的舞蹈演出，这些生成舞者出现在表演者身旁，也出现在他们身上。
-- 关键技术: 舞者的动作捕捉数据用于训练或驱动机器学习生成的虚拟舞者，这些舞者被渲染进投影，映射到舞台元素和无人机上，而无人机的位置在同一空间中被追踪。
-- 课堂练习: 录下一位同学的舞蹈骨骼数据，在投影里生成一个会“模仿”并逐渐走样的虚拟舞伴，与真人同台；变体：虚拟舞伴每一轮都用上一轮的偏差继续生成，看它离人多远。
-
-#### Squarepusher 'Terminal Slam' music video — Daito Manabe / Rhizomatiks (2020)
-- 视频: https://www.youtube.com/watch?v=GlhV-OKHecI
-- 交互类型: 传送门与世界替换, 地点与城市, 声音
-- 平台与技术: 头显, diminished reality, computer vision
-- 创意点子: 戴上MR眼镜，涩谷的广告被抹去并替换成音乐视觉
-- 作品内容: 透过混合现实眼镜，涩谷的广告牌和广告被抹去，替换成与音乐同步的故障风视觉（减弱现实）。
-- 关键技术: 减弱现实：分析摄像头画面以检测广告牌区域，对其进行遮罩和图像修补，再替换为与音乐同步的视觉内容，然后重新渲染到头显视野中。
-- 课堂练习: 用手机相机识别并遮住画面里的文字或 logo（颜色分割或图像追踪），用节奏驱动的故障图形填充；变体：把被遮掉的广告换成空白或天空，体验“没有广告的城市”。
-
-#### Timber Timbre — Daito Manabe / Rhizomatiks (2026)
-- 视频: https://www.youtube.com/watch?v=2fwM4jq0W_s
-- 交互类型: 声音, 实体物件, 感知与视觉艺术
-- 平台与技术: 投影, modular synthesizer, plant bioelectric sensor, Claude
-- 创意点子: 植物成为演奏者：它们看不见的生物电信号，在附近人群的扰动下，变成可以听见、看见的东西。
-- 作品内容: 放在 Karimoku 家具打造的木制模块箱里的活植物“演奏”着一台模块合成器：植物电位的细微变化与观众的移动一起塑造着声音和投影画面。2026 年 10 月展出于东京 Karimoku Research Center。
-- 关键技术: 植物上的电极连接定制传感系统，其电位读数与摄像头追踪到的观众动作一起，被映射为模块合成器的控制电压和实时影像；大部分软件和箱体设计是与 Claude 合作完成的。
-- 课堂练习: 用 Makey Makey 或 Arduino 电容输入连接一盆植物，让触摸或靠近叶片时触发声音，再在手机 AR 中围绕植物显示随读数脉动的视觉效果（光环、花粉粒子）。变体：没人靠近时，让植物信号的缓慢漂移来决定节奏。
 
 ### Theo Watson
 
@@ -9722,6 +9745,85 @@ Rodrigo Carvalho 以 visiophone 为名，打造让舞者、观众和声音实时
 - 关键技术: 在 Processing 中用 Fisica 物理库模拟粒子，以画中的形状作为碰撞体，再用 MadMapper 把投影对齐到画布上。
 - 课堂练习: 选一张海报或学生的画，在 p5.js + Matter.js 中把主要形状描成碰撞体，把下落的粒子投影映射到画上；变体：用麦克风让房间越吵、粒子越重。
 
+### Chris Harrison — CMU Future Interfaces Group
+
+*卡内基梅隆大学 HCII 教授；Future Interfaces Group（FIGLAB）主任*
+
+Chris Harrison 不断发明新方法，把皮肤、墙面、桌面和各种日常表面变成交互式显示屏与传感器。与 Microsoft Research 合作的 Skinput 和 OmniTouch 将界面投射到身体上，FIGLAB 也持续产出面向身体和环境的 AR 输入技术。
+
+#### Skinput — Chris Harrison — CMU Future Interfaces Group (2010)
+- 视频: https://www.youtube.com/watch?v=g3XPUdW9Ryg
+- 交互类型: 手势与身体, 投影增强
+- 平台与技术: 可穿戴, 投影, bio-acoustic sensing, pico projector
+- 创意点子: 用手臂当触摸屏：轻敲皮肤不同位置就能操作投影在身上的菜单。
+- 作品内容: 一个装有振动传感器的臂环能检测手指在前臂和手上的敲击，微型投影仪则把菜单和游戏直接投射在皮肤上。
+- 关键技术: 臂环上的压电振动传感器捕捉敲击在骨骼和软组织中传播的生物声学信号，再由 SVM 根据频谱特征判断敲击位置。
+- 课堂练习: 把手机贴在前臂上，用加速度计记录敲击手臂不同位置的震动，用 Teachable Machine（声音或自定义特征）训练 3 个位置的分类器，并把菜单投影或显示在手臂上；变体：把敲击换成在桌面、墙面等其他身体外物体上。
+
+#### OmniTouch — Chris Harrison — CMU Future Interfaces Group, Microsoft Research — Hrvoje Benko & Andy Wilson (2011)
+- 视频: https://www.youtube.com/watch?v=Pz17lbjOFn8
+- 交互类型: 手势与身体, 投影增强, 空间理解
+- 平台与技术: 可穿戴, 投影, depth camera, pico projector
+- 创意点子: 肩上的深度相机+投影，把手掌、墙面、笔记本随时变成多点触控屏。
+- 作品内容: 一套戴在肩上的深度相机和投影仪，能随时把手掌、墙面、笔记本和桌面变成多点触控表面。
+- 关键技术: 肩戴式深度相机在深度图像中寻找类似手指的圆柱体，并通过判断指尖是否距其下方表面仅几毫米来确定触摸；同时经过标定的微型投影仪把界面投射到检测到的表面上。
+- 课堂练习: 用深度相机（RealSense、Kinect 或 LiDAR iPhone）检测手指与桌面的深度差来判断触摸，把一个投影键盘放在笔记本或手掌上；变体：让界面自动选择最大的可用平面出现。
+
+#### LightAnchors — Chris Harrison — CMU Future Interfaces Group (2019)
+- 视频: https://www.youtube.com/watch?v=435OSV8Hudw
+- 交互类型: 信息与界面, 实体物件
+- 平台与技术: 手机, computer vision, LED signaling
+- 创意点子: 让设备上的小指示灯'闪'出数据，手机一照就浮现实时标签。
+- 作品内容: 日常设备上闪烁的点光源在广播数据；手机摄像头将其解码，并在恒温器、路由器和汽车上锚定实时 AR 标签。
+- 关键技术: LED 以手机摄像头可检测的频率、按已知前导码模式闪烁；应用在多帧中寻找亮点，把时间上的闪烁模式解码为数据，并在光点的图像位置锚定标签。
+- 课堂练习: 让 Arduino 或另一部手机的屏幕闪烁编码（如 8 位 ID），用手机摄像头逐帧检测亮点并解码，在亮点位置显示对应的 AR 标签；变体：把闪烁的信息做成“秘密消息”，只有扫到的人才能看到。
+
+#### EgoTouch — Chris Harrison — CMU Future Interfaces Group (2024)
+- 视频: https://www.youtube.com/watch?v=7JwgIm1f1ss
+- 交互类型: 手势与身体
+- 平台与技术: 头显, headset cameras, machine learning
+- 创意点子: 只用头显自带摄像头，就能把手臂皮肤变成触控按钮。
+- 作品内容: 利用 AR/VR 头显上现有的摄像头检测你对自己皮肤的触摸，无需额外硬件，就能把手掌和前臂变成按钮和滑块。
+- 关键技术: 一个基于头显相机图像训练的卷积神经网络（CNN）根据皮肤的外观和明暗推断手指是否触碰到手掌或前臂，以及触碰位置，不需要额外的传感器。
+- 课堂练习: 用手机摄像头拍手掌，用 Teachable Machine 训练“触摸/悬停”两类图像，并结合 MediaPipe 指尖位置把手掌分成 4 个按钮；变体：用手掌上的按钮控制 HoloKit 或网页中的一个小游戏。
+
+#### Augmented Real-Audio Reality for HeARables — Chris Harrison — CMU Future Interfaces Group (2026)
+- 视频: https://www.youtube.com/watch?v=vF7AoEsunrY
+- 交互类型: 声音, 感知与视觉艺术
+- 平台与技术: 可穿戴, hearables, passthrough audio, real-time audio processing, psychoacoustics
+- 创意点子: 去增强本来就听得到的东西：物体是真的，动作是真的，只改变它们听起来的样子。
+- 作品内容: Vivian Shen 和 Chris Harrison 的研究，把耳机当作声音的 AR 显示器。系统不是往耳朵里加虚拟声音，而是采集佩戴者周围真实的声音，改动之后立刻播放出来，于是像刷牙这样的真实动作听起来变了样。论文还提出一套分类法，按“看到的”和“听到的”各自是真实、被过滤、被增强还是虚拟来整理各种体验。
+- 关键技术: 带麦克风的可听戴设备把周围的声音透传到耳朵里，实时处理管线在播放前用心理声学的手法改动采集到的信号（具体处理见论文，很可能是滤波和频谱上的改变）。
+- 课堂练习: 用一部手机、有线耳机和一个实时音频应用（Web Audio、Pure Data 或 AUM），把麦克风的声音加上一种实时效果后透传到耳朵里：把脚步声的音调调低，给不脆的零食加上脆响，或者给小房间加上很长的混响。记下声音改变之后，这个动作的感觉有什么不同。变体：只对某一类声音加效果，让世界的其余部分保持原样。
+
+#### GazeTags — Chris Harrison — CMU Future Interfaces Group (2026)
+- 视频: https://www.youtube.com/watch?v=RqhU5rcE2zg
+- 交互类型: 注视, 实体物件, 信息与界面
+- 平台与技术: 可穿戴, infrared LED, IR receiver, ATtiny85, smart glasses, earbuds
+- 创意点子: 不用摄像头也能知道佩戴者在看什么：头朝向哪个物体，哪个物体就应答。
+- 作品内容: 眼镜或耳机朝着你头部面向的方向发出一束很窄的红外光，只有落在光束里的那些硬币大小、约两美元的标签才会回答自己是谁、处于什么状态：花盆报告土壤湿度，水壶报告水温，你还可以看着一盏灯说“关掉”。整个过程不用摄像头。作者为卡内基梅隆大学的 Vimal Mollyn 和 Chris Harrison，发表于 UIST 2026。
+- 关键技术: 头戴设备每隔几秒用一颗 940 nm 红外 LED 发出约 ±20° 的锥形光束；每个标签（ATtiny85 微控制器、红外接收器、红外 LED 和纽扣电池）只有被光束照到才会唤醒，并通过红外回复 16 位 ID 和可选的传感器数据，工作距离可达约 8 米，一颗电池能用一年以上。
+- 课堂练习: 用两块 Arduino 做一个“用头指物”的选择器：把电视遥控套件里的红外 LED 贴在帽子或眼镜上，在三件物品上各放一个红外接收器；接收器一收到编码脉冲，对应的物品就亮起来，或通过笔记本电脑报出自己的名字。测试光束要多窄才能在三件物品中只选中一件。变体：让每件物品不只回答名字，而是回答一个实时传感器数值，比如植物的土壤湿度。
+
+#### Object-Agent Twins (OATs) — Chris Harrison — CMU Future Interfaces Group (2026)
+- 视频: https://www.youtube.com/watch?v=afOTKkJjBKY
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 网页, environmental sensors, embedded display, web app, language model
+- 创意点子: 用角色的情绪而不是数字来呈现物品的状态。
+- 作品内容: 一个带屏幕的小设备夹在日常物品上，比如一盆植物、一台共用冰箱或一台取暖器，屏幕上是一张会动的脸，情绪跟着传感器感知到的情况变化：植物缺水时显得紧张，冰箱没人开时觉得无聊，取暖器对着空房间加热时会沮丧。严格说这不是 AR，却是给真实物品赋予角色的清晰范例。作者为卡内基梅隆大学的 Daehwa Kim 和 Chris Harrison，发表于 UIST 2026。
+- 关键技术: 每个设备带有温度、湿度、运动、水分或土壤、光照和有人与否等传感器；用户在网页上给物品起名并描述它，选出相关的传感器，再修改系统生成的行为模板，之后每当读数变化或每隔一小时，化身的情绪就会重新计算（很可能由语言模型完成）。
+- 课堂练习: 给教室里的一件物品在 AR 中配一张脸：读取一个传感器（micro:bit 的温度或光线数值，或者直接用手机的光线传感器），把三个数值区间对应到三种手绘表情，再用 Lens Studio 或 WebXR 的图像标记让表情浮在物品上。为每种情绪写一句这件物品会说的话。变体：让相邻的两件物品对彼此的情绪作出反应。
+
+#### SoundBubble — Chris Harrison — CMU Future Interfaces Group (2026)
+- 视频: https://www.youtube.com/watch?v=UDyzusbP8C8
+- 源代码: https://github.com/FIGLAB/SoundBubble
+- 交互类型: 声音, 手势与身体, 实体物件
+- 平台与技术: 头显, microphone-array beamforming, hand tracking
+- 创意点子: 在指尖放一个虚拟麦克风，让你摸到的每一个表面都能被“听见”。
+- 作品内容: 头显或眼镜里已有的麦克风被“瞄准”到你的指尖，指尖移到哪里就听到哪里，于是敲桌子、手指划过表面、皮肤与皮肤的摩擦，或者拨动一个无源小部件，都能变成输入。作者 Daehwa Kim 与 Chris Harrison（卡内基梅隆大学 Future Interfaces Group），CHI 2026。
+- 关键技术: 根据手部追踪得到的三维指尖位置，对头显麦克风阵列做波束成形，把手指接触产生的微弱声音从环境噪声中分离出来。
+- 课堂练习: 用手机或笔记本的麦克风，借助 Teachable Machine 的音频模型识别手指在桌上的三种声音（轻敲、刮擦、叩击），并把每一种映射到一个 AR 或屏幕效果。变体：把桌子变成一套鼓，每种声音触发不同的采样。
+
 ### John Craig Freeman
 
 *艺术家；Emerson College 教授；Manifest.AR 创始成员*
@@ -10498,76 +10600,6 @@ Matt Pyke 的工作室为美术馆、品牌和建筑创作数字生命体、人�
 - 作品内容: 一尊铸铁人像站在马盖特 Turner Contemporary 美术馆前的潮间带礁石上，涨潮时被淹没，退潮时完整显露。
 - 关键技术: 实心铸铁人像被固定在前滩礁石上，高度经过选择，使潮差恰好覆盖整个身体。
 - 课堂练习: 从公开 API 获取实时潮汐数据，驱动放在海滩或校园草坪上的 AR 人像周围的虚拟水面；变体：用一条幽灵线在人像上标出六小时后的水位。
-
-### Chris Harrison — CMU Future Interfaces Group
-
-*卡内基梅隆大学 HCII 教授；Future Interfaces Group（FIGLAB）主任*
-
-Chris Harrison 不断发明新方法，把皮肤、墙面、桌面和各种日常表面变成交互式显示屏与传感器。与 Microsoft Research 合作的 Skinput 和 OmniTouch 将界面投射到身体上，FIGLAB 也持续产出面向身体和环境的 AR 输入技术。
-
-#### Skinput — Chris Harrison — CMU Future Interfaces Group (2010)
-- 视频: https://www.youtube.com/watch?v=g3XPUdW9Ryg
-- 交互类型: 手势与身体, 投影增强
-- 平台与技术: 可穿戴, 投影, bio-acoustic sensing, pico projector
-- 创意点子: 用手臂当触摸屏：轻敲皮肤不同位置就能操作投影在身上的菜单。
-- 作品内容: 一个装有振动传感器的臂环能检测手指在前臂和手上的敲击，微型投影仪则把菜单和游戏直接投射在皮肤上。
-- 关键技术: 臂环上的压电振动传感器捕捉敲击在骨骼和软组织中传播的生物声学信号，再由 SVM 根据频谱特征判断敲击位置。
-- 课堂练习: 把手机贴在前臂上，用加速度计记录敲击手臂不同位置的震动，用 Teachable Machine（声音或自定义特征）训练 3 个位置的分类器，并把菜单投影或显示在手臂上；变体：把敲击换成在桌面、墙面等其他身体外物体上。
-
-#### OmniTouch — Chris Harrison — CMU Future Interfaces Group, Microsoft Research — Hrvoje Benko & Andy Wilson (2011)
-- 视频: https://www.youtube.com/watch?v=Pz17lbjOFn8
-- 交互类型: 手势与身体, 投影增强, 空间理解
-- 平台与技术: 可穿戴, 投影, depth camera, pico projector
-- 创意点子: 肩上的深度相机+投影，把手掌、墙面、笔记本随时变成多点触控屏。
-- 作品内容: 一套戴在肩上的深度相机和投影仪，能随时把手掌、墙面、笔记本和桌面变成多点触控表面。
-- 关键技术: 肩戴式深度相机在深度图像中寻找类似手指的圆柱体，并通过判断指尖是否距其下方表面仅几毫米来确定触摸；同时经过标定的微型投影仪把界面投射到检测到的表面上。
-- 课堂练习: 用深度相机（RealSense、Kinect 或 LiDAR iPhone）检测手指与桌面的深度差来判断触摸，把一个投影键盘放在笔记本或手掌上；变体：让界面自动选择最大的可用平面出现。
-
-#### LightAnchors — Chris Harrison — CMU Future Interfaces Group (2019)
-- 视频: https://www.youtube.com/watch?v=435OSV8Hudw
-- 交互类型: 信息与界面, 实体物件
-- 平台与技术: 手机, computer vision, LED signaling
-- 创意点子: 让设备上的小指示灯'闪'出数据，手机一照就浮现实时标签。
-- 作品内容: 日常设备上闪烁的点光源在广播数据；手机摄像头将其解码，并在恒温器、路由器和汽车上锚定实时 AR 标签。
-- 关键技术: LED 以手机摄像头可检测的频率、按已知前导码模式闪烁；应用在多帧中寻找亮点，把时间上的闪烁模式解码为数据，并在光点的图像位置锚定标签。
-- 课堂练习: 让 Arduino 或另一部手机的屏幕闪烁编码（如 8 位 ID），用手机摄像头逐帧检测亮点并解码，在亮点位置显示对应的 AR 标签；变体：把闪烁的信息做成“秘密消息”，只有扫到的人才能看到。
-
-#### EgoTouch — Chris Harrison — CMU Future Interfaces Group (2024)
-- 视频: https://www.youtube.com/watch?v=7JwgIm1f1ss
-- 交互类型: 手势与身体
-- 平台与技术: 头显, headset cameras, machine learning
-- 创意点子: 只用头显自带摄像头，就能把手臂皮肤变成触控按钮。
-- 作品内容: 利用 AR/VR 头显上现有的摄像头检测你对自己皮肤的触摸，无需额外硬件，就能把手掌和前臂变成按钮和滑块。
-- 关键技术: 一个基于头显相机图像训练的卷积神经网络（CNN）根据皮肤的外观和明暗推断手指是否触碰到手掌或前臂，以及触碰位置，不需要额外的传感器。
-- 课堂练习: 用手机摄像头拍手掌，用 Teachable Machine 训练“触摸/悬停”两类图像，并结合 MediaPipe 指尖位置把手掌分成 4 个按钮；变体：用手掌上的按钮控制 HoloKit 或网页中的一个小游戏。
-
-#### GazeTags — Chris Harrison — CMU Future Interfaces Group (2026)
-- 视频: https://www.youtube.com/watch?v=RqhU5rcE2zg
-- 交互类型: 注视, 实体物件, 信息与界面
-- 平台与技术: 可穿戴, infrared LED, IR receiver, ATtiny85, smart glasses, earbuds
-- 创意点子: 不用摄像头也能知道佩戴者在看什么：头朝向哪个物体，哪个物体就应答。
-- 作品内容: 眼镜或耳机朝着你头部面向的方向发出一束很窄的红外光，只有落在光束里的那些硬币大小、约两美元的标签才会回答自己是谁、处于什么状态：花盆报告土壤湿度，水壶报告水温，你还可以看着一盏灯说“关掉”。整个过程不用摄像头。作者为卡内基梅隆大学的 Vimal Mollyn 和 Chris Harrison，发表于 UIST 2026。
-- 关键技术: 头戴设备每隔几秒用一颗 940 nm 红外 LED 发出约 ±20° 的锥形光束；每个标签（ATtiny85 微控制器、红外接收器、红外 LED 和纽扣电池）只有被光束照到才会唤醒，并通过红外回复 16 位 ID 和可选的传感器数据，工作距离可达约 8 米，一颗电池能用一年以上。
-- 课堂练习: 用两块 Arduino 做一个“用头指物”的选择器：把电视遥控套件里的红外 LED 贴在帽子或眼镜上，在三件物品上各放一个红外接收器；接收器一收到编码脉冲，对应的物品就亮起来，或通过笔记本电脑报出自己的名字。测试光束要多窄才能在三件物品中只选中一件。变体：让每件物品不只回答名字，而是回答一个实时传感器数值，比如植物的土壤湿度。
-
-#### Object-Agent Twins (OATs) — Chris Harrison — CMU Future Interfaces Group (2026)
-- 视频: https://www.youtube.com/watch?v=afOTKkJjBKY
-- 交互类型: 实体物件, 信息与界面
-- 平台与技术: 网页, environmental sensors, embedded display, web app, language model
-- 创意点子: 用角色的情绪而不是数字来呈现物品的状态。
-- 作品内容: 一个带屏幕的小设备夹在日常物品上，比如一盆植物、一台共用冰箱或一台取暖器，屏幕上是一张会动的脸，情绪跟着传感器感知到的情况变化：植物缺水时显得紧张，冰箱没人开时觉得无聊，取暖器对着空房间加热时会沮丧。严格说这不是 AR，却是给真实物品赋予角色的清晰范例。作者为卡内基梅隆大学的 Daehwa Kim 和 Chris Harrison，发表于 UIST 2026。
-- 关键技术: 每个设备带有温度、湿度、运动、水分或土壤、光照和有人与否等传感器；用户在网页上给物品起名并描述它，选出相关的传感器，再修改系统生成的行为模板，之后每当读数变化或每隔一小时，化身的情绪就会重新计算（很可能由语言模型完成）。
-- 课堂练习: 给教室里的一件物品在 AR 中配一张脸：读取一个传感器（micro:bit 的温度或光线数值，或者直接用手机的光线传感器），把三个数值区间对应到三种手绘表情，再用 Lens Studio 或 WebXR 的图像标记让表情浮在物品上。为每种情绪写一句这件物品会说的话。变体：让相邻的两件物品对彼此的情绪作出反应。
-
-#### SoundBubble — Chris Harrison — CMU Future Interfaces Group (2026)
-- 视频: https://www.youtube.com/watch?v=UDyzusbP8C8
-- 源代码: https://github.com/FIGLAB/SoundBubble
-- 交互类型: 声音, 手势与身体, 实体物件
-- 平台与技术: 头显, microphone-array beamforming, hand tracking
-- 创意点子: 在指尖放一个虚拟麦克风，让你摸到的每一个表面都能被“听见”。
-- 作品内容: 头显或眼镜里已有的麦克风被“瞄准”到你的指尖，指尖移到哪里就听到哪里，于是敲桌子、手指划过表面、皮肤与皮肤的摩擦，或者拨动一个无源小部件，都能变成输入。作者 Daehwa Kim 与 Chris Harrison（卡内基梅隆大学 Future Interfaces Group），CHI 2026。
-- 关键技术: 根据手部追踪得到的三维指尖位置，对头显麦克风阵列做波束成形，把手指接触产生的微弱声音从环境噪声中分离出来。
-- 课堂练习: 用手机或笔记本的麦克风，借助 Teachable Machine 的音频模型识别手指在桌上的三种声音（轻敲、刮擦、叩击），并把每一种映射到一个 AR 或屏幕效果。变体：把桌子变成一套鼓，每种声音触发不同的采样。
 
 ### Chris O'Shea
 
@@ -11869,6 +11901,102 @@ Schmalstieg 的 Studierstube 研究组和 Wagner 的手持增强现实 Christian
 - 关键技术: 对寺庙内部进行三维扫描，使多台 HoloLens 用户看到的动画妖怪模型具备遮挡效果并处在共享位置上。
 - 课堂练习: 挑一个本地传说，制作或收集一个相关生物模型，用手机 AR 把它藏在学校中最适合故事发生的地方，并带一小组人走一遍；变体：只有灯光调暗时生物才会出现。
 
+### Figmin XR (Overlay)
+
+*混合现实创作应用 Figmin XR 背后的独立团队*
+
+Figmin XR 诞生于 HoloLens，如今登陆 Quest 和 Vision Pro；你可以在其中绘制、收集和编写三维对象的脚本，让它们在你的真实房间中存在并发生碰撞。
+
+#### The Floor Is Lava! — Figmin XR (Overlay) (2023)
+- 视频: https://www.youtube.com/watch?v=aOXpbDBwNyM
+- 交互类型: 空间理解, 游戏与玩法, 感知与视觉艺术
+- 平台与技术: 头显, Figmin XR, Meta Quest 3, scene mesh
+- 创意点子: 把客厅地板变成岩浆，只有家具是安全岛。
+- 作品内容: 在 Quest 3 上使用 Figmin XR，真实客厅的地板被翻滚冒泡的虚拟岩浆覆盖，而家具成了安全的小岛。
+- 关键技术: 在检测到的地面平面上铺设岩浆材质，同时利用场景网格让真实家具保持可见并产生遮挡。
+- 课堂练习: 用手机AR检测地面铺满岩浆材质，并让玩家只能踩在贴有标记的“安全垫”上（图片识别）；变化：岩浆每30秒上涨一次。
+
+#### The Real World Is Your Canvas — Figmin XR (Overlay) (2023)
+- 视频: https://www.youtube.com/watch?v=fA5taYjGwU8
+- 交互类型: 空间绘画与创作, 空间理解
+- 平台与技术: 头显, Figmin XR, Meta Quest 3, spatial anchors
+- 创意点子: 在真实房间的家具间作画，画作永远留在原处。
+- 作品内容: 一位艺术家在 Figmin XR 中围绕真实房间绘制发光的笔触和物体；作品环绕着家具，并固定停留在原处。
+- 关键技术: 将三维笔刷笔触与持久化空间锚点结合，使绘画在不同使用时段之间始终与房间对齐。
+- 课堂练习: 用手机AR绘画App（如Just a Line的继任或Reality Composer）在教室某个角落画3D装置并保存锚点，下节课重新打开；变化：两人在同一锚点上接力完成作品。
+
+#### AI-generated 3D models with Luma Genie in mixed reality — Figmin XR (Overlay) (2024)
+- 视频: https://www.youtube.com/watch?v=PFY1mk4gzjs
+- 交互类型: 空间绘画与创作, 声音
+- 平台与技术: 头显, Figmin XR, Luma Genie, text-to-3D
+- 创意点子: 说出一个物体，一分钟后把它放在你真实的桌子上。
+- 作品内容: 在 Figmin XR 内置浏览器里，用户用文字提示通过 Luma Genie 生成三维模型，并直接放进自己的混合现实场景。
+- 关键技术: 文生三维服务（Luma Genie）返回带贴图的网格，通过应用内浏览器导入混合现实场景。
+- 课堂练习: 用免费文生三维工具为一个小故事生成三件道具，用 WebAR 摆在桌上。变体：每件道具都必须由另一件道具说的一句台词生成。
+
+#### Figmin XR: Create, Collect & Play — Figmin XR (Overlay) (2024)
+- 视频: https://www.youtube.com/watch?v=MB8DaHEioEc
+- 交互类型: 空间绘画与创作, 空间理解, 游戏与玩法
+- 平台与技术: 头显, Figmin XR, Meta Quest 3, physics
+- 创意点子: 在混合现实里创作、收藏并玩你的3D作品。
+- 作品内容: 这款应用的预告片：用户可以绘制草图、导入 3D 模型、制作动画，并在混合现实中把受物理驱动的作品玩起来，让它们在真实房间里弹来弹去。
+- 关键技术: 整合了草图绘制、模型导入、动画制作，以及一个把房间网格用作碰撞体的物理引擎。
+- 课堂练习: 用手机AR导入同学各自扫描的小物件模型，在桌上组成一个“混合现实收藏馆”并让它们受物理影响掉落；变化：每件作品配一段语音介绍。
+
+#### AI-powered scripting: a school of fish — Figmin XR (Overlay) (2025)
+- 视频: https://www.youtube.com/watch?v=o_bxxVkN1Ag
+- 交互类型: 游戏与玩法, 空间理解
+- 平台与技术: 头显, Figmin XR, LLM, scripting API
+- 创意点子: 不只是物体，连行为也可以用一句话生成。
+- 作品内容: 一群在真实房间里游动的鱼，完全由 AI 生成的脚本控制，预告了“描述行为就能让它活过来”的功能。
+- 关键技术: 大语言模型针对 Figmin 的 API 写出群集（boids 类）脚本，驱动大量鱼在房间空间内游动。
+- 课堂练习: 请大语言模型写一段 three.js 的 boids 群集脚本，在 WebXR 中让 50 只纸鸟绕教室飞。变体：让鸟群避开有人站着的地方。
+
+#### AI-scripted Playable Character — Figmin XR (Overlay) (2025)
+- 视频: https://www.youtube.com/watch?v=z1DbE2WMZRg
+- 交互类型: 游戏与玩法, 空间理解, 空间绘画与创作
+- 平台与技术: 头显, Figmin XR, scripting API, LLM code generation
+- 创意点子: 用AI写脚本，让一个小机器人在你房间里跑跳玩耍。
+- 作品内容: 一个可爱的机器人角色在真实房间里走、跑、跳、做表情，它的行为完全由 AI 通过 Figmin 的脚本 API 编写。
+- 关键技术: 大语言模型针对应用的 API 生成类 Lua 脚本，驱动角色的动画状态以及与房间网格的碰撞。
+- 课堂练习: 让学生用ChatGPT生成一个Unity/Reality Composer行为脚本，使AR小角色在桌上巡逻并在碰到真实杯子时跳起；变化：用自然语言临时修改角色性格。
+
+#### ChatGPT 5 writing mixed-reality scripts in Figmin XR — Figmin XR (Overlay) (2025)
+- 视频: https://www.youtube.com/watch?v=eY-538AArdI
+- 交互类型: 游戏与玩法, 空间绘画与创作
+- 平台与技术: 头显, Figmin XR, GPT-5, scripting API
+- 创意点子: 描述一种行为，房间里的一个物体就开始照做。
+- 作品内容: 把一个经典的 AI 编程挑战带进三维：GPT-5 为 Figmin XR 的脚本 API 写代码，结果作为交互物体在用户房间里运行。
+- 关键技术: 大语言模型针对 Figmin 的公开 API 生成脚本代码，代码被装入物体并在混合现实场景中执行。
+- 课堂练习: 把一个很小的 AR 脚本 API 文档（旋转、移动、变色）交给大语言模型，让它写弹球脚本，在 WebXR 中运行。变体：全班只写提示不写代码，比谁的物理最奇怪。
+
+#### Mixed Reality RC Airplane — Figmin XR (Overlay) (2025)
+- 视频: https://www.youtube.com/watch?v=-jNwln2vMAg
+- 交互类型: 游戏与玩法, 空间理解
+- 平台与技术: 头显, Figmin XR, scripting API, LLM
+- 创意点子: AI生成的遥控飞机在客厅里飞行，会撞上真实墙壁。
+- 作品内容: 一架由 AI 生成、代码完全由大语言模型编写的模型飞机，在玩家操控下绕着客厅飞行，还会撞上真实的墙壁。
+- 关键技术: 把房间网格用作碰撞体，并由大语言模型编写飞行脚本，把控制器输入映射为升力、推力和滚转。
+- 课堂练习: 用手机陀螺仪控制AR中的纸飞机在教室飞行，撞到检测到的墙面就坠落；变化：设置穿过真实门框的“环”作为赛道。
+
+#### AI Agent Vision: rebuilding a photo as an XR sketch — Figmin XR (Overlay) (2026)
+- 视频: https://www.youtube.com/watch?v=Sbk1b6-lcK8
+- 交互类型: 空间绘画与创作, 空间理解
+- 平台与技术: 头显, Figmin XR, Claude, Codex, scripting API
+- 创意点子: 一个从照片出发、在你身边画三维草图的 AI 智能体。
+- 作品内容: 把一张小木屋照片给 Claude 看，它在 Figmin XR 里把小屋重建成可完全编辑的三维草图，并放在混合现实中；同一任务还对比了 Claude 和 Codex。
+- 关键技术: 具备视觉能力的大语言模型智能体读图后调用 Figmin 的脚本 API，放置并塑形基础笔画，得到可编辑的几何体而不是固定网格。
+- 课堂练习: 给 AI 模型一张照片，让它把物体描述成 10 个基础形体（方块、圆柱）及其位置，用 A-Frame 在 AR 中摆出来。变体：让它按小孩子的搭法来搭同一个东西。
+
+#### Origami XR — Figmin XR (Overlay) (2026)
+- 视频: https://www.youtube.com/watch?v=OgVS3AwaXtE
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 头显, Meta Quest, Figmin XR, passthrough, 3D folding animation
+- 创意点子: 教人做手工，最好的说明书是就在你手边、按你自己的节奏播放的三维示范。
+- 作品内容: 一位住在 Meta Quest 里的混合现实折纸老师，用 Figmin XR 制作。一张虚拟的纸浮在你真实的桌子上方，一步一步地自己折起来，每一步配一句简短的文字说明，你手里拿着真的纸跟着折。作品库里有 100 多个模型，从纸鹤到会跳的青蛙。
+- 关键技术: 每个模型都是一段分步骤的三维折叠动画，放在透视画面里工作台面的上方，有一块面板用来选择模型，还有播放、暂停和后退的控制；应用本身是在 Figmin XR 里制作的。
+- 课堂练习: 选一个只有五步的简单折纸，做一个 AR 向导：一张虚拟的纸浮在桌面上方，每次播放一步，有“下一步”和“上一步”的控制（捏合手势或点击屏幕）。找一个从没折过这个模型的人来测试。变体：让学习者把虚拟的纸直接叠在真纸上，比较哪种位置更容易跟着做。
+
 ### Keiichi Matsuda
 
 *设计师、电影人；Liquid City 创始人*
@@ -12992,93 +13120,6 @@ Apple 的 ARKit 和 visionOS 团队发布了首款多人 ARKit 示例游戏 Swif
 - 关键技术: 感知模块检测物体和人，视觉语言模型为候选界面位置的环境与社交适宜度打分，优化模块据此计算最终布局。
 - 课堂练习: 在 Quest 透视或手机 AR 应用中放三个虚拟面板，每隔几秒把相机画面和面板位置发给视觉语言模型，询问哪个面板挡住了重要的东西，然后移动那个面板。变体：加上“面板绝不能遮住人脸”的规则，在拥挤的走廊里测试。
 
-### Figmin XR (Overlay)
-
-*混合现实创作应用 Figmin XR 背后的独立团队*
-
-Figmin XR 诞生于 HoloLens，如今登陆 Quest 和 Vision Pro；你可以在其中绘制、收集和编写三维对象的脚本，让它们在你的真实房间中存在并发生碰撞。
-
-#### The Floor Is Lava! — Figmin XR (Overlay) (2023)
-- 视频: https://www.youtube.com/watch?v=aOXpbDBwNyM
-- 交互类型: 空间理解, 游戏与玩法, 感知与视觉艺术
-- 平台与技术: 头显, Figmin XR, Meta Quest 3, scene mesh
-- 创意点子: 把客厅地板变成岩浆，只有家具是安全岛。
-- 作品内容: 在 Quest 3 上使用 Figmin XR，真实客厅的地板被翻滚冒泡的虚拟岩浆覆盖，而家具成了安全的小岛。
-- 关键技术: 在检测到的地面平面上铺设岩浆材质，同时利用场景网格让真实家具保持可见并产生遮挡。
-- 课堂练习: 用手机AR检测地面铺满岩浆材质，并让玩家只能踩在贴有标记的“安全垫”上（图片识别）；变化：岩浆每30秒上涨一次。
-
-#### The Real World Is Your Canvas — Figmin XR (Overlay) (2023)
-- 视频: https://www.youtube.com/watch?v=fA5taYjGwU8
-- 交互类型: 空间绘画与创作, 空间理解
-- 平台与技术: 头显, Figmin XR, Meta Quest 3, spatial anchors
-- 创意点子: 在真实房间的家具间作画，画作永远留在原处。
-- 作品内容: 一位艺术家在 Figmin XR 中围绕真实房间绘制发光的笔触和物体；作品环绕着家具，并固定停留在原处。
-- 关键技术: 将三维笔刷笔触与持久化空间锚点结合，使绘画在不同使用时段之间始终与房间对齐。
-- 课堂练习: 用手机AR绘画App（如Just a Line的继任或Reality Composer）在教室某个角落画3D装置并保存锚点，下节课重新打开；变化：两人在同一锚点上接力完成作品。
-
-#### AI-generated 3D models with Luma Genie in mixed reality — Figmin XR (Overlay) (2024)
-- 视频: https://www.youtube.com/watch?v=PFY1mk4gzjs
-- 交互类型: 空间绘画与创作, 声音
-- 平台与技术: 头显, Figmin XR, Luma Genie, text-to-3D
-- 创意点子: 说出一个物体，一分钟后把它放在你真实的桌子上。
-- 作品内容: 在 Figmin XR 内置浏览器里，用户用文字提示通过 Luma Genie 生成三维模型，并直接放进自己的混合现实场景。
-- 关键技术: 文生三维服务（Luma Genie）返回带贴图的网格，通过应用内浏览器导入混合现实场景。
-- 课堂练习: 用免费文生三维工具为一个小故事生成三件道具，用 WebAR 摆在桌上。变体：每件道具都必须由另一件道具说的一句台词生成。
-
-#### Figmin XR: Create, Collect & Play — Figmin XR (Overlay) (2024)
-- 视频: https://www.youtube.com/watch?v=MB8DaHEioEc
-- 交互类型: 空间绘画与创作, 空间理解, 游戏与玩法
-- 平台与技术: 头显, Figmin XR, Meta Quest 3, physics
-- 创意点子: 在混合现实里创作、收藏并玩你的3D作品。
-- 作品内容: 这款应用的预告片：用户可以绘制草图、导入 3D 模型、制作动画，并在混合现实中把受物理驱动的作品玩起来，让它们在真实房间里弹来弹去。
-- 关键技术: 整合了草图绘制、模型导入、动画制作，以及一个把房间网格用作碰撞体的物理引擎。
-- 课堂练习: 用手机AR导入同学各自扫描的小物件模型，在桌上组成一个“混合现实收藏馆”并让它们受物理影响掉落；变化：每件作品配一段语音介绍。
-
-#### AI-powered scripting: a school of fish — Figmin XR (Overlay) (2025)
-- 视频: https://www.youtube.com/watch?v=o_bxxVkN1Ag
-- 交互类型: 游戏与玩法, 空间理解
-- 平台与技术: 头显, Figmin XR, LLM, scripting API
-- 创意点子: 不只是物体，连行为也可以用一句话生成。
-- 作品内容: 一群在真实房间里游动的鱼，完全由 AI 生成的脚本控制，预告了“描述行为就能让它活过来”的功能。
-- 关键技术: 大语言模型针对 Figmin 的 API 写出群集（boids 类）脚本，驱动大量鱼在房间空间内游动。
-- 课堂练习: 请大语言模型写一段 three.js 的 boids 群集脚本，在 WebXR 中让 50 只纸鸟绕教室飞。变体：让鸟群避开有人站着的地方。
-
-#### AI-scripted Playable Character — Figmin XR (Overlay) (2025)
-- 视频: https://www.youtube.com/watch?v=z1DbE2WMZRg
-- 交互类型: 游戏与玩法, 空间理解, 空间绘画与创作
-- 平台与技术: 头显, Figmin XR, scripting API, LLM code generation
-- 创意点子: 用AI写脚本，让一个小机器人在你房间里跑跳玩耍。
-- 作品内容: 一个可爱的机器人角色在真实房间里走、跑、跳、做表情，它的行为完全由 AI 通过 Figmin 的脚本 API 编写。
-- 关键技术: 大语言模型针对应用的 API 生成类 Lua 脚本，驱动角色的动画状态以及与房间网格的碰撞。
-- 课堂练习: 让学生用ChatGPT生成一个Unity/Reality Composer行为脚本，使AR小角色在桌上巡逻并在碰到真实杯子时跳起；变化：用自然语言临时修改角色性格。
-
-#### ChatGPT 5 writing mixed-reality scripts in Figmin XR — Figmin XR (Overlay) (2025)
-- 视频: https://www.youtube.com/watch?v=eY-538AArdI
-- 交互类型: 游戏与玩法, 空间绘画与创作
-- 平台与技术: 头显, Figmin XR, GPT-5, scripting API
-- 创意点子: 描述一种行为，房间里的一个物体就开始照做。
-- 作品内容: 把一个经典的 AI 编程挑战带进三维：GPT-5 为 Figmin XR 的脚本 API 写代码，结果作为交互物体在用户房间里运行。
-- 关键技术: 大语言模型针对 Figmin 的公开 API 生成脚本代码，代码被装入物体并在混合现实场景中执行。
-- 课堂练习: 把一个很小的 AR 脚本 API 文档（旋转、移动、变色）交给大语言模型，让它写弹球脚本，在 WebXR 中运行。变体：全班只写提示不写代码，比谁的物理最奇怪。
-
-#### Mixed Reality RC Airplane — Figmin XR (Overlay) (2025)
-- 视频: https://www.youtube.com/watch?v=-jNwln2vMAg
-- 交互类型: 游戏与玩法, 空间理解
-- 平台与技术: 头显, Figmin XR, scripting API, LLM
-- 创意点子: AI生成的遥控飞机在客厅里飞行，会撞上真实墙壁。
-- 作品内容: 一架由 AI 生成、代码完全由大语言模型编写的模型飞机，在玩家操控下绕着客厅飞行，还会撞上真实的墙壁。
-- 关键技术: 把房间网格用作碰撞体，并由大语言模型编写飞行脚本，把控制器输入映射为升力、推力和滚转。
-- 课堂练习: 用手机陀螺仪控制AR中的纸飞机在教室飞行，撞到检测到的墙面就坠落；变化：设置穿过真实门框的“环”作为赛道。
-
-#### AI Agent Vision: rebuilding a photo as an XR sketch — Figmin XR (Overlay) (2026)
-- 视频: https://www.youtube.com/watch?v=Sbk1b6-lcK8
-- 交互类型: 空间绘画与创作, 空间理解
-- 平台与技术: 头显, Figmin XR, Claude, Codex, scripting API
-- 创意点子: 一个从照片出发、在你身边画三维草图的 AI 智能体。
-- 作品内容: 把一张小木屋照片给 Claude 看，它在 Figmin XR 里把小屋重建成可完全编辑的三维草图，并放在混合现实中；同一任务还对比了 Claude 和 Codex。
-- 关键技术: 具备视觉能力的大语言模型智能体读图后调用 Figmin 的脚本 API，放置并塑形基础笔画，得到可编辑的几何体而不是固定网格。
-- 课堂练习: 给 AI 模型一张照片，让它把物体描述成 10 个基础形体（方块、圆柱）及其位置，用 A-Frame 在 AR 中摆出来。变体：让它按小孩子的搭法来搭同一个东西。
-
 ### Google Creative Lab
 
 *Google 内部创意团队（Experiments with Google）*
@@ -13147,6 +13188,93 @@ Google Creative Lab 制作开源实验项目，展示 Google 技术的新用途�
 - 作品内容: 一个开源工具包，用于在房间中策划基于位置的音频：把声音放置在空间中，手机播放的配乐会随参观者的走动而变化。
 - 关键技术: ARCore 锚点把音源存储在房间中的特定位置，播放音量和声像随手机被追踪的位置而变化。
 - 课堂练习: 用 AR Foundation 在房间里放置几个带 3D 音效的隐形声音源，走动时听到不同的音乐层；变体：让观众自己录一段声音并放进空间里。
+
+### Ishikawa Watanabe Laboratory (University of Tokyo)
+
+*Masatoshi Ishikawa 与 Yoshihiro Watanabe 的实验室，1000 fps 视觉与高速投影的先驱*
+
+Masatoshi Ishikawa（石川正俊）的实验室研发高速视觉芯片和 1000 fps 的 DynaFlash 投影仪，实现了动态投影映射：影像能紧贴运动、弯曲和变形的表面，且没有可察觉的延迟。
+
+#### DynaFlash — Ishikawa Watanabe Laboratory (University of Tokyo) (2015)
+- 视频: https://www.youtube.com/watch?v=L8kjdObjZpY
+- 交互类型: 投影增强, 实体物件, 感知与视觉艺术
+- 平台与技术: 投影, DynaFlash, high-speed vision
+- 创意点子: 千帧投影仪让图像紧紧贴在你手中挥动的纸上。
+- 作品内容: 一台每秒 1000 帧、延迟仅 3 毫秒的投影仪，即使手中的纸被快速挥动、弯折和移动，投出的图像也始终牢牢贴在纸面上。
+- 关键技术: 采用 DLP 芯片输出二值帧的 1000 fps 投影仪，配合对纸面标记的高速视觉追踪，整个闭环延迟约 3 毫秒，使投影图像始终锁定在移动、弯曲的表面上。
+- 课堂练习: 用普通投影仪 + 摄像头追踪一张移动的纸（用四角标记或颜色检测），把图像实时投影到纸上，测量并记录挥动时的错位；变体：利用延迟本身设计一种“拖尾”美学效果。
+
+#### Dynamic Projection Mapping onto Deforming Non-Rigid Surfaces — Ishikawa Watanabe Laboratory (University of Tokyo) (2016)
+- 视频: https://www.youtube.com/watch?v=-bh1MHuA5jU
+- 交互类型: 投影增强, 实体物件, 感知与视觉艺术
+- 平台与技术: 投影, high-speed camera, DynaFlash
+- 创意点子: 布料怎么揉捏折叠，投影的图案就怎么跟着变形，像印上去一样。
+- 作品内容: 在布料和纸张折叠、拉伸的同时向其投射图像，借助高速追踪，纹理看起来就像印在运动的材料上一样。
+- 关键技术: 高速相机追踪可变形表面上肉眼不可见的红外墨水标记，每帧根据点阵重建表面网格，把纹理变形贴合上去，再由高速投影仪投射出来。
+- 课堂练习: 在一块布或 T 恤上画一个点阵网格，用摄像头检测网格点（OpenCV 斑点检测），把图案按网格变形后投影回去，让投影随布料褶皱弯曲；变体：投影一件“会动的印花”，比如游动的鱼。
+
+#### DynaFlash v2 and Post Reality — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- 视频: https://www.youtube.com/watch?v=QDppJ9NWtaE
+- 交互类型: 投影增强, 感知与视觉艺术
+- 平台与技术: 投影, DynaFlash v2
+- 创意点子: 高速投影让物体看起来像被'改写'了材质，现实本身成了屏幕。
+- 作品内容: 第二代高速投影机展示了“后现实”效果：把纹理、线框和各种错觉投射到快速移动的物体和人身上。
+- 关键技术: 以高帧率输出 8 位灰度的高速投影机，配合毫秒级视觉追踪，把纹理和线框投射到快速移动的物体上而几乎察觉不到延迟，让增强效果看起来像是物体本身的一部分。
+- 课堂练习: 在 TouchDesigner 中追踪一个手持的白色物体（纸板或球），把线框或纹理投影在上面，并通过缩小投影区域和预测运动来减少延迟；变体：让投影揭示物体“内部”看不见的结构。
+
+#### MIDAS Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- 视频: https://www.youtube.com/watch?v=c40cxE-dfPg
+- 交互类型: 投影增强, 感知与视觉艺术
+- 平台与技术: 投影, high-speed depth sensing, DynaFlash
+- 创意点子: 不需要标记和模型，让移动中的物体看起来换了一种材质。
+- 作品内容: 无需标记、也无需模型的动态投影映射，让物体在移动时看起来像是由另一种材质（金属、木头）做成的。
+- 关键技术: 高速深度感知每帧测量移动物体的表面法线，逐帧计算材质着色模型（例如金属反射、木纹）并投射出去，让物体看起来就是由这种材质制成的。
+- 课堂练习: 用深度相机或已知形状（白色立方体）估计表面法线，在 TouchDesigner 中渲染金属或木纹材质并投影回物体，转动物体观察高光是否跟随；变体：让物体看起来是“液体”或“毛绒”材质。
+
+#### VarioLight — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- 视频: https://www.youtube.com/watch?v=XEseo-orRDI
+- 交互类型: 投影增强, 表演与舞台, 手势与身体
+- 平台与技术: 投影, galvanometer mirrors, high-speed vision
+- 创意点子: 高速转镜追着舞者满场跑，把影像精确投在移动的人身上。
+- 作品内容: 一套由反射镜导向的高速投影系统，能在整个舞台上追踪舞者，并把影像投射到他们身上而不发生漂移。
+- 关键技术: 两面振镜在高速视觉追踪器的驱动下高速引导投影光束，使一个小投影区域能在大舞台上跟随移动的表演者。
+- 课堂练习: 把投影仪装在舵机云台上（或只在画面中移动一个投影光斑），用摄像头追踪跑动的同学，让一个图案始终落在其身上；变体：光斑追踪的目标由舞者的动作切换（举手时转向另一人）。
+
+#### ElaMorph Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2020)
+- 视频: https://www.youtube.com/watch?v=uWq-a52X-7g
+- 交互类型: 投影增强, 感知与视觉艺术
+- 平台与技术: 投影, dynamic projection mapping
+- 创意点子: 只靠投影就让坚硬的物体看起来像橡皮一样弹性变形。
+- 作品内容: 仅凭投影，就让一个坚硬的三维物体在运动时看起来像被弹性拉伸和变形，利用的是高速追踪与人的感知机制。
+- 关键技术: 高速追踪刚性物体的运动，并根据由该运动驱动的弹性形变模拟来扭曲投影的明暗和纹理，借助感知错觉使物体看起来像在拉伸。
+- 课堂练习: 追踪一个手持的白色纸盒，给投影在上面的图案加上随加速度拉伸和回弹的形变（可用弹簧模型），让观众觉得盒子是软的；变体：做一段“硬物变软”的短视频，并调查观众是否真的被骗。
+
+#### VarioLight 2: Rhythmic Gymnastics — Ishikawa Watanabe Laboratory (University of Tokyo) (2021)
+- 视频: https://www.youtube.com/watch?v=9X66YZTb_hA
+- 交互类型: 投影增强, 表演与舞台, 手势与身体
+- 平台与技术: 投影, high-speed vision, galvanometer mirrors
+- 创意点子: 投影追着体操运动员的球和彩带，在表演中给它们'上色'。
+- 作品内容: 大范围动态投影跟随艺术体操运动员的球和彩带，在整套动作中把光效投射到器械上。
+- 关键技术: 高速视觉追踪体操球和彩带，振镜引导投影仪的光路，在整套动作中让光效始终贴合在快速运动的器械上。
+- 课堂练习: 用摄像头颜色追踪一个抛接的彩色球，在投影仪或屏幕上让光效和粒子跟随球的轨迹，配合一段音乐完成 30 秒表演；变体：光效由球的速度或高度驱动音乐变化。
+
+#### Impression-Guided Projection Mapping Makeup — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
+- 视频: https://www.youtube.com/watch?v=xLcoilAGIns
+- 交互类型: 面部, 投影增强
+- 平台与技术: 投影, dynamic projection mapping, high-speed projector, face tracking, text-to-colour model
+- 创意点子: 试戴一个词的感觉：生成的妆容颜色直接出现在你自己的脸上，而不是屏幕上。
+- 作品内容: 用户输入一个印象词，比如“优雅”，模型就给出相配的眼影、腮红和唇色，高速投影仪把这些颜色直接画在她转动的脸上；她拿着手镜查看效果，不断调整，直到找到最衬自己肤色的那一组。作者为 Kemeng Zhang、Hao-Lun Peng 和 Yoshihiro Watanabe（东京科学大学 Watanabe 实验室），发表于 2026 年的 International Journal of Human–Computer Interaction。
+- 关键技术: “文本到妆容颜色”模型把印象词转换成配色，再通过高速人脸追踪的动态投影映射把颜色投到运动的脸上，用户在“投影在环”的循环中边看边调。
+- 课堂练习: 做一个“词语试色”装置：让大模型 API 为一个情绪词返回三个十六进制颜色，再用便宜的投影仪和网络摄像头人脸网格（MediaPipe）把颜色投到白色面具或志愿者的脸颊上，并遮掉眼睛区域，让颜色跟着脸移动。变体：让颜色随用户说话的语气慢慢变化。
+
+#### Text2Makeup-DPM — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
+- 视频: https://www.youtube.com/watch?v=cLBuHtueDeE
+- 交互类型: 面部, 投影增强
+- 平台与技术: 投影, dynamic projection mapping, text-driven makeup generation, radiometric compensation, face tracking
+- 创意点子: 用语言描述一个妆容，它就出现在你自己的皮肤上，视线不必从脸上移到控制面板。
+- 作品内容: 投影在真实的、会动的脸上、用语言控制的妆容。来自 Science Tokyo 的 Kemeng Zhang 和 Yoshihiro Watanabe 实验室，发表于 IEEE TVCG（ISMAR 2026）。用户用平常的话描述想要的效果，比如“把妆化得更自然一点”，她自己脸上的眼影、唇色和腮红就在她照着手镜的时候变了。在 12 人参与的研究里，用文字控制比用滑块更能让人沉浸其中。
+- 关键技术: 文字被拆成整体风格和局部要求：一个模块用对比学习确定整体风格，另一个在生成模型的潜空间里分别编辑眼影、唇色和腮红；在高速动态投影映射之前，辐射补偿针对真实皮肤校正颜色。
+- 课堂练习: 做一个人脸滤镜（Lens Studio、Effect House 或 MediaPipe FaceMesh），眼部、嘴唇和脸颊的颜色由输入或说出的词来决定：手工把二十个风格词对应到颜色和浓度，再把一个整体的词（比如“自然”）和一个局部的词（比如“嘴唇再红一点”）组合起来。变体：用小投影机把结果投到人台的头上，记下颜色在真实表面上需要怎样调整。
 
 ### Klaus Obermaier
 
@@ -14620,84 +14748,6 @@ Disney Research 探索充满趣味和魔力的 AR：Ivan Poupyrev 的 REVEL 和 
 - 作品内容: 一座涂鸦风格的微缩滑板公园出现在咖啡桌上，Hart 像玩手指滑板玩具一样，用两根手指驾驶一块小小的虚拟滑板在其中穿梭。
 - 关键技术: 手部追踪把食指和中指指尖当作滑手的双脚，虚拟滑板很可能根据它们的姿态，在微缩公园的坡道上进行物理运动。
 - 课堂练习: 在 WebXR 或 Lens Studio 中做一个桌面微缩滑板公园，把两个追踪到的指尖映射到一块滑板上，手指抬起时滑板就能起跳；变体：按滑板在空中停留的时间给技巧打分。
-
-### Ishikawa Watanabe Laboratory (University of Tokyo)
-
-*Masatoshi Ishikawa 与 Yoshihiro Watanabe 的实验室，1000 fps 视觉与高速投影的先驱*
-
-Masatoshi Ishikawa（石川正俊）的实验室研发高速视觉芯片和 1000 fps 的 DynaFlash 投影仪，实现了动态投影映射：影像能紧贴运动、弯曲和变形的表面，且没有可察觉的延迟。
-
-#### DynaFlash — Ishikawa Watanabe Laboratory (University of Tokyo) (2015)
-- 视频: https://www.youtube.com/watch?v=L8kjdObjZpY
-- 交互类型: 投影增强, 实体物件, 感知与视觉艺术
-- 平台与技术: 投影, DynaFlash, high-speed vision
-- 创意点子: 千帧投影仪让图像紧紧贴在你手中挥动的纸上。
-- 作品内容: 一台每秒 1000 帧、延迟仅 3 毫秒的投影仪，即使手中的纸被快速挥动、弯折和移动，投出的图像也始终牢牢贴在纸面上。
-- 关键技术: 采用 DLP 芯片输出二值帧的 1000 fps 投影仪，配合对纸面标记的高速视觉追踪，整个闭环延迟约 3 毫秒，使投影图像始终锁定在移动、弯曲的表面上。
-- 课堂练习: 用普通投影仪 + 摄像头追踪一张移动的纸（用四角标记或颜色检测），把图像实时投影到纸上，测量并记录挥动时的错位；变体：利用延迟本身设计一种“拖尾”美学效果。
-
-#### Dynamic Projection Mapping onto Deforming Non-Rigid Surfaces — Ishikawa Watanabe Laboratory (University of Tokyo) (2016)
-- 视频: https://www.youtube.com/watch?v=-bh1MHuA5jU
-- 交互类型: 投影增强, 实体物件, 感知与视觉艺术
-- 平台与技术: 投影, high-speed camera, DynaFlash
-- 创意点子: 布料怎么揉捏折叠，投影的图案就怎么跟着变形，像印上去一样。
-- 作品内容: 在布料和纸张折叠、拉伸的同时向其投射图像，借助高速追踪，纹理看起来就像印在运动的材料上一样。
-- 关键技术: 高速相机追踪可变形表面上肉眼不可见的红外墨水标记，每帧根据点阵重建表面网格，把纹理变形贴合上去，再由高速投影仪投射出来。
-- 课堂练习: 在一块布或 T 恤上画一个点阵网格，用摄像头检测网格点（OpenCV 斑点检测），把图案按网格变形后投影回去，让投影随布料褶皱弯曲；变体：投影一件“会动的印花”，比如游动的鱼。
-
-#### DynaFlash v2 and Post Reality — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- 视频: https://www.youtube.com/watch?v=QDppJ9NWtaE
-- 交互类型: 投影增强, 感知与视觉艺术
-- 平台与技术: 投影, DynaFlash v2
-- 创意点子: 高速投影让物体看起来像被'改写'了材质，现实本身成了屏幕。
-- 作品内容: 第二代高速投影机展示了“后现实”效果：把纹理、线框和各种错觉投射到快速移动的物体和人身上。
-- 关键技术: 以高帧率输出 8 位灰度的高速投影机，配合毫秒级视觉追踪，把纹理和线框投射到快速移动的物体上而几乎察觉不到延迟，让增强效果看起来像是物体本身的一部分。
-- 课堂练习: 在 TouchDesigner 中追踪一个手持的白色物体（纸板或球），把线框或纹理投影在上面，并通过缩小投影区域和预测运动来减少延迟；变体：让投影揭示物体“内部”看不见的结构。
-
-#### MIDAS Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- 视频: https://www.youtube.com/watch?v=c40cxE-dfPg
-- 交互类型: 投影增强, 感知与视觉艺术
-- 平台与技术: 投影, high-speed depth sensing, DynaFlash
-- 创意点子: 不需要标记和模型，让移动中的物体看起来换了一种材质。
-- 作品内容: 无需标记、也无需模型的动态投影映射，让物体在移动时看起来像是由另一种材质（金属、木头）做成的。
-- 关键技术: 高速深度感知每帧测量移动物体的表面法线，逐帧计算材质着色模型（例如金属反射、木纹）并投射出去，让物体看起来就是由这种材质制成的。
-- 课堂练习: 用深度相机或已知形状（白色立方体）估计表面法线，在 TouchDesigner 中渲染金属或木纹材质并投影回物体，转动物体观察高光是否跟随；变体：让物体看起来是“液体”或“毛绒”材质。
-
-#### VarioLight — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- 视频: https://www.youtube.com/watch?v=XEseo-orRDI
-- 交互类型: 投影增强, 表演与舞台, 手势与身体
-- 平台与技术: 投影, galvanometer mirrors, high-speed vision
-- 创意点子: 高速转镜追着舞者满场跑，把影像精确投在移动的人身上。
-- 作品内容: 一套由反射镜导向的高速投影系统，能在整个舞台上追踪舞者，并把影像投射到他们身上而不发生漂移。
-- 关键技术: 两面振镜在高速视觉追踪器的驱动下高速引导投影光束，使一个小投影区域能在大舞台上跟随移动的表演者。
-- 课堂练习: 把投影仪装在舵机云台上（或只在画面中移动一个投影光斑），用摄像头追踪跑动的同学，让一个图案始终落在其身上；变体：光斑追踪的目标由舞者的动作切换（举手时转向另一人）。
-
-#### ElaMorph Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2020)
-- 视频: https://www.youtube.com/watch?v=uWq-a52X-7g
-- 交互类型: 投影增强, 感知与视觉艺术
-- 平台与技术: 投影, dynamic projection mapping
-- 创意点子: 只靠投影就让坚硬的物体看起来像橡皮一样弹性变形。
-- 作品内容: 仅凭投影，就让一个坚硬的三维物体在运动时看起来像被弹性拉伸和变形，利用的是高速追踪与人的感知机制。
-- 关键技术: 高速追踪刚性物体的运动，并根据由该运动驱动的弹性形变模拟来扭曲投影的明暗和纹理，借助感知错觉使物体看起来像在拉伸。
-- 课堂练习: 追踪一个手持的白色纸盒，给投影在上面的图案加上随加速度拉伸和回弹的形变（可用弹簧模型），让观众觉得盒子是软的；变体：做一段“硬物变软”的短视频，并调查观众是否真的被骗。
-
-#### VarioLight 2: Rhythmic Gymnastics — Ishikawa Watanabe Laboratory (University of Tokyo) (2021)
-- 视频: https://www.youtube.com/watch?v=9X66YZTb_hA
-- 交互类型: 投影增强, 表演与舞台, 手势与身体
-- 平台与技术: 投影, high-speed vision, galvanometer mirrors
-- 创意点子: 投影追着体操运动员的球和彩带，在表演中给它们'上色'。
-- 作品内容: 大范围动态投影跟随艺术体操运动员的球和彩带，在整套动作中把光效投射到器械上。
-- 关键技术: 高速视觉追踪体操球和彩带，振镜引导投影仪的光路，在整套动作中让光效始终贴合在快速运动的器械上。
-- 课堂练习: 用摄像头颜色追踪一个抛接的彩色球，在投影仪或屏幕上让光效和粒子跟随球的轨迹，配合一段音乐完成 30 秒表演；变体：光效由球的速度或高度驱动音乐变化。
-
-#### Impression-Guided Projection Mapping Makeup — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
-- 视频: https://www.youtube.com/watch?v=xLcoilAGIns
-- 交互类型: 面部, 投影增强
-- 平台与技术: 投影, dynamic projection mapping, high-speed projector, face tracking, text-to-colour model
-- 创意点子: 试戴一个词的感觉：生成的妆容颜色直接出现在你自己的脸上，而不是屏幕上。
-- 作品内容: 用户输入一个印象词，比如“优雅”，模型就给出相配的眼影、腮红和唇色，高速投影仪把这些颜色直接画在她转动的脸上；她拿着手镜查看效果，不断调整，直到找到最衬自己肤色的那一组。作者为 Kemeng Zhang、Hao-Lun Peng 和 Yoshihiro Watanabe（东京科学大学 Watanabe 实验室），发表于 2026 年的 International Journal of Human–Computer Interaction。
-- 关键技术: “文本到妆容颜色”模型把印象词转换成配色，再通过高速人脸追踪的动态投影映射把颜色投到运动的脸上，用户在“投影在环”的循环中边看边调。
-- 课堂练习: 做一个“词语试色”装置：让大模型 API 为一个情绪词返回三个十六进制颜色，再用便宜的投影仪和网络摄像头人脸网格（MediaPipe）把颜色投到白色面具或志愿者的脸颊上，并遮掉眼睛区域，让颜色跟着脸移动。变体：让颜色随用户说话的语气慢慢变化。
 
 ### Johnny Chung Lee
 
@@ -18495,6 +18545,66 @@ Unity 特效开发者，几乎每周都会发布着色器和粒子实验，其�
 - 关键技术: 显示器被放在真实植物间的地面上，屏幕变成花园里发光的花朵。
 - 课堂练习: 用平面和物体识别把 20 个小型 AR 视频屏幕“种”在真实盆栽之间，每个播放一段短片并像花一样发光。变体：让每个屏幕转向离它最近的人。
 
+### Paul Friedlander
+
+*动态光艺术家（曾是物理学家）*
+
+英国艺术家，学物理出身，几十年来一直在做动态光雕塑：高速旋转的弦在快速变换颜色的频闪光照射下，形成悬浮的波、螺旋和“宇宙”般的形状。作品曾出现在 Phaeno 科学中心、耶路撒冷、斯科普里和维尔纽斯的灯光节，以及 Shambala 等音乐节。
+
+#### Light Harp (Shambala Festival) — Paul Friedlander (2017)
+- 视频: https://www.youtube.com/watch?v=3cMw1ZAor54
+- 交互类型: 声音, 感知与视觉艺术, 地点与城市
+- 平台与技术: 投影, spinning string, stroboscopic light, sound
+- 创意点子: 把乐器变成光，让声音变得可见；AR 音乐工具可以把振动显示为立体形态，而不是平面的可视化波形。
+- 作品内容: 在英国 Shambala 音乐节的夜里，一排发光、振动的弦像一架巨大的光之竖琴立着，彩色的波形在人群面前不断变化。
+- 关键技术: 多根弦被驱动运动，并被同步的彩色频闪光照亮，使每根弦显现为一道驻波光形（推测与现场声音相连）。
+- 课堂练习: 在 Unity AR Foundation 或 WebXR 里做一架 AR“光之竖琴”：房间里五根虚拟的弦，手穿过时会以发光的波形振动并发出音符；变体：两部手机共享同一架琴，两个人可以合奏。
+
+#### Origin of String Theory (Phaeno) — Paul Friedlander (2017)
+- 视频: https://www.youtube.com/watch?v=1j0SblgkNbQ
+- 交互类型: 感知与视觉艺术, 信息与界面
+- 平台与技术: 投影, spinning string, stroboscopic light, science centre commission
+- 创意点子: 当你能亲眼看到一个物理概念在立体空间中发生，它就变得好懂了；AR 科学课可以让抽象的波在真实物体周围显形。
+- 作品内容: 沃尔夫斯堡 Phaeno 科学中心委托 Friedlander 创作的几件作品中最小的一件，这里是在工作室测试的画面：一根发光的弦描绘出不断变化的波形，呼应物理学中“振动的弦”的概念。
+- 关键技术: 由马达驱动的弦被与转速同步的频闪光照亮，让波形看起来定格或缓慢漂移。
+- 课堂练习: 做一个 WebXR 科学演示：学生在两个真实点之间拉一根虚拟的弦，拨动后能看到 1、2、3 个节点的驻波；变体：节点数量对应它发出的音高。
+
+#### Spinning Cosmos — Paul Friedlander (2017)
+- 视频: https://www.youtube.com/watch?v=hoGE_-4kvA0
+- 交互类型: 感知与视觉艺术
+- 平台与技术: 投影, spinning string, stroboscopic light, kinetic sculpture
+- 创意点子: 一个简单的物理装置加上黑暗，就能营造远大于物体本身的尺度感；AR 场景在暗而简洁的环境里也能获得同样的力量。
+- 作品内容: 在一间暗室里，被频闪光照亮的旋转弦展开成螺旋、光环和星云般的形状，就像一个小宇宙在观众面前转动。
+- 关键技术: 几根由马达以可控速度转动的弦，被同步频闪光照亮，使运动的形状看起来静止或缓慢变形（具体控制系统推测为自制）。
+- 课堂练习: 把房间调暗，用手机 AR（Reality Composer 或 Lens Studio）在一个小的真实物体周围放一个只由线组成、缓慢旋转的螺旋星系；变体：只有关掉所有灯时星系才会出现。
+
+#### Light Wave Tree (Skopje) — Paul Friedlander (2019)
+- 视频: https://www.youtube.com/watch?v=IMBguNvpoHc
+- 交互类型: 地点与城市, 感知与视觉艺术
+- 平台与技术: 投影, spinning string, stroboscopic light, outdoor installation
+- 创意点子: 由纯粹运动构成的有机形态会被看作是活的；AR 里的植物和生物也可以用运动而不是精细模型来塑造。
+- 作品内容: 为北马其顿斯科普里光艺术区创作的动态光装置：旋转并被彩光照亮的弦，在夜晚的公共空间里组成一棵由波纹构成的发光“树”。
+- 关键技术: 多根旋转的弦被布置成树枝状，用同步的彩色频闪光照亮，形成层层叠叠的波形。
+- 课堂练习: 在 Lens Studio 或 Unity 里用动画线条波（不用网格模型）长出一棵 AR 树，放在户外的一个真实位置；变体：每有一个新的人看它，它就长出一根新树枝。
+
+#### World Lines (Colour Light Waves) — Paul Friedlander (2022)
+- 视频: https://www.youtube.com/watch?v=4BxK173q2XI
+- 交互类型: 感知与视觉艺术, 声音
+- 平台与技术: 投影, spinning string, stroboscopic colour light, kinetic sculpture
+- 创意点子: 视觉暂留可以在空中画出立体形状；很多“全息”AR 效果本质上就是这样——一条快速移动的线被眼睛融合成一个体积。
+- 作品内容: 一段关于 Friedlander 自创“彩色光波”的短片：一根高速旋转的弦在快速变色的光照下，形成悬浮在黑暗中的发光波纹和结。片中混合了 2021、2022 年在伦敦 Bookery 画廊的现场表演，以及早年在瓦伦西亚、耶路撒冷、Shambala 和斯莱恩城堡的装置。
+- 关键技术: 马达把绷紧的弦转成驻波形状，与转速同步的变色频闪光让可见图案定格或变化。
+- 课堂练习: 用 WebXR 或 Three.js 做一个效果：一条发光的线沿正弦波在空间中快速移动并留下短短的拖尾，让眼睛看到一个面；变体：用麦克风里的音乐控制波的频率。
+
+#### Good Vibrations — Paul Friedlander (2026)
+- 视频: https://www.youtube.com/watch?v=tDJ_CngqXqA
+- 交互类型: 感知与视觉艺术
+- 平台与技术: 投影, vibrating strings, colour-changing light, kinetic sculpture
+- 创意点子: 一根运动的弦加上掐准时间的光，就足以在空中画出看似有实体的形状，不需要屏幕，也不需要头显。
+- 作品内容: 为旧金山 Exploratorium 的冬季灯光艺术展（2026 年 11 月 19 日至 2027 年 1 月 24 日）创作的动态灯光装置。振动的弦被快速变色的光照亮，在昏暗的展厅里看起来像一条条立着的彩色飘带和波浪，观众可以绕着它们走。视频拍摄于布展和调试期间。
+- 关键技术: 很可能沿用了艺术家一贯的做法：电机带动弦形成驻波，彩色光变化得比眼睛能跟上的更快，于是模糊轨迹的每一段带上不同的颜色，波形看起来静止或缓慢漂移。
+- 课堂练习: 做一根 AR 光弦：两个锚点之间的一串点排成驻波的形状，颜色沿着它循环变化、比波的运动更快，并让麦克风的音量决定波节的数量。变体：在一个真实物体周围放几根弦，让它们的波看起来把物体裹住。
+
 ### Refik Anadol
 
 *媒体艺术家；Refik Anadol Studio 创始人*
@@ -21530,57 +21640,6 @@ Motion Bank 于 2010 年从 The Forsythe Company 发展而来，研究数字舞�
 - 作品内容: 一个概念验证：利用眼镜视频做身体追踪，实时计数深蹲，并可扩展为免手动的指导，比如动作提示、目标和动作变化。
 - 关键技术: 眼镜摄像头的画面（很可能对着镜子或腿部）经过姿态模型，简单的状态机计数重复次数并触发语音提示。
 - 课堂练习: 在浏览器里用摄像头姿态模型数深蹲，每五次说一句鼓励，把计数以大号 AR 文字显示。变体：动作越不标准，教练越爱挖苦。
-
-### Paul Friedlander
-
-*动态光艺术家（曾是物理学家）*
-
-英国艺术家，学物理出身，几十年来一直在做动态光雕塑：高速旋转的弦在快速变换颜色的频闪光照射下，形成悬浮的波、螺旋和“宇宙”般的形状。作品曾出现在 Phaeno 科学中心、耶路撒冷、斯科普里和维尔纽斯的灯光节，以及 Shambala 等音乐节。
-
-#### Light Harp (Shambala Festival) — Paul Friedlander (2017)
-- 视频: https://www.youtube.com/watch?v=3cMw1ZAor54
-- 交互类型: 声音, 感知与视觉艺术, 地点与城市
-- 平台与技术: 投影, spinning string, stroboscopic light, sound
-- 创意点子: 把乐器变成光，让声音变得可见；AR 音乐工具可以把振动显示为立体形态，而不是平面的可视化波形。
-- 作品内容: 在英国 Shambala 音乐节的夜里，一排发光、振动的弦像一架巨大的光之竖琴立着，彩色的波形在人群面前不断变化。
-- 关键技术: 多根弦被驱动运动，并被同步的彩色频闪光照亮，使每根弦显现为一道驻波光形（推测与现场声音相连）。
-- 课堂练习: 在 Unity AR Foundation 或 WebXR 里做一架 AR“光之竖琴”：房间里五根虚拟的弦，手穿过时会以发光的波形振动并发出音符；变体：两部手机共享同一架琴，两个人可以合奏。
-
-#### Origin of String Theory (Phaeno) — Paul Friedlander (2017)
-- 视频: https://www.youtube.com/watch?v=1j0SblgkNbQ
-- 交互类型: 感知与视觉艺术, 信息与界面
-- 平台与技术: 投影, spinning string, stroboscopic light, science centre commission
-- 创意点子: 当你能亲眼看到一个物理概念在立体空间中发生，它就变得好懂了；AR 科学课可以让抽象的波在真实物体周围显形。
-- 作品内容: 沃尔夫斯堡 Phaeno 科学中心委托 Friedlander 创作的几件作品中最小的一件，这里是在工作室测试的画面：一根发光的弦描绘出不断变化的波形，呼应物理学中“振动的弦”的概念。
-- 关键技术: 由马达驱动的弦被与转速同步的频闪光照亮，让波形看起来定格或缓慢漂移。
-- 课堂练习: 做一个 WebXR 科学演示：学生在两个真实点之间拉一根虚拟的弦，拨动后能看到 1、2、3 个节点的驻波；变体：节点数量对应它发出的音高。
-
-#### Spinning Cosmos — Paul Friedlander (2017)
-- 视频: https://www.youtube.com/watch?v=hoGE_-4kvA0
-- 交互类型: 感知与视觉艺术
-- 平台与技术: 投影, spinning string, stroboscopic light, kinetic sculpture
-- 创意点子: 一个简单的物理装置加上黑暗，就能营造远大于物体本身的尺度感；AR 场景在暗而简洁的环境里也能获得同样的力量。
-- 作品内容: 在一间暗室里，被频闪光照亮的旋转弦展开成螺旋、光环和星云般的形状，就像一个小宇宙在观众面前转动。
-- 关键技术: 几根由马达以可控速度转动的弦，被同步频闪光照亮，使运动的形状看起来静止或缓慢变形（具体控制系统推测为自制）。
-- 课堂练习: 把房间调暗，用手机 AR（Reality Composer 或 Lens Studio）在一个小的真实物体周围放一个只由线组成、缓慢旋转的螺旋星系；变体：只有关掉所有灯时星系才会出现。
-
-#### Light Wave Tree (Skopje) — Paul Friedlander (2019)
-- 视频: https://www.youtube.com/watch?v=IMBguNvpoHc
-- 交互类型: 地点与城市, 感知与视觉艺术
-- 平台与技术: 投影, spinning string, stroboscopic light, outdoor installation
-- 创意点子: 由纯粹运动构成的有机形态会被看作是活的；AR 里的植物和生物也可以用运动而不是精细模型来塑造。
-- 作品内容: 为北马其顿斯科普里光艺术区创作的动态光装置：旋转并被彩光照亮的弦，在夜晚的公共空间里组成一棵由波纹构成的发光“树”。
-- 关键技术: 多根旋转的弦被布置成树枝状，用同步的彩色频闪光照亮，形成层层叠叠的波形。
-- 课堂练习: 在 Lens Studio 或 Unity 里用动画线条波（不用网格模型）长出一棵 AR 树，放在户外的一个真实位置；变体：每有一个新的人看它，它就长出一根新树枝。
-
-#### World Lines (Colour Light Waves) — Paul Friedlander (2022)
-- 视频: https://www.youtube.com/watch?v=4BxK173q2XI
-- 交互类型: 感知与视觉艺术, 声音
-- 平台与技术: 投影, spinning string, stroboscopic colour light, kinetic sculpture
-- 创意点子: 视觉暂留可以在空中画出立体形状；很多“全息”AR 效果本质上就是这样——一条快速移动的线被眼睛融合成一个体积。
-- 作品内容: 一段关于 Friedlander 自创“彩色光波”的短片：一根高速旋转的弦在快速变色的光照下，形成悬浮在黑暗中的发光波纹和结。片中混合了 2021、2022 年在伦敦 Bookery 画廊的现场表演，以及早年在瓦伦西亚、耶路撒冷、Shambala 和斯莱恩城堡的装置。
-- 关键技术: 马达把绷紧的弦转成驻波形状，与转速同步的变色频闪光让可见图案定格或变化。
-- 课堂练习: 用 WebXR 或 Three.js 做一个效果：一条发光的线沿正弦波在空间中快速移动并留下短短的拖尾，让眼睛看到一个面；变体：用麦克风里的音乐控制波的频率。
 
 ### Pipilotti Rist
 
@@ -32246,6 +32305,30 @@ LEGO 的 Hidden Side 系列（2019）把实体积木套装与手机应用相结�
 - 关键技术: 用 Three.js 加开源的 8th Wall 引擎和 WebXR Device API 在各设备上渲染场景，再通过实时同步层共享状态和共同锚点。
 - 课堂练习: 制作一个 WebAR 页面：在电脑上旋转一个 3D 物体，所有同学手机里的物体也会同步旋转；变体：每台设备显示不同材质，就像透过不同的镜片看同一个物体。
 
+### Zappar (Caspar Thykier & team)
+
+*AR 平台公司；ZapWorks 与 ZapBox 的开发者*
+
+成立于 2011 年的伦敦公司，运营 ZapWorks/Mattercraft 网页 AR 工具，并推出 ZapBox——一款用手机摄像头识别打印标记的纸板混合现实头显。
+
+#### ZapBox — Zappar (Caspar Thykier & team) (2017)
+- 视频: https://www.youtube.com/watch?v=RnnZ3YQD4ig
+- 交互类型: 实体物件, 手势与身体, 空间理解
+- 平台与技术: 头显, 手机, ZapBox, pointcodes, cardboard headset
+- 创意点子: 用纸、纸板和手机摄像头搭出带追踪手柄的房间级混合现实。
+- 作品内容: 一个 30 美元的纸板头显把手机变成房间级混合现实设备：散放在地上的打印点码标记用于给房间建图，两个贴着码的纸板手柄充当被追踪的双手。
+- 关键技术: 手机摄像头识别打印的圆形点码，建立房间地图并以六自由度追踪手持纸板手柄，同时用鱼眼镜头扩大视野。
+- 课堂练习: 打印六个 ArUco 标记，把其中两个贴在纸板球拍上，做一个手机 AR 场景，让球拍变成击打漂浮小球的工具。变体：把一个贴在地上的标记当作传送门，让小球穿越到另一个世界。
+
+#### Zapworks Spaces: Navigating a Building Without Seeing It — Zappar (Caspar Thykier & team) (2026)
+- 视频: https://www.youtube.com/watch?v=0FnbPG6IILk
+- 交互类型: 地点与城市, 声音, 信息与界面
+- 平台与技术: 手机, 网页, Zapworks Spaces, web app, VoiceOver, accessible QR codes
+- 创意点子: 给耳朵用的 AR：建筑一步一步地描述自己，房间里的物品说出自己是什么。
+- 作品内容: Hannah 是登记在册的视障人士，她接到的任务是：只靠手机，在一间陌生的办公室里找到厨房，泡一杯茶。Zapworks Spaces 是一个从链接打开、不用装应用的室内导航工具，它配合 VoiceOver 一路用语音带她穿过大楼：什么时候转弯，还要走多远，前面有台阶。到了厨房，无障碍二维码告诉她杯子在哪儿、哪个盒子里是茶、水龙头哪一边出的是开水。
+- 关键技术: 运行在手机浏览器里的网页应用沿着预先绘制的路线导航，不需要信标（很可能用了视觉定位），并把每一步交给读屏软件朗读；贴在物品上的无障碍二维码会打开语音说明。
+- 课堂练习: 为学校的一条走廊设计一个只用语音的 AR 向导：在每个需要做决定的位置放一个锚点（AR Foundation、8th Wall 或打印的二维码），用户走到时手机说出下一步的指示和距离。把屏幕遮住来测试。变体：给一个房间里的三件物品加上语音标签，让用户用手机指一指就能找到要的那件。
+
 ### kaiware007
 
 *Unity 工程师、VJ*
@@ -33113,6 +33196,21 @@ Daniel Oquelis 为 2026 年 Meta VR Start 开发者比赛制作了 Fashion Glass
 - 关键技术: Passthrough Camera Access 截取头显视野中镜子所在的区域，Decart 的实时视频模型按选中的衣物重绘这部分画面，结果很可能再叠回镜子的轮廓之内；衣物通过手部追踪从衣架上选取。
 - 课堂练习: 在手机 AR 或 Quest 上标出一面真实镜子的四个角，从摄像头画面中裁出这块区域，用任意图像滤镜或风格模型处理后再画回镜框里。变体：不改人，只改倒影里的环境，让镜子显示你站在另一个地方。
 
+### Dino Ignacio
+
+*iPhone Duo 应用 Duo-Gram 的开发者*
+
+开发者，在 Reddit 上以 u/dinoignacio 的名字分享为折叠屏 iPhone Duo 做的原型。2026 年 12 月，Duo-Gram 的一段演示被转发到 X 后广泛传播。
+
+#### Duo-Gram — Dino Ignacio (2026)
+- 视频: https://x.com/dhaveedsc3/status/2130281279275082098
+- 交互类型: 注视, 感知与视觉艺术
+- 平台与技术: 手机, iPhone Duo, eye tracking, off-axis projection, foldable display
+- 创意点子: 折起来的屏幕是一个转角，而一个可以从不同方向往里看的转角，就成了一个小小的舞台。
+- 作品内容: 为折叠屏 iPhone Duo 做的应用原型。手机像小笔记本一样半开着，一个三维物体，比如机器人、一片披萨或一只恐龙，看起来就坐在两半屏幕之间的夹角里。观看者移动头部时，物体留在原地，露出另一侧，像真的东西一样。像素始终没有离开屏幕：这是一种取决于你眼睛位置的深度错觉。
+- 关键技术: 前置摄像头追踪观看者的眼睛，场景按视点相关的投影渲染，并在屏幕成角度的两半上做变形，使视差从观看者的位置看是正确的。
+- 课堂练习: 在任意一部手机或笔记本上做一扇跟随头部的窗：用前置摄像头追踪观看者的眼睛（ARKit 人脸追踪或 MediaPipe），用离轴投影渲染一个盒子，让它看起来像屏幕后面的房间。然后把两块屏幕摆成 90 度，在两块屏幕上渲染同一个场景。变体：做一个正好坐在两块屏幕相接的转角里的物体。
+
 ### Doug Wheeler
 
 *艺术家；“光与空间”运动*
@@ -33475,6 +33573,36 @@ Dogstudio 创始人 Henry Daubrez 与 Samuel Honigstein 构思并制作了首届
 - 作品内容: 一只末端装着投影仪的小型机械臂注视着学生的书桌，学生一指，它就把 AI 的帮助直接投在手写内容旁边：数学提示、生成的图像和绘画引导线。作者为 Gregorio Orlando、Milan Groshev 和 Eduardo Castelló Ferrer（IE 大学机器人与人工智能实验室），2026 年发布于 arXiv，已投稿 ICRA 2027；他们的研究发现，撤掉帮助之后，用它学习的学生比在笔记本电脑上用 ChatGPT 的学生记住得更多。
 - 关键技术: 顶置摄像头拍下纸面并识别指向手势，Gemini 模型理解裁切出的画面并生成提示或图像，再由机械臂把末端的投影仪对准桌面上的合适位置（原型中用 OptiTrack 追踪位姿）。
 - 课堂练习: 在书桌上方架一台手机投影或微型投影仪，用网络摄像头拍下一道手写数学题，连同“只给一个提示，不超过 10 个字”的指令发给多模态大模型 API，再通过四角校准把提示投在题目旁边几厘米处。变体：不投文字，改投一张浅浅的草图，让学生照着描。
+
+### INKON Games
+
+*单人游戏工作室*
+
+只有一个人的工作室，作品 Tiny Death Match 是 Meta Quest 3 和 3S 上的混合现实桌面射击游戏，2026 年 12 月在 UploadVR Showcase 上亮相。
+
+#### Tiny Death Match — INKON Games (2026)
+- 视频: https://www.youtube.com/watch?v=Tr7BfkJIKdo
+- 交互类型: 游戏与玩法, 空间理解
+- 平台与技术: 头显, Meta Quest 3, passthrough, table-top MR, AI opponents
+- 创意点子: 桌子是战场，房间是天空：游戏一直是微缩的，直到有东西起飞。
+- 作品内容: 单人工作室 INKON Games 为 Meta Quest 3 和 3S 做的混合现实桌面射击游戏，2026 年 12 月在 UploadVR Showcase 上亮相。两队小小的士兵在摆在你家餐桌上的战场地图里交火，玩家从上方俯视；连续击杀可以呼叫轰炸、武装直升机和坦克。在 Air Support 模式里，你驾驶一架直升机在自己的房间里飞。
+- 关键技术: 战场地图固定在 Quest 透视画面里的真实桌子上，以俯视视角进行，士兵由 AI 控制；在直升机模式里，飞行器离开地图，在房间空间里飞行（很可能用房间网格做碰撞）。
+- 课堂练习: 做一个桌面上的混合现实战场：把一张 60 厘米的地图放在真实的桌子上（Quest 透视或手机 AR），用摇杆或倾斜来操控一名小士兵，让简单的 AI 敌人追它。变体：让其中一个单位离开桌面，在真实的房间里飞，就像这里的直升机一样。
+
+### IV/LAB (University of Minnesota) — Daniel F. Keefe
+
+*University of Minnesota 的交互可视化实验室，由 Daniel F. Keefe 教授主持*
+
+University of Minnesota 计算机科学系的研究实验室，研究沉浸式数据可视化、XR 用户界面，以及用于自由三维艺术创作的 AR、MR、VR 工具。其中的 Drawing from Life 项目研究怎样对着实物在三维里写生。
+
+#### Drawing From Life — IV/LAB (University of Minnesota) — Daniel F. Keefe (2026)
+- 视频: https://www.youtube.com/watch?v=TVr43nJYcGM
+- 交互类型: 空间绘画与创作, 实体物件
+- 平台与技术: 头显, mixed reality headset, passthrough, 3D sketching
+- 创意点子: 混合现实让三维速写回到绘画一直以来的起点：认真地看眼前的东西。
+- 作品内容: Kiet Tran、Bret Jackson 和 Daniel F. Keefe 在 ISMAR 2026 发表的论文，研究在混合现实里对着实物做三维写生。画的人看着真实的对象，比如木头人偶或一组静物，直接在它周围的空中画。这些交互技术借鉴了人体写生课的方法：像伸直手臂举着铅笔那样量比例，先搭出姿态的骨架，再在真实物体上铺上彩色的三维笔触。
+- 关键技术: 在透视头显里，真实的对象一直看得见，被追踪的手柄或手在与它对齐的位置画出三维笔触；测量工具和骨架工具先给出比例和姿态的辅助线，然后再画最终的线条。
+- 课堂练习: 把一个小物件放在桌上，在混合现实里（开启透视的 Open Brush、Figmin XR 或 Gravity Sketch）贴着实物把它画成三维：先用几根线搭出主要轴线的骨架，再画轮廓。从三个方向把画和实物对比。变体：画每个部分之前，先用传统的办法量比例，把手柄当作铅笔、伸直手臂举着量。
 
 ### Imogen Heap
 
@@ -33928,6 +34056,21 @@ Karthik Ramani 的 Convergence Design Lab 推出过大量 AR 创作、实体交�
 - 关键技术: 用 Quest 透视画面替代虚拟舞台，在一个用模板遮罩做成的传送门里生成音符，并把着色特效叠加在摄像头画面上。
 - 课堂练习: 做一个透视节奏原型：随节拍生成的光球从真实墙面上的传送门里飞出，玩家必须踩着节拍用手去触碰。变体：让歌曲强度控制传送门大小，直到虚拟世界铺满整面墙。
 
+### Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi
+
+*电气通信大学的媒体设计实验室，由 Naoya Koizumi 主持*
+
+电气通信大学的实验室，专门设计空中成像的光学系统：光形成的图像立在真实空间里，不戴眼镜就能看到。CAST-Table 获得 SIGGRAPH Asia 2026 Emerging Technologies 荣誉提名奖。
+
+#### CAST-Table — Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi (2026)
+- 视频: https://www.youtube.com/watch?v=ITjh8Wp7mLY
+- 交互类型: 多人与社交, 实体物件, 感知与视觉艺术
+- 平台与技术: 桌面, mid-air imaging, retro-transmissive optics, glasses-free display
+- 创意点子: 不用头显的共享 AR：一个光做的角色站在真实的桌子上、真实的物品中间，从每一边都看得见。
+- 作品内容: 一张桌子，上面立着光做成的图像。Tomoki Noguchi 和 Naoya Koizumi 在 SIGGRAPH Asia 2026 Emerging Technologies 展出，并获得荣誉提名奖。这套光学系统形成直立的空中像，桌子四边的人不戴眼镜都能看到；桌面本身是空出来的，所以真实的物体可以摆在漂浮的角色旁边，所有人共享同一个体验。
+- 关键技术: 隐藏的显示器发出的光在桌面上方的空中重新会聚成实像，很可能使用了再归透射光学元件；光路的布置让四个方向各自看到直立的图像，同时桌面留给实物使用。
+- 课堂练习: 用佩珀尔幻象模仿一个共享的空中像：用透明胶片折一个四面的金字塔，立在手机或平板上，屏幕显示同一个动画角色的四个旋转视图，让四位同学围坐四周。在角色旁边放一个真实的物体，让角色对它做出反应。变体：让每一面看到角色不同的一面（正面、背面和两个侧面），大家得互相交流才能弄清它在做什么。
+
 ### Koo Jeong A
 
 *装置与绘画艺术家*
@@ -33942,6 +34085,21 @@ Karthik Ramani 的 Convergence Design Lab 推出过大量 AR 创作、实体交�
 - 作品内容: 一块半透明、缓缓滴水的冰块悬浮在摄政公园 Frieze Sculpture 的青铜雕塑之间，只有在手机屏幕上才能看到，并映照出周围的一切。
 - 关键技术: 带环境映射的地理定位手机 AR：把摄像头画面作为反射和折射探针，让虚拟冰块呈现出真实环境。
 - 课堂练习: 用环境贴图（AR Foundation 或 Reality Composer）在 AR 中放置一个玻璃质感的物体，并在三个截然不同的地点拍照；变体：周围颜色越暖，它融化得越快。
+
+### Kris Pilcher
+
+*艺术家、技术人、XR 创作者*
+
+新媒体艺术家和 XR 开发者，作品涉及被改变的现实、动态影像、投影和记忆系统。String Theory 是他在 Specs Hack Brussels 2026 上为 Snap Specs 做的作品。
+
+#### String Theory — Kris Pilcher (2026)
+- 视频: https://www.youtube.com/watch?v=PXP8xEvCU5o
+- 交互类型: 声音, 手势与身体, 空间理解
+- 平台与技术: 头显, Snap Specs, Lens Studio, hand tracking, spatial audio
+- 创意点子: 房间里任意两样东西之间都可以拉一根弦，而这根弦可以弹。
+- 作品内容: 为 Specs Hack Brussels 2026 做的 Snap Specs 镜头，把房间变成一件乐器。在两个点上各捏一下，比如一个苹果和一只咖啡杯，它们之间就拉出一根虚拟的弦；拨一下，能看到另一端跟着颤动。在桌面上画一个圈就是一面鼓，敲在哪里决定音高，然后可以在循环的节拍上叠加新的音。演示是透过眼镜直接录制的。
+- 关键技术: Specs 的手部追踪识别捏合手势，把每根弦的两端固定在世界坐标里，再识别拨弦动作让它振动；弦的长度很可能决定音高，在平面上画出的圆圈则变成循环播放的鼓垫。
+- 课堂练习: 做一件 AR 乐器：在空间里点两下就拉出一根弦，音高取决于弦的长度；拨一下（手部追踪或在屏幕上滑动）就发声，并能看到弦的颤动。把一个房间调成一个和弦。变体：把弦的一端系在会动的东西上，比如一扇门或同学的手，让音高随它的移动而弯曲。
 
 ### Krunal Gediya
 
@@ -34109,6 +34267,21 @@ Publicis 旗下创意公司 LePub 的新加坡办公室；其创新团队 LeGara
 - 作品内容: 在南极点附近，Albuquerque 带领考察队在冰面上放置了 99 个蓝色球体，每个都对应头顶天空中一颗星的位置，这是南极大陆上第一件大型短暂艺术作品。
 - 关键技术: 大小不同（按星等）的玻璃钢球体依据投影星图，以 GPS 定位放置在冰面上。
 - 课堂练习: 在 AR 中把今晚的星图投到操场上，在每颗亮星下方的地面上放一个球体，大小按星等决定；变体：当用户抬头时，从每个球体画一条线连到它对应的真实星星。
+
+### Llyr ap Cenydd
+
+*Ocean Rift 的开发者；Bangor University 计算机科学讲师*
+
+来自威尔士的开发者和讲师，作品 Ocean Rift 是一场水下游览，从 Gear VR 时代起就在 VR 头显上，后来在 Quest 上加入了混合现实水族箱模式。他擅长用程序化动画做海洋生物，现在在做只用双手操作的混合现实原型。
+
+#### Ocean Sphere — Llyr ap Cenydd (2026)
+- 视频: https://www.youtube.com/watch?v=dB3t4tAFyLI
+- 交互类型: 手势与身体, 游戏与玩法, 感知与视觉艺术
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, procedural animation
+- 创意点子: 一条水平线把房间分成物理规则不同的两个世界，而你的手可以穿过它。
+- 作品内容: 一个围绕“水面线”设计的 Quest 3 混合现实沙盒，全程只用双手。房间里有一片大海，水面上下各有物理玩具，有供海豚跃过的圆环，还有吊着箱子的气球。海豚的动画完全由代码生成，房间的透视画面也被海照亮：在水下是蓝色，并随天气变化。这是 Meta VR Start Developer Competition 2026 的参赛作品。
+- 关键技术: Quest 的手部追踪驱动物理交互，物体的行为在水面处切换（水上是重力，水下是浮力和阻力）；海豚用程序化动画生成，透视画面根据头部位置和模拟的天气着色。
+- 课堂练习: 在透视场景里放一个水平的“水面”平面，让物体在它上下有不同的物理：上面是重力，下面是浮力和阻力。头低到水面以下时把画面染成蓝色。变体：让水面上的天气改变水下发生的事。
 
 ### Local Projects
 
@@ -35689,6 +35862,21 @@ Virendra Suryawanshi 为混合现实头显开发应用型计算机视觉原型�
 - 关键技术: 自训练的 YOLO 检测器在透视画面上运行，检测结果按大小评级，并连同坐标一起记录。
 - 课堂练习: 用校园里 50 张裂缝或垃圾照片训练一个小检测器，拿手机走一圈，在每个检测处放一个按严重程度着色的 AR 图钉。变体：图钉会留给下一位路过的人看到。
 
+### Vivek Thakur
+
+*开发者；与 Pal Kagrecha、Artistic Developer 组队参加 Specs Hack Brussels 2026*
+
+开发者。在 Specs Hack Brussels 2026 上，他与 Pal Kagrecha、Artistic Developer 用两天做出了 The Masks，一个关于画家 James Ensor 的 Snap Specs 镜头。
+
+#### The Masks — Vivek Thakur (2026)
+- 视频: https://www.youtube.com/watch?v=JAozebh7FXg
+- 交互类型: 手势与身体, 传送门与世界替换, 空间绘画与创作
+- 平台与技术: 头显, Snap Specs, Lens Studio, hand tracking
+- 创意点子: 一幅画是某个人头脑里被冻住的一刻：把它撕开，戴上画家的面具，走进他的脑袋里转一转。
+- 作品内容: Vivek Thakur、Pal Kagrecha 和 Artistic Developer 在 Specs Hack Brussels 2026 上用两天做出的 Snap Specs 镜头，主题是“Ceci n'est pas une Lens”。你用发光的画笔把 James Ensor 的一幅画“画开”，画布沿着笔迹撕裂；八张面具冲出来漂在你周围，你戴上其中一张，就进入了画家的头脑。在那里，你用手唤醒一簇簇神经元，捏住一点光滑过他十七年间的画作，再用双手把一幅画扯开，直到它的笔触铺满整个房间。
+- 关键技术: 用 Lens Studio 制作、依靠 Specs 手部追踪的镜头：画笔手势在虚拟画布上画出撕裂线，捏合手势拖动画作的时间线，双手拉开把一幅画放大拆散，向前、向后迈步时画作之间的切换很可能由头部位置驱动。
+- 课堂练习: 选一幅画，做一个头显或手机 AR 场景：用手势沿着你画的线把它撕开，画里的三样东西飘到房间里；拿起其中一样，就播放一小段关于画家的介绍。变体：只有把每样东西都放回去，画才会重新合上。
+
 ### Wenbo Tao
 
 *独立 visionOS 开发者（Magic Room、Mission Hub）*
@@ -35901,21 +36089,6 @@ Yukang Yan 的团队把人的感知当作设计对象来打造 XR 系统：在 U
 - 作品内容: 当有快速发生的事情，比如一张扑克牌只闪现一瞬间，视频透视头显会悄悄把世界放慢，之后再追回到实时；实验中，人们认出这些一闪而过的牌的准确率大约翻了一倍。作者为罗切斯特大学的 Nandi Zhang 和 Yukang Yan，发表于 UIST 2026（论文与演示）。
 - 关键技术: 摄像头画面先被缓存，再以可变速率回放；速率由一个一阶动态系统控制，在慢放时累积的延迟和之后追回延迟的速度之间取得平衡；慢放可以由用户触发，也可以由系统自动触发。
 - 课堂练习: 做一面浏览器里的“慢动作镜子”：缓存摄像头最近几秒的画面，当用户按下按键（或画面帧间运动突然变大）时以半速播放缓存，然后以 1.5 倍速追回到实时。在摄像头前快速闪过扑克牌来测试。变体：不看整个画面，而是让某个指定物体的运动来决定何时放慢时间。
-
-### Zappar (Caspar Thykier & team)
-
-*AR 平台公司；ZapWorks 与 ZapBox 的开发者*
-
-成立于 2011 年的伦敦公司，运营 ZapWorks/Mattercraft 网页 AR 工具，并推出 ZapBox——一款用手机摄像头识别打印标记的纸板混合现实头显。
-
-#### ZapBox — Zappar (Caspar Thykier & team) (2017)
-- 视频: https://www.youtube.com/watch?v=RnnZ3YQD4ig
-- 交互类型: 实体物件, 手势与身体, 空间理解
-- 平台与技术: 头显, 手机, ZapBox, pointcodes, cardboard headset
-- 创意点子: 用纸、纸板和手机摄像头搭出带追踪手柄的房间级混合现实。
-- 作品内容: 一个 30 美元的纸板头显把手机变成房间级混合现实设备：散放在地上的打印点码标记用于给房间建图，两个贴着码的纸板手柄充当被追踪的双手。
-- 关键技术: 手机摄像头识别打印的圆形点码，建立房间地图并以六自由度追踪手持纸板手柄，同时用鱼眼镜头扩大视野。
-- 课堂练习: 打印六个 ArUco 标记，把其中两个贴在纸板球拍上，做一个手机 AR 场景，让球拍变成击打漂浮小球的工具。变体：把一个贴在地上的标记当作传送门，让小球穿越到另一个世界。
 
 ### Zinn Labs (Robert Konrad, Nitish Padmanaban, Kevin Boyle)
 

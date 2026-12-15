@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-09 · 791 creators · 3141 works
+https://augmented.reality.design · 2026-12-15 · 798 creators · 3155 works
 
 ## How an AI assistant should use this file
 
@@ -315,6 +315,7 @@ Something that is always there but never seen (air, motion, data) becomes visibl
 Sound gets a place, a shape or a body in space.
 
 - **Sound Space (SPECS x Imogen Heap)** — Imogen Heap, Snap Inc. (Snapchat Lenses) (2026): The air around her body becomes a loop station she plays with her hands and voice. https://www.youtube.com/watch?v=U3TG5PbQbXo
+- **String Theory** — Kris Pilcher (2026): Pinch two things in the room and the string between them can be plucked. https://www.youtube.com/watch?v=PXP8xEvCU5o
 - **Ultrasound VR** — Universal Everything (Matt Pyke) (2026): Drawing becomes composing: every stroke you paint in the air turns into a sound that plays from where you drew it. https://www.youtube.com/watch?v=95_WMsapSuA
 - **Audio Personas** — Sean Follmer (2025): Everyone carries a personal sound around their body, so you hear who is nearby before you look. https://www.youtube.com/watch?v=l8lis-JPIzA
 - **Sonify Anything** — Laura Schütz (2025): A virtual ball sounds like glass, wood or metal depending on the real thing it hits. https://www.youtube.com/watch?v=tN6JE3kNUbk
@@ -404,6 +405,7 @@ Your shadow or reflection starts to behave differently.
 A frame, door or hole opens onto another place.
 
 - **A picture frame that is a window** — Ian Curtis (2026): A picture frame on the wall is really a window: look into it and another 3D world sits behind the wall. https://x.com/XRarchitect/status/2052418499516170377
+- **Duo-Gram** — Dino Ignacio (2026): A half-folded phone becomes a corner with a 3D object sitting in it. https://x.com/dhaveedsc3/status/2130281279275082098
 - **Unbounded: Object–Boundary Interaction in Mixed Reality** — Zhuoyue Lyu (2026): A ball rolls off a real table and keeps falling through the real floor, as if every surface were only a boundary you can switch off. https://www.youtube.com/watch?v=FL3hmRgtYUM
 - **Wormhole Electric Co.** — 4th Wall Breakers (2026): Put a hand into one hole and it comes out of another across the room. https://www.youtube.com/watch?v=FTEMNRUusLQ
 - **Pic Seeker** — Calvin Dong (Thanh Hung Dong) (2025): A photo cuts a hole in the room, and the next player has to find the real spot that fills it. https://vimeo.com/1134588237
@@ -1191,6 +1193,7 @@ Say or sketch it and it appears: text, voice or drawings turned into 3D content 
 - **Snap2VoxelAR** — Takashi Yoshinaga (2026): Snap a photo and get back a toy-block version of the world. https://www.youtube.com/watch?v=57gkK-xGxKQ
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): Speak a story and the walls of your room become it. https://www.youtube.com/watch?v=ckCtta27LJQ
 - **Tap to launch orbs into a generated world** — Ian Curtis (2026): Overlay an AI-generated 3D world on a real room and tap to fire glowing orbs into it. https://x.com/XRarchitect/status/2077641433855795594
+- **Text2Makeup-DPM** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): Describe a look in words and see it appear on your own skin, without looking away from your face to a control panel. https://www.youtube.com/watch?v=cLBuHtueDeE
 - **Turn your memories into 3D Gaussian splats** — Takashi Yoshinaga (2026): An old photo becomes a place you can lean into. https://www.youtube.com/watch?v=5nlFjTWZSE8
 - **Augmented Reading (National Library Board Singapore)** — LePub Singapore (LeGarage), Snap Inc. (Snapchat Lenses) (2025): Keep reading on paper, but let the story appear and sound around the book in time with your reading. https://www.youtube.com/watch?v=5kQkCL-YKns
 - **Bringing an action figure to life in AR** — Stijn Spanhove (2025): Photograph a toy and it steps out of its box as a living AR character. https://x.com/stspanho/status/1910708661279773101
@@ -1565,6 +1568,7 @@ Figures and objects placed where you don't expect them, changing how a place fee
 Light as a material: rooms, skies and volumes you walk into.
 
 - **Aeolus** — Studio DRIFT (2026): Draw wind with light: rods stay still, but a moving wave of light makes the room feel like it is breathing around you. https://www.youtube.com/watch?v=cmjdXM5MCRk
+- **Good Vibrations** — Paul Friedlander (2026): A moving string and timed light are enough to draw a solid-looking form in the air, with no screen and no headset. https://www.youtube.com/watch?v=tDJ_CngqXqA
 - **SATELLITES** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2026): A single moving line of light in haze is enough to sculpt a whole volume of space. https://www.youtube.com/watch?v=1YHLR-DXUlM
 - **WATERLICHT** — Studio Roosegaarde (Daan Roosegaarde) (2026): Draw an invisible level in the air at full scale, above people's heads, and a number about sea-level rise becomes something a crowd stands inside. https://www.youtube.com/watch?v=rMI2JHg6dLo
 - **Lucida** — Lachlan Turczan (2025): Make light feel like a material you can touch and shape. https://www.youtube.com/watch?v=Rne2JgYM0s8
@@ -2586,6 +2590,7 @@ Rooms, domes and virtual worlds that surround you completely.
 
 - **DouBall** — Ping-Hsuan Han — XR Lab, National Taipei University of Technology (2026): Cross-wire two players' bodies through shared props, so cooperation becomes physically unavoidable. https://www.youtube.com/watch?v=oMhnSTKf2ak
 - **Primordial Reality** — Taisuke Murakami (2026): To see as a baby you need a baby's body: change the proportions and limits of the wearer, then change the picture. https://www.youtube.com/watch?v=b6EBdX2vrSc
+- **RELATIONAL TIME – Life Beyond Simulation** — Daito Manabe / Rhizomatiks (2026): A room with its own time: the work goes on living after the visitors leave, so nobody walks into the same world twice. https://www.youtube.com/watch?v=7IvhMJ1nGr4
 - **Shifting Connections** — Tung-Yen Chou (Very Theatre) (2026): Draw the distance between people: when every body is a few points and every closeness a line, a group can see its own relationships change. https://www.youtube.com/watch?v=N7DsIXusBOg
 - **Voooooo---Peeeeee---** — Ubac Studio (Jiyun Park & Hyeunjoo Woo) (2026): Let the volume of a virtual space press on your chest: space becomes a feeling of breath, not only a picture. https://www.youtube.com/watch?v=hHkrGsmv1Oo
 - **EchoVision (Ars Electronica Deep Space 8K edition)** — Jiabao Li, Botao 'Amber' Hu (2025): On a giant wall and floor, visitors' calls turn into bat-like echolocation waves. https://www.youtube.com/watch?v=W0TSj-LilLw
@@ -4705,6 +4710,15 @@ Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has pos
 - Technique: iPhone TrueDepth/LiDAR depth and color are streamed as point clouds with the device pose; on a button press the current cloud is copied into a persistent buffer at its captured pose, and passthrough can be toggled to compare it with the real room.
 - Try it: Stream a phone's camera to a second device and, whenever the viewer taps, freeze the current frame as a floating photo placed at the sender's position and orientation in shared AR space. Twist: let the frozen frames fade over a minute so the remote place exists only as a trail of recent glances.
 
+#### Live Color Point Clouds from XREAL AURA — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=-2wcH103rgE
+- Interaction: Spatial Mapping, Shared & Social
+- Platform & tech: Headset, Wearable, XREAL AURA, Android XR, Unity, RGB-D streaming, point cloud
+- Idea: The glasses you look through can also be the camera that sends your space to someone else, in 3D.
+- What it is: XREAL AURA glasses used as a 3D camera as well as a display. They stream a live coloured point cloud of whatever they face, together with their own position and orientation, to a PC and to a second AR device. Hung on a monitor, the glasses film their owner and his cat as 3D points; in AR he pins one moment in place and walks around it to see it from other angles.
+- Technique: Colour and depth frames from the glasses are unprojected into coloured 3D points and sent over the network with the device pose; the receiver draws them at true scale, and a pin function keeps one received frame fixed in world space.
+- Try it: Capture a coloured depth frame with whatever you have (iPhone LiDAR with Record3D, a Quest or a Kinect) and send it as points to a second device that shows it in AR at true scale. Twist: add a pin button that freezes one moment in place, so the viewer can walk around it while the live stream continues beside it.
+
 #### Live Scene Analyzer: describing actions and checking tasks — Takashi Yoshinaga (2026)
 - Video: https://www.youtube.com/watch?v=O7LS4NdFOfQ
 - Interaction: Information & UI, Hands & Body
@@ -5230,6 +5244,138 @@ Company combining juggler-programmer Adrien Mondot and visual artist Claire Bard
 - Technique: A compact touring setup projects images that Mondot animates live with custom software, likely steering particle and brush systems by hand in time with the score.
 - Try it: Choose a short piano piece and write an image score: three visual behaviors mapped to three controller knobs, then play the images live next to a recording until the pairing feels like a duet. Twist: replace the recording with a live musician who cannot see the screen.
 
+### Daito Manabe / Rhizomatiks
+
+*Artist, programmer and DJ; co-founder of Rhizomatiks*
+
+Daito Manabe and Rhizomatiks (with Motoi Ishibashi and choreographer MIKIKO / ELEVENPLAY) build live shows that mix drones, projection, motion capture and AR broadcast, including Perfume's stage shows and the Rio 2016 Tokyo handover.
+
+#### particles — Daito Manabe / Rhizomatiks (2011)
+- Video: https://www.youtube.com/watch?v=OcDec4RRavA
+- Interaction: Perception & Effects, Tangible Objects
+- Platform & tech: Desktop, LEDs, wireless control, rail, position tracking
+- Idea: Timing lights on moving objects can draw volumes that do not exist — a physical version of persistence-of-vision effects that AR can extend with tracked objects.
+- What it is: Balls with built-in LEDs roll along a large spiral rail and blink at precisely timed moments, so their light points draw floating shapes and afterimages in the dark.
+- Technique: The position of each ball on the rail is tracked or predicted, and wireless control fires its LED when it passes a point that belongs to the target 3D shape.
+- Try it: Attach a virtual light to a real rolling ball or toy train tracked in AR and switch it on only when it crosses the surface of an invisible 3D shape, leaving a short trail. Twist: let the audience pick the shape with a voice command.
+
+#### Nosaj Thing 'Eclipse/Blue' music video — Daito Manabe / Rhizomatiks (2013)
+- Video: https://www.youtube.com/watch?v=_woNBiIyOKI
+- Interaction: Projection, Hands & Body, Performance
+- Platform & tech: Projection, motion capture, projection mapping, openFrameworks
+- Idea: Motion-captured projections reshape themselves around the dancer's body in real time.
+- What it is: A dancer performs inside real-time projected graphics driven by motion capture, so the visuals wrap her body and the space live.
+- Technique: Motion capture of the dancer drives real-time openFrameworks graphics that are projected onto the stage and her body, with the projector calibrated to the capture volume.
+- Try it: Track a person with Kinect or MediaPipe Pose and project lines and particles onto the wall behind them that deform with their movement. Twist: the graphics only appear when the person is still, and dissolve faster the faster they move.
+
+#### Perfume at Cannes Lions — Daito Manabe / Rhizomatiks (2013)
+- Video: https://www.youtube.com/watch?v=UbLLIhCvTQ8
+- Interaction: Performance, Projection, Hands & Body
+- Platform & tech: Projection, motion capture, projection mapping, 3D scanning
+- Idea: A pop group pushes translucent screens around the stage while live projection merges with their moves.
+- What it is: Perfume performs with semi-translucent screens they move on stage; motion capture and a 3D-scanned venue let projections map onto the screens and dancers in real time, blending stage and virtual space.
+- Technique: Optical motion capture tracks the moving screens and dancers, and a 3D scan of the venue defines a virtual stage in which projector renders are updated per frame to stay mapped onto moving surfaces.
+- Try it: Put an ArUco or AR marker on a handheld whiteboard, track its position with a camera so the projector always casts the image onto the moving board, and choreograph a one-minute dance. Twist: when two boards come close, the image "flows" from one to the other.
+
+#### Seamless MR (hanacam test) — Daito Manabe / Rhizomatiks (2014)
+- Video: https://www.youtube.com/watch?v=FPMkIWUTVXo
+- Interaction: Perception & Effects, Spatial Mapping
+- Platform & tech: Desktop, camera tracking, real-time compositing
+- Idea: An MR test where a tracked camera blends CG seamlessly into a live scene.
+- What it is: A test of seamless mixed-reality video where a tracked camera composites CG into a live scene in real time.
+- Technique: A tracked camera (encoder or optical tracking) supplies real-time pose to a render engine whose virtual camera matches it, so CG is keyed and composited into the live feed without drift.
+- Try it: Use the phone's ARKit pose as a virtual camera in Unity to composite a CG object into live-action video, and compare how real it looks with and without shadows and occlusion. Twist: have the CG object only "peek" in from the edge of the frame, creating a presence that is there one moment and gone the next.
+
+#### border (Rhizomatiks Research x ELEVENPLAY) — Daito Manabe / Rhizomatiks (2015)
+- Video: https://www.youtube.com/watch?v=DdYw3ZZ0XLQ
+- Interaction: Performance, Portals & Worlds, Perception & Effects
+- Platform & tech: Headset, HMD, robotic wheelchairs, motion capture
+- Idea: Ride an automated wheelchair in a headset while real and virtual dancers weave past you.
+- What it is: Audience members ride automated wheelchairs wearing headsets whose view mixes live dancers with virtual ones, so they cannot tell which bodies are real.
+- Technique: Motion capture tracks both the audience wheelchairs and real dancers in a shared coordinate system, so HMD-rendered virtual dancers and scenery are registered precisely to the physical stage.
+- Try it: Place a virtual dancer in the classroom with HoloKit or phone AR, seat the viewer on a wheeled chair and have classmates push them along a fixed route while real and virtual dancers take turns appearing. Twist: the viewer cannot tell when a real dancer has replaced a virtual one, and has to guess afterward.
+
+#### drone + AR test — Daito Manabe / Rhizomatiks (2015)
+- Video: https://www.youtube.com/watch?v=Wvr81vk2STU
+- Interaction: Perception & Effects, Performance
+- Platform & tech: Desktop, drones, motion capture, AR compositing
+- Idea: Overlay AR graphics on drones in flight, in real time.
+- What it is: Tests where flying drones are tracked and AR graphics are composited onto them in real time, previewing AR for live drone performances.
+- Technique: Optical motion capture (e.g. retroreflective markers on drones) gives each drone's 6DoF pose, which drives CG attached to it and composited into the tracked camera view.
+- Try it: Stick an image marker on a remote-control car or a handheld object and use AR image tracking to overlay wings, trails and other graphics on it. Twist: have the trail record its complete path, ending up as a "motion painting".
+
+#### Dynamic VR Display — Daito Manabe / Rhizomatiks (2016)
+- Video: https://www.youtube.com/watch?v=G7ZQ4KiX1JE
+- Interaction: Perception & Effects, Gaze & Attention
+- Platform & tech: Desktop, head tracking, motion capture
+- Idea: Tracking the viewer's head and redrawing the image in real time merges flat screens and real objects into one 3D space.
+- What it is: A head-tracked display setup in which 3D graphics are re-rendered from the viewer's eye position in real time, so flat screens combined with physical objects read as a continuous 3D space.
+- Technique: Head tracking feeds an off-axis (asymmetric frustum) projection so each display renders the scene from the viewer's eye position, making flat screens behave like windows into a consistent 3D space.
+- Try it: Estimate head position with MediaPipe Face Mesh and build an off-axis projection in three.js so a laptop screen becomes a "window box" with depth. Twist: put an object or text in the box that only comes together from one particular angle.
+
+#### Fencing Visualized — Daito Manabe / Rhizomatiks (2016)
+- Video: https://www.youtube.com/watch?v=h2DXCAWI8gU
+- Interaction: Information & UI, Performance
+- Platform & tech: Desktop, computer vision, AR broadcast
+- Idea: Blade-tip trails drawn live over the broadcast make hard-to-see fencing visible.
+- What it is: An AR sports-broadcast system that tracks the tips of fencing swords and draws their trajectories over live footage so audiences can follow the fast bouts.
+- Technique: Computer vision (likely multi-camera marker-less tracking with deep learning) localises the sword tips in each frame, and their 3D trajectories are rendered as trails over the broadcast camera image.
+- Try it: Record the trajectory of a waving colored pen with MediaPipe Hands or color tracking, and overlay a fading band of light on the video. Twist: pick a fast motion you know well (bouncing a ball, typing, flipping pages) and make a "visualized broadcast" of it.
+
+#### live AR system test — Daito Manabe / Rhizomatiks (2016)
+- Video: https://www.youtube.com/watch?v=B-RHS6Y4Onk
+- Interaction: Performance, Spatial Mapping
+- Platform & tech: Desktop, camera tracking, real-time rendering
+- Idea: A live AR system that locks virtual graphics to the real stage during a live broadcast.
+- What it is: A test of a live AR system for stage shows, with virtual graphics anchored to the physical stage as the broadcast camera moves.
+- Technique: A broadcast camera with tracking (encoders or optical) streams its pose and lens data to a real-time engine that renders stage-anchored graphics matched to the camera's view.
+- Try it: Use a phone as the "broadcast camera" and add fixed virtual lights and scenery to a small tabletop stage in Unity AR while another classmate performs on it. Twist: make the virtual scenery change with the performer's voice volume.
+
+#### Fencing tracking and visualization system — Daito Manabe / Rhizomatiks (2017)
+- Video: https://www.youtube.com/watch?v=3W1_5io-NYQ
+- Interaction: Information & UI, Performance
+- Platform & tech: Desktop, computer vision, deep learning, motion capture
+- Idea: Fencing blade tips too fast for the eye are drawn live as trails over the broadcast.
+- What it is: An AR broadcast system (with Dentsu Lab Tokyo) that detects fencing sword tips too fast for the eye and overlays their trajectories live; later versions are markerless using deep learning.
+- Technique: High-speed cameras detect the sword tips (first with markers, later with a trained deep-learning keypoint detector), triangulate their 3D positions, and render trajectory trails over the broadcast feed.
+- Try it: Film a badminton swing or someone wiping a whiteboard in slow motion on a phone, and use color tracking or MediaPipe hand landmarks to draw the fast trajectory over the video. Twist: treat the trajectories as calligraphy and compare whose strokes look best.
+
+#### discrete figures (with Kyle McDonald) — Daito Manabe / Rhizomatiks (2018)
+- Video: https://www.youtube.com/watch?v=hauXQQhwbgM
+- Interaction: Performance, Hands & Body, Projection
+- Platform & tech: Projection, machine learning, drones, motion capture
+- Idea: Machine-learning-generated virtual dancers share the stage with real ones.
+- What it is: A dance performance mixing dancers, drones, projection and machine-learning 'generated dancers' that appear alongside and on the performers.
+- Technique: Motion capture of dancers trains or drives ML-generated virtual dancers, which are rendered into projection mapped onto stage elements and drones whose positions are tracked in the same space.
+- Try it: Record a classmate's dance skeleton data and generate a virtual partner in the projection that 'copies' them and gradually drifts off, sharing the stage with the real dancer. Twist: each round, the virtual partner generates from the previous round's deviations, and see how far it strays from the human.
+
+#### Squarepusher 'Terminal Slam' music video — Daito Manabe / Rhizomatiks (2020)
+- Video: https://www.youtube.com/watch?v=GlhV-OKHecI
+- Interaction: Portals & Worlds, Location & City, Voice & Sound
+- Platform & tech: Headset, diminished reality, computer vision
+- Idea: Put on MR glasses and Shibuya's ads are erased and replaced with music visuals.
+- What it is: Through mixed-reality glasses, Shibuya's billboards and ads are erased and replaced by glitching visuals synced to the music (diminished reality).
+- Technique: Diminished reality: the camera feed is analysed to detect billboard regions, which are masked, inpainted and replaced with music-synced visuals, then re-rendered into the headset view.
+- Try it: Use the phone camera to detect and cover text or logos in the frame (with color segmentation or image tracking), and fill them with rhythm-driven glitch graphics. Twist: replace the covered ads with blank space or sky to experience a city without ads.
+
+#### RELATIONAL TIME – Life Beyond Simulation — Daito Manabe / Rhizomatiks (2026)
+- Video: https://www.youtube.com/watch?v=7IvhMJ1nGr4
+- Interaction: Perception & Effects, Hands & Body, Voice & Sound
+- Platform & tech: Projection, AI agents, artificial life simulation, multi-projector projection, 57-channel spatial audio
+- Idea: A room with its own time: the work goes on living after the visitors leave, so nobody walks into the same world twice.
+- What it is: Daito Manabe's solo exhibition at the Taichung Art Museum (3 October 2026 to 3 January 2027, curated by Joel Kwong) fills three galleries with works that keep generating. In Room A an artificial ecosystem shaped by the deliberations of 15 AI agents covers a wall 25 metres wide and 9 metres high and the floor, and a new world is simulated every night after closing. In Rooms B and C visitors' movements change the images in real time, and Room C draws on a map of how a fruit fly's neurons connect. 71 speakers carry 57 channels of spatial audio across the rooms.
+- Technique: Real-time artificial-life simulation steered by AI agents is projected over the walls and floor with multiple blended projectors; visitor positions are sensed (likely with cameras or depth sensors) to drive the images, and sound is spread over a multichannel speaker array.
+- Try it: Build a small artificial-life colony (boids or a cellular automaton) on a real floor in AR, and save its state with a timestamp so that when the app is reopened it fast-forwards through the time it was closed. Twist: let the places where people stood act as food or obstacles, so each visit leaves a trace in the next day's world.
+
+#### Timber Timbre — Daito Manabe / Rhizomatiks (2026)
+- Video: https://www.youtube.com/watch?v=2fwM4jq0W_s
+- Interaction: Voice & Sound, Tangible Objects, Perception & Effects
+- Platform & tech: Projection, modular synthesizer, plant bioelectric sensor, Claude
+- Idea: Plants become performers: their invisible bioelectric signals, nudged by people nearby, are made audible and visible.
+- What it is: Living plants in a wooden modular case built by Karimoku Furniture play a modular synthesizer: tiny changes in the plants' electrical potential, together with visitors' movement, shape the sound and the projected visuals. Shown at Karimoku Research Center, Tokyo, October 2026.
+- Technique: Electrodes on the plants feed a custom sensor system whose potential readings, together with camera-tracked visitor motion, are mapped to control voltages for a modular synth and to real-time visuals; much of the software and case design was co-developed with Claude.
+- Try it: Use a Makey Makey or an Arduino capacitive input on a potted plant so touching or approaching its leaves triggers sounds, then show a phone AR visual (rings, pollen particles) around the plant that pulses with each reading. Twist: let the plant's slow drift set the tempo when nobody is near.
+
 ### Microsoft Research — Hrvoje Benko & Andy Wilson
 
 *Principal researchers at Microsoft Research Redmond (Benko later at Meta Reality Labs Research)*
@@ -5565,129 +5711,6 @@ Interaction designer and creative coder trained at Carnegie Mellon's School of D
 - What it is: An IMWUT/UbiComp 2023 system with Google researchers: passive, battery-free controllers covered in retroreflective spheres are tracked in 3D by a self-contained AR headset.
 - Technique: Near-infrared illumination makes the retroreflective spheres appear as bright blobs to the headset's cameras, and stereo triangulation recovers their 3D positions.
 - Try it: Tape retroreflective stickers to a stick and track the bright spots with a phone camera and flashlight in a browser. Twist: turn the stick into a light saber or paintbrush.
-
-### Daito Manabe / Rhizomatiks
-
-*Artist, programmer and DJ; co-founder of Rhizomatiks*
-
-Daito Manabe and Rhizomatiks (with Motoi Ishibashi and choreographer MIKIKO / ELEVENPLAY) build live shows that mix drones, projection, motion capture and AR broadcast, including Perfume's stage shows and the Rio 2016 Tokyo handover.
-
-#### particles — Daito Manabe / Rhizomatiks (2011)
-- Video: https://www.youtube.com/watch?v=OcDec4RRavA
-- Interaction: Perception & Effects, Tangible Objects
-- Platform & tech: Desktop, LEDs, wireless control, rail, position tracking
-- Idea: Timing lights on moving objects can draw volumes that do not exist — a physical version of persistence-of-vision effects that AR can extend with tracked objects.
-- What it is: Balls with built-in LEDs roll along a large spiral rail and blink at precisely timed moments, so their light points draw floating shapes and afterimages in the dark.
-- Technique: The position of each ball on the rail is tracked or predicted, and wireless control fires its LED when it passes a point that belongs to the target 3D shape.
-- Try it: Attach a virtual light to a real rolling ball or toy train tracked in AR and switch it on only when it crosses the surface of an invisible 3D shape, leaving a short trail. Twist: let the audience pick the shape with a voice command.
-
-#### Nosaj Thing 'Eclipse/Blue' music video — Daito Manabe / Rhizomatiks (2013)
-- Video: https://www.youtube.com/watch?v=_woNBiIyOKI
-- Interaction: Projection, Hands & Body, Performance
-- Platform & tech: Projection, motion capture, projection mapping, openFrameworks
-- Idea: Motion-captured projections reshape themselves around the dancer's body in real time.
-- What it is: A dancer performs inside real-time projected graphics driven by motion capture, so the visuals wrap her body and the space live.
-- Technique: Motion capture of the dancer drives real-time openFrameworks graphics that are projected onto the stage and her body, with the projector calibrated to the capture volume.
-- Try it: Track a person with Kinect or MediaPipe Pose and project lines and particles onto the wall behind them that deform with their movement. Twist: the graphics only appear when the person is still, and dissolve faster the faster they move.
-
-#### Perfume at Cannes Lions — Daito Manabe / Rhizomatiks (2013)
-- Video: https://www.youtube.com/watch?v=UbLLIhCvTQ8
-- Interaction: Performance, Projection, Hands & Body
-- Platform & tech: Projection, motion capture, projection mapping, 3D scanning
-- Idea: A pop group pushes translucent screens around the stage while live projection merges with their moves.
-- What it is: Perfume performs with semi-translucent screens they move on stage; motion capture and a 3D-scanned venue let projections map onto the screens and dancers in real time, blending stage and virtual space.
-- Technique: Optical motion capture tracks the moving screens and dancers, and a 3D scan of the venue defines a virtual stage in which projector renders are updated per frame to stay mapped onto moving surfaces.
-- Try it: Put an ArUco or AR marker on a handheld whiteboard, track its position with a camera so the projector always casts the image onto the moving board, and choreograph a one-minute dance. Twist: when two boards come close, the image "flows" from one to the other.
-
-#### Seamless MR (hanacam test) — Daito Manabe / Rhizomatiks (2014)
-- Video: https://www.youtube.com/watch?v=FPMkIWUTVXo
-- Interaction: Perception & Effects, Spatial Mapping
-- Platform & tech: Desktop, camera tracking, real-time compositing
-- Idea: An MR test where a tracked camera blends CG seamlessly into a live scene.
-- What it is: A test of seamless mixed-reality video where a tracked camera composites CG into a live scene in real time.
-- Technique: A tracked camera (encoder or optical tracking) supplies real-time pose to a render engine whose virtual camera matches it, so CG is keyed and composited into the live feed without drift.
-- Try it: Use the phone's ARKit pose as a virtual camera in Unity to composite a CG object into live-action video, and compare how real it looks with and without shadows and occlusion. Twist: have the CG object only "peek" in from the edge of the frame, creating a presence that is there one moment and gone the next.
-
-#### border (Rhizomatiks Research x ELEVENPLAY) — Daito Manabe / Rhizomatiks (2015)
-- Video: https://www.youtube.com/watch?v=DdYw3ZZ0XLQ
-- Interaction: Performance, Portals & Worlds, Perception & Effects
-- Platform & tech: Headset, HMD, robotic wheelchairs, motion capture
-- Idea: Ride an automated wheelchair in a headset while real and virtual dancers weave past you.
-- What it is: Audience members ride automated wheelchairs wearing headsets whose view mixes live dancers with virtual ones, so they cannot tell which bodies are real.
-- Technique: Motion capture tracks both the audience wheelchairs and real dancers in a shared coordinate system, so HMD-rendered virtual dancers and scenery are registered precisely to the physical stage.
-- Try it: Place a virtual dancer in the classroom with HoloKit or phone AR, seat the viewer on a wheeled chair and have classmates push them along a fixed route while real and virtual dancers take turns appearing. Twist: the viewer cannot tell when a real dancer has replaced a virtual one, and has to guess afterward.
-
-#### drone + AR test — Daito Manabe / Rhizomatiks (2015)
-- Video: https://www.youtube.com/watch?v=Wvr81vk2STU
-- Interaction: Perception & Effects, Performance
-- Platform & tech: Desktop, drones, motion capture, AR compositing
-- Idea: Overlay AR graphics on drones in flight, in real time.
-- What it is: Tests where flying drones are tracked and AR graphics are composited onto them in real time, previewing AR for live drone performances.
-- Technique: Optical motion capture (e.g. retroreflective markers on drones) gives each drone's 6DoF pose, which drives CG attached to it and composited into the tracked camera view.
-- Try it: Stick an image marker on a remote-control car or a handheld object and use AR image tracking to overlay wings, trails and other graphics on it. Twist: have the trail record its complete path, ending up as a "motion painting".
-
-#### Dynamic VR Display — Daito Manabe / Rhizomatiks (2016)
-- Video: https://www.youtube.com/watch?v=G7ZQ4KiX1JE
-- Interaction: Perception & Effects, Gaze & Attention
-- Platform & tech: Desktop, head tracking, motion capture
-- Idea: Tracking the viewer's head and redrawing the image in real time merges flat screens and real objects into one 3D space.
-- What it is: A head-tracked display setup in which 3D graphics are re-rendered from the viewer's eye position in real time, so flat screens combined with physical objects read as a continuous 3D space.
-- Technique: Head tracking feeds an off-axis (asymmetric frustum) projection so each display renders the scene from the viewer's eye position, making flat screens behave like windows into a consistent 3D space.
-- Try it: Estimate head position with MediaPipe Face Mesh and build an off-axis projection in three.js so a laptop screen becomes a "window box" with depth. Twist: put an object or text in the box that only comes together from one particular angle.
-
-#### Fencing Visualized — Daito Manabe / Rhizomatiks (2016)
-- Video: https://www.youtube.com/watch?v=h2DXCAWI8gU
-- Interaction: Information & UI, Performance
-- Platform & tech: Desktop, computer vision, AR broadcast
-- Idea: Blade-tip trails drawn live over the broadcast make hard-to-see fencing visible.
-- What it is: An AR sports-broadcast system that tracks the tips of fencing swords and draws their trajectories over live footage so audiences can follow the fast bouts.
-- Technique: Computer vision (likely multi-camera marker-less tracking with deep learning) localises the sword tips in each frame, and their 3D trajectories are rendered as trails over the broadcast camera image.
-- Try it: Record the trajectory of a waving colored pen with MediaPipe Hands or color tracking, and overlay a fading band of light on the video. Twist: pick a fast motion you know well (bouncing a ball, typing, flipping pages) and make a "visualized broadcast" of it.
-
-#### live AR system test — Daito Manabe / Rhizomatiks (2016)
-- Video: https://www.youtube.com/watch?v=B-RHS6Y4Onk
-- Interaction: Performance, Spatial Mapping
-- Platform & tech: Desktop, camera tracking, real-time rendering
-- Idea: A live AR system that locks virtual graphics to the real stage during a live broadcast.
-- What it is: A test of a live AR system for stage shows, with virtual graphics anchored to the physical stage as the broadcast camera moves.
-- Technique: A broadcast camera with tracking (encoders or optical) streams its pose and lens data to a real-time engine that renders stage-anchored graphics matched to the camera's view.
-- Try it: Use a phone as the "broadcast camera" and add fixed virtual lights and scenery to a small tabletop stage in Unity AR while another classmate performs on it. Twist: make the virtual scenery change with the performer's voice volume.
-
-#### Fencing tracking and visualization system — Daito Manabe / Rhizomatiks (2017)
-- Video: https://www.youtube.com/watch?v=3W1_5io-NYQ
-- Interaction: Information & UI, Performance
-- Platform & tech: Desktop, computer vision, deep learning, motion capture
-- Idea: Fencing blade tips too fast for the eye are drawn live as trails over the broadcast.
-- What it is: An AR broadcast system (with Dentsu Lab Tokyo) that detects fencing sword tips too fast for the eye and overlays their trajectories live; later versions are markerless using deep learning.
-- Technique: High-speed cameras detect the sword tips (first with markers, later with a trained deep-learning keypoint detector), triangulate their 3D positions, and render trajectory trails over the broadcast feed.
-- Try it: Film a badminton swing or someone wiping a whiteboard in slow motion on a phone, and use color tracking or MediaPipe hand landmarks to draw the fast trajectory over the video. Twist: treat the trajectories as calligraphy and compare whose strokes look best.
-
-#### discrete figures (with Kyle McDonald) — Daito Manabe / Rhizomatiks (2018)
-- Video: https://www.youtube.com/watch?v=hauXQQhwbgM
-- Interaction: Performance, Hands & Body, Projection
-- Platform & tech: Projection, machine learning, drones, motion capture
-- Idea: Machine-learning-generated virtual dancers share the stage with real ones.
-- What it is: A dance performance mixing dancers, drones, projection and machine-learning 'generated dancers' that appear alongside and on the performers.
-- Technique: Motion capture of dancers trains or drives ML-generated virtual dancers, which are rendered into projection mapped onto stage elements and drones whose positions are tracked in the same space.
-- Try it: Record a classmate's dance skeleton data and generate a virtual partner in the projection that 'copies' them and gradually drifts off, sharing the stage with the real dancer. Twist: each round, the virtual partner generates from the previous round's deviations, and see how far it strays from the human.
-
-#### Squarepusher 'Terminal Slam' music video — Daito Manabe / Rhizomatiks (2020)
-- Video: https://www.youtube.com/watch?v=GlhV-OKHecI
-- Interaction: Portals & Worlds, Location & City, Voice & Sound
-- Platform & tech: Headset, diminished reality, computer vision
-- Idea: Put on MR glasses and Shibuya's ads are erased and replaced with music visuals.
-- What it is: Through mixed-reality glasses, Shibuya's billboards and ads are erased and replaced by glitching visuals synced to the music (diminished reality).
-- Technique: Diminished reality: the camera feed is analysed to detect billboard regions, which are masked, inpainted and replaced with music-synced visuals, then re-rendered into the headset view.
-- Try it: Use the phone camera to detect and cover text or logos in the frame (with color segmentation or image tracking), and fill them with rhythm-driven glitch graphics. Twist: replace the covered ads with blank space or sky to experience a city without ads.
-
-#### Timber Timbre — Daito Manabe / Rhizomatiks (2026)
-- Video: https://www.youtube.com/watch?v=2fwM4jq0W_s
-- Interaction: Voice & Sound, Tangible Objects, Perception & Effects
-- Platform & tech: Projection, modular synthesizer, plant bioelectric sensor, Claude
-- Idea: Plants become performers: their invisible bioelectric signals, nudged by people nearby, are made audible and visible.
-- What it is: Living plants in a wooden modular case built by Karimoku Furniture play a modular synthesizer: tiny changes in the plants' electrical potential, together with visitors' movement, shape the sound and the projected visuals. Shown at Karimoku Research Center, Tokyo, October 2026.
-- Technique: Electrodes on the plants feed a custom sensor system whose potential readings, together with camera-tracked visitor motion, are mapped to control voltages for a modular synth and to real-time visuals; much of the software and case design was co-developed with Claude.
-- Try it: Use a Makey Makey or an Arduino capacitive input on a potted plant so touching or approaching its leaves triggers sounds, then show a phone AR visual (rings, pollen particles) around the plant that pulses with each reading. Twist: let the plant's slow drift set the tempo when nobody is near.
 
 ### Theo Watson
 
@@ -9722,6 +9745,85 @@ Rodrigo Carvalho, working as visiophone, builds real-time systems where dancers,
 - Technique: Particles simulated in Processing with the Fisica physics library use the painting's shapes as colliders, and MadMapper aligns the projection to the canvas.
 - Try it: Pick a poster or a student drawing, trace its main shapes as colliders in a p5.js + Matter.js sketch, and projection-map falling particles onto it. Twist: let a microphone make the particles heavier when the room is loud.
 
+### Chris Harrison — CMU Future Interfaces Group
+
+*Professor at Carnegie Mellon HCII; director of the Future Interfaces Group (FIGLAB)*
+
+Chris Harrison invents new ways to turn skin, walls, tables and everyday surfaces into interactive displays and sensors. Skinput and OmniTouch (built with Microsoft Research) projected interfaces onto the body, and FIGLAB keeps producing on-body and on-world AR input techniques.
+
+#### Skinput — Chris Harrison — CMU Future Interfaces Group (2010)
+- Video: https://www.youtube.com/watch?v=g3XPUdW9Ryg
+- Interaction: Hands & Body, Projection
+- Platform & tech: Wearable, Projection, bio-acoustic sensing, pico projector
+- Idea: Use your arm as a touchscreen: tap different spots on your skin to work a menu projected onto your body.
+- What it is: An armband of vibration sensors detects finger taps on the forearm and hand; a pico projector shows menus and a game directly on your skin.
+- Technique: Piezoelectric vibration sensors on an armband capture the bio-acoustic signals of taps propagating through bone and soft tissue, and an SVM classifies the tap location from spectral features.
+- Try it: Strap a phone to your forearm, record accelerometer vibrations from taps at different spots on the arm, train a three-location classifier with Teachable Machine (sound or custom features), and project or display a menu on the arm. Twist: move the taps onto objects outside the body, such as a tabletop or wall.
+
+#### OmniTouch — Chris Harrison — CMU Future Interfaces Group, Microsoft Research — Hrvoje Benko & Andy Wilson (2011)
+- Video: https://www.youtube.com/watch?v=Pz17lbjOFn8
+- Interaction: Hands & Body, Projection, Spatial Mapping
+- Platform & tech: Wearable, Projection, depth camera, pico projector
+- Idea: A shoulder-mounted depth camera and projector turn your palm, a wall or a notebook into a multitouch screen on the spot.
+- What it is: A shoulder-worn depth camera and projector turn hands, walls, notebooks and tables into multitouch surfaces on the fly.
+- Technique: A shoulder-mounted depth camera finds finger-like cylinders in the depth image and determines touch by checking whether the fingertip is within a few millimeters of the surface below it, while a calibrated pico projector renders onto the detected surfaces.
+- Try it: Use a depth camera (RealSense, Kinect or a LiDAR iPhone) to detect touch from the depth difference between finger and table, and place a projected keyboard on a notebook or your palm. Twist: make the interface automatically appear on the largest available surface.
+
+#### LightAnchors — Chris Harrison — CMU Future Interfaces Group (2019)
+- Video: https://www.youtube.com/watch?v=435OSV8Hudw
+- Interaction: Information & UI, Tangible Objects
+- Platform & tech: Phone, computer vision, LED signaling
+- Idea: Let a device's tiny indicator light blink out data, and a live label pops up when a phone looks at it.
+- What it is: Blinking point lights on everyday devices broadcast data; a phone camera decodes them and anchors live AR labels on thermostats, routers and cars.
+- Technique: LEDs blink in a known preamble pattern at frequencies detectable by a phone camera, and the app finds bright points across frames, decodes the temporal pattern into data, and anchors labels at the light's image position.
+- Try it: Have an Arduino or another phone's screen blink an encoded signal (such as an 8-bit ID), detect and decode the bright spot frame by frame with the phone camera, and show the matching AR label at its position. Twist: turn the blinking data into a 'secret message' only those who scan it can see.
+
+#### EgoTouch — Chris Harrison — CMU Future Interfaces Group (2024)
+- Video: https://www.youtube.com/watch?v=7JwgIm1f1ss
+- Interaction: Hands & Body
+- Platform & tech: Headset, headset cameras, machine learning
+- Idea: Using only a headset's built-in cameras, the skin on your arm becomes a set of touch buttons.
+- What it is: Uses the cameras already on AR/VR headsets to detect touches on your own skin, turning palm and forearm into buttons and sliders without extra hardware.
+- Technique: A CNN trained on headset camera images infers from the skin's appearance and shading whether a finger is touching the palm or forearm and where, without additional sensors.
+- Try it: Photograph your palm with a phone camera, train two image classes ('touch' and 'hover') in Teachable Machine, and combine them with MediaPipe fingertip positions to divide the palm into four buttons. Twist: use the buttons on your palm to control a small game in HoloKit or on a web page.
+
+#### Augmented Real-Audio Reality for HeARables — Chris Harrison — CMU Future Interfaces Group (2026)
+- Video: https://www.youtube.com/watch?v=vF7AoEsunrY
+- Interaction: Voice & Sound, Perception & Effects
+- Platform & tech: Wearable, hearables, passthrough audio, real-time audio processing, psychoacoustics
+- Idea: Augment what is already there to hear: keep the real object and the real action, and change only how they sound.
+- What it is: Research by Vivian Shen and Chris Harrison that treats earbuds as an AR display for sound. Instead of adding virtual sounds, the system picks up the real sounds around the wearer, alters them and plays them back at once, so that a real action such as brushing your teeth is heard in a changed form. The paper also gives a taxonomy that sorts experiences by whether what you see and what you hear is real, filtered, augmented or virtual.
+- Technique: Hearables with microphones pass the surrounding sound through to the ear, and a real-time pipeline transforms the captured signal with psychoacoustic manipulations before playback (the exact processing is described in the paper; likely filtering and spectral changes).
+- Try it: Use a phone with wired earphones and a live audio app (Web Audio, Pure Data or AUM) to pass the microphone through to your ears with one live effect: lower the pitch of your footsteps, add crunch to a quiet snack or put a long reverb on a small room. Write down how the changed sound alters what the action feels like. Twist: apply the effect to only one kind of sound, so the rest of the world stays untouched.
+
+#### GazeTags — Chris Harrison — CMU Future Interfaces Group (2026)
+- Video: https://www.youtube.com/watch?v=RqhU5rcE2zg
+- Interaction: Gaze & Attention, Tangible Objects, Information & UI
+- Platform & tech: Wearable, infrared LED, IR receiver, ATtiny85, smart glasses, earbuds
+- Idea: Know what the wearer is looking at without a camera: objects answer when your head points at them.
+- What it is: Glasses or earbuds send out a narrow infrared beam in the direction your head is facing, and only the coin-sized, roughly two-dollar tags inside that beam answer with who they are and what state they are in: a plant pot reports its soil moisture, a kettle its water temperature, and you can look at a lamp and say 'turn off'. No camera is involved. By Vimal Mollyn and Chris Harrison (Carnegie Mellon University), UIST 2026.
+- Technique: The head-worn device pulses a 940 nm infrared LED with a cone of about ±20° every few seconds; each tag (an ATtiny85 microcontroller, IR receiver, IR LED and coin cell) wakes only when hit by the beam and replies over infrared with a 16-bit ID plus optional sensor data, working up to about 8 m and lasting more than a year on one battery.
+- Try it: Build a head-pointing object picker with two Arduinos: tape an infrared LED from a TV remote kit to a cap or glasses and put an IR receiver on each of three objects; when a receiver sees the coded pulse, its object lights up or speaks its name through a laptop. Test how narrow the beam must be to pick one object among three. Twist: let each object answer with a live sensor value, such as a plant's soil moisture, instead of only its name.
+
+#### Object-Agent Twins (OATs) — Chris Harrison — CMU Future Interfaces Group (2026)
+- Video: https://www.youtube.com/watch?v=afOTKkJjBKY
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Web, environmental sensors, embedded display, web app, language model
+- Idea: Show an object's state as a character's mood instead of a number.
+- What it is: A small device with a screen clips onto an everyday object, such as a plant, a shared refrigerator or a space heater, and shows an animated face whose mood follows what its sensors pick up: the plant looks tense when it needs water, the refrigerator is bored when nobody opens it, the heater is frustrated when it warms an empty room. Not AR in the strict sense, but a clear model for giving real objects a character. By Daehwa Kim and Chris Harrison (Carnegie Mellon University), UIST 2026.
+- Technique: Each device carries temperature, humidity, motion, water or soil, light and occupancy sensors; the user names the object and describes it on a web page, picks the relevant sensors and edits a generated behaviour template, and the avatar's mood is then recomputed (likely by a language model) whenever the readings change or every hour.
+- Try it: Give one object in the classroom a face in AR: read a single sensor (a micro:bit temperature or light value, or simply a phone's light sensor) and map three ranges to three hand-drawn expressions that float on the object through an image marker in Lens Studio or WebXR. Write one sentence the object would say in each mood. Twist: make two neighbouring objects react to each other's moods.
+
+#### SoundBubble — Chris Harrison — CMU Future Interfaces Group (2026)
+- Video: https://www.youtube.com/watch?v=UDyzusbP8C8
+- Source code: https://github.com/FIGLAB/SoundBubble
+- Interaction: Voice & Sound, Hands & Body, Tangible Objects
+- Platform & tech: Headset, microphone-array beamforming, hand tracking
+- Idea: Place a virtual microphone on your fingertip so every surface you touch can be heard.
+- What it is: The microphones already in a headset or glasses are steered to listen at your fingertip wherever it goes, so tapping a desk, sliding a finger across a surface, rubbing skin on skin or flicking a passive widget becomes input. By Daehwa Kim and Chris Harrison (Future Interfaces Group, Carnegie Mellon University), CHI 2026.
+- Technique: Beamforming over the headset's microphone array, steered to the 3D fingertip position from hand tracking, isolates the faint sounds of finger contact from room noise.
+- Try it: Use a phone or laptop microphone and Teachable Machine's audio model to classify three finger sounds on a desk (tap, scratch, knock), and map each one to an AR or on-screen effect. Twist: turn the desk into a drum kit in which each sound triggers a different sample.
+
 ### John Craig Freeman
 
 *Artist; professor at Emerson College; Manifest.AR founding member*
@@ -10498,76 +10600,6 @@ British sculptor who casts his own body in iron and steel and places the figures
 - What it is: A single iron figure stands on the tidal rocks in front of Turner Contemporary in Margate, submerged at high tide and fully revealed at low tide.
 - Technique: A solid iron cast is bolted to the rock foreshore at a height chosen so that the tide range crosses the whole body.
 - Try it: Fetch live tide data from a public API and drive a virtual water plane around an AR figure placed on a beach or a campus lawn. Twist: show where the water will be in six hours as a ghost line on the figure.
-
-### Chris Harrison — CMU Future Interfaces Group
-
-*Professor at Carnegie Mellon HCII; director of the Future Interfaces Group (FIGLAB)*
-
-Chris Harrison invents new ways to turn skin, walls, tables and everyday surfaces into interactive displays and sensors. Skinput and OmniTouch (built with Microsoft Research) projected interfaces onto the body, and FIGLAB keeps producing on-body and on-world AR input techniques.
-
-#### Skinput — Chris Harrison — CMU Future Interfaces Group (2010)
-- Video: https://www.youtube.com/watch?v=g3XPUdW9Ryg
-- Interaction: Hands & Body, Projection
-- Platform & tech: Wearable, Projection, bio-acoustic sensing, pico projector
-- Idea: Use your arm as a touchscreen: tap different spots on your skin to work a menu projected onto your body.
-- What it is: An armband of vibration sensors detects finger taps on the forearm and hand; a pico projector shows menus and a game directly on your skin.
-- Technique: Piezoelectric vibration sensors on an armband capture the bio-acoustic signals of taps propagating through bone and soft tissue, and an SVM classifies the tap location from spectral features.
-- Try it: Strap a phone to your forearm, record accelerometer vibrations from taps at different spots on the arm, train a three-location classifier with Teachable Machine (sound or custom features), and project or display a menu on the arm. Twist: move the taps onto objects outside the body, such as a tabletop or wall.
-
-#### OmniTouch — Chris Harrison — CMU Future Interfaces Group, Microsoft Research — Hrvoje Benko & Andy Wilson (2011)
-- Video: https://www.youtube.com/watch?v=Pz17lbjOFn8
-- Interaction: Hands & Body, Projection, Spatial Mapping
-- Platform & tech: Wearable, Projection, depth camera, pico projector
-- Idea: A shoulder-mounted depth camera and projector turn your palm, a wall or a notebook into a multitouch screen on the spot.
-- What it is: A shoulder-worn depth camera and projector turn hands, walls, notebooks and tables into multitouch surfaces on the fly.
-- Technique: A shoulder-mounted depth camera finds finger-like cylinders in the depth image and determines touch by checking whether the fingertip is within a few millimeters of the surface below it, while a calibrated pico projector renders onto the detected surfaces.
-- Try it: Use a depth camera (RealSense, Kinect or a LiDAR iPhone) to detect touch from the depth difference between finger and table, and place a projected keyboard on a notebook or your palm. Twist: make the interface automatically appear on the largest available surface.
-
-#### LightAnchors — Chris Harrison — CMU Future Interfaces Group (2019)
-- Video: https://www.youtube.com/watch?v=435OSV8Hudw
-- Interaction: Information & UI, Tangible Objects
-- Platform & tech: Phone, computer vision, LED signaling
-- Idea: Let a device's tiny indicator light blink out data, and a live label pops up when a phone looks at it.
-- What it is: Blinking point lights on everyday devices broadcast data; a phone camera decodes them and anchors live AR labels on thermostats, routers and cars.
-- Technique: LEDs blink in a known preamble pattern at frequencies detectable by a phone camera, and the app finds bright points across frames, decodes the temporal pattern into data, and anchors labels at the light's image position.
-- Try it: Have an Arduino or another phone's screen blink an encoded signal (such as an 8-bit ID), detect and decode the bright spot frame by frame with the phone camera, and show the matching AR label at its position. Twist: turn the blinking data into a 'secret message' only those who scan it can see.
-
-#### EgoTouch — Chris Harrison — CMU Future Interfaces Group (2024)
-- Video: https://www.youtube.com/watch?v=7JwgIm1f1ss
-- Interaction: Hands & Body
-- Platform & tech: Headset, headset cameras, machine learning
-- Idea: Using only a headset's built-in cameras, the skin on your arm becomes a set of touch buttons.
-- What it is: Uses the cameras already on AR/VR headsets to detect touches on your own skin, turning palm and forearm into buttons and sliders without extra hardware.
-- Technique: A CNN trained on headset camera images infers from the skin's appearance and shading whether a finger is touching the palm or forearm and where, without additional sensors.
-- Try it: Photograph your palm with a phone camera, train two image classes ('touch' and 'hover') in Teachable Machine, and combine them with MediaPipe fingertip positions to divide the palm into four buttons. Twist: use the buttons on your palm to control a small game in HoloKit or on a web page.
-
-#### GazeTags — Chris Harrison — CMU Future Interfaces Group (2026)
-- Video: https://www.youtube.com/watch?v=RqhU5rcE2zg
-- Interaction: Gaze & Attention, Tangible Objects, Information & UI
-- Platform & tech: Wearable, infrared LED, IR receiver, ATtiny85, smart glasses, earbuds
-- Idea: Know what the wearer is looking at without a camera: objects answer when your head points at them.
-- What it is: Glasses or earbuds send out a narrow infrared beam in the direction your head is facing, and only the coin-sized, roughly two-dollar tags inside that beam answer with who they are and what state they are in: a plant pot reports its soil moisture, a kettle its water temperature, and you can look at a lamp and say 'turn off'. No camera is involved. By Vimal Mollyn and Chris Harrison (Carnegie Mellon University), UIST 2026.
-- Technique: The head-worn device pulses a 940 nm infrared LED with a cone of about ±20° every few seconds; each tag (an ATtiny85 microcontroller, IR receiver, IR LED and coin cell) wakes only when hit by the beam and replies over infrared with a 16-bit ID plus optional sensor data, working up to about 8 m and lasting more than a year on one battery.
-- Try it: Build a head-pointing object picker with two Arduinos: tape an infrared LED from a TV remote kit to a cap or glasses and put an IR receiver on each of three objects; when a receiver sees the coded pulse, its object lights up or speaks its name through a laptop. Test how narrow the beam must be to pick one object among three. Twist: let each object answer with a live sensor value, such as a plant's soil moisture, instead of only its name.
-
-#### Object-Agent Twins (OATs) — Chris Harrison — CMU Future Interfaces Group (2026)
-- Video: https://www.youtube.com/watch?v=afOTKkJjBKY
-- Interaction: Tangible Objects, Information & UI
-- Platform & tech: Web, environmental sensors, embedded display, web app, language model
-- Idea: Show an object's state as a character's mood instead of a number.
-- What it is: A small device with a screen clips onto an everyday object, such as a plant, a shared refrigerator or a space heater, and shows an animated face whose mood follows what its sensors pick up: the plant looks tense when it needs water, the refrigerator is bored when nobody opens it, the heater is frustrated when it warms an empty room. Not AR in the strict sense, but a clear model for giving real objects a character. By Daehwa Kim and Chris Harrison (Carnegie Mellon University), UIST 2026.
-- Technique: Each device carries temperature, humidity, motion, water or soil, light and occupancy sensors; the user names the object and describes it on a web page, picks the relevant sensors and edits a generated behaviour template, and the avatar's mood is then recomputed (likely by a language model) whenever the readings change or every hour.
-- Try it: Give one object in the classroom a face in AR: read a single sensor (a micro:bit temperature or light value, or simply a phone's light sensor) and map three ranges to three hand-drawn expressions that float on the object through an image marker in Lens Studio or WebXR. Write one sentence the object would say in each mood. Twist: make two neighbouring objects react to each other's moods.
-
-#### SoundBubble — Chris Harrison — CMU Future Interfaces Group (2026)
-- Video: https://www.youtube.com/watch?v=UDyzusbP8C8
-- Source code: https://github.com/FIGLAB/SoundBubble
-- Interaction: Voice & Sound, Hands & Body, Tangible Objects
-- Platform & tech: Headset, microphone-array beamforming, hand tracking
-- Idea: Place a virtual microphone on your fingertip so every surface you touch can be heard.
-- What it is: The microphones already in a headset or glasses are steered to listen at your fingertip wherever it goes, so tapping a desk, sliding a finger across a surface, rubbing skin on skin or flicking a passive widget becomes input. By Daehwa Kim and Chris Harrison (Future Interfaces Group, Carnegie Mellon University), CHI 2026.
-- Technique: Beamforming over the headset's microphone array, steered to the 3D fingertip position from hand tracking, isolates the faint sounds of finger contact from room noise.
-- Try it: Use a phone or laptop microphone and Teachable Machine's audio model to classify three finger sounds on a desk (tap, scratch, knock), and map each one to an AR or on-screen effect. Twist: turn the desk into a drum kit in which each sound triggers a different sample.
 
 ### Chris O'Shea
 
@@ -11869,6 +11901,102 @@ Trained at TU Munich, he built the Magic Vision Lab in Adelaide (BurnAR, AR X-ra
 - Technique: 3D scans the temple interior to situate animated yōkai models with occlusion and shared placement across multiple HoloLens users.
 - Try it: Pick a local legend, model or collect one creature, and hide it with phone AR in the part of school where the story would happen; guide a small group through it. Twist: make the creature appear only when the lights are dimmed.
 
+### Figmin XR (Overlay)
+
+*Independent team behind the mixed-reality creation app Figmin XR*
+
+Figmin XR is a HoloLens-born, now Quest/Vision Pro app where you sketch, collect and script 3D objects that live and collide with your real room.
+
+#### The Floor Is Lava! — Figmin XR (Overlay) (2023)
+- Video: https://www.youtube.com/watch?v=aOXpbDBwNyM
+- Interaction: Spatial Mapping, Play, Perception & Effects
+- Platform & tech: Headset, Figmin XR, Meta Quest 3, scene mesh
+- Idea: The living-room floor turns into lava and only the furniture is safe to stand on.
+- What it is: Using Figmin XR on Quest 3, the real living-room floor is covered with bubbling virtual lava while furniture remains safe islands.
+- Technique: Places a lava material on the detected floor plane while the scene mesh keeps real furniture visible and occluding.
+- Try it: Use phone AR to detect the floor and cover it with a lava material, and only let players step on safe mats marked with images that the app recognizes. Twist: the lava rises every 30 seconds.
+
+#### The Real World Is Your Canvas — Figmin XR (Overlay) (2023)
+- Video: https://www.youtube.com/watch?v=fA5taYjGwU8
+- Interaction: Drawing & Making, Spatial Mapping
+- Platform & tech: Headset, Figmin XR, Meta Quest 3, spatial anchors
+- Idea: Paint among the furniture of a real room, and the artwork stays where you left it.
+- What it is: An artist paints glowing strokes and objects around a real room in Figmin XR; the art wraps around furniture and stays anchored in place.
+- Technique: Combines 3D brush strokes with persistent spatial anchors so drawings stay registered to the room between sessions.
+- Try it: Use a phone AR drawing app (such as a successor to Just a Line, or Reality Composer) to paint a 3D installation in a corner of the classroom, save the anchor, and reopen it next class. Twist: two people take turns finishing the piece on the same anchor.
+
+#### AI-generated 3D models with Luma Genie in mixed reality — Figmin XR (Overlay) (2024)
+- Video: https://www.youtube.com/watch?v=PFY1mk4gzjs
+- Interaction: Drawing & Making, Voice & Sound
+- Platform & tech: Headset, Figmin XR, Luma Genie, text-to-3D
+- Idea: Say an object and place it on your real table a minute later.
+- What it is: From inside Figmin XR's built-in web browser, users generate 3D models with Luma Genie from a text prompt and drop them straight into their mixed-reality scene.
+- Technique: A text-to-3D service (Luma Genie) returns a textured mesh that is imported through the in-app browser into the MR scene graph.
+- Try it: Generate three props for a tiny story with a free text-to-3D tool and stage them on a desk with WebAR. Twist: each prop must be generated from a line of dialogue spoken by another prop.
+
+#### Figmin XR: Create, Collect & Play — Figmin XR (Overlay) (2024)
+- Video: https://www.youtube.com/watch?v=MB8DaHEioEc
+- Interaction: Drawing & Making, Spatial Mapping, Play
+- Platform & tech: Headset, Figmin XR, Meta Quest 3, physics
+- Idea: Create, collect and play with your 3D works in mixed reality.
+- What it is: The app's trailer: users sketch, import 3D models, animate and play physics-driven creations that bounce off the real room in mixed reality.
+- Technique: Integrates sketching, model import, animation and a physics engine that uses the room mesh as colliders.
+- Try it: Import small object models that classmates each scanned into phone AR, arrange them on a table as a 'mixed-reality collection', and let them fall under physics. Twist: give each piece a short voice introduction.
+
+#### AI-powered scripting: a school of fish — Figmin XR (Overlay) (2025)
+- Video: https://www.youtube.com/watch?v=o_bxxVkN1Ag
+- Interaction: Play, Spatial Mapping
+- Platform & tech: Headset, Figmin XR, LLM, scripting API
+- Idea: Behaviours, not just objects, can be generated from words.
+- What it is: A school of fish swimming around a real room is fully controlled by an AI-generated script, previewing a feature where you describe a behaviour and watch it come to life.
+- Technique: An LLM writes a flocking (boids-style) script against Figmin's API, which moves many instanced fish while respecting the room's space.
+- Try it: Ask an LLM for a boids script in three.js, then run it in WebXR so 50 paper birds fly around your classroom. Twist: make the flock avoid wherever people are standing.
+
+#### AI-scripted Playable Character — Figmin XR (Overlay) (2025)
+- Video: https://www.youtube.com/watch?v=z1DbE2WMZRg
+- Interaction: Play, Spatial Mapping, Drawing & Making
+- Platform & tech: Headset, Figmin XR, scripting API, LLM code generation
+- Idea: AI writes the script that makes a little robot run and jump around your room.
+- What it is: A cute robot character that walks, runs, jumps and emotes around a real room, with its behaviour written entirely by AI through Figmin's scripting API.
+- Technique: An LLM generates Lua-style scripts against the app's API that drive character animation states and collisions with the room mesh.
+- Try it: Have students use ChatGPT to generate a Unity or Reality Composer behavior script that makes a small AR character patrol the table and jump when it bumps into a real cup. Twist: change the character's personality on the fly with natural language.
+
+#### ChatGPT 5 writing mixed-reality scripts in Figmin XR — Figmin XR (Overlay) (2025)
+- Video: https://www.youtube.com/watch?v=eY-538AArdI
+- Interaction: Play, Drawing & Making
+- Platform & tech: Headset, Figmin XR, GPT-5, scripting API
+- Idea: Describe a behaviour, and an object in your room starts doing it.
+- What it is: A classic AI coding challenge is taken into 3D: GPT-5 writes a script for Figmin XR's scripting API and the result runs as an interactive object in the user's room.
+- Technique: The LLM generates Lua-style code against Figmin's documented API; the code is loaded into an object and executed in the mixed-reality scene.
+- Try it: Give an LLM the documentation of a tiny AR scripting API (spin, move, change colour) and ask for a bouncing-ball script; run it in WebXR. Twist: the class writes prompts only, never code, and competes for the strangest physics.
+
+#### Mixed Reality RC Airplane — Figmin XR (Overlay) (2025)
+- Video: https://www.youtube.com/watch?v=-jNwln2vMAg
+- Interaction: Play, Spatial Mapping
+- Platform & tech: Headset, Figmin XR, scripting API, LLM
+- Idea: An AI-made RC plane flies around the living room and crashes into real walls.
+- What it is: An AI-generated model airplane, coded entirely by an LLM, flies around the living room under the player's control and collides with real walls.
+- Technique: Uses the room mesh as colliders and an LLM-written flight script mapping controller input to lift, thrust and roll.
+- Try it: Use the phone gyroscope to fly an AR paper plane around the classroom, and make it crash when it hits a detected wall. Twist: set up 'rings' through real doorframes to form a race course.
+
+#### AI Agent Vision: rebuilding a photo as an XR sketch — Figmin XR (Overlay) (2026)
+- Video: https://www.youtube.com/watch?v=Sbk1b6-lcK8
+- Interaction: Drawing & Making, Spatial Mapping
+- Platform & tech: Headset, Figmin XR, Claude, Codex, scripting API
+- Idea: An AI agent that sketches in 3D next to you, starting from a photo.
+- What it is: Claude is shown a photo of a cabin and rebuilds it inside Figmin XR as a fully editable 3D sketch in mixed reality; Claude and Codex are compared on the same task.
+- Technique: An LLM agent with vision reads the image and calls Figmin's scripting API to place and shape primitive strokes, producing editable geometry rather than a frozen mesh.
+- Try it: Give an AI model a photo and ask it to describe the object as a list of 10 primitives (boxes, cylinders) with positions; place them in AR with A-Frame. Twist: ask for the same object as a child would build it.
+
+#### Origami XR — Figmin XR (Overlay) (2026)
+- Video: https://www.youtube.com/watch?v=OgVS3AwaXtE
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Headset, Meta Quest, Figmin XR, passthrough, 3D folding animation
+- Idea: Instructions for a physical craft work best as a 3D demonstration right next to your hands, at your own pace.
+- What it is: A mixed reality origami teacher for Meta Quest, built with Figmin XR. A virtual sheet of paper floats over your real table and folds itself one step at a time, with a short written instruction for each step, while you follow along with a real sheet in your hands. A library offers more than 100 models, from a crane to a jumping frog.
+- Technique: Each model is a stepwise 3D folding animation placed in passthrough above the work surface, with a panel to pick a model and controls to play, pause and go back; the app itself was authored inside Figmin XR.
+- Try it: Pick a simple paper model with five folds and build an AR guide that floats a virtual sheet above the table and plays one fold at a time, with next and back controls (a hand pinch or a screen tap). Test it on someone who has never folded the model. Twist: let the learner place the virtual sheet directly on top of the real paper, and judge which position is easier to follow.
+
 ### Keiichi Matsuda
 
 *Designer and filmmaker; founder of Liquid City*
@@ -12992,93 +13120,6 @@ Did his PhD with Patrick Baudisch at the Hasso Plattner Institute, spent years a
 - Technique: A perception module detects objects and people, a vision-and-language model scores candidate UI placements for environmental and social suitability, and an optimization module computes the final layout.
 - Try it: In a Quest passthrough or phone AR app, place three virtual panels, then every few seconds send a camera frame plus the panel positions to a vision-language model asking which panel blocks something important, and move that panel. Twist: add a rule that panels must never cover a face and test it in a crowded hallway.
 
-### Figmin XR (Overlay)
-
-*Independent team behind the mixed-reality creation app Figmin XR*
-
-Figmin XR is a HoloLens-born, now Quest/Vision Pro app where you sketch, collect and script 3D objects that live and collide with your real room.
-
-#### The Floor Is Lava! — Figmin XR (Overlay) (2023)
-- Video: https://www.youtube.com/watch?v=aOXpbDBwNyM
-- Interaction: Spatial Mapping, Play, Perception & Effects
-- Platform & tech: Headset, Figmin XR, Meta Quest 3, scene mesh
-- Idea: The living-room floor turns into lava and only the furniture is safe to stand on.
-- What it is: Using Figmin XR on Quest 3, the real living-room floor is covered with bubbling virtual lava while furniture remains safe islands.
-- Technique: Places a lava material on the detected floor plane while the scene mesh keeps real furniture visible and occluding.
-- Try it: Use phone AR to detect the floor and cover it with a lava material, and only let players step on safe mats marked with images that the app recognizes. Twist: the lava rises every 30 seconds.
-
-#### The Real World Is Your Canvas — Figmin XR (Overlay) (2023)
-- Video: https://www.youtube.com/watch?v=fA5taYjGwU8
-- Interaction: Drawing & Making, Spatial Mapping
-- Platform & tech: Headset, Figmin XR, Meta Quest 3, spatial anchors
-- Idea: Paint among the furniture of a real room, and the artwork stays where you left it.
-- What it is: An artist paints glowing strokes and objects around a real room in Figmin XR; the art wraps around furniture and stays anchored in place.
-- Technique: Combines 3D brush strokes with persistent spatial anchors so drawings stay registered to the room between sessions.
-- Try it: Use a phone AR drawing app (such as a successor to Just a Line, or Reality Composer) to paint a 3D installation in a corner of the classroom, save the anchor, and reopen it next class. Twist: two people take turns finishing the piece on the same anchor.
-
-#### AI-generated 3D models with Luma Genie in mixed reality — Figmin XR (Overlay) (2024)
-- Video: https://www.youtube.com/watch?v=PFY1mk4gzjs
-- Interaction: Drawing & Making, Voice & Sound
-- Platform & tech: Headset, Figmin XR, Luma Genie, text-to-3D
-- Idea: Say an object and place it on your real table a minute later.
-- What it is: From inside Figmin XR's built-in web browser, users generate 3D models with Luma Genie from a text prompt and drop them straight into their mixed-reality scene.
-- Technique: A text-to-3D service (Luma Genie) returns a textured mesh that is imported through the in-app browser into the MR scene graph.
-- Try it: Generate three props for a tiny story with a free text-to-3D tool and stage them on a desk with WebAR. Twist: each prop must be generated from a line of dialogue spoken by another prop.
-
-#### Figmin XR: Create, Collect & Play — Figmin XR (Overlay) (2024)
-- Video: https://www.youtube.com/watch?v=MB8DaHEioEc
-- Interaction: Drawing & Making, Spatial Mapping, Play
-- Platform & tech: Headset, Figmin XR, Meta Quest 3, physics
-- Idea: Create, collect and play with your 3D works in mixed reality.
-- What it is: The app's trailer: users sketch, import 3D models, animate and play physics-driven creations that bounce off the real room in mixed reality.
-- Technique: Integrates sketching, model import, animation and a physics engine that uses the room mesh as colliders.
-- Try it: Import small object models that classmates each scanned into phone AR, arrange them on a table as a 'mixed-reality collection', and let them fall under physics. Twist: give each piece a short voice introduction.
-
-#### AI-powered scripting: a school of fish — Figmin XR (Overlay) (2025)
-- Video: https://www.youtube.com/watch?v=o_bxxVkN1Ag
-- Interaction: Play, Spatial Mapping
-- Platform & tech: Headset, Figmin XR, LLM, scripting API
-- Idea: Behaviours, not just objects, can be generated from words.
-- What it is: A school of fish swimming around a real room is fully controlled by an AI-generated script, previewing a feature where you describe a behaviour and watch it come to life.
-- Technique: An LLM writes a flocking (boids-style) script against Figmin's API, which moves many instanced fish while respecting the room's space.
-- Try it: Ask an LLM for a boids script in three.js, then run it in WebXR so 50 paper birds fly around your classroom. Twist: make the flock avoid wherever people are standing.
-
-#### AI-scripted Playable Character — Figmin XR (Overlay) (2025)
-- Video: https://www.youtube.com/watch?v=z1DbE2WMZRg
-- Interaction: Play, Spatial Mapping, Drawing & Making
-- Platform & tech: Headset, Figmin XR, scripting API, LLM code generation
-- Idea: AI writes the script that makes a little robot run and jump around your room.
-- What it is: A cute robot character that walks, runs, jumps and emotes around a real room, with its behaviour written entirely by AI through Figmin's scripting API.
-- Technique: An LLM generates Lua-style scripts against the app's API that drive character animation states and collisions with the room mesh.
-- Try it: Have students use ChatGPT to generate a Unity or Reality Composer behavior script that makes a small AR character patrol the table and jump when it bumps into a real cup. Twist: change the character's personality on the fly with natural language.
-
-#### ChatGPT 5 writing mixed-reality scripts in Figmin XR — Figmin XR (Overlay) (2025)
-- Video: https://www.youtube.com/watch?v=eY-538AArdI
-- Interaction: Play, Drawing & Making
-- Platform & tech: Headset, Figmin XR, GPT-5, scripting API
-- Idea: Describe a behaviour, and an object in your room starts doing it.
-- What it is: A classic AI coding challenge is taken into 3D: GPT-5 writes a script for Figmin XR's scripting API and the result runs as an interactive object in the user's room.
-- Technique: The LLM generates Lua-style code against Figmin's documented API; the code is loaded into an object and executed in the mixed-reality scene.
-- Try it: Give an LLM the documentation of a tiny AR scripting API (spin, move, change colour) and ask for a bouncing-ball script; run it in WebXR. Twist: the class writes prompts only, never code, and competes for the strangest physics.
-
-#### Mixed Reality RC Airplane — Figmin XR (Overlay) (2025)
-- Video: https://www.youtube.com/watch?v=-jNwln2vMAg
-- Interaction: Play, Spatial Mapping
-- Platform & tech: Headset, Figmin XR, scripting API, LLM
-- Idea: An AI-made RC plane flies around the living room and crashes into real walls.
-- What it is: An AI-generated model airplane, coded entirely by an LLM, flies around the living room under the player's control and collides with real walls.
-- Technique: Uses the room mesh as colliders and an LLM-written flight script mapping controller input to lift, thrust and roll.
-- Try it: Use the phone gyroscope to fly an AR paper plane around the classroom, and make it crash when it hits a detected wall. Twist: set up 'rings' through real doorframes to form a race course.
-
-#### AI Agent Vision: rebuilding a photo as an XR sketch — Figmin XR (Overlay) (2026)
-- Video: https://www.youtube.com/watch?v=Sbk1b6-lcK8
-- Interaction: Drawing & Making, Spatial Mapping
-- Platform & tech: Headset, Figmin XR, Claude, Codex, scripting API
-- Idea: An AI agent that sketches in 3D next to you, starting from a photo.
-- What it is: Claude is shown a photo of a cabin and rebuilds it inside Figmin XR as a fully editable 3D sketch in mixed reality; Claude and Codex are compared on the same task.
-- Technique: An LLM agent with vision reads the image and calls Figmin's scripting API to place and shape primitive strokes, producing editable geometry rather than a frozen mesh.
-- Try it: Give an AI model a photo and ask it to describe the object as a list of 10 primitives (boxes, cylinders) with positions; place them in AR with A-Frame. Twist: ask for the same object as a child would build it.
-
 ### Google Creative Lab
 
 *Google's in-house creative team (Experiments with Google)*
@@ -13147,6 +13188,93 @@ Google Creative Lab makes open-source experiments that show new uses of Google t
 - What it is: An open-source toolkit for curating location-based audio in a room: sounds are placed in space and the phone plays a soundtrack that changes as the visitor walks.
 - Technique: ARCore anchors store audio sources at positions in a room, and playback volume and panning follow the phone's tracked position.
 - Try it: Use AR Foundation to place several invisible sound sources with 3D audio in a room so you hear different music layers as you walk around. Twist: let visitors record their own sounds and place them in the space.
+
+### Ishikawa Watanabe Laboratory (University of Tokyo)
+
+*Lab of Masatoshi Ishikawa with Yoshihiro Watanabe, pioneers of 1,000 fps vision and high-speed projection*
+
+Masatoshi Ishikawa's lab builds high-speed vision chips and the DynaFlash 1,000 fps projector, enabling dynamic projection mapping that sticks to moving, bending and deforming surfaces with no visible lag.
+
+#### DynaFlash — Ishikawa Watanabe Laboratory (University of Tokyo) (2015)
+- Video: https://www.youtube.com/watch?v=L8kjdObjZpY
+- Interaction: Projection, Tangible Objects, Perception & Effects
+- Platform & tech: Projection, DynaFlash, high-speed vision
+- Idea: A thousand-frame projector keeps the image stuck to the paper waving in your hand.
+- What it is: A 1,000 fps, 3 ms latency projector keeps imagery locked to a sheet of paper as it is waved, bent and moved quickly in the hand.
+- Technique: A 1,000 fps projector using a DLP chip with binary frames, paired with high-speed vision tracking of the paper's markers, closes the loop in about 3 ms so the projected image stays locked to a moving, bending surface.
+- Try it: Use an ordinary projector and a camera to track a moving sheet of paper (with corner markers or color detection), project an image onto it in real time, and measure and record the misalignment as it is waved. Twist: use the latency itself to design a "motion trail" aesthetic.
+
+#### Dynamic Projection Mapping onto Deforming Non-Rigid Surfaces — Ishikawa Watanabe Laboratory (University of Tokyo) (2016)
+- Video: https://www.youtube.com/watch?v=-bh1MHuA5jU
+- Interaction: Projection, Tangible Objects, Perception & Effects
+- Platform & tech: Projection, high-speed camera, DynaFlash
+- Idea: However the cloth is crumpled or folded, the projected pattern bends with it as if printed on.
+- What it is: Images are projected onto cloth and paper as they fold and stretch, tracked at high speed so textures appear printed on the moving material.
+- Technique: Invisible IR ink markers on the deformable surface are tracked by a high-speed camera, the surface mesh is reconstructed from the dot grid each frame, and the texture is warped onto it and projected by a high-speed projector.
+- Try it: Draw a dot grid on a piece of cloth or a T-shirt, detect the grid points with a camera (OpenCV blob detection), warp a pattern to the grid, and project it back so it bends with the folds of the fabric. Twist: project a "moving print," such as swimming fish.
+
+#### DynaFlash v2 and Post Reality — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- Video: https://www.youtube.com/watch?v=QDppJ9NWtaE
+- Interaction: Projection, Perception & Effects
+- Platform & tech: Projection, DynaFlash v2
+- Idea: High-speed projection makes objects look as if their material has been rewritten, so reality itself becomes the screen.
+- What it is: The second-generation high-speed projector demonstrates 'post reality' effects: textures, wireframes and illusions projected onto fast-moving objects and people.
+- Technique: A high-speed projector with 8-bit grayscale at high frame rates, combined with millisecond vision-based tracking, projects textures and wireframes onto fast-moving objects without perceptible lag, making the augmentation appear physical.
+- Try it: Track a handheld white object (cardboard or a ball) in TouchDesigner, project a wireframe or texture onto it, and reduce latency by shrinking the projection area and predicting motion. Twist: make the projection reveal the invisible structure 'inside' the object.
+
+#### MIDAS Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- Video: https://www.youtube.com/watch?v=c40cxE-dfPg
+- Interaction: Projection, Perception & Effects
+- Platform & tech: Projection, high-speed depth sensing, DynaFlash
+- Idea: Without markers or models, make a moving object look like it is made of a different material.
+- What it is: Markerless, model-less dynamic projection mapping that makes objects appear to be made of a different material (metal, wood) while they move.
+- Technique: High-speed depth sensing measures the moving object's surface normals each frame, and a material shading model (e.g. metal reflections, wood grain) is computed per frame and projected so the object appears to be made of that material.
+- Try it: Estimate surface normals with a depth camera or a known shape (a white cube), render a metal or wood material in TouchDesigner and project it back onto the object, then rotate the object to see whether the highlights follow. Twist: make the object look like 'liquid' or 'fur'.
+
+#### VarioLight — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
+- Video: https://www.youtube.com/watch?v=XEseo-orRDI
+- Interaction: Projection, Performance, Hands & Body
+- Platform & tech: Projection, galvanometer mirrors, high-speed vision
+- Idea: High-speed steering mirrors chase a dancer across the stage, landing images precisely on a moving body.
+- What it is: A mirror-steered high-speed projection system tracks a dancer across a whole stage and projects imagery onto them with no drift.
+- Technique: Two galvanometer mirrors steer the projection beam at high speed, driven by a high-speed vision tracker, so a small projection field follows a moving performer across a large stage.
+- Try it: Mount a projector on a servo pan-tilt head (or just move a projected spot within the frame), track a running classmate with a camera, and keep a pattern on them at all times. Twist: the dancer's movement switches the spot's target (raising a hand sends it to another person).
+
+#### ElaMorph Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2020)
+- Video: https://www.youtube.com/watch?v=uWq-a52X-7g
+- Interaction: Projection, Perception & Effects
+- Platform & tech: Projection, dynamic projection mapping
+- Idea: Projection alone makes a hard object look as stretchy as rubber.
+- What it is: Projection alone makes a rigid 3D object appear to stretch and deform elastically as it moves, exploiting high-speed tracking and perception.
+- Technique: The rigid object's motion is tracked at high speed and projected shading and texture are warped according to a simulated elastic deformation driven by that motion, exploiting perception so the object looks as if it stretches.
+- Try it: Track a hand-held white paper box and give the pattern projected onto it a stretch-and-rebound deformation driven by acceleration, for example with a spring model, so viewers feel the box is soft. Twist: make a short video of a hard object turning soft and survey whether viewers are actually fooled.
+
+#### VarioLight 2: Rhythmic Gymnastics — Ishikawa Watanabe Laboratory (University of Tokyo) (2021)
+- Video: https://www.youtube.com/watch?v=9X66YZTb_hA
+- Interaction: Projection, Performance, Hands & Body
+- Platform & tech: Projection, high-speed vision, galvanometer mirrors
+- Idea: Projection chases a gymnast's ball and ribbon and colors them during the routine.
+- What it is: Wide-range dynamic projection follows a rhythmic gymnast's ball and ribbon, painting light effects onto the apparatus during the routine.
+- Technique: High-speed vision tracks the gymnastics ball and ribbon, and galvanometer mirrors steer a projector to keep light effects registered on the fast-moving apparatus throughout the routine.
+- Try it: Use camera color tracking on a colored ball being tossed and caught, make light effects and particles follow its path on a projector or screen, and perform a 30-second routine to music. Twist: the ball's speed or height drives changes in the music.
+
+#### Impression-Guided Projection Mapping Makeup — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
+- Video: https://www.youtube.com/watch?v=xLcoilAGIns
+- Interaction: Face, Projection
+- Platform & tech: Projection, dynamic projection mapping, high-speed projector, face tracking, text-to-colour model
+- Idea: Try on what a word feels like: generated make-up colours appear on your own face, not on a screen.
+- What it is: A user enters an impression word such as 'elegant', a model proposes matching eyeshadow, cheek and lip colours, and a high-speed projector paints them onto her moving face; she checks them in a hand mirror and refines the palette until it suits her skin. By Kemeng Zhang, Hao-Lun Peng and Yoshihiro Watanabe (Watanabe Laboratory, Institute of Science Tokyo), International Journal of Human–Computer Interaction 2026.
+- Technique: A text-to-makeup-colour model maps impression words to palettes, and dynamic projection mapping with fast face tracking projects them onto the moving face in a projection-in-the-loop refinement cycle.
+- Try it: Build a word-to-colour try-on: ask an LLM API to return three hex colours for a mood word, then project them onto a white mask or a volunteer's cheek with a cheap projector and a webcam face mesh (MediaPipe), masking out the eyes, so the colour follows the face. Twist: let the colours drift slowly with the tone of the user's voice.
+
+#### Text2Makeup-DPM — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
+- Video: https://www.youtube.com/watch?v=cLBuHtueDeE
+- Interaction: Face, Projection
+- Platform & tech: Projection, dynamic projection mapping, text-driven makeup generation, radiometric compensation, face tracking
+- Idea: Describe a look in words and see it appear on your own skin, without looking away from your face to a control panel.
+- What it is: Makeup that is projected onto a real, moving face and controlled by words. From Kemeng Zhang and Yoshihiro Watanabe's lab at Science Tokyo, published in IEEE TVCG for ISMAR 2026. The user describes what she wants in plain words, for example "make the makeup more natural", and the eyeshadow, lips and cheeks on her own face change while she watches in a hand mirror. In a study with 12 people, text control kept users more immersed than sliders.
+- Technique: The text is split into a global style and local requests; one module sets the overall style with contrastive learning and another edits eyeshadow, lipstick and cheek separately in a generative model's latent space, and radiometric compensation corrects the colours for real skin before high-speed dynamic projection mapping.
+- Try it: Build a face filter (Lens Studio, Effect House or MediaPipe FaceMesh) whose eye, lip and cheek colours are set by typed or spoken words: map twenty style words to colour and intensity values by hand, then combine a global word such as "natural" with a local one such as "redder lips". Twist: project the result onto a mannequin head with a small projector and note how the colours must change on a real surface.
 
 ### Klaus Obermaier
 
@@ -14620,84 +14748,6 @@ Computer-vision developer whose company 2020CV trained its own mobile hand, face
 - What it is: A miniature graffiti skatepark sits on a café table, and Hart rides a tiny virtual skateboard through it with two fingers, the way you play with a toy fingerboard.
 - Technique: Hand tracking reads the index and middle fingertips as the rider's feet, and the virtual board likely follows their pose with physics against the ramps of the miniature park.
 - Try it: Build a tabletop mini skatepark in WebXR or Lens Studio and map two tracked fingertips to a board that can ollie when the fingers lift. Twist: score tricks by how long the board stays in the air.
-
-### Ishikawa Watanabe Laboratory (University of Tokyo)
-
-*Lab of Masatoshi Ishikawa with Yoshihiro Watanabe, pioneers of 1,000 fps vision and high-speed projection*
-
-Masatoshi Ishikawa's lab builds high-speed vision chips and the DynaFlash 1,000 fps projector, enabling dynamic projection mapping that sticks to moving, bending and deforming surfaces with no visible lag.
-
-#### DynaFlash — Ishikawa Watanabe Laboratory (University of Tokyo) (2015)
-- Video: https://www.youtube.com/watch?v=L8kjdObjZpY
-- Interaction: Projection, Tangible Objects, Perception & Effects
-- Platform & tech: Projection, DynaFlash, high-speed vision
-- Idea: A thousand-frame projector keeps the image stuck to the paper waving in your hand.
-- What it is: A 1,000 fps, 3 ms latency projector keeps imagery locked to a sheet of paper as it is waved, bent and moved quickly in the hand.
-- Technique: A 1,000 fps projector using a DLP chip with binary frames, paired with high-speed vision tracking of the paper's markers, closes the loop in about 3 ms so the projected image stays locked to a moving, bending surface.
-- Try it: Use an ordinary projector and a camera to track a moving sheet of paper (with corner markers or color detection), project an image onto it in real time, and measure and record the misalignment as it is waved. Twist: use the latency itself to design a "motion trail" aesthetic.
-
-#### Dynamic Projection Mapping onto Deforming Non-Rigid Surfaces — Ishikawa Watanabe Laboratory (University of Tokyo) (2016)
-- Video: https://www.youtube.com/watch?v=-bh1MHuA5jU
-- Interaction: Projection, Tangible Objects, Perception & Effects
-- Platform & tech: Projection, high-speed camera, DynaFlash
-- Idea: However the cloth is crumpled or folded, the projected pattern bends with it as if printed on.
-- What it is: Images are projected onto cloth and paper as they fold and stretch, tracked at high speed so textures appear printed on the moving material.
-- Technique: Invisible IR ink markers on the deformable surface are tracked by a high-speed camera, the surface mesh is reconstructed from the dot grid each frame, and the texture is warped onto it and projected by a high-speed projector.
-- Try it: Draw a dot grid on a piece of cloth or a T-shirt, detect the grid points with a camera (OpenCV blob detection), warp a pattern to the grid, and project it back so it bends with the folds of the fabric. Twist: project a "moving print," such as swimming fish.
-
-#### DynaFlash v2 and Post Reality — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- Video: https://www.youtube.com/watch?v=QDppJ9NWtaE
-- Interaction: Projection, Perception & Effects
-- Platform & tech: Projection, DynaFlash v2
-- Idea: High-speed projection makes objects look as if their material has been rewritten, so reality itself becomes the screen.
-- What it is: The second-generation high-speed projector demonstrates 'post reality' effects: textures, wireframes and illusions projected onto fast-moving objects and people.
-- Technique: A high-speed projector with 8-bit grayscale at high frame rates, combined with millisecond vision-based tracking, projects textures and wireframes onto fast-moving objects without perceptible lag, making the augmentation appear physical.
-- Try it: Track a handheld white object (cardboard or a ball) in TouchDesigner, project a wireframe or texture onto it, and reduce latency by shrinking the projection area and predicting motion. Twist: make the projection reveal the invisible structure 'inside' the object.
-
-#### MIDAS Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- Video: https://www.youtube.com/watch?v=c40cxE-dfPg
-- Interaction: Projection, Perception & Effects
-- Platform & tech: Projection, high-speed depth sensing, DynaFlash
-- Idea: Without markers or models, make a moving object look like it is made of a different material.
-- What it is: Markerless, model-less dynamic projection mapping that makes objects appear to be made of a different material (metal, wood) while they move.
-- Technique: High-speed depth sensing measures the moving object's surface normals each frame, and a material shading model (e.g. metal reflections, wood grain) is computed per frame and projected so the object appears to be made of that material.
-- Try it: Estimate surface normals with a depth camera or a known shape (a white cube), render a metal or wood material in TouchDesigner and project it back onto the object, then rotate the object to see whether the highlights follow. Twist: make the object look like 'liquid' or 'fur'.
-
-#### VarioLight — Ishikawa Watanabe Laboratory (University of Tokyo) (2018)
-- Video: https://www.youtube.com/watch?v=XEseo-orRDI
-- Interaction: Projection, Performance, Hands & Body
-- Platform & tech: Projection, galvanometer mirrors, high-speed vision
-- Idea: High-speed steering mirrors chase a dancer across the stage, landing images precisely on a moving body.
-- What it is: A mirror-steered high-speed projection system tracks a dancer across a whole stage and projects imagery onto them with no drift.
-- Technique: Two galvanometer mirrors steer the projection beam at high speed, driven by a high-speed vision tracker, so a small projection field follows a moving performer across a large stage.
-- Try it: Mount a projector on a servo pan-tilt head (or just move a projected spot within the frame), track a running classmate with a camera, and keep a pattern on them at all times. Twist: the dancer's movement switches the spot's target (raising a hand sends it to another person).
-
-#### ElaMorph Projection — Ishikawa Watanabe Laboratory (University of Tokyo) (2020)
-- Video: https://www.youtube.com/watch?v=uWq-a52X-7g
-- Interaction: Projection, Perception & Effects
-- Platform & tech: Projection, dynamic projection mapping
-- Idea: Projection alone makes a hard object look as stretchy as rubber.
-- What it is: Projection alone makes a rigid 3D object appear to stretch and deform elastically as it moves, exploiting high-speed tracking and perception.
-- Technique: The rigid object's motion is tracked at high speed and projected shading and texture are warped according to a simulated elastic deformation driven by that motion, exploiting perception so the object looks as if it stretches.
-- Try it: Track a hand-held white paper box and give the pattern projected onto it a stretch-and-rebound deformation driven by acceleration, for example with a spring model, so viewers feel the box is soft. Twist: make a short video of a hard object turning soft and survey whether viewers are actually fooled.
-
-#### VarioLight 2: Rhythmic Gymnastics — Ishikawa Watanabe Laboratory (University of Tokyo) (2021)
-- Video: https://www.youtube.com/watch?v=9X66YZTb_hA
-- Interaction: Projection, Performance, Hands & Body
-- Platform & tech: Projection, high-speed vision, galvanometer mirrors
-- Idea: Projection chases a gymnast's ball and ribbon and colors them during the routine.
-- What it is: Wide-range dynamic projection follows a rhythmic gymnast's ball and ribbon, painting light effects onto the apparatus during the routine.
-- Technique: High-speed vision tracks the gymnastics ball and ribbon, and galvanometer mirrors steer a projector to keep light effects registered on the fast-moving apparatus throughout the routine.
-- Try it: Use camera color tracking on a colored ball being tossed and caught, make light effects and particles follow its path on a projector or screen, and perform a 30-second routine to music. Twist: the ball's speed or height drives changes in the music.
-
-#### Impression-Guided Projection Mapping Makeup — Ishikawa Watanabe Laboratory (University of Tokyo) (2026)
-- Video: https://www.youtube.com/watch?v=xLcoilAGIns
-- Interaction: Face, Projection
-- Platform & tech: Projection, dynamic projection mapping, high-speed projector, face tracking, text-to-colour model
-- Idea: Try on what a word feels like: generated make-up colours appear on your own face, not on a screen.
-- What it is: A user enters an impression word such as 'elegant', a model proposes matching eyeshadow, cheek and lip colours, and a high-speed projector paints them onto her moving face; she checks them in a hand mirror and refines the palette until it suits her skin. By Kemeng Zhang, Hao-Lun Peng and Yoshihiro Watanabe (Watanabe Laboratory, Institute of Science Tokyo), International Journal of Human–Computer Interaction 2026.
-- Technique: A text-to-makeup-colour model maps impression words to palettes, and dynamic projection mapping with fast face tracking projects them onto the moving face in a projection-in-the-loop refinement cycle.
-- Try it: Build a word-to-colour try-on: ask an LLM API to return three hex colours for a mood word, then project them onto a white mask or a volunteer's cheek with a cheap projector and a webcam face mesh (MediaPipe), masking out the eyes, so the colour follows the face. Twist: let the colours drift slowly with the tone of the user's voice.
 
 ### Johnny Chung Lee
 
@@ -18495,6 +18545,66 @@ Korean-American artist (1932–2006) of Fluxus who turned television into a scul
 - Technique: Monitors are laid among real plants at ground level, turning the screens into luminous blossoms in a garden landscape.
 - Try it: Plant 20 small AR video screens among real houseplants using plane and object detection, each playing a short clip and glowing like a flower. Twist: make each screen turn toward the nearest person.
 
+### Paul Friedlander
+
+*Kinetic light artist (former physicist)*
+
+British artist who trained in physics and has spent decades building kinetic light sculptures in which spinning strings, lit by rapidly changing coloured strobe light, form floating waves, spirals and 'cosmic' shapes. His work has appeared at the Phaeno Science Centre, light festivals in Jerusalem, Skopje and Vilnius, and music festivals such as Shambala.
+
+#### Light Harp (Shambala Festival) — Paul Friedlander (2017)
+- Video: https://www.youtube.com/watch?v=3cMw1ZAor54
+- Interaction: Voice & Sound, Perception & Effects, Location & City
+- Platform & tech: Projection, spinning string, stroboscopic light, sound
+- Idea: Turning an instrument into light makes sound visible; AR music tools can show vibration as form instead of as a flat visualiser.
+- What it is: At Shambala Festival in England, a row of glowing, vibrating strings stands in the night like a giant harp of light, their coloured wave shapes shifting in front of the festival crowd.
+- Technique: Several strings are driven into motion and lit by synchronised coloured strobes so each string appears as a standing wave of light (link to live sound likely).
+- Try it: Build an AR 'light harp' in Unity AR Foundation or WebXR: five virtual strings in the room that vibrate as glowing waves and play notes when a hand passes through. Twist: two phones share the harp so two people can play together.
+
+#### Origin of String Theory (Phaeno) — Paul Friedlander (2017)
+- Video: https://www.youtube.com/watch?v=1j0SblgkNbQ
+- Interaction: Perception & Effects, Information & UI
+- Platform & tech: Projection, spinning string, stroboscopic light, science centre commission
+- Idea: A physics idea becomes understandable when you can watch it happen in 3D; AR science lessons can make abstract waves visible around a real object.
+- What it is: The smallest of several works commissioned by the Phaeno Science Centre in Wolfsburg, seen on test in the studio: a single glowing string traces changing wave shapes that echo the idea of vibrating strings in physics.
+- Technique: A motor-driven string is lit by stroboscopic light timed to its rotation so the wave pattern appears frozen or slowly drifting.
+- Try it: Make a WebXR science demo in which students stretch a virtual string between two real points and pluck it to see standing waves of 1, 2 or 3 nodes. Twist: link the number of nodes to the note it plays.
+
+#### Spinning Cosmos — Paul Friedlander (2017)
+- Video: https://www.youtube.com/watch?v=hoGE_-4kvA0
+- Interaction: Perception & Effects
+- Platform & tech: Projection, spinning string, stroboscopic light, kinetic sculpture
+- Idea: A simple physical mechanism plus darkness can create a sense of scale far larger than the object; AR scenes gain the same power from a dark, reduced surrounding.
+- What it is: A dark room in which spinning, strobe-lit strings open into spirals, rings and nebula-like forms, like a small cosmos turning in front of the visitor.
+- Technique: Several strings rotated by motors at controlled speeds are lit by synchronised strobes so their moving shapes appear still or slowly morphing (exact control system likely custom).
+- Try it: Darken a room, then use a phone AR app (Reality Composer or Lens Studio) to place a slowly turning spiral galaxy made only of lines around a small real object. Twist: the galaxy only appears when all room lights are off.
+
+#### Light Wave Tree (Skopje) — Paul Friedlander (2019)
+- Video: https://www.youtube.com/watch?v=IMBguNvpoHc
+- Interaction: Location & City, Perception & Effects
+- Platform & tech: Projection, spinning string, stroboscopic light, outdoor installation
+- Idea: An organic form built from pure motion reads as alive; AR plants and creatures can also be made from motion rather than from detailed models.
+- What it is: A kinetic light installation for the Skopje Light Art District in North Macedonia: spinning, colour-lit strings form a glowing 'tree' of waves in a public space at night.
+- Technique: Multiple spinning strings are arranged as branches and lit by synchronised coloured strobes to create layered wave shapes.
+- Try it: Grow an AR tree in Lens Studio or Unity out of animated line waves (no meshes), placed on a real spot outside. Twist: the tree grows a new branch every time someone new looks at it.
+
+#### World Lines (Colour Light Waves) — Paul Friedlander (2022)
+- Video: https://www.youtube.com/watch?v=4BxK173q2XI
+- Interaction: Perception & Effects, Voice & Sound
+- Platform & tech: Projection, spinning string, stroboscopic colour light, kinetic sculpture
+- Idea: Persistence of vision can draw a 3D shape in thin air; many 'holographic' AR effects are just this — a fast-moving line that the eye fuses into a volume.
+- What it is: A short film of Friedlander's 'Colour Light Waves', his own invention: a spinning string lit by fast-changing coloured light forms glowing waves and knots that float in the dark. It mixes live performances at the Bookery Gallery in London (2021, 2022) with earlier installations in Valencia, Jerusalem, Shambala and Slane Castle.
+- Technique: A motor spins a taut string into a standing-wave shape while stroboscopic, colour-changing light synchronised to the rotation freezes or shifts the visible pattern.
+- Try it: Build a WebXR or Three.js effect that draws a single glowing line moving fast along a sine wave in space, leaving a short trail so the eye sees a surface. Twist: map the wave's frequency to music from the microphone.
+
+#### Good Vibrations — Paul Friedlander (2026)
+- Video: https://www.youtube.com/watch?v=tDJ_CngqXqA
+- Interaction: Perception & Effects
+- Platform & tech: Projection, vibrating strings, colour-changing light, kinetic sculpture
+- Idea: A moving string and timed light are enough to draw a solid-looking form in the air, with no screen and no headset.
+- What it is: A kinetic light installation made for the Exploratorium's winter exhibition of light art in San Francisco (19 November 2026 to 24 January 2027). Vibrating strings lit by fast-changing coloured light appear as ribbons and waves of colour standing in the dark gallery, and visitors walk around them. The video was shot during set-up and testing.
+- Technique: Likely the artist's established method: motors drive strings into standing waves while coloured light changes faster than the eye can follow, so each part of the blur takes a different colour and the wave appears as a still or slowly drifting shape.
+- Try it: Build an AR string of light: a line of points between two anchors whose shape is a standing wave, with colour cycling along it faster than the wave moves, and let the microphone volume set the number of nodes. Twist: place several strings around a real object so that their waves seem to wrap it.
+
 ### Refik Anadol
 
 *Media artist; founder of Refik Anadol Studio*
@@ -21530,57 +21640,6 @@ French developer who made TweetReality, the first AR Twitter client, and a serie
 - What it is: A proof of concept counts squats in real time with body tracking from glasses video and could add hands-free coaching such as form cues, goals and exercise variations.
 - Technique: Frames from the glasses camera (likely looking at a mirror or the legs) run through a pose model, and a simple state machine counts repetitions and triggers spoken cues.
 - Try it: Use a webcam pose model in the browser to count squats and speak encouragement at every fifth rep; show the count as large AR text. Twist: the coach gets more sarcastic as your form gets worse.
-
-### Paul Friedlander
-
-*Kinetic light artist (former physicist)*
-
-British artist who trained in physics and has spent decades building kinetic light sculptures in which spinning strings, lit by rapidly changing coloured strobe light, form floating waves, spirals and 'cosmic' shapes. His work has appeared at the Phaeno Science Centre, light festivals in Jerusalem, Skopje and Vilnius, and music festivals such as Shambala.
-
-#### Light Harp (Shambala Festival) — Paul Friedlander (2017)
-- Video: https://www.youtube.com/watch?v=3cMw1ZAor54
-- Interaction: Voice & Sound, Perception & Effects, Location & City
-- Platform & tech: Projection, spinning string, stroboscopic light, sound
-- Idea: Turning an instrument into light makes sound visible; AR music tools can show vibration as form instead of as a flat visualiser.
-- What it is: At Shambala Festival in England, a row of glowing, vibrating strings stands in the night like a giant harp of light, their coloured wave shapes shifting in front of the festival crowd.
-- Technique: Several strings are driven into motion and lit by synchronised coloured strobes so each string appears as a standing wave of light (link to live sound likely).
-- Try it: Build an AR 'light harp' in Unity AR Foundation or WebXR: five virtual strings in the room that vibrate as glowing waves and play notes when a hand passes through. Twist: two phones share the harp so two people can play together.
-
-#### Origin of String Theory (Phaeno) — Paul Friedlander (2017)
-- Video: https://www.youtube.com/watch?v=1j0SblgkNbQ
-- Interaction: Perception & Effects, Information & UI
-- Platform & tech: Projection, spinning string, stroboscopic light, science centre commission
-- Idea: A physics idea becomes understandable when you can watch it happen in 3D; AR science lessons can make abstract waves visible around a real object.
-- What it is: The smallest of several works commissioned by the Phaeno Science Centre in Wolfsburg, seen on test in the studio: a single glowing string traces changing wave shapes that echo the idea of vibrating strings in physics.
-- Technique: A motor-driven string is lit by stroboscopic light timed to its rotation so the wave pattern appears frozen or slowly drifting.
-- Try it: Make a WebXR science demo in which students stretch a virtual string between two real points and pluck it to see standing waves of 1, 2 or 3 nodes. Twist: link the number of nodes to the note it plays.
-
-#### Spinning Cosmos — Paul Friedlander (2017)
-- Video: https://www.youtube.com/watch?v=hoGE_-4kvA0
-- Interaction: Perception & Effects
-- Platform & tech: Projection, spinning string, stroboscopic light, kinetic sculpture
-- Idea: A simple physical mechanism plus darkness can create a sense of scale far larger than the object; AR scenes gain the same power from a dark, reduced surrounding.
-- What it is: A dark room in which spinning, strobe-lit strings open into spirals, rings and nebula-like forms, like a small cosmos turning in front of the visitor.
-- Technique: Several strings rotated by motors at controlled speeds are lit by synchronised strobes so their moving shapes appear still or slowly morphing (exact control system likely custom).
-- Try it: Darken a room, then use a phone AR app (Reality Composer or Lens Studio) to place a slowly turning spiral galaxy made only of lines around a small real object. Twist: the galaxy only appears when all room lights are off.
-
-#### Light Wave Tree (Skopje) — Paul Friedlander (2019)
-- Video: https://www.youtube.com/watch?v=IMBguNvpoHc
-- Interaction: Location & City, Perception & Effects
-- Platform & tech: Projection, spinning string, stroboscopic light, outdoor installation
-- Idea: An organic form built from pure motion reads as alive; AR plants and creatures can also be made from motion rather than from detailed models.
-- What it is: A kinetic light installation for the Skopje Light Art District in North Macedonia: spinning, colour-lit strings form a glowing 'tree' of waves in a public space at night.
-- Technique: Multiple spinning strings are arranged as branches and lit by synchronised coloured strobes to create layered wave shapes.
-- Try it: Grow an AR tree in Lens Studio or Unity out of animated line waves (no meshes), placed on a real spot outside. Twist: the tree grows a new branch every time someone new looks at it.
-
-#### World Lines (Colour Light Waves) — Paul Friedlander (2022)
-- Video: https://www.youtube.com/watch?v=4BxK173q2XI
-- Interaction: Perception & Effects, Voice & Sound
-- Platform & tech: Projection, spinning string, stroboscopic colour light, kinetic sculpture
-- Idea: Persistence of vision can draw a 3D shape in thin air; many 'holographic' AR effects are just this — a fast-moving line that the eye fuses into a volume.
-- What it is: A short film of Friedlander's 'Colour Light Waves', his own invention: a spinning string lit by fast-changing coloured light forms glowing waves and knots that float in the dark. It mixes live performances at the Bookery Gallery in London (2021, 2022) with earlier installations in Valencia, Jerusalem, Shambala and Slane Castle.
-- Technique: A motor spins a taut string into a standing-wave shape while stroboscopic, colour-changing light synchronised to the rotation freezes or shifts the visible pattern.
-- Try it: Build a WebXR or Three.js effect that draws a single glowing line moving fast along a sine wave in space, leaving a short trail so the eye sees a surface. Twist: map the wave's frequency to music from the microphone.
 
 ### Pipilotti Rist
 
@@ -32246,6 +32305,30 @@ London-based developer behind the Spectacles painting app Artel and the physics 
 - Technique: Three.js with the open-source 8th Wall engine and the WebXR Device API renders the scene per device, while a realtime sync layer shares state and a common anchor.
 - Try it: Build a WebAR page where rotating a 3D object on a laptop rotates it on every classmate's phone. Twist: each device shows a different material, as if seeing the object through a different lens.
 
+### Zappar (Caspar Thykier & team)
+
+*AR platform company; makers of ZapWorks and ZapBox*
+
+London company founded in 2011 that runs the ZapWorks/Mattercraft WebAR tools and made ZapBox, a cardboard mixed-reality headset that uses printed markers and a phone camera.
+
+#### ZapBox — Zappar (Caspar Thykier & team) (2017)
+- Video: https://www.youtube.com/watch?v=RnnZ3YQD4ig
+- Interaction: Tangible Objects, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Phone, ZapBox, pointcodes, cardboard headset
+- Idea: Room-scale MR with tracked controllers, built from paper, cardboard and a phone camera.
+- What it is: A $30 cardboard headset turns a phone into a room-scale mixed-reality device: printed pointcode markers scattered on the floor map the room, and two cardboard controllers with codes act as tracked hands.
+- Technique: The phone camera detects printed circular pointcodes to build a map of the room and track handheld cardboard controllers in 6DoF, with a fisheye lens widening the view.
+- Try it: Print six ArUco markers, tape two onto cardboard paddles, and build a phone AR scene where the paddles become tools that hit a floating ball. Twist: use a marker taped to the floor as a portal that swaps the ball into another world.
+
+#### Zapworks Spaces: Navigating a Building Without Seeing It — Zappar (Caspar Thykier & team) (2026)
+- Video: https://www.youtube.com/watch?v=0FnbPG6IILk
+- Interaction: Location & City, Voice & Sound, Information & UI
+- Platform & tech: Phone, Web, Zapworks Spaces, web app, VoiceOver, accessible QR codes
+- Idea: AR for the ears: the building describes itself step by step, and the objects in a room say what they are.
+- What it is: Hannah, who is registered blind, is asked to find the kitchen in an office she does not know and make a cup of tea, using only her phone. Zapworks Spaces, an indoor navigation tool that opens from a link with no app to install, talks her through the building with VoiceOver: when to turn, how far to walk, and that steps are coming. In the kitchen, accessible QR codes tell her where the cups are, which box holds the tea and which part of the tap pours boiling water.
+- Technique: A web app in the phone browser follows a pre-mapped route without beacons (likely using visual positioning) and exposes each step to the screen reader; accessible QR codes on objects open spoken labels.
+- Try it: Design a voice-only AR guide for one corridor of your school: place anchors (AR Foundation, 8th Wall or printed QR codes) at each decision point and have the phone speak the next instruction and distance when the user reaches it. Test it with the screen covered. Twist: add spoken labels to three objects in one room so that a user can find the right one by pointing the phone.
+
 ### kaiware007
 
 *Unity engineer and VJ*
@@ -33113,6 +33196,21 @@ Daniel Oquelis built Fashion Glass for the Meta VR Start Developer Competition 2
 - Technique: Passthrough Camera Access captures the mirror region of the headset's view, Decart's real-time video model restyles that image with the chosen garment, and the result is likely drawn back over the mirror's outline; garments are picked from the rail with hand tracking.
 - Try it: Mark the four corners of a real mirror in phone AR or on a Quest, crop that region from the camera image, and run it through any image filter or style model before drawing it back inside the frame. Twist: change only the reflection's surroundings instead of the person, so the mirror shows you standing in another place.
 
+### Dino Ignacio
+
+*Developer of Duo-Gram for iPhone Duo*
+
+Developer who shares prototypes for the foldable iPhone Duo on Reddit as u/dinoignacio. A clip of Duo-Gram spread widely after it was reposted on X in December 2026.
+
+#### Duo-Gram — Dino Ignacio (2026)
+- Video: https://x.com/dhaveedsc3/status/2130281279275082098
+- Interaction: Gaze & Attention, Perception & Effects
+- Platform & tech: Phone, iPhone Duo, eye tracking, off-axis projection, foldable display
+- Idea: A folded screen is a corner, and a corner you can look into from different sides becomes a tiny stage.
+- What it is: A prototype app for the foldable iPhone Duo. With the phone half open like a small laptop, a 3D object such as a droid, a pizza slice or a dinosaur seems to sit in the angle between the two halves of the screen. When the viewer moves their head the object holds its place and is seen from a new side, like a real thing. The pixels never leave the screen: it is a depth illusion that depends on where your eyes are.
+- Technique: The front camera tracks the viewer's eyes, and the scene is rendered with a viewpoint-dependent projection and warped across the two angled halves of the display so that the parallax is correct from the viewer's position.
+- Try it: Build a head-tracked window on any phone or laptop: track the viewer's eyes with the front camera (ARKit face tracking or MediaPipe) and render a box with an off-axis projection so that it looks like a room behind the screen. Then prop two screens at 90 degrees and render the same scene on both. Twist: make an object that sits exactly in the corner where the two screens meet.
+
 ### Doug Wheeler
 
 *Artist; Light and Space*
@@ -33475,6 +33573,36 @@ The lab builds robots that share everyday spaces with people. Its AIfred project
 - What it is: A small robot arm with a projector on its tip watches a student's desk and, when they point, projects AI help right next to their handwriting: maths hints, generated images and drawing guides. By Gregorio Orlando, Milan Groshev and Eduardo Castelló Ferrer (IE University Robotics & AI Lab), arXiv 2026, submitted to ICRA 2027; in their study, students kept more of what they learned once the help was removed than students who used ChatGPT on a laptop.
 - Technique: An overhead camera captures the page and detects a pointing gesture, Gemini models interpret the crop and generate guidance or images, and the arm aims its end-effector projector at the right spot on the desk (poses tracked with OptiTrack in the prototype).
 - Try it: Mount a phone or pico projector above a desk, photograph a handwritten maths problem with a webcam, send it to a multimodal LLM API with the instruction 'give one hint, at most 10 words', and project the hint a few centimetres beside the problem using a four-corner calibration. Twist: project a faint sketch the student can trace instead of words.
+
+### INKON Games
+
+*Solo game studio*
+
+One-person studio behind Tiny Death Match, a mixed reality tabletop shooter for Meta Quest 3 and 3S that was shown at the UploadVR Showcase in December 2026.
+
+#### Tiny Death Match — INKON Games (2026)
+- Video: https://www.youtube.com/watch?v=Tr7BfkJIKdo
+- Interaction: Play, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, passthrough, table-top MR, AI opponents
+- Idea: The table is the battlefield and the room is the sky: the game stays miniature until something takes off.
+- What it is: A mixed reality tabletop shooter for Meta Quest 3 and 3S by the solo studio INKON Games, shown at the UploadVR Showcase in December 2026. Two squads of tiny soldiers fight across a battle map that sits on your kitchen table, seen from above, with bombing runs, gunships and tanks called in as kills chain together. In the Air Support mode you fly a helicopter around your own room.
+- Technique: The battle map is anchored to a real table in Quest passthrough and played top-down with AI-controlled soldiers; in the helicopter mode the vehicle leaves the map and flies in room space (room meshing for collisions is likely).
+- Try it: Build a tabletop mixed reality battlefield: place a 60 cm map on a real table (Quest passthrough or phone AR), steer one tiny soldier with a thumbstick or by tilting, and let simple AI enemies chase it. Twist: let one unit leave the table and fly around the real room, as the helicopter does here.
+
+### IV/LAB (University of Minnesota) — Daniel F. Keefe
+
+*Interactive Visualization Lab at the University of Minnesota, led by Professor Daniel F. Keefe*
+
+Research lab in the University of Minnesota's Department of Computer Science that works on immersive data visualization, XR user interfaces and AR, MR and VR tools for free-form 3D artistic expression. Its Drawing from Life project studies how to sketch in 3D from observation.
+
+#### Drawing From Life — IV/LAB (University of Minnesota) — Daniel F. Keefe (2026)
+- Video: https://www.youtube.com/watch?v=TVr43nJYcGM
+- Interaction: Drawing & Making, Tangible Objects
+- Platform & tech: Headset, mixed reality headset, passthrough, 3D sketching
+- Idea: Mixed reality lets a 3D sketch start where drawing has always started: from looking hard at the thing in front of you.
+- What it is: An ISMAR 2026 paper by Kiet Tran, Bret Jackson and Daniel F. Keefe on drawing in 3D from observation in mixed reality. The artist looks at a real subject, such as a wooden mannequin or a still life, and draws around it in the air. The interaction techniques borrow from the life-drawing class: measuring proportions the way a pencil is held out at arm's length, building a stick armature of the pose first, then laying coloured 3D strokes over the real object.
+- Technique: In a passthrough headset the real subject stays visible while tracked controllers or hands create 3D strokes registered to it; measuring and armature tools give guides for proportion and pose before the final strokes are drawn.
+- Try it: Put a small object on a table and draw it in 3D around the real thing in mixed reality (Open Brush, Figmin XR or Gravity Sketch with passthrough): first a stick armature of its main axes, then the contours. Compare the drawing with the object from three sides. Twist: measure each proportion the classical way, with the controller held at arm's length as the pencil, before you draw that part.
 
 ### Imogen Heap
 
@@ -33928,6 +34056,21 @@ Studio founded in 2008 that makes the VR rhythm game Synth Riders, which added a
 - Technique: Quest passthrough replaces the virtual stage, with a stencil-masked portal where notes spawn and colour-tinted effects blended over the camera feed.
 - Try it: Make a passthrough rhythm prototype where beat-synced orbs emerge from a portal on a real wall and must be touched with the hands on the beat. Twist: let the song's intensity grow the portal until the virtual world covers the whole wall.
 
+### Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi
+
+*Media design lab at the University of Electro-Communications, led by Naoya Koizumi*
+
+Lab at the University of Electro-Communications that designs optical systems for mid-air images: pictures of light that stand in real space and can be seen without glasses. CAST-Table received an Emerging Technologies Honorable Mention at SIGGRAPH Asia 2026.
+
+#### CAST-Table — Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi (2026)
+- Video: https://www.youtube.com/watch?v=ITjh8Wp7mLY
+- Interaction: Shared & Social, Tangible Objects, Perception & Effects
+- Platform & tech: Desktop, mid-air imaging, retro-transmissive optics, glasses-free display
+- Idea: Shared AR with no headset: a character of light stands on a real table among real things, visible from every side.
+- What it is: A table with images made of light standing on it, shown by Tomoki Noguchi and Naoya Koizumi at SIGGRAPH Asia 2026 Emerging Technologies, where it received an Honorable Mention. The optical system forms upright mid-air images that people on all four sides of the table can see without glasses, and it leaves the tabletop free, so real objects can be placed next to the floating characters and everyone shares one experience.
+- Technique: Light from hidden displays is re-formed as real images in the air above the table, likely by retro-transmissive optical plates, arranged so that each of the four sides gets an upright image while the tabletop stays open for physical objects.
+- Try it: Imitate a shared mid-air image with a Pepper's ghost: fold a four-sided transparent pyramid from acetate, stand it on a phone or tablet that shows four rotated views of one animated character, and seat four classmates around it. Put a real object beside the figure and make the character react to it. Twist: give each side a different view of the character (front, back and both sides), so the group has to talk to work out what it is doing.
+
 ### Koo Jeong A
 
 *Installation and drawing artist*
@@ -33942,6 +34085,21 @@ Korean artist known for quiet, site-specific works about everyday objects, scent
 - What it is: A translucent, slowly dripping ice cube floats in mid-air among the bronze sculptures of Frieze Sculpture in Regent's Park, visible only on a phone screen and reflecting whatever surrounds it.
 - Technique: Geolocated phone AR with environment mapping: the camera feed is used as a reflection and refraction probe so the virtual ice picks up the real surroundings.
 - Try it: Place a glass-like object in AR using environment texturing (AR Foundation or Reality Composer) and photograph it in three very different locations. Twist: make it melt faster the warmer the colours around it.
+
+### Kris Pilcher
+
+*Artist, technologist and XR creator*
+
+New media artist and XR developer whose work covers altered reality, moving image, projection and memory systems. He made String Theory for Snap Specs at Specs Hack Brussels 2026.
+
+#### String Theory — Kris Pilcher (2026)
+- Video: https://www.youtube.com/watch?v=PXP8xEvCU5o
+- Interaction: Voice & Sound, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Snap Specs, Lens Studio, hand tracking, spatial audio
+- Idea: Any two things in a room can be joined by a string, and the string can be played.
+- What it is: A lens for Snap Specs, made for Specs Hack Brussels 2026, that turns the room into a musical instrument. Pinch two points, such as an apple and a coffee cup, to stretch a virtual string between them, then pluck it and watch the far end ripple. Trace a circle on the tabletop to make a drum, where the place you tap sets the pitch, and play new notes over the repeating beat. The demo was recorded through the glasses.
+- Technique: Specs hand tracking detects pinches to anchor the two ends of each string in world space and a pluck to set it vibrating; string length likely sets the pitch, and a circle traced on a surface becomes a looping drum pad.
+- Try it: Build an AR instrument in which two taps in space stretch a string whose pitch depends on its length, and a pluck (hand tracking or a screen swipe) plays it with a visible ripple. Tune a room into a chord. Twist: tie one end to something that moves, such as a door or a classmate's hand, so that the note bends as it moves.
 
 ### Krunal Gediya
 
@@ -34109,6 +34267,21 @@ American artist who places pigment, stones and spheres in deserts and ice fields
 - What it is: Near the South Pole, Albuquerque led an expedition that placed 99 blue spheres on the ice, each at the position of a star in the sky above, making the first large ephemeral artwork on the continent.
 - Technique: Fibreglass spheres of different sizes (by star brightness) were placed on the ice by GPS according to a projected star chart.
 - Try it: Project tonight's star chart onto a field in AR, placing a sphere on the ground under each bright star, sized by magnitude. Twist: when the user looks up, draw a line from each sphere to its real star.
+
+### Llyr ap Cenydd
+
+*Developer of Ocean Rift; computer science lecturer at Bangor University*
+
+Welsh developer and lecturer who made Ocean Rift, an underwater safari that has been on VR headsets since the Gear VR and later gained a mixed reality aquarium mode on Quest. He specialises in procedurally animated sea creatures and now prototypes hands-only mixed reality.
+
+#### Ocean Sphere — Llyr ap Cenydd (2026)
+- Video: https://www.youtube.com/watch?v=dB3t4tAFyLI
+- Interaction: Hands & Body, Play, Perception & Effects
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, procedural animation
+- Idea: One horizontal line divides the room into two worlds with different physics, and your hands can cross it.
+- What it is: A hands-only mixed reality sandbox for Quest 3 built around a waterline. A piece of open sea sits in the room, with physics toys above the surface and below it, hoops for dolphins to leap through and a balloon carrying a crate. The dolphins are animated entirely by code, and the passthrough view of the room is lit by the sea: blue underwater, changing with the weather. An entry to the Meta VR Start Developer Competition 2026.
+- Technique: Quest hand tracking drives physics interactions that switch behaviour at the water surface (gravity above, buoyancy and drag below); dolphins are procedurally animated, and the passthrough image is tinted according to head position and the simulated weather.
+- Try it: Place a horizontal waterline plane in a passthrough scene and give objects different physics above and below it: gravity above, buoyancy and drag below. Tint the view blue when the head goes under. Twist: let the weather above the line change what happens below it.
 
 ### Local Projects
 
@@ -35689,6 +35862,21 @@ Virendra Suryawanshi builds applied computer-vision prototypes for mixed reality
 - Technique: A custom-trained YOLO detector runs on passthrough frames, and detections are graded by size and logged with coordinates.
 - Try it: Train a small detector on 50 photos of cracks or litter on campus, run it on a phone walk, and drop an AR pin with a severity colour at each detection. Twist: the pins stay for the next person who walks by.
 
+### Vivek Thakur
+
+*Developer; member of a Specs Hack Brussels 2026 team with Pal Kagrecha and Artistic Developer*
+
+Developer who built The Masks, a Snap Specs lens about the painter James Ensor, with Pal Kagrecha and Artistic Developer in two days at Specs Hack Brussels 2026.
+
+#### The Masks — Vivek Thakur (2026)
+- Video: https://www.youtube.com/watch?v=JAozebh7FXg
+- Interaction: Hands & Body, Portals & Worlds, Drawing & Making
+- Platform & tech: Headset, Snap Specs, Lens Studio, hand tracking
+- Idea: A painting is a frozen moment of someone's mind: tear it open, wear the painter's mask and walk around inside his head.
+- What it is: A Snap Specs lens made in two days at Specs Hack Brussels 2026 by Vivek Thakur, Pal Kagrecha and Artistic Developer, for the theme "Ceci n'est pas une Lens". You paint a James Ensor canvas open with a glowing brush and it tears along the line; eight masks burst out and float around you, and you put one on to enter the painter's mind. There you wake clusters of neurons by hand, pinch a light to slide through seventeen years of his paintings, and pull one apart with both hands until its brushstrokes fill the room.
+- Technique: A Lens Studio lens using Specs hand tracking: a brush gesture draws the tear line on the virtual canvas, a pinch scrubs a timeline of paintings, a two-hand pull scales one apart, and head position likely drives the step-forward, step-back transition between paintings.
+- Try it: Choose one painting and build a headset or phone AR scene in which a hand gesture tears it open along the line you draw and three objects from the picture float out into the room; picking one up plays a short fact about the painter. Twist: the painting closes again only when you have put every object back.
+
 ### Wenbo Tao
 
 *Independent visionOS developer (Magic Room, Mission Hub)*
@@ -35901,21 +36089,6 @@ Yukang Yan's group builds XR systems that treat human perception as something to
 - What it is: A passthrough headset quietly slows the world down when something fast happens, such as a card flashed for a split second, then catches back up to real time; in tests, people identified briefly shown cards about twice as often. By Nandi Zhang and Yukang Yan (University of Rochester), UIST 2026 paper and demo.
 - Technique: The camera stream is buffered and played back at a variable rate modelled as a first-order dynamical system that balances how much delay builds up during slow motion against how quickly it is recovered; slow-downs are triggered by the user or by the system.
 - Try it: Make a browser 'slow-motion mirror': buffer the last few seconds of webcam frames, and when the user presses a key (or when frame-to-frame motion spikes) play the buffer at half speed, then speed up to 1.5× until you are back to live. Test it by flashing playing cards in front of the camera. Twist: let the motion of a chosen object, not the whole scene, decide when time slows down.
-
-### Zappar (Caspar Thykier & team)
-
-*AR platform company; makers of ZapWorks and ZapBox*
-
-London company founded in 2011 that runs the ZapWorks/Mattercraft WebAR tools and made ZapBox, a cardboard mixed-reality headset that uses printed markers and a phone camera.
-
-#### ZapBox — Zappar (Caspar Thykier & team) (2017)
-- Video: https://www.youtube.com/watch?v=RnnZ3YQD4ig
-- Interaction: Tangible Objects, Hands & Body, Spatial Mapping
-- Platform & tech: Headset, Phone, ZapBox, pointcodes, cardboard headset
-- Idea: Room-scale MR with tracked controllers, built from paper, cardboard and a phone camera.
-- What it is: A $30 cardboard headset turns a phone into a room-scale mixed-reality device: printed pointcode markers scattered on the floor map the room, and two cardboard controllers with codes act as tracked hands.
-- Technique: The phone camera detects printed circular pointcodes to build a map of the room and track handheld cardboard controllers in 6DoF, with a fisheye lens widening the view.
-- Try it: Print six ArUco markers, tape two onto cardboard paddles, and build a phone AR scene where the paddles become tools that hit a floating ball. Twist: use a marker taped to the floor as a portal that swaps the ball into another world.
 
 ### Zinn Labs (Robert Konrad, Nitish Padmanaban, Kevin Boyle)
 

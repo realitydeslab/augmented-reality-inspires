@@ -144,5 +144,15 @@
   "why_en": "A line in the sky that is there only while the wind blows.",
   "why_zh": "天空里的一笔，只在有风的时候才在。",
   "cat": "invisible"
+ },
+ "kris-pilcher--string-theory": {
+  "why_en": "Pinch two things in the room and the string between them can be plucked.",
+  "why_zh": "在房间里的两样东西上各捏一下，它们之间的那根弦就能弹。",
+  "cat": "sound"
+ },
+ "dino-ignacio--duo-gram": {
+  "why_en": "A half-folded phone becomes a corner with a 3D object sitting in it.",
+  "why_zh": "半折的手机变成一个转角，里面坐着一个三维物体。",
+  "cat": "portal"
  }
 }

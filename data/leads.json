@@ -192,6 +192,46 @@
   "batch": "latest-2026-12"
  },
  {
+  "name": "MrNetwork (@encrypt_wizard) — Ritual",
+  "why": "SPECS Hack Brussels '26 lens: put your hands on any real wall, scream, and your voice takes shape on it; then name the feeling and breathe it down. Own upload exists (https://www.youtube.com/watch?v=g9NiapewUUg) but the maker is known only by a handle.",
+  "link": "https://www.youtube.com/watch?v=g9NiapewUUg",
+  "found_via": "kris-pilcher",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Will Rigby (duholo), heyobi (Tinyfolk) and Jacky (Alcove)",
+  "why": "Other indie apps that turn the folded iPhone Duo into an eye-tracked 3D display, listed in a TechTeezy explainer; duholo runs in the browser and Tinyfolk is open source. Own demo videos not checked yet.",
+  "link": "https://www.youtube.com/watch?v=l2F8cergIAs",
+  "found_via": "dino-ignacio",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "DrollOdd",
+  "why": "Short mixed reality science experiments made in Figmin XR on Quest 3, such as a 15 cm Death Star tested on the planets of the Solar System (36K views in four days). Real name unknown.",
+  "link": "https://www.youtube.com/watch?v=7VrHzbn3wK4",
+  "found_via": "figmin-xr",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Arthur Fages, Caroline Appert & Olivier Chapuis — DoubleMe",
+  "why": "CHI 2026: AR duplicates of a collaborator's displays and avatar, so one person can join another's workspace without leaving their own. Video uploaded December 2026.",
+  "link": "https://www.youtube.com/watch?v=j-p_r40Scu0",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "nDreams (Studio Near Light) — Oh My Galaxy!",
+  "why": "Mixed reality physics puzzle built on one gesture, pinch, pull, release; Meta Developers published a making-of on 15 December 2026 (https://www.youtube.com/watch?v=dbTwADBzhBk). Release trailer: AU37YjKZ9bg.",
+  "link": "https://www.youtube.com/watch?v=AU37YjKZ9bg",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12c"
+ },
+ {
   "name": "Mike Kim — Sunpatch",
   "why": "Learn AR with SPECS hackathon (Devpost): pinch a window and a patch on the floor shows where its sunlight lands now, on Dec 21 and on Jun 21; grab the sun and drag it along its path. Very clear idea, but the video (rxpjXDP3eac) is a Lens Studio preview, not recorded on glasses; add when on-device footage exists.",
   "link": "https://www.youtube.com/watch?v=rxpjXDP3eac",
@@ -824,14 +864,6 @@
   "batch": "research-2026-11b"
  },
  {
-  "name": "Tomoki Noguchi & Naoya Koizumi (University of Electro-Communications) — CAST-Table",
-  "why": "SIGGRAPH Asia 2026 Emerging Technologies: a standing mid-air image on a table that people on all sides can see and reach into, next to real objects. No video yet; recheck after the conference (1–4 Dec).",
-  "link": "https://sa2026.conference-schedule.org/?post_type=page&p=15&id=emt_113&sess=sess276",
-  "found_via": "taixu-dreamscape",
-  "status": "open",
-  "batch": "research-2026-11b"
- },
- {
   "name": "Mitsuru Ito, Toshiaki Koike-Akino, Yuki Ban & Tomohiro Amemiya — HandoverLock",
   "why": "SIGGRAPH Asia 2026 Emerging Technologies: a 'tactile timestamp' that marks the instant a virtual object passes from one hand to the other in mixed reality. No video yet.",
   "link": "https://sa2026.conference-schedule.org/?post_type=page&p=15&id=emt_129&sess=sess275",
@@ -854,14 +886,6 @@
   "found_via": "ville-makela",
   "status": "open",
   "batch": "research-2026-11b"
- },
- {
-  "name": "Tomoki Noguchi, Naoya Koizumi et al. (UEC) — CAST-Table",
-  "why": "SIGGRAPH Asia 2026 Emerging Technologies: co-located, walk-around mid-air images that work with tangible objects on a table. No 2026 video found yet; the Koizumi lab channel posts mid-air image demos.",
-  "link": "https://sa2026.conference-schedule.org/",
-  "found_via": "hideki-koike",
-  "status": "open",
-  "batch": "research-2026-fall"
  },
  {
   "name": "Mirror Skin — in-situ visualisation of robot touch intent on robot skin (UIST 2026)",

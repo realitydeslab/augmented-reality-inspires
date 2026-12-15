@@ -120,7 +120,7 @@ children-of-the-light | Children of the Light (Christopher Gabriel & Arnout Huls
 choi-jeong-hwa | Choi Jeong-hwa (최정화) | 1 works
 chris-drury | Chris Drury | 3 works
 chris-fraser | Chris Fraser | 2 works
-chris-harrison-figlab | Chris Harrison — CMU Future Interfaces Group | 11 works
+chris-harrison-figlab | Chris Harrison — CMU Future Interfaces Group | 12 works
 chris-milk | Chris Milk | 1 works
 chris-oshea | Chris O'Shea | 11 works
 chris-sugrue | Chris Sugrue | 7 works
@@ -154,7 +154,7 @@ cybersaur-arts | Cybersaur Arts (Josh Garner) | 2 works
 cyborn | Cyborn | 1 works
 cyril-diagne | Cyril Diagne | 5 works
 daisuke-iwai | Daisuke Iwai — XR Group, University of Osaka | 2 works
-daito-manabe | Daito Manabe / Rhizomatiks | 23 works
+daito-manabe | Daito Manabe / Rhizomatiks | 24 works
 damien-rompapas | Damien Rompapas | 2 works
 damon-loren-baker | Damon Loren Baker | 1 works
 dan-flavin | Dan Flavin | 3 works
@@ -175,6 +175,7 @@ denis-kalkofen | Denis Kalkofen | 8 works
 deniz-bicer | Deniz Bicer | 2 works
 dennis-hlynsky | Dennis Hlynsky | 2 works
 dilmer-valecillos | Dilmer Valecillos | 6 works
+dino-ignacio | Dino Ignacio | 1 works
 directive-games | Directive Games | 2 works
 disney-research-ar | Disney Research — Ivan Poupyrev, Robert Sumner & colleagues | 8 works
 doga-dogan | Mustafa Doga Dogan | 5 works
@@ -216,7 +217,7 @@ felice-varini | Felice Varini | 4 works
 felix-frank | Felix Frank | 1 works
 fernanda-de-la-torre | Fernanda De La Torre (LLMR, with Microsoft) | 1 works
 field-io | FIELD (FIELD.IO / FIELD.SYSTEMS) | 5 works
-figmin-xr | Figmin XR (Overlay) | 9 works
+figmin-xr | Figmin XR (Overlay) | 10 works
 filipe-peregrino | Filipe Peregrino | 1 works
 firedragon-game-studio | FireDragonGameStudio | 3 works
 florencia-raffa | Florencia Raffa | 3 works
@@ -278,6 +279,7 @@ ilmxlab | ILMxLAB (Lucasfilm) | 2 works
 imogen-heap | Imogen Heap | 1 works
 ines-alpha | Ines Alpha | 5 works
 initi | INITI (Dan Gregor) | 5 works
+inkon-games | INKON Games | 1 works
 inna-horobchuk | Inna Horobchuk | 1 works
 inseok-hwang | Inseok Hwang (POSTECH) | 1 works
 instituto-stocos | Instituto Stocos (Muriel Romero, Pablo Palacio & Daniel Bisig) | 3 works
@@ -287,7 +289,7 @@ irini-kalaitzidi | Irini Kalaitzidi | 2 works
 isaac-cohen | Isaac Cohen (Cabbibo) | 3 works
 isaac-cordal | Isaac Cordal | 2 works
 isamu-noguchi | Isamu Noguchi | 1 works
-ishikawa-watanabe-lab | Ishikawa Watanabe Laboratory (University of Tokyo) | 8 works
+ishikawa-watanabe-lab | Ishikawa Watanabe Laboratory (University of Tokyo) | 9 works
 ivan-poupyrev | Ivan Poupyrev | 6 works
 jaagup-kuhi | Jaagup Kuhi | 1 works
 jake-bhattacharyya | Jake Bhattacharyya | 1 works
@@ -375,8 +377,10 @@ kiyoshi-kiyokawa | Kiyoshi Kiyokawa | 12 works
 klaus-obermaier | Klaus Obermaier | 9 works
 kluge-interactive | Kluge Interactive (Synth Riders) | 1 works
 kodai-takao | Kodai Takao | 4 works
+koizumi-lab-uec | Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi | 1 works
 koki-ibukuro | Koki Ibukuro (asus4) | 3 works
 koo-jeong-a | Koo Jeong A | 1 works
+kris-pilcher | Kris Pilcher | 1 works
 krunal-gediya | Krunal Gediya | 1 works
 krzysztof-wodiczko | Krzysztof Wodiczko | 4 works
 ksawery-komputery | Ksawery Komputery (Ksawery Kirklewski) | 3 works
@@ -412,6 +416,7 @@ lily-honglei | Lily & Honglei (Lily Xiying Yang & Honglei Li) | 2 works
 limelight | Limelight (Viktor Vicsek & team) | 6 works
 lita-albuquerque | Lita Albuquerque | 1 works
 liz-west | Liz West | 2 works
+llyr-ap-cenydd | Llyr ap Cenydd | 1 works
 local-projects | Local Projects | 1 works
 loona-inc | Loóna (Sergey Gonchar, Andrew Yanchurevich, Dmitry Doryn, Eugene Nevgen) | 1 works
 lorenzo-quinn | Lorenzo Quinn | 2 works
@@ -560,7 +565,7 @@ parratoro | PARRATORO (Rafael Parra Toro) | 1 works
 patrick-dougherty | Patrick Dougherty | 1 works
 patrick-hughes | Patrick Hughes | 1 works
 patrick-lichty | Patrick Lichty | 1 works
-paul-friedlander | Paul Friedlander | 5 works
+paul-friedlander | Paul Friedlander | 6 works
 pavlo-tkachenko | Pavlo Tkachenko | 8 works
 pedro-lopes | Pedro Lopes | 14 works
 peisen-xu | Peisen Xu | 1 works
@@ -686,7 +691,7 @@ tadashi-kawamata | Tadashi Kawamata (川俣正) | 1 works
 taisuke-murakami | Taisuke Murakami | 1 works
 taixu-dreamscape | Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon) | 1 works
 takahiro-horikawa | Takahiro "Poly" Horikawa | 1 works
-takashi-yoshinaga | Takashi Yoshinaga | 30 works
+takashi-yoshinaga | Takashi Yoshinaga | 31 works
 takis | Takis | 3 works
 tamiko-thiel | Tamiko Thiel | 17 works
 tasuku-takahashi | Tasuku Takahashi | 9 works
@@ -732,6 +737,7 @@ tung-yen-chou | Tung-Yen Chou (Very Theatre) | 1 works
 ubac-studio | Ubac Studio (Jiyun Park & Hyeunjoo Woo) | 1 works
 ugo-rondinone | Ugo Rondinone | 3 works
 ujoo-limheeyoung | UJOO+LIMHEEYOUNG (우주+림희영) | 1 works
+umn-iv-lab | IV/LAB (University of Minnesota) — Daniel F. Keefe | 1 works
 uncharted-limbo-collective | Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) | 6 works
 united-visual-artists | United Visual Artists (UVA) | 5 works
 unity-vfx-graph-team | Unity Visual Effect Graph team (Thomas Iché, Julien Fryer, Vlad Neykov and the Unity Demo Team) | 3 works
@@ -747,6 +753,7 @@ violeta-ayala | Violeta Ayala | 2 works
 virendra-suryawanshi | Virendra Suryawanshi | 1 works
 visiophone | visiophone (Rodrigo Carvalho) | 13 works
 vitukhin-serhii | Vitukhin Serhii | 2 works
+vivek-thakur | Vivek Thakur | 1 works
 walt-disney-imagineering | Walt Disney Imagineering (Haunted Mansion team: Yale Gracey, Rolly Crump, Marc Davis, X Atencio) | 2 works
 walter-de-maria | Walter De Maria | 3 works
 wayne-piekarski | Wayne Piekarski | 4 works
@@ -780,7 +787,7 @@ yuri-suzuki | Yuri Suzuki | 4 works
 yuta-itoh | Yuta Itoh | 6 works
 zach-lieberman | Zach Lieberman | 19 works
 zadok-ben-david | Zadok Ben-David | 3 works
-zappar | Zappar (Caspar Thykier & team) | 1 works
+zappar | Zappar (Caspar Thykier & team) | 2 works
 zbigniew-rybczynski | Zbigniew Rybczyński | 3 works
 zelia-zz-tan | Zelia ZZ Tan | 3 works
 zenka | Zenka (Zenka Caro) | 3 works

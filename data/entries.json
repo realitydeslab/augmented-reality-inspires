@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-15",
  "creators": [
   {
    "id": "shengzhi-wu",
@@ -1096,7 +1096,7 @@
    "bio": "Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has posted hundreds of AR prototypes since 2009 and runs the AR Fukuoka community; creator of HoloTuberKit.",
    "why": "An extraordinarily prolific prototyper who keeps inventing ways to stream, copy and share real space—point-cloud telepresence over YouTube, spatial copy-paste, LiDAR room sharing—across every AR device.",
    "discovered_via": "ian-curtis",
-   "work_count": 30,
+   "work_count": 31,
    "role_zh": "AR/VR 研究者、快速原型开发者（ISIT 福冈）；Microsoft 混合现实 MVP",
    "bio_zh": "福冈 ISIT 研究员，博士研究方向为基于 AR 的远程医疗。自 2009 年以来已发布数百个 AR 原型，运营 AR Fukuoka 社区，并开发了 HoloTuberKit。",
    "why_zh": "他是一位极其高产的原型创作者，在各类 AR 设备上不断发明流式传输、复制和共享真实空间的新方法——通过 YouTube 实现点云远程呈现、空间复制粘贴、LiDAR 房间共享。",
@@ -1764,7 +1764,7 @@
    "bio": "Daito Manabe and Rhizomatiks (with Motoi Ishibashi and choreographer MIKIKO / ELEVENPLAY) build live shows that mix drones, projection, motion capture and AR broadcast, including Perfume's stage shows and the Rio 2016 Tokyo handover.",
    "why": "They made AR a live-performance medium, from mixed-reality wheelchair dance (border) to AR sports broadcasts (Fencing Visualized).",
    "discovered_via": "seed",
-   "work_count": 23,
+   "work_count": 24,
    "role_zh": "艺术家、程序员、DJ；Rhizomatiks 联合创始人",
    "bio_zh": "Daito Manabe（真锅大度）与 Rhizomatiks（与 Motoi Ishibashi、编舞家 MIKIKO / ELEVENPLAY 合作）打造融合无人机、投影、动作捕捉和 AR 转播的现场演出，包括 Perfume 的舞台表演和 2016 年里约奥运会闭幕式上的东京交接仪式。",
    "why_zh": "他们让 AR 成为现场表演的媒介，从混合现实轮椅舞蹈（border）到 AR 体育转播（Fencing Visualized）。",
@@ -2413,7 +2413,7 @@
    "bio": "Chris Harrison invents new ways to turn skin, walls, tables and everyday surfaces into interactive displays and sensors. Skinput and OmniTouch (built with Microsoft Research) projected interfaces onto the body, and FIGLAB keeps producing on-body and on-world AR input techniques.",
    "why": "He made 'any surface, including your arm, is a touchscreen' a working reality through a long string of memorable CHI/UIST demos.",
    "discovered_via": "seed",
-   "work_count": 11,
+   "work_count": 12,
    "role_zh": "卡内基梅隆大学 HCII 教授；Future Interfaces Group（FIGLAB）主任",
    "bio_zh": "Chris Harrison 不断发明新方法，把皮肤、墙面、桌面和各种日常表面变成交互式显示屏与传感器。与 Microsoft Research 合作的 Skinput 和 OmniTouch 将界面投射到身体上，FIGLAB 也持续产出面向身体和环境的 AR 输入技术。",
    "why_zh": "通过一系列令人难忘的 CHI/UIST 演示，他让“任何表面——包括你的手臂——都是触摸屏”成为可运行的现实。",
@@ -2707,7 +2707,7 @@
    "bio": "Masatoshi Ishikawa's lab builds high-speed vision chips and the DynaFlash 1,000 fps projector, enabling dynamic projection mapping that sticks to moving, bending and deforming surfaces with no visible lag.",
    "why": "They made projection mapping keep up with the real world, so images cling to a waving sheet or a gymnast's ribbon as if printed on it.",
    "discovered_via": "msr-benko-wilson",
-   "work_count": 8,
+   "work_count": 9,
    "role_zh": "Masatoshi Ishikawa 与 Yoshihiro Watanabe 的实验室，1000 fps 视觉与高速投影的先驱",
    "bio_zh": "Masatoshi Ishikawa（石川正俊）的实验室研发高速视觉芯片和 1000 fps 的 DynaFlash 投影仪，实现了动态投影映射：影像能紧贴运动、弯曲和变形的表面，且没有可察觉的延迟。",
    "why_zh": "他们让投影映射跟上了真实世界的速度，影像紧贴在飘动的布料或体操运动员的彩带上，仿佛印在上面一样。",
@@ -3129,6 +3129,155 @@
    "discovered_via": "seed",
    "work_count": 1,
    "added": "2026-12-05"
+  },
+  {
+   "id": "llyr-ap-cenydd",
+   "links": {
+    "youtube": "https://www.youtube.com/@SFAOKOK"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "Llyr ap Cenydd",
+   "role": "Developer of Ocean Rift; computer science lecturer at Bangor University",
+   "based": "Bangor, Wales, UK",
+   "bio": "Welsh developer and lecturer who made Ocean Rift, an underwater safari that has been on VR headsets since the Gear VR and later gained a mixed reality aquarium mode on Quest. He specialises in procedurally animated sea creatures and now prototypes hands-only mixed reality.",
+   "why": "He treats the room as a tank: animals animated entirely by code swim through passthrough space and respond to bare hands.",
+   "role_zh": "Ocean Rift 的开发者；Bangor University 计算机科学讲师",
+   "bio_zh": "来自威尔士的开发者和讲师，作品 Ocean Rift 是一场水下游览，从 Gear VR 时代起就在 VR 头显上，后来在 Quest 上加入了混合现实水族箱模式。他擅长用程序化动画做海洋生物，现在在做只用双手操作的混合现实原型。",
+   "why_zh": "他把房间当成水箱：完全由代码驱动的动物在透视画面里游动，并回应你的空手动作。",
+   "based_zh": "班戈，威尔士，英国",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "vivek-thakur",
+   "links": {
+    "youtube": "https://www.youtube.com/@anothervivek"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "Vivek Thakur",
+   "role": "Developer; member of a Specs Hack Brussels 2026 team with Pal Kagrecha and Artistic Developer",
+   "bio": "Developer who built The Masks, a Snap Specs lens about the painter James Ensor, with Pal Kagrecha and Artistic Developer in two days at Specs Hack Brussels 2026.",
+   "why": "The team turns looking at a painting into a sequence of hand actions: tear the canvas, wear a mask, and walk through the painter's years.",
+   "role_zh": "开发者；与 Pal Kagrecha、Artistic Developer 组队参加 Specs Hack Brussels 2026",
+   "bio_zh": "开发者。在 Specs Hack Brussels 2026 上，他与 Pal Kagrecha、Artistic Developer 用两天做出了 The Masks，一个关于画家 James Ensor 的 Snap Specs 镜头。",
+   "why_zh": "这个团队把“看一幅画”变成了一连串手上的动作：撕开画布、戴上面具、走过画家的岁月。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "kris-pilcher",
+   "links": {
+    "site": "https://krispilcher.com",
+    "youtube": "https://www.youtube.com/@NEMARTCO"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "Kris Pilcher",
+   "role": "Artist, technologist and XR creator",
+   "bio": "New media artist and XR developer whose work covers altered reality, moving image, projection and memory systems. He made String Theory for Snap Specs at Specs Hack Brussels 2026.",
+   "why": "He asks a simple question of a room, what would a string between these two things sound like, and lets your hands answer it.",
+   "role_zh": "艺术家、技术人、XR 创作者",
+   "bio_zh": "新媒体艺术家和 XR 开发者，作品涉及被改变的现实、动态影像、投影和记忆系统。String Theory 是他在 Specs Hack Brussels 2026 上为 Snap Specs 做的作品。",
+   "why_zh": "他向一个房间提了一个简单的问题：这两样东西之间拉一根弦，会是什么声音？然后让你的手来回答。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "umn-iv-lab",
+   "links": {
+    "site": "https://ivlab.cs.umn.edu",
+    "youtube": "https://www.youtube.com/@umnIVLab"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "IV/LAB (University of Minnesota) — Daniel F. Keefe",
+   "role": "Interactive Visualization Lab at the University of Minnesota, led by Professor Daniel F. Keefe",
+   "based": "Minneapolis, Minnesota, US",
+   "bio": "Research lab in the University of Minnesota's Department of Computer Science that works on immersive data visualization, XR user interfaces and AR, MR and VR tools for free-form 3D artistic expression. Its Drawing from Life project studies how to sketch in 3D from observation.",
+   "why": "The lab brings the discipline of the life-drawing class into mixed reality, so a 3D sketch starts from looking at a real subject.",
+   "role_zh": "University of Minnesota 的交互可视化实验室，由 Daniel F. Keefe 教授主持",
+   "bio_zh": "University of Minnesota 计算机科学系的研究实验室，研究沉浸式数据可视化、XR 用户界面，以及用于自由三维艺术创作的 AR、MR、VR 工具。其中的 Drawing from Life 项目研究怎样对着实物在三维里写生。",
+   "why_zh": "这个实验室把人体写生课的功夫带进混合现实，让三维速写从“看着真实对象”开始。",
+   "based_zh": "明尼阿波利斯，明尼苏达州，美国",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "koizumi-lab-uec",
+   "links": {
+    "site": "https://www.media.lab.uec.ac.jp/",
+    "youtube": "https://www.youtube.com/@uecmediadesignlab"
+   },
+   "connected_to": [
+    "hideki-koike"
+   ],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi",
+   "role": "Media design lab at the University of Electro-Communications, led by Naoya Koizumi",
+   "based": "Chofu, Tokyo, Japan",
+   "bio": "Lab at the University of Electro-Communications that designs optical systems for mid-air images: pictures of light that stand in real space and can be seen without glasses. CAST-Table received an Emerging Technologies Honorable Mention at SIGGRAPH Asia 2026.",
+   "why": "The lab makes AR without a headset: images that share a real table with real objects and can be seen by everyone around it.",
+   "role_zh": "电气通信大学的媒体设计实验室，由 Naoya Koizumi 主持",
+   "bio_zh": "电气通信大学的实验室，专门设计空中成像的光学系统：光形成的图像立在真实空间里，不戴眼镜就能看到。CAST-Table 获得 SIGGRAPH Asia 2026 Emerging Technologies 荣誉提名奖。",
+   "why_zh": "这个实验室做的是不用头显的 AR：图像和真实物体共用一张真实的桌子，围坐的每个人都看得见。",
+   "based_zh": "调布，东京，日本",
+   "discovered_via": "hideki-koike",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dino-ignacio",
+   "links": {
+    "site": "https://www.reddit.com/user/dinoignacio"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "Dino Ignacio",
+   "role": "Developer of Duo-Gram for iPhone Duo",
+   "bio": "Developer who shares prototypes for the foldable iPhone Duo on Reddit as u/dinoignacio. A clip of Duo-Gram spread widely after it was reposted on X in December 2026.",
+   "why": "He saw that a half-open foldable phone is two screens meeting at a corner, and used that corner as a small stage for 3D objects.",
+   "role_zh": "iPhone Duo 应用 Duo-Gram 的开发者",
+   "bio_zh": "开发者，在 Reddit 上以 u/dinoignacio 的名字分享为折叠屏 iPhone Duo 做的原型。2026 年 12 月，Duo-Gram 的一段演示被转发到 X 后广泛传播。",
+   "why_zh": "他看出半开的折叠手机其实是两块在转角处相接的屏幕，于是把这个转角当成了放三维物体的小舞台。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
+  },
+  {
+   "id": "inkon-games",
+   "links": {},
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12c"
+   ],
+   "name": "INKON Games",
+   "role": "Solo game studio",
+   "bio": "One-person studio behind Tiny Death Match, a mixed reality tabletop shooter for Meta Quest 3 and 3S that was shown at the UploadVR Showcase in December 2026.",
+   "why": "It shrinks a whole war game to the size of a kitchen table and then lets parts of it escape into the room.",
+   "role_zh": "单人游戏工作室",
+   "bio_zh": "只有一个人的工作室，作品 Tiny Death Match 是 Meta Quest 3 和 3S 上的混合现实桌面射击游戏，2026 年 12 月在 UploadVR Showcase 上亮相。",
+   "why_zh": "它把一整场战争游戏缩到厨房餐桌大小，再让其中一部分跑出桌面、飞进房间。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-15"
   },
   {
    "id": "niantic",
@@ -5057,7 +5206,7 @@
    "bio": "Figmin XR is a HoloLens-born, now Quest/Vision Pro app where you sketch, collect and script 3D objects that live and collide with your real room.",
    "why": "It is a pocket 'mixed-reality sandbox': paint, physics, AI-scripted characters and room geometry in one tool.",
    "discovered_via": "greg-madison",
-   "work_count": 9,
+   "work_count": 10,
    "role_zh": "混合现实创作应用 Figmin XR 背后的独立团队",
    "bio_zh": "Figmin XR 诞生于 HoloLens，如今登陆 Quest 和 Vision Pro；你可以在其中绘制、收集和编写三维对象的脚本，让它们在你的真实房间中存在并发生碰撞。",
    "why_zh": "它是一个口袋里的“混合现实沙盒”：绘画、物理、AI 脚本角色和房间几何集于一个工具之中。",
@@ -6179,7 +6328,7 @@
    "bio_zh": "成立于 2011 年的伦敦公司，运营 ZapWorks/Mattercraft 网页 AR 工具，并推出 ZapBox——一款用手机摄像头识别打印标记的纸板混合现实头显。",
    "why_zh": "ZapBox 证明了只用手机、纸板和打印出来的码，也能做出带追踪手柄的房间级混合现实。",
    "discovered_via": "8th-wall",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "metaio",
@@ -13557,7 +13706,7 @@
    "bio_zh": "英国艺术家，学物理出身，几十年来一直在做动态光雕塑：高速旋转的弦在快速变换颜色的频闪光照射下，形成悬浮的波、螺旋和“宇宙”般的形状。作品曾出现在 Phaeno 科学中心、耶路撒冷、斯科普里和维尔纽斯的灯光节，以及 Shambala 等音乐节。",
    "why_zh": "Friedlander 几乎用“无”来造出立体影像：一根转动的弦加上精确计时的光，就是一个实体版的全息图。",
    "discovered_via": "related-art",
-   "work_count": 5
+   "work_count": 6
   },
   {
    "id": "jenny-holzer",
@@ -19514,6 +19663,46 @@
    "added": "2026-11-23"
   },
   {
+   "id": "chris-harrison-figlab--augmented-real-audio-reality",
+   "creator_ids": [
+    "chris-harrison-figlab"
+   ],
+   "title": "Augmented Real-Audio Reality for HeARables",
+   "year": 2026,
+   "description": "Research by Vivian Shen and Chris Harrison that treats earbuds as an AR display for sound. Instead of adding virtual sounds, the system picks up the real sounds around the wearer, alters them and plays them back at once, so that a real action such as brushing your teeth is heard in a changed form. The paper also gives a taxonomy that sorts experiences by whether what you see and what you hear is real, filtered, augmented or virtual.",
+   "description_zh": "Vivian Shen 和 Chris Harrison 的研究，把耳机当作声音的 AR 显示器。系统不是往耳朵里加虚拟声音，而是采集佩戴者周围真实的声音，改动之后立刻播放出来，于是像刷牙这样的真实动作听起来变了样。论文还提出一套分类法，按“看到的”和“听到的”各自是真实、被过滤、被增强还是虚拟来整理各种体验。",
+   "idea_en": "Augment what is already there to hear: keep the real object and the real action, and change only how they sound.",
+   "idea_zh": "去增强本来就听得到的东西：物体是真的，动作是真的，只改变它们听起来的样子。",
+   "technique": "Hearables with microphones pass the surrounding sound through to the ear, and a real-time pipeline transforms the captured signal with psychoacoustic manipulations before playback (the exact processing is described in the paper; likely filtering and spectral changes).",
+   "technique_zh": "带麦克风的可听戴设备把周围的声音透传到耳朵里，实时处理管线在播放前用心理声学的手法改动采集到的信号（具体处理见论文，很可能是滤波和频谱上的改变）。",
+   "exercise_en": "Use a phone with wired earphones and a live audio app (Web Audio, Pure Data or AUM) to pass the microphone through to your ears with one live effect: lower the pitch of your footsteps, add crunch to a quiet snack or put a long reverb on a small room. Write down how the changed sound alters what the action feels like. Twist: apply the effect to only one kind of sound, so the rest of the world stays untouched.",
+   "exercise_zh": "用一部手机、有线耳机和一个实时音频应用（Web Audio、Pure Data 或 AUM），把麦克风的声音加上一种实时效果后透传到耳朵里：把脚步声的音调调低，给不脆的零食加上脆响，或者给小房间加上很长的混响。记下声音改变之后，这个动作的感觉有什么不同。变体：只对某一类声音加效果，让世界的其余部分保持原样。",
+   "interaction": [
+    "voice-sound",
+    "perception-art"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "hearables",
+    "passthrough audio",
+    "real-time audio processing",
+    "psychoacoustics"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "vF7AoEsunrY",
+    "url": "https://www.youtube.com/watch?v=vF7AoEsunrY",
+    "thumbnail": "https://i.ytimg.com/vi/vF7AoEsunrY/hqdefault.jpg",
+    "video_title": "Augmented Real-Audio Reality for HeARables",
+    "embeddable": true
+   },
+   "source_url": "https://dl.acm.org/doi/10.1145/3872840",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "hicup-lab--avatar-guidance-anchoring",
    "creator_ids": [
     "hicup-lab"
@@ -19714,6 +19903,46 @@
    "source_url": "https://doi.org/10.1145/3800965.3834486",
    "batch": "research-2026-11b",
    "added": "2026-11-23"
+  },
+  {
+   "id": "koizumi-lab-uec--cast-table",
+   "creator_ids": [
+    "koizumi-lab-uec"
+   ],
+   "title": "CAST-Table",
+   "year": 2026,
+   "description": "A table with images made of light standing on it, shown by Tomoki Noguchi and Naoya Koizumi at SIGGRAPH Asia 2026 Emerging Technologies, where it received an Honorable Mention. The optical system forms upright mid-air images that people on all four sides of the table can see without glasses, and it leaves the tabletop free, so real objects can be placed next to the floating characters and everyone shares one experience.",
+   "description_zh": "一张桌子，上面立着光做成的图像。Tomoki Noguchi 和 Naoya Koizumi 在 SIGGRAPH Asia 2026 Emerging Technologies 展出，并获得荣誉提名奖。这套光学系统形成直立的空中像，桌子四边的人不戴眼镜都能看到；桌面本身是空出来的，所以真实的物体可以摆在漂浮的角色旁边，所有人共享同一个体验。",
+   "idea_en": "Shared AR with no headset: a character of light stands on a real table among real things, visible from every side.",
+   "idea_zh": "不用头显的共享 AR：一个光做的角色站在真实的桌子上、真实的物品中间，从每一边都看得见。",
+   "technique": "Light from hidden displays is re-formed as real images in the air above the table, likely by retro-transmissive optical plates, arranged so that each of the four sides gets an upright image while the tabletop stays open for physical objects.",
+   "technique_zh": "隐藏的显示器发出的光在桌面上方的空中重新会聚成实像，很可能使用了再归透射光学元件；光路的布置让四个方向各自看到直立的图像，同时桌面留给实物使用。",
+   "exercise_en": "Imitate a shared mid-air image with a Pepper's ghost: fold a four-sided transparent pyramid from acetate, stand it on a phone or tablet that shows four rotated views of one animated character, and seat four classmates around it. Put a real object beside the figure and make the character react to it. Twist: give each side a different view of the character (front, back and both sides), so the group has to talk to work out what it is doing.",
+   "exercise_zh": "用佩珀尔幻象模仿一个共享的空中像：用透明胶片折一个四面的金字塔，立在手机或平板上，屏幕显示同一个动画角色的四个旋转视图，让四位同学围坐四周。在角色旁边放一个真实的物体，让角色对它做出反应。变体：让每一面看到角色不同的一面（正面、背面和两个侧面），大家得互相交流才能弄清它在做什么。",
+   "interaction": [
+    "multiplayer-social",
+    "tangible-object",
+    "perception-art"
+   ],
+   "platform": [
+    "desktop"
+   ],
+   "tech": [
+    "mid-air imaging",
+    "retro-transmissive optics",
+    "glasses-free display"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "ITjh8Wp7mLY",
+    "url": "https://www.youtube.com/watch?v=ITjh8Wp7mLY",
+    "thumbnail": "https://i.ytimg.com/vi/ITjh8Wp7mLY/hqdefault.jpg",
+    "video_title": "CAST-Table: Co-located, Around-viewable, Standing, andTabletop-space-sharing Mid-air Image",
+    "embeddable": true
+   },
+   "source_url": "https://www.media.lab.uec.ac.jp/",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "robomex--blind-tasks-object-tracking",
@@ -20334,6 +20563,45 @@
    "added": "2026-11-13"
   },
   {
+   "id": "umn-iv-lab--drawing-from-life",
+   "creator_ids": [
+    "umn-iv-lab"
+   ],
+   "title": "Drawing From Life",
+   "year": 2026,
+   "description": "An ISMAR 2026 paper by Kiet Tran, Bret Jackson and Daniel F. Keefe on drawing in 3D from observation in mixed reality. The artist looks at a real subject, such as a wooden mannequin or a still life, and draws around it in the air. The interaction techniques borrow from the life-drawing class: measuring proportions the way a pencil is held out at arm's length, building a stick armature of the pose first, then laying coloured 3D strokes over the real object.",
+   "description_zh": "Kiet Tran、Bret Jackson 和 Daniel F. Keefe 在 ISMAR 2026 发表的论文，研究在混合现实里对着实物做三维写生。画的人看着真实的对象，比如木头人偶或一组静物，直接在它周围的空中画。这些交互技术借鉴了人体写生课的方法：像伸直手臂举着铅笔那样量比例，先搭出姿态的骨架，再在真实物体上铺上彩色的三维笔触。",
+   "idea_en": "Mixed reality lets a 3D sketch start where drawing has always started: from looking hard at the thing in front of you.",
+   "idea_zh": "混合现实让三维速写回到绘画一直以来的起点：认真地看眼前的东西。",
+   "technique": "In a passthrough headset the real subject stays visible while tracked controllers or hands create 3D strokes registered to it; measuring and armature tools give guides for proportion and pose before the final strokes are drawn.",
+   "technique_zh": "在透视头显里，真实的对象一直看得见，被追踪的手柄或手在与它对齐的位置画出三维笔触；测量工具和骨架工具先给出比例和姿态的辅助线，然后再画最终的线条。",
+   "exercise_en": "Put a small object on a table and draw it in 3D around the real thing in mixed reality (Open Brush, Figmin XR or Gravity Sketch with passthrough): first a stick armature of its main axes, then the contours. Compare the drawing with the object from three sides. Twist: measure each proportion the classical way, with the controller held at arm's length as the pencil, before you draw that part.",
+   "exercise_zh": "把一个小物件放在桌上，在混合现实里（开启透视的 Open Brush、Figmin XR 或 Gravity Sketch）贴着实物把它画成三维：先用几根线搭出主要轴线的骨架，再画轮廓。从三个方向把画和实物对比。变体：画每个部分之前，先用传统的办法量比例，把手柄当作铅笔、伸直手臂举着量。",
+   "interaction": [
+    "drawing-creation",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "mixed reality headset",
+    "passthrough",
+    "3D sketching"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "TVr43nJYcGM",
+    "url": "https://www.youtube.com/watch?v=TVr43nJYcGM",
+    "thumbnail": "https://i.ytimg.com/vi/TVr43nJYcGM/hqdefault.jpg",
+    "video_title": "Drawing From Life: Interaction Techniques for 3D Drawing From Observation in Mixed Reality",
+    "embeddable": true
+   },
+   "source_url": "https://ivlab.cs.umn.edu/Tran-2026-DrawingFromLife.html",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "aidan-wolf--dreampark-arcade",
    "creator_ids": [
     "aidan-wolf"
@@ -20446,6 +20714,55 @@
    "code_url": "https://github.com/owenyuwono/dryad",
    "vfx_cat": "procedural",
    "batch": "vfx-round2-leads"
+  },
+  {
+   "id": "dino-ignacio--duo-gram",
+   "creator_ids": [
+    "dino-ignacio"
+   ],
+   "title": "Duo-Gram",
+   "year": 2026,
+   "description": "A prototype app for the foldable iPhone Duo. With the phone half open like a small laptop, a 3D object such as a droid, a pizza slice or a dinosaur seems to sit in the angle between the two halves of the screen. When the viewer moves their head the object holds its place and is seen from a new side, like a real thing. The pixels never leave the screen: it is a depth illusion that depends on where your eyes are.",
+   "description_zh": "为折叠屏 iPhone Duo 做的应用原型。手机像小笔记本一样半开着，一个三维物体，比如机器人、一片披萨或一只恐龙，看起来就坐在两半屏幕之间的夹角里。观看者移动头部时，物体留在原地，露出另一侧，像真的东西一样。像素始终没有离开屏幕：这是一种取决于你眼睛位置的深度错觉。",
+   "idea_en": "A folded screen is a corner, and a corner you can look into from different sides becomes a tiny stage.",
+   "idea_zh": "折起来的屏幕是一个转角，而一个可以从不同方向往里看的转角，就成了一个小小的舞台。",
+   "technique": "The front camera tracks the viewer's eyes, and the scene is rendered with a viewpoint-dependent projection and warped across the two angled halves of the display so that the parallax is correct from the viewer's position.",
+   "technique_zh": "前置摄像头追踪观看者的眼睛，场景按视点相关的投影渲染，并在屏幕成角度的两半上做变形，使视差从观看者的位置看是正确的。",
+   "exercise_en": "Build a head-tracked window on any phone or laptop: track the viewer's eyes with the front camera (ARKit face tracking or MediaPipe) and render a box with an off-axis projection so that it looks like a room behind the screen. Then prop two screens at 90 degrees and render the same scene on both. Twist: make an object that sits exactly in the corner where the two screens meet.",
+   "exercise_zh": "在任意一部手机或笔记本上做一扇跟随头部的窗：用前置摄像头追踪观看者的眼睛（ARKit 人脸追踪或 MediaPipe），用离轴投影渲染一个盒子，让它看起来像屏幕后面的房间。然后把两块屏幕摆成 90 度，在两块屏幕上渲染同一个场景。变体：做一个正好坐在两块屏幕相接的转角里的物体。",
+   "interaction": [
+    "gaze-attention",
+    "perception-art"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "iPhone Duo",
+    "eye tracking",
+    "off-axis projection",
+    "foldable display"
+   ],
+   "video": {
+    "platform": "x",
+    "id": "2130281279275082098",
+    "url": "https://x.com/dhaveedsc3/status/2130281279275082098",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130281173352099840/img/BekwFBheRr-cjZdV.jpg",
+    "video_title": "easily the coolest thing I've seen on the iPhone Duo so far 🤯\n\n​dev u/dinoignacio built an app called Duo-Gram that uses eye tracking across the folded display to make real-time 3D holograms.\n\nreleasi",
+    "embeddable": true
+   },
+   "source_url": "https://x.com/dhaveedsc3/status/2130281279275082098",
+   "found_via": {
+    "source": "x",
+    "url": "https://x.com/dhaveedsc3/status/2130281279275082098"
+   },
+   "batch": "latest-2026-12c",
+   "salient": {
+    "why_en": "A half-folded phone becomes a corner with a 3D object sitting in it.",
+    "why_zh": "半折的手机变成一个转角，里面坐着一个三维物体。",
+    "cat": "portal"
+   },
+   "added": "2026-12-15"
   },
   {
    "id": "paris-ar-studio--echoes-jr-pont-neuf",
@@ -21349,6 +21666,45 @@
    "added": "2026-11-13"
   },
   {
+   "id": "paul-friedlander--good-vibrations",
+   "creator_ids": [
+    "paul-friedlander"
+   ],
+   "title": "Good Vibrations",
+   "year": 2026,
+   "description": "A kinetic light installation made for the Exploratorium's winter exhibition of light art in San Francisco (19 November 2026 to 24 January 2027). Vibrating strings lit by fast-changing coloured light appear as ribbons and waves of colour standing in the dark gallery, and visitors walk around them. The video was shot during set-up and testing.",
+   "description_zh": "为旧金山 Exploratorium 的冬季灯光艺术展（2026 年 11 月 19 日至 2027 年 1 月 24 日）创作的动态灯光装置。振动的弦被快速变色的光照亮，在昏暗的展厅里看起来像一条条立着的彩色飘带和波浪，观众可以绕着它们走。视频拍摄于布展和调试期间。",
+   "idea_en": "A moving string and timed light are enough to draw a solid-looking form in the air, with no screen and no headset.",
+   "idea_zh": "一根运动的弦加上掐准时间的光，就足以在空中画出看似有实体的形状，不需要屏幕，也不需要头显。",
+   "technique": "Likely the artist's established method: motors drive strings into standing waves while coloured light changes faster than the eye can follow, so each part of the blur takes a different colour and the wave appears as a still or slowly drifting shape.",
+   "technique_zh": "很可能沿用了艺术家一贯的做法：电机带动弦形成驻波，彩色光变化得比眼睛能跟上的更快，于是模糊轨迹的每一段带上不同的颜色，波形看起来静止或缓慢漂移。",
+   "exercise_en": "Build an AR string of light: a line of points between two anchors whose shape is a standing wave, with colour cycling along it faster than the wave moves, and let the microphone volume set the number of nodes. Twist: place several strings around a real object so that their waves seem to wrap it.",
+   "exercise_zh": "做一根 AR 光弦：两个锚点之间的一串点排成驻波的形状，颜色沿着它循环变化、比波的运动更快，并让麦克风的音量决定波节的数量。变体：在一个真实物体周围放几根弦，让它们的波看起来把物体裹住。",
+   "interaction": [
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "vibrating strings",
+    "colour-changing light",
+    "kinetic sculpture"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "tDJ_CngqXqA",
+    "url": "https://www.youtube.com/watch?v=tDJ_CngqXqA",
+    "thumbnail": "https://i.ytimg.com/vi/tDJ_CngqXqA/hqdefault.jpg",
+    "video_title": "Good Vibrations at the Exploratorium",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=tDJ_CngqXqA",
+   "related_cat": "light",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "ksawery-komputery--holotrigger-wintercircus-2026",
    "creator_ids": [
     "ksawery-komputery"
@@ -22178,6 +22534,48 @@
    "added": "2026-11-23"
   },
   {
+   "id": "takashi-yoshinaga--live-color-point-clouds-xreal-aura",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "Live Color Point Clouds from XREAL AURA",
+   "year": 2026,
+   "description": "XREAL AURA glasses used as a 3D camera as well as a display. They stream a live coloured point cloud of whatever they face, together with their own position and orientation, to a PC and to a second AR device. Hung on a monitor, the glasses film their owner and his cat as 3D points; in AR he pins one moment in place and walks around it to see it from other angles.",
+   "description_zh": "把 XREAL AURA 眼镜既当显示器、又当三维相机来用。眼镜把面前场景的彩色点云连同自己的位置和朝向实时传给一台 PC 和另一台 AR 设备。把眼镜挂在显示器上，它就把主人和他的猫拍成一团三维的点；在 AR 里，他把某一刻“钉”在原地，绕着它走，从别的角度去看。",
+   "idea_en": "The glasses you look through can also be the camera that sends your space to someone else, in 3D.",
+   "idea_zh": "你戴着看世界的眼镜，也可以是把你所在的空间以三维形式发给别人的相机。",
+   "technique": "Colour and depth frames from the glasses are unprojected into coloured 3D points and sent over the network with the device pose; the receiver draws them at true scale, and a pin function keeps one received frame fixed in world space.",
+   "technique_zh": "眼镜的彩色图像和深度图被反投影成带颜色的三维点，连同设备位姿通过网络发送；接收端按真实尺寸绘制，“钉住”功能则把收到的某一帧固定在世界坐标里。",
+   "exercise_en": "Capture a coloured depth frame with whatever you have (iPhone LiDAR with Record3D, a Quest or a Kinect) and send it as points to a second device that shows it in AR at true scale. Twist: add a pin button that freezes one moment in place, so the viewer can walk around it while the live stream continues beside it.",
+   "exercise_zh": "用手边的设备（iPhone LiDAR 加 Record3D、Quest 或 Kinect）采集一帧带颜色的深度数据，以点云形式发给第二台设备，在 AR 里按真实尺寸显示。变体：加一个“钉住”按钮，把某一刻定格在原地，让观看者可以绕着它走，而实时画面在旁边继续。",
+   "interaction": [
+    "spatial-mapping",
+    "multiplayer-social"
+   ],
+   "platform": [
+    "headset",
+    "wearable"
+   ],
+   "tech": [
+    "XREAL AURA",
+    "Android XR",
+    "Unity",
+    "RGB-D streaming",
+    "point cloud"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "-2wcH103rgE",
+    "url": "https://www.youtube.com/watch?v=-2wcH103rgE",
+    "thumbnail": "https://i.ytimg.com/vi/-2wcH103rgE/hqdefault.jpg",
+    "video_title": "Live Color Point Clouds from XREAL AURA | v2",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=Uv-Dy-Lk5ms",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "takashi-yoshinaga--live-scene-analyzer",
    "creator_ids": [
     "takashi-yoshinaga"
@@ -22994,6 +23392,47 @@
    "batch": "add-zhuoyue-lyu"
   },
   {
+   "id": "llyr-ap-cenydd--ocean-sphere",
+   "creator_ids": [
+    "llyr-ap-cenydd"
+   ],
+   "title": "Ocean Sphere",
+   "year": 2026,
+   "description": "A hands-only mixed reality sandbox for Quest 3 built around a waterline. A piece of open sea sits in the room, with physics toys above the surface and below it, hoops for dolphins to leap through and a balloon carrying a crate. The dolphins are animated entirely by code, and the passthrough view of the room is lit by the sea: blue underwater, changing with the weather. An entry to the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一个围绕“水面线”设计的 Quest 3 混合现实沙盒，全程只用双手。房间里有一片大海，水面上下各有物理玩具，有供海豚跃过的圆环，还有吊着箱子的气球。海豚的动画完全由代码生成，房间的透视画面也被海照亮：在水下是蓝色，并随天气变化。这是 Meta VR Start Developer Competition 2026 的参赛作品。",
+   "idea_en": "One horizontal line divides the room into two worlds with different physics, and your hands can cross it.",
+   "idea_zh": "一条水平线把房间分成物理规则不同的两个世界，而你的手可以穿过它。",
+   "technique": "Quest hand tracking drives physics interactions that switch behaviour at the water surface (gravity above, buoyancy and drag below); dolphins are procedurally animated, and the passthrough image is tinted according to head position and the simulated weather.",
+   "technique_zh": "Quest 的手部追踪驱动物理交互，物体的行为在水面处切换（水上是重力，水下是浮力和阻力）；海豚用程序化动画生成，透视画面根据头部位置和模拟的天气着色。",
+   "exercise_en": "Place a horizontal waterline plane in a passthrough scene and give objects different physics above and below it: gravity above, buoyancy and drag below. Tint the view blue when the head goes under. Twist: let the weather above the line change what happens below it.",
+   "exercise_zh": "在透视场景里放一个水平的“水面”平面，让物体在它上下有不同的物理：上面是重力，下面是浮力和阻力。头低到水面以下时把画面染成蓝色。变体：让水面上的天气改变水下发生的事。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "perception-art"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "procedural animation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "dB3t4tAFyLI",
+    "url": "https://www.youtube.com/watch?v=dB3t4tAFyLI",
+    "thumbnail": "https://i.ytimg.com/vi/dB3t4tAFyLI/hqdefault.jpg",
+    "video_title": "Ocean Sphere | Hand-Tracked Mixed Reality Prototype",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=dB3t4tAFyLI",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "ian-curtis--x580600",
    "creator_ids": [
     "ian-curtis"
@@ -23152,6 +23591,46 @@
    "ai_cat": "understand",
    "source_url": "https://x.com/stspanho/status/2066207120199208985",
    "batch": "ai-creators"
+  },
+  {
+   "id": "figmin-xr--origami-xr",
+   "creator_ids": [
+    "figmin-xr"
+   ],
+   "title": "Origami XR",
+   "year": 2026,
+   "description": "A mixed reality origami teacher for Meta Quest, built with Figmin XR. A virtual sheet of paper floats over your real table and folds itself one step at a time, with a short written instruction for each step, while you follow along with a real sheet in your hands. A library offers more than 100 models, from a crane to a jumping frog.",
+   "description_zh": "一位住在 Meta Quest 里的混合现实折纸老师，用 Figmin XR 制作。一张虚拟的纸浮在你真实的桌子上方，一步一步地自己折起来，每一步配一句简短的文字说明，你手里拿着真的纸跟着折。作品库里有 100 多个模型，从纸鹤到会跳的青蛙。",
+   "idea_en": "Instructions for a physical craft work best as a 3D demonstration right next to your hands, at your own pace.",
+   "idea_zh": "教人做手工，最好的说明书是就在你手边、按你自己的节奏播放的三维示范。",
+   "technique": "Each model is a stepwise 3D folding animation placed in passthrough above the work surface, with a panel to pick a model and controls to play, pause and go back; the app itself was authored inside Figmin XR.",
+   "technique_zh": "每个模型都是一段分步骤的三维折叠动画，放在透视画面里工作台面的上方，有一块面板用来选择模型，还有播放、暂停和后退的控制；应用本身是在 Figmin XR 里制作的。",
+   "exercise_en": "Pick a simple paper model with five folds and build an AR guide that floats a virtual sheet above the table and plays one fold at a time, with next and back controls (a hand pinch or a screen tap). Test it on someone who has never folded the model. Twist: let the learner place the virtual sheet directly on top of the real paper, and judge which position is easier to follow.",
+   "exercise_zh": "选一个只有五步的简单折纸，做一个 AR 向导：一张虚拟的纸浮在桌面上方，每次播放一步，有“下一步”和“上一步”的控制（捏合手势或点击屏幕）。找一个从没折过这个模型的人来测试。变体：让学习者把虚拟的纸直接叠在真纸上，比较哪种位置更容易跟着做。",
+   "interaction": [
+    "tangible-object",
+    "data-information"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "Figmin XR",
+    "passthrough",
+    "3D folding animation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "OgVS3AwaXtE",
+    "url": "https://www.youtube.com/watch?v=OgVS3AwaXtE",
+    "thumbnail": "https://i.ytimg.com/vi/OgVS3AwaXtE/hqdefault.jpg",
+    "video_title": "Origami XR is live on Meta Quest (Made with Figmin XR)",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=OgVS3AwaXtE",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "will-pappenheimer--overpainter",
@@ -23967,6 +24446,48 @@
    "code_url": "https://github.com/genesisinteractive/QuestRoomScan",
    "vfx_cat": "pointcloud",
    "batch": "vfx-round2-leads"
+  },
+  {
+   "id": "daito-manabe--relational-time",
+   "creator_ids": [
+    "daito-manabe"
+   ],
+   "title": "RELATIONAL TIME – Life Beyond Simulation",
+   "year": 2026,
+   "description": "Daito Manabe's solo exhibition at the Taichung Art Museum (3 October 2026 to 3 January 2027, curated by Joel Kwong) fills three galleries with works that keep generating. In Room A an artificial ecosystem shaped by the deliberations of 15 AI agents covers a wall 25 metres wide and 9 metres high and the floor, and a new world is simulated every night after closing. In Rooms B and C visitors' movements change the images in real time, and Room C draws on a map of how a fruit fly's neurons connect. 71 speakers carry 57 channels of spatial audio across the rooms.",
+   "description_zh": "Daito Manabe 在台中市立美术馆的个展（2026 年 10 月 3 日至 2027 年 1 月 3 日，策展人 Joel Kwong），三个展厅里都是不断生成的作品。A 展厅里，由 15 个 AI 智能体商议塑造的人工生态系统铺满一面宽 25 米、高 9 米的墙和地面，每晚闭馆后都会模拟出一个新的世界。B、C 展厅的影像随观众的移动实时变化，C 展厅还用到了果蝇神经元连接的图谱。71 只扬声器在三个展厅里播放 57 个声道的空间音频。",
+   "idea_en": "A room with its own time: the work goes on living after the visitors leave, so nobody walks into the same world twice.",
+   "idea_zh": "一个有自己时间的房间：观众离开后作品还在继续活着，所以没有人会两次走进同一个世界。",
+   "technique": "Real-time artificial-life simulation steered by AI agents is projected over the walls and floor with multiple blended projectors; visitor positions are sensed (likely with cameras or depth sensors) to drive the images, and sound is spread over a multichannel speaker array.",
+   "technique_zh": "由 AI 智能体引导的实时人工生命模拟，通过多台融合的投影机投在墙面和地面上；系统感知观众的位置（很可能用摄像头或深度传感器）来驱动影像，声音则分布在多声道扬声器阵列上。",
+   "exercise_en": "Build a small artificial-life colony (boids or a cellular automaton) on a real floor in AR, and save its state with a timestamp so that when the app is reopened it fast-forwards through the time it was closed. Twist: let the places where people stood act as food or obstacles, so each visit leaves a trace in the next day's world.",
+   "exercise_zh": "在 AR 里把一个小小的人工生命群落（boids 或元胞自动机）放在真实的地面上，并把它的状态连同时间戳存下来，这样应用重新打开时会快进经过关闭期间的那段时间。变体：把人们站过的位置当作食物或障碍，让每一次到访都在第二天的世界里留下痕迹。",
+   "interaction": [
+    "perception-art",
+    "hand-body",
+    "voice-sound"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "AI agents",
+    "artificial life simulation",
+    "multi-projector projection",
+    "57-channel spatial audio"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "7IvhMJ1nGr4",
+    "url": "https://www.youtube.com/watch?v=7IvhMJ1nGr4",
+    "thumbnail": "https://i.ytimg.com/vi/7IvhMJ1nGr4/hqdefault.jpg",
+    "video_title": "Daito Manabe \"relational time video\" (2026)",
+    "embeddable": true
+   },
+   "source_url": "https://www.e-flux.com/announcements/6788406/daito-manaberelational-time-life-beyond-simulation",
+   "related_cat": "immersive",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "juampi--ray-ban-product-scanner",
@@ -25580,6 +26101,52 @@
    "added": "2026-10-18"
   },
   {
+   "id": "kris-pilcher--string-theory",
+   "creator_ids": [
+    "kris-pilcher"
+   ],
+   "title": "String Theory",
+   "year": 2026,
+   "description": "A lens for Snap Specs, made for Specs Hack Brussels 2026, that turns the room into a musical instrument. Pinch two points, such as an apple and a coffee cup, to stretch a virtual string between them, then pluck it and watch the far end ripple. Trace a circle on the tabletop to make a drum, where the place you tap sets the pitch, and play new notes over the repeating beat. The demo was recorded through the glasses.",
+   "description_zh": "为 Specs Hack Brussels 2026 做的 Snap Specs 镜头，把房间变成一件乐器。在两个点上各捏一下，比如一个苹果和一只咖啡杯，它们之间就拉出一根虚拟的弦；拨一下，能看到另一端跟着颤动。在桌面上画一个圈就是一面鼓，敲在哪里决定音高，然后可以在循环的节拍上叠加新的音。演示是透过眼镜直接录制的。",
+   "idea_en": "Any two things in a room can be joined by a string, and the string can be played.",
+   "idea_zh": "房间里任意两样东西之间都可以拉一根弦，而这根弦可以弹。",
+   "technique": "Specs hand tracking detects pinches to anchor the two ends of each string in world space and a pluck to set it vibrating; string length likely sets the pitch, and a circle traced on a surface becomes a looping drum pad.",
+   "technique_zh": "Specs 的手部追踪识别捏合手势，把每根弦的两端固定在世界坐标里，再识别拨弦动作让它振动；弦的长度很可能决定音高，在平面上画出的圆圈则变成循环播放的鼓垫。",
+   "exercise_en": "Build an AR instrument in which two taps in space stretch a string whose pitch depends on its length, and a pluck (hand tracking or a screen swipe) plays it with a visible ripple. Tune a room into a chord. Twist: tie one end to something that moves, such as a door or a classmate's hand, so that the note bends as it moves.",
+   "exercise_zh": "做一件 AR 乐器：在空间里点两下就拉出一根弦，音高取决于弦的长度；拨一下（手部追踪或在屏幕上滑动）就发声，并能看到弦的颤动。把一个房间调成一个和弦。变体：把弦的一端系在会动的东西上，比如一扇门或同学的手，让音高随它的移动而弯曲。",
+   "interaction": [
+    "voice-sound",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Snap Specs",
+    "Lens Studio",
+    "hand tracking",
+    "spatial audio"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "PXP8xEvCU5o",
+    "url": "https://www.youtube.com/watch?v=PXP8xEvCU5o",
+    "thumbnail": "https://i.ytimg.com/vi/PXP8xEvCU5o/hqdefault.jpg",
+    "video_title": "String Theory",
+    "embeddable": true
+   },
+   "source_url": "https://krispilcher.com",
+   "batch": "latest-2026-12c",
+   "salient": {
+    "why_en": "Pinch two things in the room and the string between them can be plucked.",
+    "why_zh": "在房间里的两样东西上各捏一下，它们之间的那根弦就能弹。",
+    "cat": "sound"
+   },
+   "added": "2026-12-15"
+  },
+  {
    "id": "keijiro-takahashi--strobepages",
    "creator_ids": [
     "keijiro-takahashi"
@@ -25872,6 +26439,47 @@
    "added": "2026-10-14"
   },
   {
+   "id": "ishikawa-watanabe-lab--text2makeup-dpm",
+   "creator_ids": [
+    "ishikawa-watanabe-lab"
+   ],
+   "title": "Text2Makeup-DPM",
+   "year": 2026,
+   "description": "Makeup that is projected onto a real, moving face and controlled by words. From Kemeng Zhang and Yoshihiro Watanabe's lab at Science Tokyo, published in IEEE TVCG for ISMAR 2026. The user describes what she wants in plain words, for example \"make the makeup more natural\", and the eyeshadow, lips and cheeks on her own face change while she watches in a hand mirror. In a study with 12 people, text control kept users more immersed than sliders.",
+   "description_zh": "投影在真实的、会动的脸上、用语言控制的妆容。来自 Science Tokyo 的 Kemeng Zhang 和 Yoshihiro Watanabe 实验室，发表于 IEEE TVCG（ISMAR 2026）。用户用平常的话描述想要的效果，比如“把妆化得更自然一点”，她自己脸上的眼影、唇色和腮红就在她照着手镜的时候变了。在 12 人参与的研究里，用文字控制比用滑块更能让人沉浸其中。",
+   "idea_en": "Describe a look in words and see it appear on your own skin, without looking away from your face to a control panel.",
+   "idea_zh": "用语言描述一个妆容，它就出现在你自己的皮肤上，视线不必从脸上移到控制面板。",
+   "technique": "The text is split into a global style and local requests; one module sets the overall style with contrastive learning and another edits eyeshadow, lipstick and cheek separately in a generative model's latent space, and radiometric compensation corrects the colours for real skin before high-speed dynamic projection mapping.",
+   "technique_zh": "文字被拆成整体风格和局部要求：一个模块用对比学习确定整体风格，另一个在生成模型的潜空间里分别编辑眼影、唇色和腮红；在高速动态投影映射之前，辐射补偿针对真实皮肤校正颜色。",
+   "exercise_en": "Build a face filter (Lens Studio, Effect House or MediaPipe FaceMesh) whose eye, lip and cheek colours are set by typed or spoken words: map twenty style words to colour and intensity values by hand, then combine a global word such as \"natural\" with a local one such as \"redder lips\". Twist: project the result onto a mannequin head with a small projector and note how the colours must change on a real surface.",
+   "exercise_zh": "做一个人脸滤镜（Lens Studio、Effect House 或 MediaPipe FaceMesh），眼部、嘴唇和脸颊的颜色由输入或说出的词来决定：手工把二十个风格词对应到颜色和浓度，再把一个整体的词（比如“自然”）和一个局部的词（比如“嘴唇再红一点”）组合起来。变体：用小投影机把结果投到人台的头上，记下颜色在真实表面上需要怎样调整。",
+   "interaction": [
+    "face",
+    "projection"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "dynamic projection mapping",
+    "text-driven makeup generation",
+    "radiometric compensation",
+    "face tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "cLBuHtueDeE",
+    "url": "https://www.youtube.com/watch?v=cLBuHtueDeE",
+    "thumbnail": "https://i.ytimg.com/vi/cLBuHtueDeE/hqdefault.jpg",
+    "video_title": "A Text-Driven Dynamic Projection Mapping Makeup System for Interactive Facial Augmentation",
+    "embeddable": true
+   },
+   "source_url": "https://www.vision.ict.e.titech.ac.jp/projects/dyn_makeup_text/",
+   "ai_cat": "generate",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
+  },
+  {
    "id": "paris-ar-studio--incredible-unknowns-louvre",
    "creator_ids": [
     "paris-ar-studio"
@@ -25908,6 +26516,46 @@
    },
    "source_url": "https://www.louvre.fr/en/explore/life-at-the-museum/the-incredible-unknowns-of-the-louvre-augmented-reality-gives-new-life-to-masterpieces",
    "batch": "r3-lens"
+  },
+  {
+   "id": "vivek-thakur--the-masks",
+   "creator_ids": [
+    "vivek-thakur"
+   ],
+   "title": "The Masks",
+   "year": 2026,
+   "description": "A Snap Specs lens made in two days at Specs Hack Brussels 2026 by Vivek Thakur, Pal Kagrecha and Artistic Developer, for the theme \"Ceci n'est pas une Lens\". You paint a James Ensor canvas open with a glowing brush and it tears along the line; eight masks burst out and float around you, and you put one on to enter the painter's mind. There you wake clusters of neurons by hand, pinch a light to slide through seventeen years of his paintings, and pull one apart with both hands until its brushstrokes fill the room.",
+   "description_zh": "Vivek Thakur、Pal Kagrecha 和 Artistic Developer 在 Specs Hack Brussels 2026 上用两天做出的 Snap Specs 镜头，主题是“Ceci n'est pas une Lens”。你用发光的画笔把 James Ensor 的一幅画“画开”，画布沿着笔迹撕裂；八张面具冲出来漂在你周围，你戴上其中一张，就进入了画家的头脑。在那里，你用手唤醒一簇簇神经元，捏住一点光滑过他十七年间的画作，再用双手把一幅画扯开，直到它的笔触铺满整个房间。",
+   "idea_en": "A painting is a frozen moment of someone's mind: tear it open, wear the painter's mask and walk around inside his head.",
+   "idea_zh": "一幅画是某个人头脑里被冻住的一刻：把它撕开，戴上画家的面具，走进他的脑袋里转一转。",
+   "technique": "A Lens Studio lens using Specs hand tracking: a brush gesture draws the tear line on the virtual canvas, a pinch scrubs a timeline of paintings, a two-hand pull scales one apart, and head position likely drives the step-forward, step-back transition between paintings.",
+   "technique_zh": "用 Lens Studio 制作、依靠 Specs 手部追踪的镜头：画笔手势在虚拟画布上画出撕裂线，捏合手势拖动画作的时间线，双手拉开把一幅画放大拆散，向前、向后迈步时画作之间的切换很可能由头部位置驱动。",
+   "exercise_en": "Choose one painting and build a headset or phone AR scene in which a hand gesture tears it open along the line you draw and three objects from the picture float out into the room; picking one up plays a short fact about the painter. Twist: the painting closes again only when you have put every object back.",
+   "exercise_zh": "选一幅画，做一个头显或手机 AR 场景：用手势沿着你画的线把它撕开，画里的三样东西飘到房间里；拿起其中一样，就播放一小段关于画家的介绍。变体：只有把每样东西都放回去，画才会重新合上。",
+   "interaction": [
+    "hand-body",
+    "portal-world",
+    "drawing-creation"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Snap Specs",
+    "Lens Studio",
+    "hand tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "JAozebh7FXg",
+    "url": "https://www.youtube.com/watch?v=JAozebh7FXg",
+    "thumbnail": "https://i.ytimg.com/vi/JAozebh7FXg/hqdefault.jpg",
+    "video_title": "The Masks",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=JAozebh7FXg",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "moritz-waldemeyer--mora-constellation",
@@ -26157,6 +26805,46 @@
    "related_cat": "responsive",
    "batch": "update-2026-11-yt-a",
    "added": "2026-11-13"
+  },
+  {
+   "id": "inkon-games--tiny-death-match",
+   "creator_ids": [
+    "inkon-games"
+   ],
+   "title": "Tiny Death Match",
+   "year": 2026,
+   "description": "A mixed reality tabletop shooter for Meta Quest 3 and 3S by the solo studio INKON Games, shown at the UploadVR Showcase in December 2026. Two squads of tiny soldiers fight across a battle map that sits on your kitchen table, seen from above, with bombing runs, gunships and tanks called in as kills chain together. In the Air Support mode you fly a helicopter around your own room.",
+   "description_zh": "单人工作室 INKON Games 为 Meta Quest 3 和 3S 做的混合现实桌面射击游戏，2026 年 12 月在 UploadVR Showcase 上亮相。两队小小的士兵在摆在你家餐桌上的战场地图里交火，玩家从上方俯视；连续击杀可以呼叫轰炸、武装直升机和坦克。在 Air Support 模式里，你驾驶一架直升机在自己的房间里飞。",
+   "idea_en": "The table is the battlefield and the room is the sky: the game stays miniature until something takes off.",
+   "idea_zh": "桌子是战场，房间是天空：游戏一直是微缩的，直到有东西起飞。",
+   "technique": "The battle map is anchored to a real table in Quest passthrough and played top-down with AI-controlled soldiers; in the helicopter mode the vehicle leaves the map and flies in room space (room meshing for collisions is likely).",
+   "technique_zh": "战场地图固定在 Quest 透视画面里的真实桌子上，以俯视视角进行，士兵由 AI 控制；在直升机模式里，飞行器离开地图，在房间空间里飞行（很可能用房间网格做碰撞）。",
+   "exercise_en": "Build a tabletop mixed reality battlefield: place a 60 cm map on a real table (Quest passthrough or phone AR), steer one tiny soldier with a thumbstick or by tilting, and let simple AI enemies chase it. Twist: let one unit leave the table and fly around the real room, as the helicopter does here.",
+   "exercise_zh": "做一个桌面上的混合现实战场：把一张 60 厘米的地图放在真实的桌子上（Quest 透视或手机 AR），用摇杆或倾斜来操控一名小士兵，让简单的 AI 敌人追它。变体：让其中一个单位离开桌面，在真实的房间里飞，就像这里的直升机一样。",
+   "interaction": [
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "table-top MR",
+    "AI opponents"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "Tr7BfkJIKdo",
+    "url": "https://www.youtube.com/watch?v=Tr7BfkJIKdo",
+    "thumbnail": "https://i.ytimg.com/vi/Tr7BfkJIKdo/hqdefault.jpg",
+    "video_title": "Tiny Death Match - Official Gameplay Trailer | Upload VR Showcase 2026",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=Tr7BfkJIKdo",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "botao-amber-hu--touchport",
@@ -27178,6 +27866,48 @@
    "ai_cat": "understand",
    "batch": "research-2026-labs",
    "added": "2026-10-18"
+  },
+  {
+   "id": "zappar--zapworks-spaces-voiced-navigation",
+   "creator_ids": [
+    "zappar"
+   ],
+   "title": "Zapworks Spaces: Navigating a Building Without Seeing It",
+   "year": 2026,
+   "description": "Hannah, who is registered blind, is asked to find the kitchen in an office she does not know and make a cup of tea, using only her phone. Zapworks Spaces, an indoor navigation tool that opens from a link with no app to install, talks her through the building with VoiceOver: when to turn, how far to walk, and that steps are coming. In the kitchen, accessible QR codes tell her where the cups are, which box holds the tea and which part of the tap pours boiling water.",
+   "description_zh": "Hannah 是登记在册的视障人士，她接到的任务是：只靠手机，在一间陌生的办公室里找到厨房，泡一杯茶。Zapworks Spaces 是一个从链接打开、不用装应用的室内导航工具，它配合 VoiceOver 一路用语音带她穿过大楼：什么时候转弯，还要走多远，前面有台阶。到了厨房，无障碍二维码告诉她杯子在哪儿、哪个盒子里是茶、水龙头哪一边出的是开水。",
+   "idea_en": "AR for the ears: the building describes itself step by step, and the objects in a room say what they are.",
+   "idea_zh": "给耳朵用的 AR：建筑一步一步地描述自己，房间里的物品说出自己是什么。",
+   "technique": "A web app in the phone browser follows a pre-mapped route without beacons (likely using visual positioning) and exposes each step to the screen reader; accessible QR codes on objects open spoken labels.",
+   "technique_zh": "运行在手机浏览器里的网页应用沿着预先绘制的路线导航，不需要信标（很可能用了视觉定位），并把每一步交给读屏软件朗读；贴在物品上的无障碍二维码会打开语音说明。",
+   "exercise_en": "Design a voice-only AR guide for one corridor of your school: place anchors (AR Foundation, 8th Wall or printed QR codes) at each decision point and have the phone speak the next instruction and distance when the user reaches it. Test it with the screen covered. Twist: add spoken labels to three objects in one room so that a user can find the right one by pointing the phone.",
+   "exercise_zh": "为学校的一条走廊设计一个只用语音的 AR 向导：在每个需要做决定的位置放一个锚点（AR Foundation、8th Wall 或打印的二维码），用户走到时手机说出下一步的指示和距离。把屏幕遮住来测试。变体：给一个房间里的三件物品加上语音标签，让用户用手机指一指就能找到要的那件。",
+   "interaction": [
+    "location-geo",
+    "voice-sound",
+    "data-information"
+   ],
+   "platform": [
+    "phone",
+    "web"
+   ],
+   "tech": [
+    "Zapworks Spaces",
+    "web app",
+    "VoiceOver",
+    "accessible QR codes"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "0FnbPG6IILk",
+    "url": "https://www.youtube.com/watch?v=0FnbPG6IILk",
+    "thumbnail": "https://i.ytimg.com/vi/0FnbPG6IILk/hqdefault.jpg",
+    "video_title": "Can You Navigate an Unfamiliar Building Without Seeing It?",
+    "embeddable": true
+   },
+   "source_url": "https://zap.works/spaces",
+   "batch": "latest-2026-12c",
+   "added": "2026-12-15"
   },
   {
    "id": "1024-architecture--1d-arcade",
@@ -143488,6 +144218,13 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-15",
+   "title_en": "15 December update",
+   "title_zh": "12 月 15 日更新",
+   "note_en": "Two lenses from Specs Hack Brussels 2026 (String Theory and The Masks), new research from ISMAR and SIGGRAPH Asia 2026 and Carnegie Mellon's audio AR for earbuds, Duo-Gram's 3D stage in a folded iPhone Duo, Daito Manabe's exhibition in Taichung, and new Quest and XREAL AURA prototypes.",
+   "note_zh": "Specs Hack Brussels 2026 的两个镜头（String Theory 和 The Masks），ISMAR、SIGGRAPH Asia 2026 的新研究和 Carnegie Mellon 给耳机做的声音 AR，Duo-Gram 在折叠的 iPhone Duo 里搭出的三维小舞台，Daito Manabe 在台中的展览，以及 Quest 和 XREAL AURA 上的新原型。"
+  },
   {
    "date": "2026-12-09",
    "title_en": "Mid-December update",
