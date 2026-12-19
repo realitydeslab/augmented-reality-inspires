@@ -62,6 +62,7 @@ arghya-sur | Arghya Sur (Genesis Interactive) | 1 works
 ars-electronica-futurelab | Ars Electronica Futurelab (Spaxels) | 2 works
 art-com | ART+COM Studios (Joachim Sauter) | 6 works
 arthur-bouffard | Arthur Bouffard | 2 works
+arthur-fages | Arthur Fages | 1 works
 arthur-ganson | Arthur Ganson | 4 works
 arturo-castro | Arturo Castro | 2 works
 asad-malik | Asad J. Malik (1RIC / Jadu) | 3 works
@@ -208,7 +209,9 @@ euphrates | Masahiko Sato + EUPHRATES | 1 works
 even-realities | Even Realities | 1 works
 ex-machina-robert-lepage | Robert Lepage / Ex Machina | 6 works
 exertion-games-lab | Exertion Games Lab — Florian 'Floyd' Mueller (Monash University) | 1 works
+extend-interactive | Extend Interactive (X10) | 1 works
 eyal-ofek | Eyal Ofek | 11 works
+eyejack | EyeJack | 1 works
 eyez | Eyez | 2 works
 fabin-rasheed | Fabin Rasheed | 4 works
 fabio-lattanzi-antinori | Fabio Lattanzi Antinori | 2 works
@@ -243,7 +246,7 @@ google-atap | Google ATAP (Advanced Technology and Projects) | 4 works
 google-creative-lab | Google Creative Lab | 9 works
 gospooky | GoSpooky | 7 works
 greg-broadmore | Greg Broadmore (Weta Workshop / Weta Gameshop) | 4 works
-greg-madison | Greg Madison | 14 works
+greg-madison | Greg Madison | 15 works
 gregory-barsamian | Gregory Barsamian | 4 works
 groupe-f | Groupe F | 2 works
 gustavo-marfia | Gustavo Marfia — VARLab, University of Bologna | 1 works
@@ -335,6 +338,7 @@ jon-foreman | Jon Foreman | 1 works
 jonas-jongejan | Jonas Jongejan | 4 works
 jonathan-forder | Jonathan Forder | 1 works
 jonathan-thorpe | Jonathan Thorpe (Sonosthesia) | 3 works
+jonghwa-kim | Jonghwa Kim (HandMade Game) | 1 works
 jonpasang | Jonpasang (전파상) | 1 works
 joon-moon | Joon Moon (Joon Y. Moon / 문준용) | 3 works
 jorge-guevara | Jorge Guevara | 4 works
@@ -433,6 +437,7 @@ madeline-gannon | Madeline Gannon | 2 works
 magic-leap-studios | Magic Leap Studios | 7 works
 makeability-lab | Makeability Lab — Jon E. Froehlich & Jaewook Lee | 9 works
 malyawka | MalyaWka (Pavel) | 1 works
+mamy-dev | Mamy Dev | 1 works
 maotik | MAOTIK (Mathieu Le Sourd) | 1 works
 mar-gonzalez-franco | Mar Gonzalez-Franco | 10 works
 marc-wakefield | Marc Wakefield | 1 works
@@ -456,12 +461,15 @@ masahiro-ohta | Masahiro Ohta | 1 works
 masatatsu-nakamura | Masatatsu Nakamura (mattatz) | 6 works
 matrixrex | MatrixRex | 1 works
 matt-deslauriers | Matt DesLauriers | 3 works
+matt-foreman | Matt Foreman (Space Age Interactive) | 1 works
 matt-moss | Matt Moss | 2 works
 matthew-hallberg | Matthew Hallberg | 11 works
+matthew-neuffer | Matthew Neuffer | 2 works
 max-van-leeuwen | Max van Leeuwen | 21 works
 max-weisel | Max Weisel | 3 works
 maxin10sity | Maxin10sity | 5 works
 maya-lin | Maya Lin | 3 works
+medhue-labs | MedHue Labs | 1 works
 memo-akten | Memo Akten | 8 works
 merge-labs | Merge Labs (Merge Cube) | 2 works
 meta-company | Meta Company (Meron Gribetz) | 3 works
@@ -474,6 +482,7 @@ michael-heizer | Michael Heizer | 3 works
 michael-murphy | Michael Murphy (Perceptual Art) | 2 works
 michael-naimark | Michael Naimark | 4 works
 michael-nebeling | Michael Nebeling | 6 works
+michael-walz | Michael Walz | 1 works
 michael-wesely | Michael Wesely | 1 works
 michal-skalsky | Michal Skalsky | 1 works
 microsoft-hololens | Microsoft HoloLens team (Alex Kipman, Kudo Tsunoda & Microsoft Studios) | 3 works
@@ -510,14 +519,18 @@ naoto-hieda | Naoto Hieda | 1 works
 nathalie-djurberg-hans-berg | Nathalie Djurberg & Hans Berg | 2 works
 nathan-gitter | Nathan Gitter | 4 works
 nathan-shafer | Nathan Shafer | 3 works
+ndreams | nDreams (Studio Near Light) | 1 works
+nebulytic | Nebulytic | 1 works
 ned-kahn | Ned Kahn | 5 works
 neil-mendoza | Neil Mendoza | 3 works
+newyellow | Newyellow | 1 works
 nexus-studios | Nexus Studios | 9 works
 niantic | Niantic (John Hanke) | 18 works
 nick-cave | Nick Cave | 2 works
 nick-hardeman | Nick Hardeman | 1 works
 nick-ross | Nick Ross | 1 works
 nicola-buttari | Nicola Buttari (PROFORMA Videodesign) | 1 works
+nicolas-reuter | Nicolás Reuter | 1 works
 nicolas-schoffer | Nicolas Schöffer | 4 works
 nicole-he | Nicole He | 1 works
 nicole-seiler | Compagnie Nicole Seiler | 7 works
@@ -691,7 +704,7 @@ tadashi-kawamata | Tadashi Kawamata (川俣正) | 1 works
 taisuke-murakami | Taisuke Murakami | 1 works
 taixu-dreamscape | Taixu Dreamscape (Zhennan Du, Weiwei Xu et al. — Zhejiang University & Shanghai Seazon) | 1 works
 takahiro-horikawa | Takahiro "Poly" Horikawa | 1 works
-takashi-yoshinaga | Takashi Yoshinaga | 31 works
+takashi-yoshinaga | Takashi Yoshinaga | 32 works
 takis | Takis | 3 works
 tamiko-thiel | Tamiko Thiel | 17 works
 tasuku-takahashi | Tasuku Takahashi | 9 works
@@ -720,6 +733,7 @@ tin-and-ed | Tin & Ed (Tin Nguyen & Edward Cutting) | 4 works
 tin-drum | Tin Drum (Todd Eckert) | 2 works
 tobias-gremmler | Tobias Gremmler | 5 works
 tobias-langlotz | Tobias Langlotz | 6 works
+tokinari-ishiyama | Tokinari Ishiyama | 1 works
 tom-ward | Tom Ward | 2 works
 tomas-garcia | Tomás García | 4 works
 tomas-saraceno | Tomás Saraceno | 5 works
@@ -734,6 +748,7 @@ troika | Troika (Eva Rucki, Conny Freyer & Sebastien Noel) | 6 works
 trowbridge-westbrook | Channel TWo (Adam Trowbridge & Jessica Westbrook) | 1 works
 tu-graz-wagner-schmalstieg | TU Graz Handheld AR — Daniel Wagner & Dieter Schmalstieg | 11 works
 tung-yen-chou | Tung-Yen Chou (Very Theatre) | 1 works
+typico-games | Typico Games | 1 works
 ubac-studio | Ubac Studio (Jiyun Park & Hyeunjoo Woo) | 1 works
 ugo-rondinone | Ugo Rondinone | 3 works
 ujoo-limheeyoung | UJOO+LIMHEEYOUNG (우주+림희영) | 1 works
@@ -748,6 +763,7 @@ valentin-heun | Valentin Heun | 7 works
 velan-studios | Velan Studios (Karthik & Guha Bala) | 3 works
 velvet-spectrum | Velvet Spectrum (Luke & Morgan Choice) | 2 works
 ville-makela | Ville Mäkelä — University of Waterloo | 1 works
+vincent-bessot | Vincent Bessot | 1 works
 vincent-guigui | Vincent Guigui | 1 works
 violeta-ayala | Violeta Ayala | 2 works
 virendra-suryawanshi | Virendra Suryawanshi | 1 works

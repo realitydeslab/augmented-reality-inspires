@@ -154,5 +154,15 @@
   "why_en": "A half-folded phone becomes a corner with a 3D object sitting in it.",
   "why_zh": "半折的手机变成一个转角，里面坐着一个三维物体。",
   "cat": "portal"
+ },
+ "typico-games--drawn-to-fight": {
+  "why_en": "Draw a stick figure on real paper, pinch it, and it climbs off the page to fight on your table.",
+  "why_zh": "在真纸上画一个火柴人，捏一下，它就从纸上爬下来，在你的桌上打架。",
+  "cat": "alive"
+ },
+ "takashi-yoshinaga--lift-a-cup-unlock-the-music": {
+  "why_en": "Lift a paper cup and one more instrument joins the music.",
+  "why_zh": "拿起一只纸杯，音乐里就多一件乐器。",
+  "cat": "alive"
  }
 }

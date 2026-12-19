@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-15 · 798 位创作者 · 3155 件作品
+https://augmented.reality.design · 2026-12-19 · 814 位创作者 · 3174 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -528,6 +528,8 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 纸、画和日常物件变得可以交互，或者活了过来。
 
+- **Drawn to Fight** — Typico Games (2026): 在真纸上画一个火柴人，捏一下，它就从纸上爬下来，在你的桌上打架。 https://www.youtube.com/watch?v=yj66i-V_vYY
+- **Lift a Cup, Unlock the Music** — Takashi Yoshinaga (2026): 拿起一只纸杯，音乐里就多一件乐器。 https://www.youtube.com/watch?v=A5LWSwfn7JQ
 - **Plato's [AI]legory of the Cave** — MIT Fluid Interfaces — Pattie Maes & Pranav Mistry (2026): 墙上的影子角色想关掉真正的灯，你只能把真实的物体挡在他面前来阻止他。 https://samch.in/assets/images/projects/allegory-of-the-cave/cave-FINAL-compressed.mp4
 - **Wake Them Up!** — Awu Chen, Suvi Helin & Matti Grüner (2026): 房间里的物件替不在场的主人讲出他们的梦。 https://www.youtube.com/watch?v=4hFSGMyT6cc
 - **Bringing Everyday Objects to Life with AI-Powered Talking Characters** — Fabrice Matulic (Preferred Networks) (2025): 每件家居物品都长出一张脸，性格由它本身是什么来决定。 https://www.youtube.com/watch?v=RkRc7TRDPDQ
@@ -1131,6 +1133,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **AgentHands** — Ruofei Du (2026): 给会说话的 AI 一双手，让它可以指给你看，而不是描述给你听。 https://www.youtube.com/watch?v=O4Gma0XqRgM
 - **Ask the AI Agent on My Own Machine from Even G2 Glasses** — Takashi Yoshinaga (2026): 把眼镜应用和回答你的 AI 放在同一台机器上，这样戴着眼镜提要求，界面就能当场被改写。 https://www.youtube.com/watch?v=LfU5jsH0Q88
 - **ChatMuse** — Chen Chen & Shaoze Zhou (2026): 在真实对话的侧幕里轻声提词的 AI。 https://www.youtube.com/watch?v=IMoYRhvsHsI
+- **DeskBots** — MedHue Labs (2026): 给每个 AI 智能体一个身体和桌上的一个位置，分派工作就像在带一支小小的团队。 https://www.youtube.com/watch?v=j8OfZuvWNLc
 - **Gemini Vision Navigator** — FireDragonGameStudio (2026): 无需信标的室内导航：一个读懂房间、告诉你往哪走的智能体。 https://www.youtube.com/watch?v=m61hl5wy9cE
 - **HoverAI** — Dzmitry Tsetserukou — Skoltech Intelligent Space Robotics Lab (2026): 一个自带“脸”的飞行助手，飞到哪里都能把自己的意图说清楚。 https://www.youtube.com/watch?v=FYU8qzoQSK0
 - **I Gave My Room an AI That Can See** — AE.T.HE.R (2026): 一个用“在你房间里搭东西”来回答问题的助手，它也会告诉你：你的房间不同意。 https://www.youtube.com/watch?v=YyBdMTlvzOs
@@ -1185,6 +1188,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **CinemaWorld** — Ryo Suzuki — Programmable Reality Lab (2026): 一部二维电影溢出屏幕，以生成的混合现实形式进入你的房间。 https://www.youtube.com/watch?v=hpujArzf9Dw
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): 试戴一个词的感觉：生成的妆容颜色直接出现在你自己的脸上，而不是屏幕上。 https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): 把 AI 设计的新客厅以 1:1 叠在旧客厅上，用手机走进“未来的房间”。 https://x.com/XRarchitect/status/2076932513822617966
+- **Makaizo** — Tokinari Ishiyama (2026): 开口要一件工具，片刻之后就拿在手里；不太对，就再说一遍。 https://www.youtube.com/watch?v=mWVu4qzHlL4
 - **Off-axis window into a generated world** — Ian Curtis (2026): 先用简单体块搭场景，再用 AI 生成细节，最后用人脸追踪把屏幕变成通往世界的窗。 https://x.com/XRarchitect/status/2034675907898876133
 - **PreviewAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): 用房间里的空位来搜索：先画出空间，再看什么东西放得下。 https://www.youtube.com/watch?v=cr7niyz39iY
 - **Re-coaching a World Cup goal in AR** — Stijn Spanhove (2026): 暂停真实世界杯进球，挪动防守球员，让AI重渲染另一种结局。 https://www.youtube.com/watch?v=uPpCLfgWbdA
@@ -1308,6 +1312,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **AI Agent Vision: rebuilding a photo as an XR sketch** — Figmin XR (Overlay) (2026): 一个从照片出发、在你身边画三维草图的 AI 智能体。 https://www.youtube.com/watch?v=Sbk1b6-lcK8
 - **Agent Center for Spectacles** — Snap Inc. (Snapchat Lenses) (2026): 你的编程智能体以悬浮面板的形式跟着你走。 https://www.youtube.com/watch?v=U0cA-bVxLgM
 - **Arcade Hoops: a mixed-reality game built with AI in 30 days** — Dilmer Valecillos (2026): 一个开发者加上编程智能体，一个月就能上架一款混合现实游戏。 https://www.youtube.com/watch?v=eS0f7W6Y6cE
+- **Page Studio** — Matthew Neuffer (2026): 在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。 https://www.youtube.com/watch?v=Z9LJQmyo1YY
 - **PlayWrite** — Autodesk Research (Fraser Anderson, Tovi Grossman, George Fitzmaurice et al.) (2026): 用“玩”代替文字提示：把故事演出来，让 AI 把它写下来。 https://www.youtube.com/watch?v=RHvioD_b2Hc
 - **Spatial Studio: say an interface, see it at true size** — Be Bi (2026): 按真实尺寸做界面原型，放在它将被使用的设备上和场所里。 https://www.youtube.com/watch?v=TpSow_hkot0
 - **Splat worlds as AR camera stand-ins** — Ian Curtis (2026): 用 AR 手机当“虚拟摄影机”，在生成的 3D 场景里走位拍镜头，再交给视频模型出成片。 https://x.com/XRarchitect/status/2072207377106153797
@@ -4709,6 +4714,15 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 作品内容: 远端的 iPhone 把 LiDAR 画面作为实时三维点云串流到 Meta Quest 上；远端摄像头移开时，按一下按钮就能把当前画面冻结在它被拍下的位置，于是远方的空间被一块一块地“钉”进你的房间。
 - 关键技术: iPhone 的 TrueDepth/LiDAR 深度和颜色连同设备位姿一起以点云形式串流；按下按钮时，当前点云按拍摄时的位姿复制进一个常驻缓存，还可以开关透视，与真实房间对比。
 - 课堂练习: 把一部手机的摄像头画面串流到另一台设备上，观看者每点一下，就把当前画面冻结成一张悬浮照片，放在共享 AR 空间中发送者当时的位置和朝向上。变体：让冻结的画面在一分钟内逐渐淡去，远方的地方只以“最近几眼”的痕迹存在。
+
+#### Lift a Cup, Unlock the Music — Takashi Yoshinaga (2026)
+- 视频: https://www.youtube.com/watch?v=A5LWSwfn7JQ
+- 交互类型: 实体物件, 声音, 空间理解
+- 平台与技术: 头显, Meta Quest 3, Unity, Depth API, paper cups
+- 创意点子: 纸杯就是开关：拿起来，一个小世界和它的音乐就又露出一部分。
+- 作品内容: 一个为 Meta Quest 3 做的个人 AR 实验，桌上放着四只普通的纸杯。拿起第一只，一座小小的雪中小镇亮了起来；第二只让鼓点响起，第三只加进吉他，第四只加进钟琴，四只全部拿起时，守在键盘旁的两只猫庆祝起来。把杯子一只只放回去，这个小世界又一步步安静下来。杯子上没有标记，里面也没有任何电子元件。
+- 关键技术: 用 Unity 和 Meta Quest 3 的 Depth API 开发：杯子上没有标记，里面也没有任何东西，应用很可能是把每只杯子所在位置的实时深度和空桌面作比较，判断杯子还在不在，再切换那个位置的场景和音乐声部。
+- 课堂练习: 把三只杯子放在桌上固定的位置，检测每只杯子在不在：可以用 Quest 的 Depth API、手机的 LiDAR 深度，或者干脆用头顶的网络摄像头检查颜色。给每只杯子配一首循环歌曲的一个声部和一个小场景的一部分。变体：让拿起的顺序也起作用，这样同样三只杯子能奏出不同的编排。
 
 #### Live Color Point Clouds from XREAL AURA — Takashi Yoshinaga (2026)
 - 视频: https://www.youtube.com/watch?v=-2wcH103rgE
@@ -8535,6 +8549,147 @@ Ryo Suzuki 开发让现实世界变得动态、可编程的 AR 工具：能响�
 - 关键技术: 赛车模拟器里的 G 力信号经过滤波，转换成平滑的动作指令，由抓住座椅的人形机器人执行，并与 Meta Quest 3 中的 VR 画面同步。
 - 课堂练习: 两人一组：一人玩 VR 或手机赛车游戏，另一人站在椅子后面，只在屏幕提示出现时（由游戏的转向方向驱动）推动椅子。变体：把人换成椅子上的便宜舵机或振动马达，比较两者的感受。
 
+### Greg Madison
+
+*XR 交互设计师；前 Unity Labs UX/交互设计师*
+
+交互设计师与未来学家，在 Unity Labs 工作多年，为真实物体、表面和身体如何在混合现实中成为界面制作原型。
+
+#### Concept: AR cereal box — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=HgouAZ5Jfd8
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 头显, Unity, AR concept
+- 创意点子: 把早餐麦片盒变成跳出内容的AR互动界面。
+- 作品内容: Unity Labs 在 2017 年“混合现实的未来”系列中提出的概念：麦片盒变成可交互的 AR 对象，包装上附着着各种内容。
+- 关键技术: 包装被识别为追踪的图像或物体目标，3D 内容挂在盒子上作为其子对象，打开或倾斜盒子等交互会驱动动画。
+- 课堂练习: 用一个真实包装盒做图像目标，在盒子上叠加一个小游戏或角色；变体：倾斜盒子时 AR 中的麦片像液体一样流出来。
+
+#### Tangible Mixed Reality 01: Oculus Touch & haptics — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=wOUdvLVRJpk
+- 交互类型: 实体物件, 手势与身体
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
+- 创意点子: 用真实物体给虚拟界面提供被动触觉反馈。
+- 作品内容: 系列作品的第一部，用 Oculus Touch 控制器追踪真实物体，使其能在 VR 中被同步映射；在这件作品里，真实表面为虚拟界面提供了被动触觉反馈。
+- 关键技术: 把被追踪的控制器安装在真实物体上以获取其 6DoF 位姿，并把虚拟面板配准到物体表面，使触碰虚拟界面时手指碰到的是真实材料（被动触觉）。
+- 课堂练习: 在一块纸板上贴图像标记，用 AR 在纸板表面叠加一组虚拟按钮，手指点纸板时按钮高亮；变体：用不同材质（毛毡、铝箔）做表面，比较哪种按起来最像按钮。
+
+#### Tangible Mixed Reality 02: Oculus Touch & launchpad — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=7xVFERWilj4
+- 交互类型: 实体物件, 声音
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, MIDI, Unity
+- 创意点子: 把真实MIDI打击垫变成混合现实中的空间视觉控制器。
+- 作品内容: 一个实体 Launchpad 控制器被追踪并映射到 VR 中，戴着头显时也能按到真实的打击垫，同时附带虚拟反馈。
+- 关键技术: 通过刚性固定的追踪器把实体 Launchpad 配准到虚拟场景中，传入的 MIDI 音符事件会在每个打击垫的虚拟位置上触发视觉效果。
+- 课堂练习: 把一个 MIDI 键盘或手机上的虚拟鼓垫连接到 Unity，每次按键在 AR 中对应位置冒出粒子；变体：让粒子飞向房间里的某个固定目标并留下痕迹。
+
+#### Tangible Mixed Reality 03: Oculus Touch & synthesizer — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=PGrJeCXyKrI
+- 交互类型: 实体物件, 声音
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
+- 创意点子: 转动真实合成器的旋钮，在空间中塑造声音可视化。
+- 作品内容: 一台真实的硬件合成器被配准到虚拟场景中，沉浸其中时也能演奏和调节它，乐器上还附有虚拟视觉效果。
+- 关键技术: 通过追踪得到的偏移量把硬件合成器与其虚拟复制品对齐，使旋钮和琴键位置一一对应，虚拟可视化效果始终附着在实体乐器上。
+- 课堂练习: 为一个真实乐器（如尤克里里）做图像标记，在琴身周围叠加随声音振动的 AR 波形；变体：用麦克风识别音高，不同音高显示不同颜色。
+
+#### Tangible Mixed Reality 04: Oculus Touch & keyboard — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=i5iLZ3ykfBA
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
+- 创意点子: 在VR中用真实键盘打字，并给实体按键叠加虚拟标签。
+- 作品内容: 一个实体电脑键盘被追踪，让你能在 VR 中真正打字，真实按键上还附着虚拟标签和面板。
+- 关键技术: 固定在键盘上的追踪器提供其位姿，再叠加一个与之匹配、每个键都带标签的虚拟键盘模型，让用户在沉浸状态下也能在真实按键上打字。
+- 课堂练习: 在真实键盘上用图像标记定位，给常用快捷键叠加 AR 标签；变体：按下某个键时在键盘上方浮现一句该键的“内心独白”。
+
+#### Tangible Mixed Reality 05: Oculus Touch & board game — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=DpFZme_mOoU
+- 交互类型: 实体物件, 游戏与玩法
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
+- 创意点子: 给真实桌游叠加虚拟棋子和动画，让普通物件被数字层重新定义。
+- 作品内容: 一套真实的桌游被追踪并叠加上一层虚拟内容，借此提出混合现实可以像 MP3 之于音乐那样，把普通实体物品“优步化”。
+- 关键技术: 用控制器或标记追踪棋盘位姿，并在棋盘局部坐标系中渲染一层虚拟内容（动画、规则、分数），使其随实体棋盘一起移动。
+- 课堂练习: 选一个简单的棋盘游戏（如井字棋），用图像追踪识别棋盘并在格子上叠加动画和得分；变体：加入一条只有 AR 才能看到的隐藏规则。
+
+#### Tangible Mixed Reality 06: Oculus Touch & ROBOT — Greg Madison (2017)
+- 视频: https://www.youtube.com/watch?v=qESmM_MRNZ8
+- 交互类型: 实体物件, 游戏与玩法
+- 平台与技术: 头显, Oculus Rift, Oculus Touch, robot, Unity
+- 创意点子: 给真实的小机器人套上虚拟外形和界面，实体与虚拟角色合一。
+- 作品内容: 一个小型实体机器人由 Oculus Touch 控制器追踪并映射到虚拟场景中，把一台真实运动的机器与一个虚拟角色融合在一起。
+- 关键技术: 追踪器搭载在小机器人上，其实时位姿驱动一个虚拟角色或叠加特效，把实体运动与数字外皮融为一体。
+- 课堂练习: 给一辆遥控小车贴图像标记，在 AR 中把它换成一只动物角色；变体：小车撞到东西时，AR 角色做出夸张的表情。
+
+#### Tangible UI: hand tracking on flat surfaces — Greg Madison (2019)
+- 视频: https://www.youtube.com/watch?v=Vr9y7hG52ME
+- 交互类型: 手势与身体, 实体物件, 空间理解
+- 平台与技术: 头显, Oculus Quest, hand tracking, Unity
+- 创意点子: 用手部追踪把任意真实桌面变成巨大的触摸屏。
+- 作品内容: 借助早期 Quest 的手部追踪，任何一张真实的桌子都能变成巨大的触摸屏：虚拟按钮和滑块平铺在桌面上，用手指就能按。
+- 关键技术: 先标定桌面平面，再用手部追踪得到的指尖位置与平铺在桌面上的虚拟按钮做检测，以一个很小的距离阈值代替触摸事件。
+- 课堂练习: 用 MediaPipe Hands 加桌面平面检测，把一组虚拟滑块贴在桌面上，用手指距离桌面的高度判断是否按下；变体：让不同手指控制不同功能。
+
+#### Audio Augmented Reality with face-tracking — Greg Madison (2020)
+- 视频: https://www.youtube.com/watch?v=_7rUphgizxk
+- 交互类型: 声音, 面部, 注视
+- 平台与技术: 手机, ARKit face tracking, spatial audio, Unity
+- 创意点子: 用人脸追踪获取头部朝向，做只靠声音的空间AR。
+- 作品内容: 一个以音频为核心的 AR 原型：利用人脸追踪跟随你的头部，渲染锚定在你周围房间中的空间声音。
+- 关键技术: 前置摄像头的人脸追踪提供头部位姿，并据此更新音频监听器的朝向，使用户转头时声源仍固定在世界空间中。
+- 课堂练习: 用 ARKit 人脸追踪获取头部转向，控制 Unity 中 AudioListener 的朝向，让一段声音固定在房间的某个方向；变体：做一个闭眼也能玩的“声音寻宝”。
+
+#### Augmented Keyboard — Greg Madison (2022)
+- 视频: https://www.youtube.com/watch?v=-q-g4qNV5u8
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 头显, Meta Quest 2, Tracked Keyboard SDK
+- 创意点子: 给实体键盘配一块智能虚拟屏幕，而不是一堆虚拟显示器。
+- 作品内容: 在 Quest 2 上，被追踪的实体键盘配上一块智能虚拟屏幕和随情境变化的叠加信息，而不是一整面墙的虚拟显示器。
+- 关键技术: 键盘追踪 SDK 提供键盘的位姿，单块虚拟屏幕和情境叠加信息都相对于键盘放置，而不是固定在房间中。
+- 课堂练习: 给真实键盘上方挂一块 AR 小屏幕，只显示当前正在输入的一行文字；变体：输入时根据文字情绪改变屏幕颜色。
+
+#### Playing with realities in ShapeXR — Greg Madison (2022)
+- 视频: https://www.youtube.com/watch?v=opiiwqz6Hgo
+- 交互类型: 传送门与世界替换, 空间理解
+- 平台与技术: 头显, Meta Quest 2, ShapeXR, passthrough
+- 创意点子: 让房间的数字孪生与真实房间重合，在两者之间自由切换。
+- 作品内容: 在 ShapeXR 中进行的数字孪生实验：房间的虚拟副本与真实房间严丝合缝地重合，他可以在同一空间的透视画面与虚拟版本之间淡入淡出。
+- 关键技术: 房间的数字孪生模型以 1:1 比例与真实房间对齐，在透视画面与孪生模型之间交叉淡化，让用户对比或在两者之间过渡。
+- 课堂练习: 用 Polycam 扫描教室一角，在 AR 中与真实空间对齐，并用滑块在真实和扫描版之间淡入淡出；变体：在扫描版里偷偷改动一个细节，让同学找出来。
+
+#### Unity Slices: Table — Greg Madison (2022)
+- 视频: https://www.youtube.com/watch?v=FPCz0UY0UrA
+- 交互类型: 传送门与世界替换, 实体物件, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 2, Passthrough API, Unity
+- 创意点子: 在同一张真实桌子上连续滑动于现实与虚拟之间玩桌游。
+- 作品内容: Unity Labs 在 Quest 2 透视模式下的一个演示：一张真实桌子沿着“现实光谱”滑动，从纯透视画面一直过渡到完全虚拟，你还可以在上面下国际象棋、玩其他桌游。
+- 关键技术: 虚拟桌子与真实桌子配准，一个混合参数借助遮罩或透明度渐变在透视画面与虚拟渲染之间交叉淡化，让同一个物体沿着现实—虚拟连续体移动。
+- 课堂练习: 在真实桌子上对齐一个同尺寸的虚拟桌面，用滑块从“完全真实”到“完全虚拟”逐步替换材质；变体：在每一档上玩同一局小游戏，记录感受差异。
+
+#### MELODIX•R — Greg Madison (2024)
+- 视频: https://www.youtube.com/watch?v=pYgHzTdJPHw
+- 交互类型: 声音, 手势与身体, 表演与舞台
+- 平台与技术: 头显, Meta Quest 3, hand tracking
+- 创意点子: 设计虚构：放在真实房间里的混合现实音乐体验。
+- 作品内容: 一个在 Quest 3 上实现的 XR 设计虚构原型，设想了一种放置在你真实房间中的混合现实音乐体验。
+- 关键技术: 手部追踪的手势可能作用于锚定在房间中的音乐物件，于是伸手、捏合以及在空间中摆放音符都会塑造音乐。
+- 课堂练习: 在房间里放几个会发声的 AR 小球，用手势抓起并放到不同高度来改变音高；变体：把小球放在真实家具上时改变音色。
+
+#### Miles Away: virtual neon on real hands — Greg Madison (2026)
+- 视频: https://www.youtube.com/watch?v=ZRelybHARjY
+- 交互类型: 感知与视觉艺术, 手势与身体, 传送门与世界替换
+- 平台与技术: 头显, Apple Vision Pro, visionOS, passthrough hands, real-time lighting
+- 创意点子: 让虚拟世界的光落在你真实的手上，你就相信自己坐在那个世界里面。
+- 作品内容: Miles Away 是 Apple Vision Pro 上一趟没有目的地的公路旅行：你坐在车里，驶过十种风景，每穿过一条隧道就到一个新的地方，车顶上是雨声。这段视频里，透过头显看到的真手，还有它后面的空座位，都随着车经过一块块霓虹招牌而变色，因为虚拟城市的光在实时给头显画面里的双手染色。
+- 关键技术: 每一帧都对附近虚拟光源的颜色和强度采样，把它作为色调叠加到透视画面里用户的双手上，很可能用的是 visionOS 提供的手部遮罩，于是真实的皮肤看起来像被虚拟霓虹照亮了。
+- 课堂练习: 在头显或手机 AR 的场景里放一盏会移动的彩色灯，当它经过时，用灯的颜色给摄像头画面里你的手染色（手用手部追踪或人体遮罩分割出来）。比较有染色和没有染色时的感觉。变体：再加一盏另一种颜色的灯，按距离把两种颜色混合，让手显示出每盏灯在哪里。
+
+#### Sphenomenon — Greg Madison (2026)
+- 视频: https://www.youtube.com/watch?v=DR4J8KKz-4s
+- 交互类型: 实体物件, 手势与身体, 游戏与玩法
+- 平台与技术: 头显, Apple Vision Pro, visionOS
+- 创意点子: 一个简单的实物——一个球——让每一种虚拟体验都有了可以真正握在手里的东西。
+- 作品内容: 在 Apple Vision Pro 上，一个真实的手持球体同时成为控制器和画布：虚拟世界、玩具和游戏被映射到球上和球的周围，你转动、翻滚、握住的是一个实物，而不是去戳空中漂浮的面板。
+- 关键技术: 头显对球体进行六自由度追踪（很可能使用 visionOS 的物体追踪或球上的标记），虚拟内容锚定在球面和球内，由真实物体提供被动触觉；作者计划将其开源。
+- 课堂练习: 在一个球或橙子上贴一张图像标记，用支持图像追踪的 AR 库把一个小星球、雪花球或迷宫锚定在上面，让转动实物就能转动虚拟世界。变体：倾斜球体时，让里面的一颗虚拟弹珠滚动起来。
+
 ### MIT Tangible Media Group — Hiroshi Ishii
 
 *MIT Media Lab 由 Hiroshi Ishii 领导的研究组（Tangible Bits、Radical Atoms）*
@@ -8699,138 +8854,6 @@ Hiroshi Ishii（石井裕）的 Tangible Media Group 长期探索“Tangible Bit
 - 作品内容: 一种混合现实共享协议：一次握手加一拉的动作表达意图、协商同意，并在两个人各自独立的混合现实之间开启一个临时的共享层。
 - 关键技术: 手部追踪识别两位用户之间“握手再拉”的手势，由此通过网络触发一次同意确认，并把双方各自的 AR 图层合并为一个共享会话。
 - 课堂练习: 设计一个两人手机 AR 流程：双方同时做出某个手势后，才能看到对方放在空间里的私人物品；变体：任何一方松手，共享层立即消失。
-
-### Greg Madison
-
-*XR 交互设计师；前 Unity Labs UX/交互设计师*
-
-交互设计师与未来学家，在 Unity Labs 工作多年，为真实物体、表面和身体如何在混合现实中成为界面制作原型。
-
-#### Concept: AR cereal box — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=HgouAZ5Jfd8
-- 交互类型: 实体物件, 信息与界面
-- 平台与技术: 头显, Unity, AR concept
-- 创意点子: 把早餐麦片盒变成跳出内容的AR互动界面。
-- 作品内容: Unity Labs 在 2017 年“混合现实的未来”系列中提出的概念：麦片盒变成可交互的 AR 对象，包装上附着着各种内容。
-- 关键技术: 包装被识别为追踪的图像或物体目标，3D 内容挂在盒子上作为其子对象，打开或倾斜盒子等交互会驱动动画。
-- 课堂练习: 用一个真实包装盒做图像目标，在盒子上叠加一个小游戏或角色；变体：倾斜盒子时 AR 中的麦片像液体一样流出来。
-
-#### Tangible Mixed Reality 01: Oculus Touch & haptics — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=wOUdvLVRJpk
-- 交互类型: 实体物件, 手势与身体
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
-- 创意点子: 用真实物体给虚拟界面提供被动触觉反馈。
-- 作品内容: 系列作品的第一部，用 Oculus Touch 控制器追踪真实物体，使其能在 VR 中被同步映射；在这件作品里，真实表面为虚拟界面提供了被动触觉反馈。
-- 关键技术: 把被追踪的控制器安装在真实物体上以获取其 6DoF 位姿，并把虚拟面板配准到物体表面，使触碰虚拟界面时手指碰到的是真实材料（被动触觉）。
-- 课堂练习: 在一块纸板上贴图像标记，用 AR 在纸板表面叠加一组虚拟按钮，手指点纸板时按钮高亮；变体：用不同材质（毛毡、铝箔）做表面，比较哪种按起来最像按钮。
-
-#### Tangible Mixed Reality 02: Oculus Touch & launchpad — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=7xVFERWilj4
-- 交互类型: 实体物件, 声音
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, MIDI, Unity
-- 创意点子: 把真实MIDI打击垫变成混合现实中的空间视觉控制器。
-- 作品内容: 一个实体 Launchpad 控制器被追踪并映射到 VR 中，戴着头显时也能按到真实的打击垫，同时附带虚拟反馈。
-- 关键技术: 通过刚性固定的追踪器把实体 Launchpad 配准到虚拟场景中，传入的 MIDI 音符事件会在每个打击垫的虚拟位置上触发视觉效果。
-- 课堂练习: 把一个 MIDI 键盘或手机上的虚拟鼓垫连接到 Unity，每次按键在 AR 中对应位置冒出粒子；变体：让粒子飞向房间里的某个固定目标并留下痕迹。
-
-#### Tangible Mixed Reality 03: Oculus Touch & synthesizer — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=PGrJeCXyKrI
-- 交互类型: 实体物件, 声音
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
-- 创意点子: 转动真实合成器的旋钮，在空间中塑造声音可视化。
-- 作品内容: 一台真实的硬件合成器被配准到虚拟场景中，沉浸其中时也能演奏和调节它，乐器上还附有虚拟视觉效果。
-- 关键技术: 通过追踪得到的偏移量把硬件合成器与其虚拟复制品对齐，使旋钮和琴键位置一一对应，虚拟可视化效果始终附着在实体乐器上。
-- 课堂练习: 为一个真实乐器（如尤克里里）做图像标记，在琴身周围叠加随声音振动的 AR 波形；变体：用麦克风识别音高，不同音高显示不同颜色。
-
-#### Tangible Mixed Reality 04: Oculus Touch & keyboard — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=i5iLZ3ykfBA
-- 交互类型: 实体物件, 信息与界面
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
-- 创意点子: 在VR中用真实键盘打字，并给实体按键叠加虚拟标签。
-- 作品内容: 一个实体电脑键盘被追踪，让你能在 VR 中真正打字，真实按键上还附着虚拟标签和面板。
-- 关键技术: 固定在键盘上的追踪器提供其位姿，再叠加一个与之匹配、每个键都带标签的虚拟键盘模型，让用户在沉浸状态下也能在真实按键上打字。
-- 课堂练习: 在真实键盘上用图像标记定位，给常用快捷键叠加 AR 标签；变体：按下某个键时在键盘上方浮现一句该键的“内心独白”。
-
-#### Tangible Mixed Reality 05: Oculus Touch & board game — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=DpFZme_mOoU
-- 交互类型: 实体物件, 游戏与玩法
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, Unity
-- 创意点子: 给真实桌游叠加虚拟棋子和动画，让普通物件被数字层重新定义。
-- 作品内容: 一套真实的桌游被追踪并叠加上一层虚拟内容，借此提出混合现实可以像 MP3 之于音乐那样，把普通实体物品“优步化”。
-- 关键技术: 用控制器或标记追踪棋盘位姿，并在棋盘局部坐标系中渲染一层虚拟内容（动画、规则、分数），使其随实体棋盘一起移动。
-- 课堂练习: 选一个简单的棋盘游戏（如井字棋），用图像追踪识别棋盘并在格子上叠加动画和得分；变体：加入一条只有 AR 才能看到的隐藏规则。
-
-#### Tangible Mixed Reality 06: Oculus Touch & ROBOT — Greg Madison (2017)
-- 视频: https://www.youtube.com/watch?v=qESmM_MRNZ8
-- 交互类型: 实体物件, 游戏与玩法
-- 平台与技术: 头显, Oculus Rift, Oculus Touch, robot, Unity
-- 创意点子: 给真实的小机器人套上虚拟外形和界面，实体与虚拟角色合一。
-- 作品内容: 一个小型实体机器人由 Oculus Touch 控制器追踪并映射到虚拟场景中，把一台真实运动的机器与一个虚拟角色融合在一起。
-- 关键技术: 追踪器搭载在小机器人上，其实时位姿驱动一个虚拟角色或叠加特效，把实体运动与数字外皮融为一体。
-- 课堂练习: 给一辆遥控小车贴图像标记，在 AR 中把它换成一只动物角色；变体：小车撞到东西时，AR 角色做出夸张的表情。
-
-#### Tangible UI: hand tracking on flat surfaces — Greg Madison (2019)
-- 视频: https://www.youtube.com/watch?v=Vr9y7hG52ME
-- 交互类型: 手势与身体, 实体物件, 空间理解
-- 平台与技术: 头显, Oculus Quest, hand tracking, Unity
-- 创意点子: 用手部追踪把任意真实桌面变成巨大的触摸屏。
-- 作品内容: 借助早期 Quest 的手部追踪，任何一张真实的桌子都能变成巨大的触摸屏：虚拟按钮和滑块平铺在桌面上，用手指就能按。
-- 关键技术: 先标定桌面平面，再用手部追踪得到的指尖位置与平铺在桌面上的虚拟按钮做检测，以一个很小的距离阈值代替触摸事件。
-- 课堂练习: 用 MediaPipe Hands 加桌面平面检测，把一组虚拟滑块贴在桌面上，用手指距离桌面的高度判断是否按下；变体：让不同手指控制不同功能。
-
-#### Audio Augmented Reality with face-tracking — Greg Madison (2020)
-- 视频: https://www.youtube.com/watch?v=_7rUphgizxk
-- 交互类型: 声音, 面部, 注视
-- 平台与技术: 手机, ARKit face tracking, spatial audio, Unity
-- 创意点子: 用人脸追踪获取头部朝向，做只靠声音的空间AR。
-- 作品内容: 一个以音频为核心的 AR 原型：利用人脸追踪跟随你的头部，渲染锚定在你周围房间中的空间声音。
-- 关键技术: 前置摄像头的人脸追踪提供头部位姿，并据此更新音频监听器的朝向，使用户转头时声源仍固定在世界空间中。
-- 课堂练习: 用 ARKit 人脸追踪获取头部转向，控制 Unity 中 AudioListener 的朝向，让一段声音固定在房间的某个方向；变体：做一个闭眼也能玩的“声音寻宝”。
-
-#### Augmented Keyboard — Greg Madison (2022)
-- 视频: https://www.youtube.com/watch?v=-q-g4qNV5u8
-- 交互类型: 实体物件, 信息与界面
-- 平台与技术: 头显, Meta Quest 2, Tracked Keyboard SDK
-- 创意点子: 给实体键盘配一块智能虚拟屏幕，而不是一堆虚拟显示器。
-- 作品内容: 在 Quest 2 上，被追踪的实体键盘配上一块智能虚拟屏幕和随情境变化的叠加信息，而不是一整面墙的虚拟显示器。
-- 关键技术: 键盘追踪 SDK 提供键盘的位姿，单块虚拟屏幕和情境叠加信息都相对于键盘放置，而不是固定在房间中。
-- 课堂练习: 给真实键盘上方挂一块 AR 小屏幕，只显示当前正在输入的一行文字；变体：输入时根据文字情绪改变屏幕颜色。
-
-#### Playing with realities in ShapeXR — Greg Madison (2022)
-- 视频: https://www.youtube.com/watch?v=opiiwqz6Hgo
-- 交互类型: 传送门与世界替换, 空间理解
-- 平台与技术: 头显, Meta Quest 2, ShapeXR, passthrough
-- 创意点子: 让房间的数字孪生与真实房间重合，在两者之间自由切换。
-- 作品内容: 在 ShapeXR 中进行的数字孪生实验：房间的虚拟副本与真实房间严丝合缝地重合，他可以在同一空间的透视画面与虚拟版本之间淡入淡出。
-- 关键技术: 房间的数字孪生模型以 1:1 比例与真实房间对齐，在透视画面与孪生模型之间交叉淡化，让用户对比或在两者之间过渡。
-- 课堂练习: 用 Polycam 扫描教室一角，在 AR 中与真实空间对齐，并用滑块在真实和扫描版之间淡入淡出；变体：在扫描版里偷偷改动一个细节，让同学找出来。
-
-#### Unity Slices: Table — Greg Madison (2022)
-- 视频: https://www.youtube.com/watch?v=FPCz0UY0UrA
-- 交互类型: 传送门与世界替换, 实体物件, 游戏与玩法
-- 平台与技术: 头显, Meta Quest 2, Passthrough API, Unity
-- 创意点子: 在同一张真实桌子上连续滑动于现实与虚拟之间玩桌游。
-- 作品内容: Unity Labs 在 Quest 2 透视模式下的一个演示：一张真实桌子沿着“现实光谱”滑动，从纯透视画面一直过渡到完全虚拟，你还可以在上面下国际象棋、玩其他桌游。
-- 关键技术: 虚拟桌子与真实桌子配准，一个混合参数借助遮罩或透明度渐变在透视画面与虚拟渲染之间交叉淡化，让同一个物体沿着现实—虚拟连续体移动。
-- 课堂练习: 在真实桌子上对齐一个同尺寸的虚拟桌面，用滑块从“完全真实”到“完全虚拟”逐步替换材质；变体：在每一档上玩同一局小游戏，记录感受差异。
-
-#### MELODIX•R — Greg Madison (2024)
-- 视频: https://www.youtube.com/watch?v=pYgHzTdJPHw
-- 交互类型: 声音, 手势与身体, 表演与舞台
-- 平台与技术: 头显, Meta Quest 3, hand tracking
-- 创意点子: 设计虚构：放在真实房间里的混合现实音乐体验。
-- 作品内容: 一个在 Quest 3 上实现的 XR 设计虚构原型，设想了一种放置在你真实房间中的混合现实音乐体验。
-- 关键技术: 手部追踪的手势可能作用于锚定在房间中的音乐物件，于是伸手、捏合以及在空间中摆放音符都会塑造音乐。
-- 课堂练习: 在房间里放几个会发声的 AR 小球，用手势抓起并放到不同高度来改变音高；变体：把小球放在真实家具上时改变音色。
-
-#### Sphenomenon — Greg Madison (2026)
-- 视频: https://www.youtube.com/watch?v=DR4J8KKz-4s
-- 交互类型: 实体物件, 手势与身体, 游戏与玩法
-- 平台与技术: 头显, Apple Vision Pro, visionOS
-- 创意点子: 一个简单的实物——一个球——让每一种虚拟体验都有了可以真正握在手里的东西。
-- 作品内容: 在 Apple Vision Pro 上，一个真实的手持球体同时成为控制器和画布：虚拟世界、玩具和游戏被映射到球上和球的周围，你转动、翻滚、握住的是一个实物，而不是去戳空中漂浮的面板。
-- 关键技术: 头显对球体进行六自由度追踪（很可能使用 visionOS 的物体追踪或球上的标记），虚拟内容锚定在球面和球内，由真实物体提供被动触觉；作者计划将其开源。
-- 课堂练习: 在一个球或橙子上贴一张图像标记，用支持图像追踪的 AR 库把一个小星球、雪花球或迷宫锚定在上面，让转动实物就能转动虚拟世界。变体：倾斜球体时，让里面的一颗虚拟弹珠滚动起来。
 
 ### Olafur Eliasson
 
@@ -31279,6 +31302,30 @@ Layar 于 2009 年推出，是首个移动 AR 浏览器，在摄像头画面上�
 - 关键技术: 对 ARKit 人脸追踪得到的、经过校准的视线估计做平滑处理，映射到网页上的链接目标，并用停留或眨眼检测触发跳转。
 - 课堂练习: 用 WebGazer.js 做一个网页，盯着某个链接 1.5 秒自动打开；变体：为一位特定用户（如手部受伤的人）设计凝视界面。
 
+### Matthew Neuffer
+
+*XR 开发者（neuffxr），Page Studio 和 Sneak-A-Snack 的作者*
+
+Matthew Neuffer 以 neuffxr 的名字带着两件作品参加了 2026 年 Meta VR Start 开发者比赛：混合现实建站工具 Page Studio 获得“最佳智能体交互”奖，Sneak-A-Snack 则是一款靠手影来玩的双人游戏。
+
+#### Page Studio — Matthew Neuffer (2026)
+- 视频: https://www.youtube.com/watch?v=Z9LJQmyo1YY
+- 交互类型: 信息与界面, 手势与身体, 声音
+- 平台与技术: 头显, Meta Quest, mixed reality, hand tracking, voice input, generative AI
+- 创意点子: 在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。
+- 作品内容: 一款 Meta Quest 上的混合现实工具，让你坐在书桌前搭网站。你开口描述想要的网站，先生成一版草稿，再用手挪动页面的各个版块；工作的时候，同一个页面实时显示在你周围和真机一样大的虚拟手机、平板、笔记本和显示器上。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳智能体交互”奖。
+- 关键技术: 语音被转成文字，页面的结构和内容很可能由语言模型生成；实时的页面被渲染到按真实尺寸建模的虚拟设备上，页面的版块靠手部追踪来抓取和重新排序。
+- 课堂练习: 选一个网页，在 AR 里把它显示在三块和实物一样大的虚拟屏幕上：手机、平板和笔记本，摆在真实的书桌上（用 WebXR，或 Quest 上的浏览器面板）。记下每种尺寸下哪里出了问题。变体：加一条语音指令，让三块屏幕上的同一样东西同时改变，比如标题或配色。
+
+#### Sneak-A-Snack — Matthew Neuffer (2026)
+- 视频: https://www.youtube.com/watch?v=CUzi74dLO7Q
+- 交互类型: 手势与身体, 多人与社交, 游戏与玩法
+- 平台与技术: 头显, Meta Quest, hand tracking, multiplayer networking
+- 创意点子: 拿走语言，只留下手影：影子成了两个人必须一起发明的语言。
+- 作品内容: 一款双人 VR 露营游戏，手影是唯一的交流方式。一位露营者用手在帐篷壁上投出影子，另一位看影子猜意思，去拿对的零食；两个人都得保持安静，免得被抓到。这是 2026 年 Meta VR Start 开发者比赛的参赛作品。
+- 关键技术: 每位玩家被追踪到的手部骨架通过网络传给对方，在帐篷壁上渲染成影子，很可能是用一盏虚拟的灯把手的网格投影上去；游戏再判断第二位玩家拿的是哪种零食。
+- 课堂练习: 先玩一次真的：挂一块床单，后面放一盏灯，让一位同学只用手影向另一位描述五样东西。然后用手部追踪重做一遍（WebXR、Lens Studio 或 Quest），把追踪到的手画成虚拟墙面上的一块黑色剪影。变体：在 AR 里把虚拟的手影投到教室真实的墙上，让没戴头显的人也能透过手机一起猜。
+
 ### Merge Labs (Merge Cube)
 
 *AR/VR 玩具与教育公司*
@@ -32698,6 +32745,21 @@ Unity 最早的一批图形工程师之一，2006 至 2021 年参与引擎开发
 - 关键技术: 把 Depth API 的深度帧融合进 GPU 上的 TSDF 体积，用 Surface Nets 提取网格，再用透视摄像头图像给它贴图；扫描结果可发送到服务器训练高斯泼溅，再回到设备上渲染。
 - 课堂练习: 用 QuestRoomScan 扫描教室一角，给扫描网格加一个让它融化或波动的着色器，同时透视画面显示真实房间。变体：冻结一次扫描，再与实时房间对比，找出哪些东西移动过。
 
+### Arthur Fages
+
+*人机交互研究者（IRIT，Université de Toulouse；LISN，Université Paris-Saclay）*
+
+Arthur Fages 研究增强现实怎样帮助人们一起工作。DoubleMe 发表于 CHI 2026，与 LISN（Université Paris-Saclay、CNRS、Inria）的 Caroline Appert 和 Olivier Chapuis 合作完成，用 AR 把同事的屏幕和虚拟化身复制到自己的工位旁。
+
+#### DoubleMe: Local Blending in Multi-Display Environments with AR — Arthur Fages (2026)
+- 视频: https://www.youtube.com/watch?v=j-p_r40Scu0
+- 交互类型: 多人与社交, 信息与界面
+- 平台与技术: 头显, AR headset, multi-display environment, avatars, co-located collaboration
+- 创意点子: 不必走到同事的屏幕前，而是把同事和屏幕复制一份带到你身边。
+- 作品内容: Arthur Fages、Caroline Appert 和 Olivier Chapuis 的一个研究系统，面向各自守着一套屏幕、并排工作的人。每个人保留自己真实工位的布局，增强现实再加上同事工位的一份虚拟副本，包括对方的屏幕和虚拟化身，可以摆在自己旁边。这样，一个人不用离开自己的位置，就能加入另一个人的工位。两项实验分别研究了化身的外观和交互怎样影响舒适度，以及和传统的同处一室相比，副本是否有助于完成协作任务。论文发表于 CHI 2026。
+- 关键技术: AR 头显渲染出同事屏幕的实时副本，以及一个在这些屏幕前重现同事动作的虚拟化身；副本摆在用户自己的实体屏幕旁边，于是对方在原屏幕前做的手势，在副本上就能看懂。
+- 课堂练习: 把一位同学的笔记本屏幕镜像到你自己桌边的一块 AR 面板上（在 WebXR 或 Quest 里把屏幕共享的视频流贴到一个平面上），再加一个简单的化身：一个头和一只手，按对方相对于自己屏幕的姿势来动。两个人都不离开座位，一起完成一项任务。变体：试三种化身样式，从全身到一个漂浮的光标，问问哪一种离你这么近时最让人舒服。
+
 ### Astral Shores
 
 *为 Meta Quest 制作手部追踪混合现实游戏的独立开发者*
@@ -33348,6 +33410,36 @@ Exertion Games Lab 由 Florian 'Floyd' Mueller 主持，设计与运动中的身
 - 关键技术: 头显把三维植物渲染在抱石墙上对应的位置，这些位置由虚拟对手在轮流进行的回合中选定；手一碰到植物（很可能由头显的手部追踪检测），就触发那只前臂上的振动装置。
 - 课堂练习: 在教室墙上贴十个纸做的“岩点”，在 Quest 透视或手机 AR 场景里让对手在回合之间往上面放三株虚拟植物；玩家要依次摸到没被挡住的岩点而不碰到植物，绑在前臂上的手机会在碰到时振动。变体：让植物在一个回合里慢慢长大，一犹豫路线就被封住。
 
+### Extend Interactive (X10)
+
+*泰国的独立游戏工作室*
+
+Extend Interactive 又名 X10，是泰国的独立游戏开发商，作品有 A.R.E.S. Extinction Agenda、So Many Me 和 Morning Moon Village。它的 WebXR 作品 3AM Stories 在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类冠军。
+
+#### 3AM Stories — Extend Interactive (X10) (2026)
+- 视频: https://www.youtube.com/watch?v=rImwgm1uujk
+- 交互类型: 声音, 手势与身体
+- 平台与技术: 头显, 网页, Meta Quest, WebXR, Three.js, hand tracking, Wit.ai speech recognition
+- 创意点子: 用你自己的声音取代对话菜单：只有你一直说下去，故事才会继续。
+- 作品内容: 一档以语音为主的恐怖电台节目，在 Meta Quest 的浏览器里运行。你第一晚当深夜 DJ，空手操作播音台，用自己真实的声音回答每一位来电听众。没有对话选项菜单，电话那头不能冷场，你说的话会改变这一夜的结局。灵感来自泰国听众打电话讲鬼故事的电台节目，它在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类冠军。这是一件 VR 作品，因为它对语音的用法而收录。
+- 关键技术: 用 Three.js 和 WebXR 开发：播音台上的推子和按钮靠手部追踪操作，Wit.ai 语音识别把玩家说出的回答变成推动每通电话走向的输入。
+- 课堂练习: 写一通两分钟的电话，里面有三个分支点，做成一个用 Web Speech API 听你说话的网页：来电者的下一句取决于你话里的某个关键词，沉默超过五秒本身也算一种选择。再在 AR 或 WebXR 里加一个实体感的控件，比如说话时必须一直推上去的推子。变体：让来电者记住你说过的一件事，在结尾再提起来。
+
+### EyeJack
+
+*创意科技工作室，业务涵盖 AR、XR、AI 和数字体验*
+
+EyeJack 是由艺术家 Sutu 和创意技术人 Lukasz Karluk 共同创办的创意科技工作室。它从一款给艺术家用的增强现实应用起步，现在做装置、基于位置的 AR 和对话式 AI 项目；EyeJack Books 在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐亚军。
+
+#### EyeJack Books — EyeJack (2026)
+- 视频: https://www.youtube.com/watch?v=jOIa3IkgerE
+- 交互类型: 手势与身体, 声音, 实体物件
+- 平台与技术: 头显, Meta Quest, hand tracking, voice questions, narration
+- 创意点子: 让书本身继续当界面：书页用手翻，故事从书页里漫出来。
+- 作品内容: Meta Quest 上的一种阅读体验，围绕 Jules Verne《海底两万里》的一个早期版本展开。你把书拿起来，用手一页页翻；旁白照着原文朗读，插图在你周围的空间里展开，你还可以开口就故事提问。它在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐亚军。
+- 关键技术: 手部追踪驱动一本可以翻页的虚拟书；每翻到一页，就触发原文的旁白和根据该版本插图制作的动画场景，开口提出的问题很可能由一个以小说原文为依据的对话式 AI 模型来回答。
+- 课堂练习: 从一本公版书里选一页带插图的，做成一个 AR 跨页：翻到这一页时，一幅插图以分层剪纸的样子从纸面上升起来，录好的声音朗读这一段（对打印出来的书页做图像追踪就很好用）。变体：加一个读者可以开口问的问题，只根据这一页的文字来回答。
+
 ### Fabrice Matulic (Preferred Networks)
 
 *Preferred Networks 资深研究员*
@@ -33889,6 +33981,21 @@ Jon Barron 是 Google DeepMind 研究员，以神经辐射场和三维重建研�
 - 作品内容: 一个 ARKit 原型：让《阿甘妙世界》（The Amazing World of Gumball）里的 Gumball 和 Darwin 以平面手绘形象站在真实客厅里，保留原汁原味的 2D 卡通风格。（视频来自 Made With ARKit）
 - 关键技术: 角色很可能以始终面向镜头的 2D 动画贴片（billboard）加投影的方式渲染，并通过 ARKit 平面检测固定在地板上。
 - 课堂练习: 把你画的 2D 角色做成序列帧动画，在 AR 中以始终面向镜头、带阴影的卡片形式立在真实书桌上；变体：观众绕到背后时，显示一张手绘的背面。
+
+### Jonghwa Kim (HandMade Game)
+
+*Space Maestro 的开发者，以 HandMade Game 的名义发布作品*
+
+Jonghwa Kim 在 2013 年把 Space Maestro 做成了毕业设计，如今又为 Meta Quest 把它重做成以双手为主的体验。新版本在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐冠军。
+
+#### Space Maestro — Jonghwa Kim (HandMade Game) (2026)
+- 视频: https://vimeo.com/1248094693
+- 交互类型: 声音, 手势与身体, 表演与舞台
+- 平台与技术: 头显, Meta Quest 3, hand tracking, generative music
+- 创意点子: 指挥一个宇宙：星尘变成恒星，恒星变成音乐。
+- 作品内容: 一件以双手为主的音乐体验，正在为 Meta Quest 3 开发，由 2013 年的一个毕业设计重做而来。你用手把一团团气体聚拢，直到它们变成恒星，再用手拂过这些恒星，听到一段段乐句，它们渐渐汇成一片属于你自己的声景和星系。它在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐冠军。
+- 关键技术: Quest 的手部追踪推动一片由粒子组成的气体；聚拢得足够多时就生成一颗恒星，每颗恒星很可能带着一段乐句，手穿过它时播放。具体实现没有公开。
+- 课堂练习: 在 AR 里往房间里放十个发光的球，每个球带一段同一调性的短乐句，被追踪到的手碰到哪个球，就播放哪一段。边走边伸手，演一段一分钟的曲子。变体：让表演者先用一个聚拢的手势把每个球造出来，这样作曲和演奏就成了同一个动作。
 
 ### Jonpasang (전파상)
 
@@ -34434,6 +34541,21 @@ Andrea Bianchi 的 Make Lab 站在设计与工程的交界处，为创客和设�
 - 关键技术: 一个 URP 渲染器功能读取屏幕空间法线和深度，通过采样相邻像素估算曲率（凸棱与凹谷）和 Cavity 项，再把亮暗强调叠加到光照后的画面上。
 - 课堂练习: 给 AR 场景中的虚拟物体加上 Cavity 通道，让它们的边缘在杂乱的相机背景前依然清晰。变体：也把它应用到 LiDAR 房间网格上，把真实房间画成素描。
 
+### Mamy Dev
+
+*Woodland Stories 的开发者，这是 Meta Quest 上用手部追踪讲述的故事书*
+
+Mamy Dev 为 2026 年 Meta VR Start 开发者比赛制作了 Woodland Stories，获得新作品娱乐类亚军。作品是书架上的五本故事书，要靠读者的双手来讲。
+
+#### Woodland Stories — Mamy Dev (2026)
+- 视频: https://www.youtube.com/watch?v=B1uO74OQmlw
+- 交互类型: 手势与身体, 空间绘画与创作
+- 平台与技术: 头显, Meta Quest 3, hand tracking
+- 创意点子: 一本每一页都要靠你的手才能讲完的绘本。
+- 作品内容: 书架上的五本故事书，在 Meta Quest 上坐着用双手来讲，不需要手柄。每本书里，读者的手都要参与讲述：一只手变成袜子布偶狐狸，缺掉的图画由你画上去，画完就活过来，托在掌心的一座小小纸岛可以倾斜，把一汪水从边上倒下去。它在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类亚军。
+- 关键技术: 手部追踪把手的姿势映射到布偶角色上（很可能是手指的开合带动它的嘴），用指尖的笔画来画画，并读取手掌的倾斜来驱动托在掌上的一小块物理场景。
+- 课堂练习: 写一个四页的图画故事，每一页都请读者做一个手的动作：当布偶、画出缺的那样东西、把某样东西端稳、把它倒掉。用手部追踪（Lens Studio、WebXR 或 Quest）做出其中一页的原型。变体：把同一页同时交给两位读者，一个人托着这个世界，另一个人在里面表演。
+
 ### Marc Wakefield
 
 *AR 特效艺术家；Augmented Reality Design Studio 联合创始人*
@@ -34587,6 +34709,36 @@ Masahiro Ohta 设计把虚拟手、隐藏的机器人和减实现实混合在一
 - 关键技术: URP 水面着色器比较场景深度和水面深度，混合浅水色和深水色并画出交界处的泡沫，很可能还结合了顶点波浪和滚动的法线贴图。
 - 课堂练习: 用 AR Foundation 把水面放在真实地面稍上方，并用 LiDAR 深度，让泡沫出现在水面与真实的脚和家具相交处。变体：慢慢升高水位，让房间被淹没。
 
+### Matt Foreman (Space Age Interactive)
+
+*VR 游戏开发者，Space Age Interactive 创始人*
+
+Matt Foreman 是专注于 VR 和多人联网的游戏开发者，创办了 Space Age Interactive，这家工作室正在做多人游戏 VELOCIBLASTER。他的粒子沙盒 Spectrance 在 2026 年 Meta VR Start 开发者比赛中获得评委选择奖，并于 2026 年 12 月在 Meta Quest 上发售。
+
+#### Spectrance — Matt Foreman (Space Age Interactive) (2026)
+- 视频: https://www.youtube.com/watch?v=NY18suYzHq8
+- 交互类型: 手势与身体, 感知与视觉艺术, 声音
+- 平台与技术: 头显, Meta Quest, hand tracking, passthrough, particle simulation, music reactivity
+- 创意点子: 给粒子模拟两个动词，握拳和张开手，它就成了玩具。
+- 作品内容: Meta Quest 上一个用空手玩的感官粒子沙盒。几千个彩色粒子漂浮在半空中的一个盒子里，背景可以是透视画面，也可以是虚拟房间。握拳会形成一个黑洞把粒子吸过来，手猛地张开会把它们推开，在 Sculpt Mode 里还能像捏黏土一样给它们塑形。粒子随音乐脉动，几种配色模式分别显示流动、温度、速度或碰撞，盒子本身也可以抓起来、缩放，或者像雪花玻璃球那样摇一摇。它在 2026 年 Meta VR Start 开发者比赛中获得评委选择奖。
+- 关键技术: 一个实时粒子模拟，粒子之间的作用力和热抖动都可以调：手部追踪把握拳变成吸引源，把张开的手变成一次排斥的冲量，粒子的颜色对应速度、温度或碰撞，音乐的节拍驱动脉动。具体实现没有公开。
+- 课堂练习: 用 Unity VFX Graph、TouchDesigner 或 three.js 做一个几千个点的粒子系统，把两种手势接到两种力上：握拳吸引，张开手排斥。把它叠在摄像头画面或透视画面上。变体：按速度给每个粒子上色，这样只看颜色就能读出手是怎么动的。
+
+### MedHue Labs
+
+*DeskBots 的开发者：住在真实书桌上的混合现实 AI 小帮手*
+
+MedHue Labs 制作了 DeskBots，它在 2026 年 Meta VR Start 开发者比赛中获得“最佳无障碍体验”奖。演示视频由 Andrew Flores 发布。
+
+#### DeskBots — MedHue Labs (2026)
+- 视频: https://www.youtube.com/watch?v=j8OfZuvWNLc
+- 交互类型: 声音, 信息与界面, 空间理解
+- 平台与技术: 头显, Meta Quest, mixed reality, voice input, AI agents
+- 创意点子: 给每个 AI 智能体一个身体和桌上的一个位置，分派工作就像在带一支小小的团队。
+- 作品内容: 一队 AI 小帮手，以小角色的样子站在你真实的书桌上，通过 Meta Quest 的混合现实看到。你对它们说话来分派任务，看着它们的工作成果在眼前一点点成形，并把它们的工具和显示屏摆在伸手可及的地方。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳无障碍体验”奖。
+- 关键技术: 很可能是把用户说的话转成文字，再把每项任务交给一个语言模型智能体，每个智能体由一个固定在透视画面里书桌上的动画角色来代表，结果显示在可以用手挪动的小虚拟屏幕上。具体实现没有公开。
+- 课堂练习: 在 AR 里往真实的书桌上放三个小角色，每个角色负责一件由语言模型完成的事：一个做摘要，一个写草稿，一个做检查。说出一项任务，显示是哪个角色接了它，并把结果显示在这个角色旁边的卡片上。变体：让角色之间看得见地互相交接工作，这样你能看出任务卡在了哪里。
+
 ### Michael Cummings
 
 *为 Meta Ray-Ban Display 眼镜开发“摄像头加显示”应用的开发者*
@@ -34601,6 +34753,21 @@ Michael Cummings 在 Meta Global AI Developer Hackathon（2026 年 10 月 26 日
 - 作品内容: 在真实超市里透过 Meta Ray-Ban Display 眼镜拍摄：购物清单停在佩戴者视野的一角，他从货架上拿起一盒东西放进购物篮，清单上对应的那一行就被划掉。整个过程他没有掏出手机，也没有碰过清单。
 - 关键技术: 眼镜通过 Meta Wearables Device Access Toolkit 把摄像头画面传到 iPhone，Muse Spark 模型判断手里拿的是什么、是否正被放进购物篮、对应清单上的哪一项，手机上的“购物车观察器”再把这些判断变成划勾，传回眼镜的显示屏。
 - 课堂练习: 为一件桌面小任务（比如收拾笔袋）写一份五项清单，用手机或网络摄像头对着桌面，每两秒把一帧画面发给视觉模型，让它回答刚刚放进去的是哪一项，然后在屏幕上自动划掉，全程不用触摸输入。变体：让清单发现放错了东西，并提醒用户把它拿出来。
+
+### Michael Walz
+
+*Pinch Perfect 的开发者，这是 Meta Quest 上一款靠手部追踪玩的节奏游戏*
+
+Michael Walz 为 2026 年 Meta VR Start 开发者比赛制作了 Pinch Perfect，获得新作品游戏类冠军。游戏由七个坐着玩的节奏小游戏组成，只需要手指的小动作。
+
+#### Pinch Perfect — Michael Walz (2026)
+- 视频: https://www.youtube.com/watch?v=hnJuMvT30Zc
+- 交互类型: 手势与身体, 声音, 游戏与玩法
+- 平台与技术: 头显, Meta Quest, hand tracking, rhythm game
+- 创意点子: 缩小到手指上的节奏游戏：每首歌只用一个小小的手势来演奏。
+- 作品内容: Meta Quest 上的七个节奏小游戏，把手上的小动作变成音乐动作，坐着就能玩。你用拇指搓一张小小的唱片、戳破泡泡、让一只袜子布偶活起来，靠弹、点、捏和唱，伴着原创歌曲穿过好几个世界。它在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类冠军。
+- 关键技术: Quest 的手部追踪识别手指的细小动作，很可能是捏合以及拇指在食指上的滑动，并按每首歌的节拍给动作的时机打分；唱歌的部分很可能用的是麦克风的音量。
+- 课堂练习: 选一个手部追踪能稳定识别的手指动作，比如捏合或拇指滑动，围绕它做一个三十秒的节奏游戏：目标踩着节拍到来，手势必须落在一个时间窗口里。变体：为同一首歌再设计一个用另一种小手势的小游戏，测试哪一个在手搁在腿上时也做得出来。
 
 ### Michael Wesely
 
@@ -34709,6 +34876,36 @@ Museverse Labs 开发了 Museverse：一款把真实钢琴或电子琴连接到�
 - 关键技术: Hydra 是浏览器中的视频合成器，以摄像头为输入源，编程者现场输入反馈、位移和色彩函数链。
 - 课堂练习: 在浏览器打开 Hydra，用摄像头作为源，两人轮流：一人跳舞三十秒，另一人改一行代码；变体：舞者喊出词语，编程者必须把它变成效果。
 
+### Nebulytic
+
+*赫尔辛基的一人工作室，为 Meta Quest 制作混合现实应用和 WebXR 实验*
+
+Nebulytic 是赫尔辛基一位独立开发者的工作室，发布了 HoloBench、Anatomy Cube、Artemis 2 VR 等只用双手操作的 Quest 应用，也做 WebXR 实验。HoloBench 在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
+
+#### HoloBench — Nebulytic (2026)
+- 视频: https://www.youtube.com/watch?v=HTeLRoShSrI
+- 交互类型: 手势与身体, 信息与界面, 空间理解
+- 平台与技术: 头显, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
+- 创意点子: 科幻电影里的那张工作台，就摆在你本来工作的书桌上。
+- 作品内容: 一张全息工作台，在 Meta Quest 3 和 3S 的透视画面里出现在你真实的书桌上，只用双手操作。你可以在上面按步骤提示把机器一个零件一个零件装起来，再把它炸开成分解图或重放装配过程；捏住八种形体中的一种，转动手腕、张开手指、握紧或抬起来改变它；在一面玻璃墙后面拧阀门、把喷管拉宽，亲手运行一台甲烷液氧火箭发动机；还有一本笔记本，你开口说话，一支笔就把话写在纸页上。它在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
+- 关键技术: 用 Unity 为 Quest 的透视和手部追踪开发：工作台放好后就固定在原地，菜单固定在伸手可及的位置而不跟着头转，发动机运行的是简化的理想火箭模型，笔记本用的是在头显本机运行的 Whisper tiny 语音转文字。
+- 课堂练习: 在透视头显或手机 AR 里把一小块“工作台”平面固定在真实的桌子上，在上面做一节装配课：三到五个零件按固定顺序吸附到位，再加一个按钮把装好的东西重新炸开。变体：每一步录一句口头笔记，在设备本机转成文字，让装配过程自己留下记录。
+
+### Newyellow
+
+*台湾的程序员兼艺术创作者*
+
+Newyellow 自称是“有一点美术能力的程序员”，喜欢做有趣的小东西。FLORA: Field Lab for Other-Realm Affairs 在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类亚军。
+
+#### FLORA: Field Lab for Other-Realm Affairs — Newyellow (2026)
+- 视频: https://www.youtube.com/watch?v=QFiDixkZics
+- 交互类型: 空间理解, 游戏与玩法, 手势与身体
+- 平台与技术: 头显, Meta Quest, hand tracking, procedural generation
+- 创意点子: 你周围的环境就是种子库：你往哪里看，决定了会长出什么。
+- 作品内容: 一款 Meta Quest 上以双手为主的游戏：你在真实的周围环境里扫描，寻找种子和生物，再把找到的东西带回实验室，养出一个微缩的生态系统。不同的地方会有不同的发现，植物和生物是按规则生成的，而不是一只一只画出来的。它在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类亚军。
+- 关键技术: 很可能通过头显的透视摄像头或场景数据对真实环境采样，再把结果交给基于规则的程序化生成器，由它生成每一株植物和每一只生物；公开的介绍确认了按规则生成这一点，但没有说明扫描是怎么做的。
+- 课堂练习: 写一个基于规则的小型植物生成器（用 p5.js、Unity 或 Lens Studio 做一个 L-system），参数来自一张照片：平均颜色决定色相，亮度决定高度，边缘的密度决定分枝。拍五个地方，在 AR 里的桌面上用每张照片各长出一株植物。变体：让来自不同地方的两株植物杂交，后代的参数一半来自一方，一半来自另一方。
+
 ### Nick Hardeman
 
 *创意技术专家；互动装置开发者*
@@ -34768,6 +34965,21 @@ Museverse Labs 开发了 Museverse：一款把真实钢琴或电子琴连接到�
 - 作品内容: 与动画师 Eran Hilleli 合作的 AR 加语音实验：你和一个古怪的角色聊天，在真实表面上种出专属于你的树木和花朵，由话语驱动整个场景。
 - 关键技术: ARCore 平面检测把植物放在真实表面上，语音识别和意图匹配对话系统（Dialogflow）把你说的话映射成控制植物生长和外观的参数。
 - 课堂练习: 用 AR Foundation 平面检测放一个小角色，用语音识别加关键词或 LLM 解析你说的话，决定长出什么花草；变体：角色只对夸奖有反应，骂它会让花园枯萎，体会“对机器说话”的礼貌。
+
+### Nicolás Reuter
+
+*Holomon 的独立开发者，这是一款 Meta Quest 上的混合现实集换式卡牌游戏*
+
+Nicolás Reuter 为 2026 年 Meta VR Start 开发者比赛独自开发了 Holomon，并获得“最值得再来”奖。他说灵感来自小时候的梦想：把怪兽卡牌对战带进现实世界。
+
+#### Holomon — Nicolás Reuter (2026)
+- 视频: https://www.youtube.com/watch?v=ghAB8hgspXY
+- 交互类型: 游戏与玩法, 手势与身体, 空间理解
+- 平台与技术: 头显, Meta Quest, passthrough, hand tracking
+- 创意点子: 每一款怪兽卡牌游戏背后的那个愿望：卡上的怪兽在你自己的桌上站起来。
+- 作品内容: 一款 Meta Quest 上的混合现实集换式卡牌游戏，围绕手部交互设计，不用手柄，在自己的桌子上或沙发上玩。打到真实桌面上的虚拟卡牌会变成怪兽，各有各的造型和攻击特效；一共有八种属性的 24 只怪兽，还可以开卡包。整场对战你只有 25 点 Lumen 可用，先赢两回合的一方获胜。目前的版本是和 AI 对手对战。它在 2026 年 Meta VR Start 开发者比赛中获得“最值得再来”奖。
+- 关键技术: Meta Quest 的手部追踪让玩家在透视画面里的真实桌面上拿起、摆放和打出虚拟卡牌；桌面很可能是通过场景理解找到的，每打出一张牌，就在它的位置生成一只带动画的怪兽。
+- 课堂练习: 打印三张带图像标记的纸卡，在手机 AR 里（AR Foundation、Lens Studio 或 WebXR 的图像追踪）让每张卡在桌上召唤出一只带动画的小怪兽。给每只怪兽一个数值和一种属性，写出决定对决胜负的规则。变体：像 Holomon 的 25 点 Lumen 那样，给整场对战一个总的点数预算，这样“这张牌先不出”也成了一步棋。
 
 ### Niki de Saint Phalle
 
@@ -35741,6 +35953,21 @@ Tianyi Xiao 在苏黎世联邦理工学院研究空间认知与增强现实。Sk
 - 关键技术: 在一盏投影灯下一件件调整垃圾堆，直到它的影子和描下来的艺术家剪影吻合。
 - 课堂练习: 用 LiDAR 扫描一张凌乱的书桌，放一盏虚拟聚光灯，让真实网格投下的影子形成同学的侧影（可以直接把侧影渲染成影子来“作弊”）。变体：只有书桌最乱的时候肖像才会出现。
 
+### Tokinari Ishiyama
+
+*Makaizo 的开发者，这是一款把请求变成混合现实工具的 WebXR 应用*
+
+Tokinari Ishiyama 为 2026 年 Meta VR Start 开发者比赛制作了 Makaizo，获得新作品效率工具类亚军。这是一款用 Meta 的 Immersive Web SDK 做的 WebXR 应用，能按请求生成小工具、小游戏和艺术作品，并让大家分享和再创作。
+
+#### Makaizo — Tokinari Ishiyama (2026)
+- 视频: https://www.youtube.com/watch?v=mWVu4qzHlL4
+- 交互类型: 空间绘画与创作, 手势与身体, 声音
+- 平台与技术: 头显, 网页, Meta Quest, WebXR, Immersive Web SDK, OpenAI API, hand tracking
+- 创意点子: 开口要一件工具，片刻之后就拿在手里；不太对，就再说一遍。
+- 作品内容: 一款 Meta Quest 上的混合现实应用：你用语音或文字描述一件工具、一个游戏或一件艺术作品，马上就能用手试一试。演示里，一把量两根手指间距的尺子被改成了双手使用的工具，用来量一本真书；接着是迷你冰球的一次进球，还有一只一碰就有反应的漂浮水母。作品可以分享到 Makaizo Workshop，别人下载之后可以在自己的副本上再创作。它在 2026 年 Meta VR Start 开发者比赛中获得新作品效率工具类亚军。
+- 关键技术: 这是一款用 Meta 的 Immersive Web SDK 做的 WebXR 应用：OpenAI API 为每件作品写出 JavaScript，代码在各自的沙盒里运行，沙盒里可以画形状、响应手的动作和播放声音。因为跑在网页上，新生成的代码可以在应用开着的时候直接运行；分享出来的作品放在基于 Cloudflare 的 Workshop 上。
+- 课堂练习: 做一个 WebXR 网页（three.js 或 A-Frame），里面有一个文本框，把请求发给语言模型，再把返回的代码放进一个受限的函数里运行，这个函数只允许添加形状和读取手的位置。让它做一件简单的手部工具，比如两个指尖之间的尺子，在头显或手机 AR 里试用。变体：请一位同学用一句话改造你的工具，把两个版本放在一起比较。
+
 ### Tomoki Itamiya
 
 *爱知工科大学教授；AR 防灾教育研究者*
@@ -35787,6 +36014,21 @@ Tianyi Xiao 在苏黎世联邦理工学院研究空间认知与增强现实。Sk
 - 关键技术: 多人同场 VR，使用头显与手部追踪：每个身体被简化为若干追踪点，不同人的点之间生成连线，很可能由距离阈值决定，并配有生成式声音。
 - 课堂练习: 用共享 AR（两部手机的 ARKit 协作会话、Niantic 共享 AR，或两台 HoloKit）在两个人之间画一条线：靠近时变亮，超过三米就断开；保留真实房间可见，让旁观者也看得懂。变体：三人以上时，只画出最长的那一条连接。
 
+### Typico Games
+
+*布拉格的独立工作室，制作 VR 和混合现实游戏*
+
+Typico Games 是布拉格的一家独立工作室，作品有 VR 平台跳跃游戏 Next Move 和即将推出的 Glitch Metropolis。它的混合现实游戏 Drawn to Fight 在 2026 年 Meta VR Start 开发者比赛中获得“最大胆原创概念”奖。
+
+#### Drawn to Fight — Typico Games (2026)
+- 视频: https://www.youtube.com/watch?v=yj66i-V_vYY
+- 交互类型: 空间绘画与创作, 实体物件, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, passthrough, hand tracking, real paper and marker
+- 创意点子: 你自己画的画就是角色：把它从纸上捏下来，它就在你的桌上打起来。
+- 作品内容: 一款 Meta Quest 上的混合现实游戏，全程只用双手，在真实的桌子上玩。你用马克笔在真纸上画一个火柴人拳手，把纸举给头显看，再捏一下：画被一道光描过，活了过来。你把拳手从纸里往上拉出来，放到桌上，看它和别的画打成一团：出拳、踢腿，最后在一片墨水飞溅中分出胜负。左手上的钱袋里有硬币，抛给你看好的那个拳手就是下注。它在 2026 年 Meta VR Start 开发者比赛中获得“最大胆原创概念”奖。
+- 关键技术: 头显的透视摄像头很可能拍下纸上的马克笔画，把笔画描成一个可以动的人形（视频里能看到线条被光描过）；把拳手从纸上提起来的捏合动作和抛硬币都靠手部追踪，真实的桌子就是擂台。
+- 课堂练习: 在纸上画一个火柴人，用手机拍下来，用阈值或分割把它抠出来，在 AR 里（AR Foundation、WebXR 或 Lens Studio）让它像纸片一样立在桌上。给它一个动作，比如跳一下或出一拳，点一下就触发。变体：让两位同学的画在同一张桌上相遇，用画本身的某个属性来决定胜负，比如用了多少墨。
+
 ### UJOO+LIMHEEYOUNG (우주+림희영)
 
 *韩国动态艺术二人组*
@@ -35831,6 +36073,21 @@ Ville Mäkelä 的团队研究虚拟与物理现实交界处发生的事。他�
 - 作品内容: 玩 VR 射击游戏时被现实中的事打断，头显切换到透视画面，但会把游戏的一部分留在你的房间里：你暂停时所在位置上的自己的化身、定格的敌人、周围的场景，或者暂停菜单。在 20 名玩家参与的实验中，化身和敌人最受欢迎：化身告诉你该走回哪里，敌人让你一直看得到游戏局势。作者为滑铁卢大学的 Dazhuang Teng 和 Ville Mäkelä，发表于 CHI PLAY 2026。
 - 关键技术: 暂停时游戏不再渲染完整的虚拟环境，改为显示透视画面，只把选定的一层游戏对象保留在房间尺度的原位置上；恢复时再围绕同样的锚点把其余场景还原回来。
 - 课堂练习: 找一个小的 Quest 或 WebXR 场景，加一个暂停按钮：透视画面淡入的同时，除了某一类对象之外的一切都淡出；做三个版本（保留玩家所在位置的幻影、保留角色、保留家具），请同学走到门口再回来，然后恢复游戏。变体：让被保留的对象在你离开期间慢慢变化，这样一眼就能看出你离开了多久。
+
+### Vincent Bessot
+
+*Cutout Animator 的开发者，这是 Meta Quest 上一间只用双手的定格动画工作室*
+
+Vincent Bessot 为 2026 年 Meta VR Start 开发者比赛制作了 Cutout Animator，获得新作品效率工具类冠军。这款应用把剪纸动画的拍摄台搬进了手部追踪，纸偶的关节用铜质两脚钉连接。
+
+#### Cutout Animator — Vincent Bessot (2026)
+- 视频: https://www.youtube.com/watch?v=6zeFKrSPSs8
+- 交互类型: 空间绘画与创作, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, hand tracking, stop motion, onion skinning
+- 创意点子: 不用学就会的剪纸动画：挪一下纸，点一下，再挪一下。
+- 作品内容: Meta Quest 3 和 3S 上一间只用双手的定格动画工作室。你坐在一张动画拍摄台前，台上的一切都是纸做的：用铜质两脚钉连起关节的纸偶、背景、几百种剪纸，还有你自己画的。你用手指挪动纸片，点一下红色的横条拍一张，再挪、再拍；上一帧淡淡的轮廓帮你对准下一步，拍好的动画在工作室的监视器上播放。一段带配音的教学用一双金色的手示范最初的几步。它在 2026 年 Meta VR Start 开发者比赛中获得新作品效率工具类冠军。
+- 关键技术: 手部追踪让人直接摆弄用虚拟两脚钉固定关节的纸偶；每点一下红色横条，当前的姿势就存成一帧，上一帧的轮廓以洋葱皮的方式画在纸偶下面，各帧再按顺序播放。所有东西都在伸手可及的范围内，不用远距离指点，也没有菜单。
+- 课堂练习: 剪一个有关节的纸偶，用两脚钉固定关节，把手机架在支架上，用带洋葱皮功能的定格动画应用拍一段十二帧的走路。然后在 AR 里用真实桌面上的虚拟纸偶把同一段循环重做一遍。变体：比较两段影片，列出真纸给了你而虚拟纸偶没有的东西，再反过来列一遍。
 
 ### Vincent Guigui
 
@@ -36165,6 +36422,21 @@ Lyell Hintz（网名 dotsimulate）为 TouchDesigner 制作实时 AI 工具，�
 - 作品内容: 为 1997 年明斯特雕塑展，de Vries 在一座城市公园里用围墙圈出一块圆形土地，任其不受打扰，让野生植物在内部自由生长，只能透过小开口看到。
 - 关键技术: 围绕一块土地建起带有几道观察缝的圆形围墙，然后多年不加管理。
 - 课堂练习: 在 AR 中用虚拟围栏标出一小块真实地面，每周拍照记录一次以制作延时影像；变体：这块地保持不受干扰的时间越长，虚拟围栏就长得越高。
+
+### nDreams (Studio Near Light)
+
+*英国的 VR 与混合现实游戏开发商和发行商*
+
+nDreams 是英国的游戏工作室集团，已有二十多款 VR 和混合现实作品。旗下的 Studio Near Light 制作了 Oh My Galaxy!，一款以双手为主的物理解谜游戏，2025 年 12 月在 Samsung Galaxy XR 上发售，也登陆了 Meta Quest。
+
+#### Oh My Galaxy! — nDreams (Studio Near Light) (2025)
+- 视频: https://www.youtube.com/watch?v=AU37YjKZ9bg
+- 交互类型: 手势与身体, 游戏与玩法, 空间理解
+- 平台与技术: 头显, Samsung Galaxy XR, Meta Quest, Unity, OpenXR, hand tracking
+- 创意点子: 一个人人都熟悉的动作，弹橡皮筋，一旦有了引力这个需要琢磨的东西，就能撑起一整款游戏。
+- 作品内容: 一款混合现实里的街机式物理解谜游戏，一个小小的星系铺满你周围的房间。你捏住一颗小行星，向后拉，再像弹橡皮筋那样松手，让它绕过行星和引力井命中目标；拉的时候，一条实时的轨迹线显示这一发会走的弧线。抓住一个角就能缩放游戏空间，可以坐着、手肘有支撑地玩，用透视画面或完全的 VR 都行。游戏 2025 年 12 月在 Samsung Galaxy XR 上发售，也登陆了 Meta Quest；2026 年 12 月，Meta 发布了一篇讲它如何做出来的开发者故事。
+- 关键技术: 捏合强度到约 90% 算开始捏，降到约 20% 算松开，每次变化都要连续几帧确认；追踪短暂丢失时有一段宽限时间，指尖被挡住时用手腕来估算它的位置。模拟运行在一个独立的 Unity 物理场景里，所以看得见的星系可以缩放到适合任何房间；输入层在各种 OpenXR 设备之间共用。
+- 课堂练习: 用手部追踪做一个“捏住、拉开、松手”的弹弓（Unity XR Hands、WebXR 或 Lens Studio）：拉的时候显示轨迹线，松手时发射。加上迟滞，也就是开始捏和结束捏用两个不同的阈值，数一数它消除了多少次误发。变体：加一颗有引力的行星，让目标只有靠弧线才打得到。
 
 ### robomex
 

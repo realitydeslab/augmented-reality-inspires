@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-19",
+   "title_en": "19 December update",
+   "title_zh": "12 月 19 日更新",
+   "note_en": "Fourteen winners of the Meta VR Start Developer Competition 2026, from Drawn to Fight, where a drawing on real paper is pinched off the page, to HoloBench, Makaizo and Cutout Animator; DoubleMe from CHI 2026; nDreams' Oh My Galaxy!; Takashi Yoshinaga's paper cups that unlock music; and Greg Madison's virtual neon on real hands.",
+   "note_zh": "2026 年 Meta VR Start 开发者比赛的十四件获奖作品，从把真纸上的画捏下来的 Drawn to Fight，到 HoloBench、Makaizo 和 Cutout Animator；CHI 2026 的 DoubleMe；nDreams 的 Oh My Galaxy!；Takashi Yoshinaga 用纸杯解锁音乐的实验；以及 Greg Madison 让虚拟霓虹照在真手上的效果。",
+   "batches": [
+    "latest-2026-12d"
+   ]
+  },
+  {
    "date": "2026-12-15",
    "title_en": "15 December update",
    "title_zh": "12 月 15 日更新",

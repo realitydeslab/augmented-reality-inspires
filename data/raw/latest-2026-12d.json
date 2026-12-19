@@ -1,0 +1,997 @@
+{
+ "batch": "latest-2026-12d",
+ "creators": [
+  {
+   "id": "typico-games",
+   "name": "Typico Games",
+   "role": "Indie studio in Prague making VR and mixed reality games",
+   "based": "Prague, Czech Republic",
+   "bio": "Typico Games is an indie studio in Prague known for the VR platformer Next Move and the upcoming Glitch Metropolis. Its mixed reality game Drawn to Fight won the Boldest Original Concept award at the Meta VR Start Developer Competition 2026.",
+   "why": "Lets a marker drawing on real paper be pinched off the page and sent into a fight on the table.",
+   "links": {
+    "site": "https://typicogames.com",
+    "youtube": "https://www.youtube.com/channel/UCPHKH89gX_QnBCY05kWfuTg"
+   },
+   "role_zh": "布拉格的独立工作室，制作 VR 和混合现实游戏",
+   "bio_zh": "Typico Games 是布拉格的一家独立工作室，作品有 VR 平台跳跃游戏 Next Move 和即将推出的 Glitch Metropolis。它的混合现实游戏 Drawn to Fight 在 2026 年 Meta VR Start 开发者比赛中获得“最大胆原创概念”奖。",
+   "why_zh": "让画在真纸上的马克笔小人被一把捏出纸面，放到桌上去打架。",
+   "based_zh": "布拉格，捷克",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nebulytic",
+   "name": "Nebulytic",
+   "role": "One-person studio in Helsinki making mixed reality apps and WebXR experiments for Meta Quest",
+   "based": "Helsinki, Finland",
+   "bio": "Nebulytic is the studio of a developer in Helsinki who works alone and publishes hands-only Quest apps such as HoloBench, Anatomy Cube and Artemis 2 VR, along with WebXR experiments. HoloBench won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "why": "Builds the holographic workbench of science-fiction films as something you can sit down at, on your own desk.",
+   "links": {
+    "site": "https://nebulytic.com",
+    "youtube": "https://www.youtube.com/channel/UCTmKKgHQdMwUKZL5YekHskA"
+   },
+   "role_zh": "赫尔辛基的一人工作室，为 Meta Quest 制作混合现实应用和 WebXR 实验",
+   "bio_zh": "Nebulytic 是赫尔辛基一位独立开发者的工作室，发布了 HoloBench、Anatomy Cube、Artemis 2 VR 等只用双手操作的 Quest 应用，也做 WebXR 实验。HoloBench 在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。",
+   "why_zh": "把科幻电影里的全息工作台做成了真能坐下来用的东西，就放在你自己的书桌上。",
+   "based_zh": "赫尔辛基，芬兰",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nicolas-reuter",
+   "name": "Nicolás Reuter",
+   "role": "Solo developer of Holomon, a mixed reality trading card game for Meta Quest",
+   "bio": "Nicolás Reuter developed Holomon alone for the Meta VR Start Developer Competition 2026, where it won the Best Reason to Come Back award. He says it was inspired by a childhood dream of bringing monster card battles into the real world.",
+   "why": "Puts the monster card duel where children always imagined it: on the real table, with the creatures standing on their cards.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCU9RVI4gq67saR1mgxwBSWg"
+   },
+   "role_zh": "Holomon 的独立开发者，这是一款 Meta Quest 上的混合现实集换式卡牌游戏",
+   "bio_zh": "Nicolás Reuter 为 2026 年 Meta VR Start 开发者比赛独自开发了 Holomon，并获得“最值得再来”奖。他说灵感来自小时候的梦想：把怪兽卡牌对战带进现实世界。",
+   "why_zh": "把怪兽卡牌对战放在孩子们一直想象的地方：真实的桌面上，怪兽就站在自己的卡牌上。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tokinari-ishiyama",
+   "name": "Tokinari Ishiyama",
+   "role": "Developer of Makaizo, a WebXR app that turns requests into mixed reality tools",
+   "bio": "Tokinari Ishiyama built Makaizo for the Meta VR Start Developer Competition 2026, where it was runner-up in the productivity track for new experiences. It is a WebXR app made with Meta's Immersive Web SDK that generates small tools, games and artworks on request and lets people share and remix them.",
+   "why": "Treats a mixed reality tool as something you can ask for, try with your hands and change again a minute later.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UChIFqZehMN0nPJ2Qiq9AC2g"
+   },
+   "role_zh": "Makaizo 的开发者，这是一款把请求变成混合现实工具的 WebXR 应用",
+   "bio_zh": "Tokinari Ishiyama 为 2026 年 Meta VR Start 开发者比赛制作了 Makaizo，获得新作品效率工具类亚军。这是一款用 Meta 的 Immersive Web SDK 做的 WebXR 应用，能按请求生成小工具、小游戏和艺术作品，并让大家分享和再创作。",
+   "why_zh": "把混合现实工具当成可以开口要的东西：要来，用手试一试，一分钟后再改一版。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "matthew-neuffer",
+   "name": "Matthew Neuffer",
+   "role": "XR developer (neuffxr) behind Page Studio and Sneak-A-Snack",
+   "bio": "Matthew Neuffer entered the Meta VR Start Developer Competition 2026 under the name neuffxr with two projects: Page Studio, a mixed reality website builder that won the Best Agentic Interaction award, and Sneak-A-Snack, a two-player game played with hand shadows.",
+   "why": "Finds everyday uses for hands in a headset, from moving the sections of a web page to talking in shadows on a tent wall.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UC-is8oaoYfpmcLNvxHerdgQ"
+   },
+   "role_zh": "XR 开发者（neuffxr），Page Studio 和 Sneak-A-Snack 的作者",
+   "bio_zh": "Matthew Neuffer 以 neuffxr 的名字带着两件作品参加了 2026 年 Meta VR Start 开发者比赛：混合现实建站工具 Page Studio 获得“最佳智能体交互”奖，Sneak-A-Snack 则是一款靠手影来玩的双人游戏。",
+   "why_zh": "他给头显里的双手找到了很日常的用处：从挪动网页的版块，到在帐篷壁上用影子说话。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "vincent-bessot",
+   "name": "Vincent Bessot",
+   "role": "Developer of Cutout Animator, a stop-motion studio for bare hands on Meta Quest",
+   "bio": "Vincent Bessot built Cutout Animator for the Meta VR Start Developer Competition 2026, where it won the productivity track for new experiences. The app rebuilds the paper cutout animation table, with puppets jointed by brass fasteners, for hand tracking.",
+   "why": "Brings one of the oldest animation techniques into a headset without adding a single menu.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCGDsTjWBHpmxV_SJC7oPi7A"
+   },
+   "role_zh": "Cutout Animator 的开发者，这是 Meta Quest 上一间只用双手的定格动画工作室",
+   "bio_zh": "Vincent Bessot 为 2026 年 Meta VR Start 开发者比赛制作了 Cutout Animator，获得新作品效率工具类冠军。这款应用把剪纸动画的拍摄台搬进了手部追踪，纸偶的关节用铜质两脚钉连接。",
+   "why_zh": "把最古老的动画手法之一搬进头显，却没有多加一个菜单。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mamy-dev",
+   "name": "Mamy Dev",
+   "role": "Developer of Woodland Stories, hand-tracked storybooks for Meta Quest",
+   "bio": "Mamy Dev made Woodland Stories for the Meta VR Start Developer Competition 2026, where it was runner-up in the entertainment track for new experiences. It is a shelf of five storybooks that are told with the reader's hands.",
+   "why": "Turns reading a picture book into puppetry: the story only moves when your hands take a part in it.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCmn_GZyEtZ0ZdV3ik7dQGyw"
+   },
+   "role_zh": "Woodland Stories 的开发者，这是 Meta Quest 上用手部追踪讲述的故事书",
+   "bio_zh": "Mamy Dev 为 2026 年 Meta VR Start 开发者比赛制作了 Woodland Stories，获得新作品娱乐类亚军。作品是书架上的五本故事书，要靠读者的双手来讲。",
+   "why_zh": "把读绘本变成了演木偶戏：只有你的手在故事里担任一个角色，情节才会往下走。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "matt-foreman",
+   "name": "Matt Foreman (Space Age Interactive)",
+   "role": "VR game developer; founder of Space Age Interactive",
+   "bio": "Matt Foreman is a game developer specialising in VR and multiplayer networking and the founder of Space Age Interactive, the studio behind the multiplayer game VELOCIBLASTER. His particle sandbox Spectrance was a Judge's Choice at the Meta VR Start Developer Competition 2026 and went on sale for Meta Quest in December 2026.",
+   "why": "Shows how little interface a simulation needs when the two inputs are a fist and an open hand.",
+   "links": {
+    "site": "https://www.mattforeman.dev",
+    "youtube": "https://www.youtube.com/channel/UCYEq_sL8VjbuaiAhQ9jndjw"
+   },
+   "role_zh": "VR 游戏开发者，Space Age Interactive 创始人",
+   "bio_zh": "Matt Foreman 是专注于 VR 和多人联网的游戏开发者，创办了 Space Age Interactive，这家工作室正在做多人游戏 VELOCIBLASTER。他的粒子沙盒 Spectrance 在 2026 年 Meta VR Start 开发者比赛中获得评委选择奖，并于 2026 年 12 月在 Meta Quest 上发售。",
+   "why_zh": "他让人看到：当输入只有握拳和张开手这两样时，一个模拟几乎不需要界面。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "extend-interactive",
+   "name": "Extend Interactive (X10)",
+   "role": "Independent game studio in Thailand",
+   "based": "Thailand",
+   "bio": "Extend Interactive, also known as X10, is an independent game developer in Thailand whose titles include A.R.E.S. Extinction Agenda, So Many Me and Morning Moon Village. Its WebXR piece 3AM Stories won the entertainment track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "why": "Made a horror game in which the only way to answer is to speak, borrowing the format of Thai late-night ghost-story radio.",
+   "links": {
+    "site": "https://x10.games",
+    "youtube": "https://www.youtube.com/channel/UCN8of-8Z3YfRteh6Bwz6C3g"
+   },
+   "role_zh": "泰国的独立游戏工作室",
+   "bio_zh": "Extend Interactive 又名 X10，是泰国的独立游戏开发商，作品有 A.R.E.S. Extinction Agenda、So Many Me 和 Morning Moon Village。它的 WebXR 作品 3AM Stories 在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类冠军。",
+   "why_zh": "借用泰国深夜鬼故事电台的形式，做了一款只能靠开口说话来回应的恐怖游戏。",
+   "based_zh": "泰国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jonghwa-kim",
+   "name": "Jonghwa Kim (HandMade Game)",
+   "role": "Developer of Space Maestro; publishes as HandMade Game",
+   "bio": "Jonghwa Kim first made Space Maestro as a thesis project in 2013 and has rebuilt it as a hands-first experience for Meta Quest. The new version won the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "why": "Kept one idea for more than ten years, that body movement can conduct a universe into music, until hand tracking could carry it.",
+   "links": {
+    "vimeo": "https://vimeo.com/handmadegame"
+   },
+   "role_zh": "Space Maestro 的开发者，以 HandMade Game 的名义发布作品",
+   "bio_zh": "Jonghwa Kim 在 2013 年把 Space Maestro 做成了毕业设计，如今又为 Meta Quest 把它重做成以双手为主的体验。新版本在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐冠军。",
+   "why_zh": "一个想法他守了十多年：身体的动作可以把宇宙指挥成音乐。直到手部追踪终于能把它托起来。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "newyellow",
+   "name": "Newyellow",
+   "role": "Programmer and artist in Taiwan",
+   "based": "Taiwan",
+   "bio": "Newyellow describes the work as that of a programmer with some art skill who loves creating interesting little things. FLORA: Field Lab for Other-Realm Affairs was runner-up in the gaming track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "why": "Uses rule-based generation so that the place you are standing in decides which plants and creatures you find.",
+   "links": {
+    "site": "http://newyellow.idv.tw/site/",
+    "youtube": "https://www.youtube.com/channel/UCZd0refA1yKYzxcZpR7BX1g"
+   },
+   "role_zh": "台湾的程序员兼艺术创作者",
+   "bio_zh": "Newyellow 自称是“有一点美术能力的程序员”，喜欢做有趣的小东西。FLORA: Field Lab for Other-Realm Affairs 在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类亚军。",
+   "why_zh": "用基于规则的生成，让你所在的地方来决定你会发现哪些植物和生物。",
+   "based_zh": "台湾",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "michael-walz",
+   "name": "Michael Walz",
+   "role": "Developer of Pinch Perfect, a hand-tracked rhythm game for Meta Quest",
+   "bio": "Michael Walz built Pinch Perfect for the Meta VR Start Developer Competition 2026, where it won the gaming track for new experiences. The game is a set of seven seated rhythm minigames played with small finger movements.",
+   "why": "Shrinks the rhythm game from swinging arms to the movement of a thumb, the scale that light headsets and glasses need.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCvxT0IbDU2kmMRtRsAJnSyA"
+   },
+   "role_zh": "Pinch Perfect 的开发者，这是 Meta Quest 上一款靠手部追踪玩的节奏游戏",
+   "bio_zh": "Michael Walz 为 2026 年 Meta VR Start 开发者比赛制作了 Pinch Perfect，获得新作品游戏类冠军。游戏由七个坐着玩的节奏小游戏组成，只需要手指的小动作。",
+   "why_zh": "把节奏游戏从挥动手臂缩小到拇指的动作，这正是轻便头显和眼镜需要的尺度。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "eyejack",
+   "name": "EyeJack",
+   "role": "Creative technology studio working across AR, XR, AI and digital experiences",
+   "based": "Australia",
+   "bio": "EyeJack is a creative technology studio co-founded by the artist Sutu and the creative technologist Lukasz Karluk. It began with an augmented reality app for artists and now builds installations, location-based AR and conversational AI projects; EyeJack Books was runner-up in the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "why": "Has spent years making printed pages come alive, and here keeps the book itself as the interface.",
+   "links": {
+    "site": "https://eyejackapp.com"
+   },
+   "role_zh": "创意科技工作室，业务涵盖 AR、XR、AI 和数字体验",
+   "bio_zh": "EyeJack 是由艺术家 Sutu 和创意技术人 Lukasz Karluk 共同创办的创意科技工作室。它从一款给艺术家用的增强现实应用起步，现在做装置、基于位置的 AR 和对话式 AI 项目；EyeJack Books 在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐亚军。",
+   "why_zh": "他们多年来一直在让印刷的书页活起来，这一次干脆把书本身留作界面。",
+   "based_zh": "澳大利亚",
+   "connected_to": [
+    "sutu"
+   ],
+   "discovered_via": "sutu"
+  },
+  {
+   "id": "medhue-labs",
+   "name": "MedHue Labs",
+   "role": "Developer of DeskBots, AI helpers that live on a real desk in mixed reality",
+   "bio": "MedHue Labs made DeskBots, which won the Best Accessibility Forward Experience award at the Meta VR Start Developer Competition 2026. The demo video was published by Andrew Flores.",
+   "why": "Gives each AI agent a small body and a place on the desk, so that handing out work becomes something you can see.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCWG6j4y2RySmU1-DmFpPt2w"
+   },
+   "role_zh": "DeskBots 的开发者：住在真实书桌上的混合现实 AI 小帮手",
+   "bio_zh": "MedHue Labs 制作了 DeskBots，它在 2026 年 Meta VR Start 开发者比赛中获得“最佳无障碍体验”奖。演示视频由 Andrew Flores 发布。",
+   "why_zh": "给每个 AI 智能体一个小小的身体和桌上的一块地方，把分派工作变成了看得见的事。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "arthur-fages",
+   "name": "Arthur Fages",
+   "role": "HCI researcher (IRIT, Université de Toulouse; LISN, Université Paris-Saclay)",
+   "based": "Toulouse, France",
+   "bio": "Arthur Fages studies how augmented reality can support people working together. DoubleMe, published at CHI 2026 with Caroline Appert and Olivier Chapuis of LISN (Université Paris-Saclay, CNRS, Inria), uses AR to duplicate a collaborator's displays and avatar next to one's own workspace.",
+   "why": "Asks what AR can add when people are already in the same room, and answers with copies of colleagues who are only a few steps away.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCjD94XzfNXBBUdnYfR2YgfA"
+   },
+   "role_zh": "人机交互研究者（IRIT，Université de Toulouse；LISN，Université Paris-Saclay）",
+   "bio_zh": "Arthur Fages 研究增强现实怎样帮助人们一起工作。DoubleMe 发表于 CHI 2026，与 LISN（Université Paris-Saclay、CNRS、Inria）的 Caroline Appert 和 Olivier Chapuis 合作完成，用 AR 把同事的屏幕和虚拟化身复制到自己的工位旁。",
+   "why_zh": "他问的是：人已经在同一个房间里时，AR 还能加上什么？他的回答是把几步之外的同事复制一份过来。",
+   "based_zh": "图卢兹，法国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ndreams",
+   "name": "nDreams (Studio Near Light)",
+   "role": "British developer and publisher of VR and mixed reality games",
+   "based": "Farnborough, UK",
+   "bio": "nDreams is a British group of game studios with more than twenty VR and mixed reality titles. Its Studio Near Light made Oh My Galaxy!, a hands-first physics puzzle released on Samsung Galaxy XR in December 2025 and also available on Meta Quest.",
+   "why": "Built a whole game on one gesture and documented exactly how to make letting go of a pinch feel reliable.",
+   "links": {
+    "site": "https://ndreams.com",
+    "youtube": "https://www.youtube.com/channel/UCI5twGy4kDS1xf141wZP5jg"
+   },
+   "role_zh": "英国的 VR 与混合现实游戏开发商和发行商",
+   "bio_zh": "nDreams 是英国的游戏工作室集团，已有二十多款 VR 和混合现实作品。旗下的 Studio Near Light 制作了 Oh My Galaxy!，一款以双手为主的物理解谜游戏，2025 年 12 月在 Samsung Galaxy XR 上发售，也登陆了 Meta Quest。",
+   "why_zh": "只靠一个手势撑起一整款游戏，并且把怎样让“松开捏合”变得可靠讲得清清楚楚。",
+   "based_zh": "法恩伯勒，英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "typico-games--drawn-to-fight",
+   "creator_ids": [
+    "typico-games"
+   ],
+   "title": "Drawn to Fight",
+   "year": 2026,
+   "description": "A mixed reality game for Meta Quest played entirely with bare hands at a real table. You draw a stickman fighter with a marker on real paper, show the sheet to the headset and pinch: the drawing is traced with light and comes alive. You pull the fighter up out of the paper, drop it on the table and watch it brawl with other drawings, which punch, kick and finish each other off in a splash of ink. Coins tossed from a purse on your left hand are bets on the fighter you believe in. It won the Boldest Original Concept award at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款 Meta Quest 上的混合现实游戏，全程只用双手，在真实的桌子上玩。你用马克笔在真纸上画一个火柴人拳手，把纸举给头显看，再捏一下：画被一道光描过，活了过来。你把拳手从纸里往上拉出来，放到桌上，看它和别的画打成一团：出拳、踢腿，最后在一片墨水飞溅中分出胜负。左手上的钱袋里有硬币，抛给你看好的那个拳手就是下注。它在 2026 年 Meta VR Start 开发者比赛中获得“最大胆原创概念”奖。",
+   "idea_en": "Your own drawing is the character: pinch it off the paper and it fights on your table.",
+   "idea_zh": "你自己画的画就是角色：把它从纸上捏下来，它就在你的桌上打起来。",
+   "technique": "The headset's passthrough camera likely captures the marker drawing on the sheet and traces its strokes into an animated figure (the video shows the lines being traced with light); hand tracking handles the pinch that lifts the fighter off the page and the coin toss, and the real table serves as the arena.",
+   "technique_zh": "头显的透视摄像头很可能拍下纸上的马克笔画，把笔画描成一个可以动的人形（视频里能看到线条被光描过）；把拳手从纸上提起来的捏合动作和抛硬币都靠手部追踪，真实的桌子就是擂台。",
+   "exercise_en": "Draw a stick figure on paper, photograph it with a phone, cut it out with a threshold or segmentation step and stand it up as a cutout on the table in AR (AR Foundation, WebXR or Lens Studio). Give it one animation, such as a hop or a punch, triggered by a tap. Twist: let two classmates' drawings meet on the same table and decide the winner by a property of the drawing itself, such as the amount of ink.",
+   "exercise_zh": "在纸上画一个火柴人，用手机拍下来，用阈值或分割把它抠出来，在 AR 里（AR Foundation、WebXR 或 Lens Studio）让它像纸片一样立在桌上。给它一个动作，比如跳一下或出一拳，点一下就触发。变体：让两位同学的画在同一张桌上相遇，用画本身的某个属性来决定胜负，比如用了多少墨。",
+   "interaction": [
+    "drawing-creation",
+    "tangible-object",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "hand tracking",
+    "real paper and marker"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "yj66i-V_vYY",
+    "url": "https://www.youtube.com/watch?v=yj66i-V_vYY"
+   },
+   "source_url": "https://devpost.com/software/drawn-to-fight"
+  },
+  {
+   "id": "nebulytic--holobench",
+   "creator_ids": [
+    "nebulytic"
+   ],
+   "title": "HoloBench",
+   "year": 2026,
+   "description": "A holographic workbench that appears on your real desk in passthrough on Meta Quest 3 and 3S, used with hands only. On it you assemble machines part by part with step-by-step guidance, then explode the assembly or replay the build; change eight forms by pinching one and rolling your wrist, spreading your fingers, squeezing or lifting; run a methane and liquid-oxygen rocket engine behind a glass wall by turning its valves and pulling the nozzle wider; and keep a notebook that a pen writes as you speak. It won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一张全息工作台，在 Meta Quest 3 和 3S 的透视画面里出现在你真实的书桌上，只用双手操作。你可以在上面按步骤提示把机器一个零件一个零件装起来，再把它炸开成分解图或重放装配过程；捏住八种形体中的一种，转动手腕、张开手指、握紧或抬起来改变它；在一面玻璃墙后面拧阀门、把喷管拉宽，亲手运行一台甲烷液氧火箭发动机；还有一本笔记本，你开口说话，一支笔就把话写在纸页上。它在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。",
+   "idea_en": "The workbench from science-fiction films, placed on the desk you already work at.",
+   "idea_zh": "科幻电影里的那张工作台，就摆在你本来工作的书桌上。",
+   "technique": "Built in Unity for Quest passthrough and hand tracking: the bench stays locked where you place it and menus are fixed within reach instead of following the head, the engine runs a simplified ideal-rocket model, and the notebook uses Whisper tiny speech-to-text running on the headset.",
+   "technique_zh": "用 Unity 为 Quest 的透视和手部追踪开发：工作台放好后就固定在原地，菜单固定在伸手可及的位置而不跟着头转，发动机运行的是简化的理想火箭模型，笔记本用的是在头显本机运行的 Whisper tiny 语音转文字。",
+   "exercise_en": "Anchor a small bench plane to a real table in passthrough or phone AR and build one assembly lesson on it: three to five parts that snap into place in a fixed order, with a button that explodes the assembly again. Twist: record a spoken note for each step and transcribe it on the device, so the build documents itself.",
+   "exercise_zh": "在透视头显或手机 AR 里把一小块“工作台”平面固定在真实的桌子上，在上面做一节装配课：三到五个零件按固定顺序吸附到位，再加一个按钮把装好的东西重新炸开。变体：每一步录一句口头笔记，在设备本机转成文字，让装配过程自己留下记录。",
+   "interaction": [
+    "hand-body",
+    "data-information",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "Unity",
+    "passthrough",
+    "hand tracking",
+    "Whisper speech-to-text (on device)"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "HTeLRoShSrI",
+    "url": "https://www.youtube.com/watch?v=HTeLRoShSrI"
+   },
+   "source_url": "https://nebulytic.com/apps/holobench/"
+  },
+  {
+   "id": "nicolas-reuter--holomon",
+   "creator_ids": [
+    "nicolas-reuter"
+   ],
+   "title": "Holomon",
+   "year": 2026,
+   "description": "A mixed reality trading card game for Meta Quest, built around hand interactions and played at your own table or from the couch without controllers. Virtual cards played on the real table become creatures with their own designs and attack effects; there are 24 monsters across eight elements and booster packs to open. Each match gives you 25 Lumen to spend over all its rounds, and winning two rounds takes the match. The current build is played against AI opponents. It won the Best Reason to Come Back award at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款 Meta Quest 上的混合现实集换式卡牌游戏，围绕手部交互设计，不用手柄，在自己的桌子上或沙发上玩。打到真实桌面上的虚拟卡牌会变成怪兽，各有各的造型和攻击特效；一共有八种属性的 24 只怪兽，还可以开卡包。整场对战你只有 25 点 Lumen 可用，先赢两回合的一方获胜。目前的版本是和 AI 对手对战。它在 2026 年 Meta VR Start 开发者比赛中获得“最值得再来”奖。",
+   "idea_en": "The wish behind every monster card game: the creature on the card stands up on your own table.",
+   "idea_zh": "每一款怪兽卡牌游戏背后的那个愿望：卡上的怪兽在你自己的桌上站起来。",
+   "technique": "Hand tracking on Meta Quest lets the player pick up, place and play virtual cards over a real table seen in passthrough; the table surface is likely found through scene understanding, and each played card spawns an animated creature at its position.",
+   "technique_zh": "Meta Quest 的手部追踪让玩家在透视画面里的真实桌面上拿起、摆放和打出虚拟卡牌；桌面很可能是通过场景理解找到的，每打出一张牌，就在它的位置生成一只带动画的怪兽。",
+   "exercise_en": "Print three paper cards with image markers and make each one summon a small animated creature on the table in phone AR (image tracking in AR Foundation, Lens Studio or WebXR). Give every creature one number and one element, and write the rule that decides a duel. Twist: limit the whole match to a shared budget of points, as Holomon does with its 25 Lumen, so that choosing not to play a card becomes a move.",
+   "exercise_zh": "打印三张带图像标记的纸卡，在手机 AR 里（AR Foundation、Lens Studio 或 WebXR 的图像追踪）让每张卡在桌上召唤出一只带动画的小怪兽。给每只怪兽一个数值和一种属性，写出决定对决胜负的规则。变体：像 Holomon 的 25 点 Lumen 那样，给整场对战一个总的点数预算，这样“这张牌先不出”也成了一步棋。",
+   "interaction": [
+    "game-play",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "passthrough",
+    "hand tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "ghAB8hgspXY",
+    "url": "https://www.youtube.com/watch?v=ghAB8hgspXY"
+   },
+   "source_url": "https://developers.meta.com/vr/blog/meet-the-winners-meta-vr-start-developer-competition-2026/"
+  },
+  {
+   "id": "tokinari-ishiyama--makaizo",
+   "creator_ids": [
+    "tokinari-ishiyama"
+   ],
+   "title": "Makaizo",
+   "year": 2026,
+   "description": "A mixed reality app for Meta Quest in which you describe a tool, a game or a piece of art by voice or text and then try it at once with your hands. In the demo, a ruler that measures the gap between two fingers is remixed into a two-handed tool for measuring a real book, followed by a goal in mini hockey and a floating jellyfish that reacts to touch. Creations can be shared in the Makaizo Workshop, where other people download them and remix their own copies. It was runner-up in the productivity track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款 Meta Quest 上的混合现实应用：你用语音或文字描述一件工具、一个游戏或一件艺术作品，马上就能用手试一试。演示里，一把量两根手指间距的尺子被改成了双手使用的工具，用来量一本真书；接着是迷你冰球的一次进球，还有一只一碰就有反应的漂浮水母。作品可以分享到 Makaizo Workshop，别人下载之后可以在自己的副本上再创作。它在 2026 年 Meta VR Start 开发者比赛中获得新作品效率工具类亚军。",
+   "idea_en": "Ask for a tool, hold it in your hands a moment later, and if it is not quite right, ask again.",
+   "idea_zh": "开口要一件工具，片刻之后就拿在手里；不太对，就再说一遍。",
+   "technique": "A WebXR app built with Meta's Immersive Web SDK: the OpenAI API writes JavaScript for each creation, which runs in its own sandbox that can draw shapes, respond to hand movements and play sounds. Being on the web lets newly generated code run while the app is open, and shared creations are hosted on a Cloudflare-based Workshop.",
+   "technique_zh": "这是一款用 Meta 的 Immersive Web SDK 做的 WebXR 应用：OpenAI API 为每件作品写出 JavaScript，代码在各自的沙盒里运行，沙盒里可以画形状、响应手的动作和播放声音。因为跑在网页上，新生成的代码可以在应用开着的时候直接运行；分享出来的作品放在基于 Cloudflare 的 Workshop 上。",
+   "exercise_en": "Build a WebXR page (three.js or A-Frame) with a text box that sends a request to a language model and runs the returned code inside a restricted function that may only add shapes and read hand positions. Ask it for a simple hand tool, such as a ruler between two fingertips, and test it in a headset or in phone AR. Twist: let a classmate remix your tool with one sentence and compare the two versions side by side.",
+   "exercise_zh": "做一个 WebXR 网页（three.js 或 A-Frame），里面有一个文本框，把请求发给语言模型，再把返回的代码放进一个受限的函数里运行，这个函数只允许添加形状和读取手的位置。让它做一件简单的手部工具，比如两个指尖之间的尺子，在头显或手机 AR 里试用。变体：请一位同学用一句话改造你的工具，把两个版本放在一起比较。",
+   "interaction": [
+    "drawing-creation",
+    "hand-body",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset",
+    "web"
+   ],
+   "tech": [
+    "Meta Quest",
+    "WebXR",
+    "Immersive Web SDK",
+    "OpenAI API",
+    "hand tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "mWVu4qzHlL4",
+    "url": "https://www.youtube.com/watch?v=mWVu4qzHlL4"
+   },
+   "source_url": "https://devpost.com/software/makaizo",
+   "ai_cat": "generate"
+  },
+  {
+   "id": "matthew-neuffer--page-studio",
+   "creator_ids": [
+    "matthew-neuffer"
+   ],
+   "title": "Page Studio",
+   "year": 2026,
+   "description": "A mixed reality tool for building a website at your desk on Meta Quest. You describe a site out loud to generate a first draft, move the sections of the page by hand, and see the same page live on virtual phones, tablets, laptops and monitors at their actual sizes around you as you work. It won the Best Agentic Interaction award at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款 Meta Quest 上的混合现实工具，让你坐在书桌前搭网站。你开口描述想要的网站，先生成一版草稿，再用手挪动页面的各个版块；工作的时候，同一个页面实时显示在你周围和真机一样大的虚拟手机、平板、笔记本和显示器上。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳智能体交互”奖。",
+   "idea_en": "Design a web page among life-size copies of the screens it will be seen on.",
+   "idea_zh": "在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。",
+   "technique": "Speech is transcribed and a language model likely generates the structure and content of the page; the live page is rendered on virtual devices modelled at real-world scale, and hand tracking is used to grab and reorder its sections.",
+   "technique_zh": "语音被转成文字，页面的结构和内容很可能由语言模型生成；实时的页面被渲染到按真实尺寸建模的虚拟设备上，页面的版块靠手部追踪来抓取和重新排序。",
+   "exercise_en": "Take one web page and show it in AR on three virtual screens at true physical size, a phone, a tablet and a laptop, placed on a real desk (WebXR, or browser panels on a Quest). Note what breaks at each size. Twist: add a voice command that changes one thing on all three screens at once, such as the headline or the colour theme.",
+   "exercise_zh": "选一个网页，在 AR 里把它显示在三块和实物一样大的虚拟屏幕上：手机、平板和笔记本，摆在真实的书桌上（用 WebXR，或 Quest 上的浏览器面板）。记下每种尺寸下哪里出了问题。变体：加一条语音指令，让三块屏幕上的同一样东西同时改变，比如标题或配色。",
+   "interaction": [
+    "data-information",
+    "hand-body",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "mixed reality",
+    "hand tracking",
+    "voice input",
+    "generative AI"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "Z9LJQmyo1YY",
+    "url": "https://www.youtube.com/watch?v=Z9LJQmyo1YY"
+   },
+   "source_url": "https://devpost.com/software/page-studio",
+   "ai_cat": "cocreate"
+  },
+  {
+   "id": "matthew-neuffer--sneak-a-snack",
+   "creator_ids": [
+    "matthew-neuffer"
+   ],
+   "title": "Sneak-A-Snack",
+   "year": 2026,
+   "description": "A two-player VR camp game in which hand shadows are the only way to communicate. One camper casts shadows with their hands on the wall of the tent, and the other reads them to grab the right snacks; both have to stay quiet so they are not caught. It was an entry to the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款双人 VR 露营游戏，手影是唯一的交流方式。一位露营者用手在帐篷壁上投出影子，另一位看影子猜意思，去拿对的零食；两个人都得保持安静，免得被抓到。这是 2026 年 Meta VR Start 开发者比赛的参赛作品。",
+   "idea_en": "Take away speech and leave only hand shadows: the shadow becomes a language two people have to invent together.",
+   "idea_zh": "拿走语言，只留下手影：影子成了两个人必须一起发明的语言。",
+   "technique": "Each player's tracked hand skeleton is sent over the network and rendered as a shadow on the tent wall, likely by projecting the hand mesh from a virtual lamp; the game checks which snack the second player grabs.",
+   "technique_zh": "每位玩家被追踪到的手部骨架通过网络传给对方，在帐篷壁上渲染成影子，很可能是用一盏虚拟的灯把手的网格投影上去；游戏再判断第二位玩家拿的是哪种零食。",
+   "exercise_en": "Play the game for real first: hang a sheet, put a lamp behind it and let one student describe five objects to another using hand shadows only. Then rebuild it with hand tracking in WebXR, Lens Studio or on a Quest, drawing the tracked hand as a flat black shape on a virtual wall. Twist: in AR, cast the virtual hand shadow onto a real wall of the classroom, so people without a headset can also guess through a phone.",
+   "exercise_zh": "先玩一次真的：挂一块床单，后面放一盏灯，让一位同学只用手影向另一位描述五样东西。然后用手部追踪重做一遍（WebXR、Lens Studio 或 Quest），把追踪到的手画成虚拟墙面上的一块黑色剪影。变体：在 AR 里把虚拟的手影投到教室真实的墙上，让没戴头显的人也能透过手机一起猜。",
+   "interaction": [
+    "hand-body",
+    "multiplayer-social",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "multiplayer networking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "CUzi74dLO7Q",
+    "url": "https://www.youtube.com/watch?v=CUzi74dLO7Q"
+   },
+   "source_url": "https://www.youtube.com/watch?v=CUzi74dLO7Q"
+  },
+  {
+   "id": "vincent-bessot--cutout-animator",
+   "creator_ids": [
+    "vincent-bessot"
+   ],
+   "title": "Cutout Animator",
+   "year": 2026,
+   "description": "A stop-motion studio for bare hands on Meta Quest 3 and 3S. You sit at an animation table where everything is paper: puppets held together by brass fasteners, backgrounds, hundreds of cut-outs and ones you draw yourself. You move the paper with your fingers, tap a red bar to take a picture and repeat; a faint outline of the previous frame helps line up the next move, and the finished cartoon plays on the studio's monitor. A voiced lesson with two golden hands shows the first steps. It won the productivity track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "Meta Quest 3 和 3S 上一间只用双手的定格动画工作室。你坐在一张动画拍摄台前，台上的一切都是纸做的：用铜质两脚钉连起关节的纸偶、背景、几百种剪纸，还有你自己画的。你用手指挪动纸片，点一下红色的横条拍一张，再挪、再拍；上一帧淡淡的轮廓帮你对准下一步，拍好的动画在工作室的监视器上播放。一段带配音的教学用一双金色的手示范最初的几步。它在 2026 年 Meta VR Start 开发者比赛中获得新作品效率工具类冠军。",
+   "idea_en": "Paper cutout animation with nothing to learn: move the paper, tap, move it again.",
+   "idea_zh": "不用学就会的剪纸动画：挪一下纸，点一下，再挪一下。",
+   "technique": "Hand tracking drives direct manipulation of jointed paper puppets pinned at virtual brass fasteners; each tap on the red bar stores the current pose as a frame, an onion-skin outline of the previous frame is drawn under the puppet, and the frames play back in order. Everything sits within arm's reach, with no pointing and no menus.",
+   "technique_zh": "手部追踪让人直接摆弄用虚拟两脚钉固定关节的纸偶；每点一下红色横条，当前的姿势就存成一帧，上一帧的轮廓以洋葱皮的方式画在纸偶下面，各帧再按顺序播放。所有东西都在伸手可及的范围内，不用远距离指点，也没有菜单。",
+   "exercise_en": "Cut a jointed paper puppet, fix its joints with brass fasteners and shoot a twelve-frame walk with a phone on a stand, using a stop-motion app with onion skin. Then rebuild the same loop in AR with a virtual puppet on a real table. Twist: compare the two films and list what the real paper gave you that the virtual one did not, and the reverse.",
+   "exercise_zh": "剪一个有关节的纸偶，用两脚钉固定关节，把手机架在支架上，用带洋葱皮功能的定格动画应用拍一段十二帧的走路。然后在 AR 里用真实桌面上的虚拟纸偶把同一段循环重做一遍。变体：比较两段影片，列出真纸给了你而虚拟纸偶没有的东西，再反过来列一遍。",
+   "interaction": [
+    "drawing-creation",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "stop motion",
+    "onion skinning"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "6zeFKrSPSs8",
+    "url": "https://www.youtube.com/watch?v=6zeFKrSPSs8"
+   },
+   "source_url": "https://devpost.com/software/cutout-animator"
+  },
+  {
+   "id": "mamy-dev--woodland-stories",
+   "creator_ids": [
+    "mamy-dev"
+   ],
+   "title": "Woodland Stories",
+   "year": 2026,
+   "description": "Five storybooks on a shelf, told with your hands on Meta Quest, seated and without controllers. In each book the reader's hands take part in the telling: one hand becomes a sock-puppet fox, missing pictures are painted in and come to life, and a tiny paper island held on the palm can be tipped to pour a puddle off its edge. It was runner-up in the entertainment track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "书架上的五本故事书，在 Meta Quest 上坐着用双手来讲，不需要手柄。每本书里，读者的手都要参与讲述：一只手变成袜子布偶狐狸，缺掉的图画由你画上去，画完就活过来，托在掌心的一座小小纸岛可以倾斜，把一汪水从边上倒下去。它在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类亚军。",
+   "idea_en": "A picture book that needs your hands to finish each page.",
+   "idea_zh": "一本每一页都要靠你的手才能讲完的绘本。",
+   "technique": "Hand tracking maps the pose of the hand onto a puppet character (likely opening and closing the fingers to move its mouth), uses fingertip strokes for painting, and reads the tilt of the palm to drive a small physics scene resting on it.",
+   "technique_zh": "手部追踪把手的姿势映射到布偶角色上（很可能是手指的开合带动它的嘴），用指尖的笔画来画画，并读取手掌的倾斜来驱动托在掌上的一小块物理场景。",
+   "exercise_en": "Write a four-page picture story in which each page asks the reader for one hand action: be a puppet, draw the missing object, hold something steady, tip it over. Prototype one page with hand tracking in Lens Studio, WebXR or on a Quest. Twist: give the same page to two readers at once, so that one holds the world and the other acts in it.",
+   "exercise_zh": "写一个四页的图画故事，每一页都请读者做一个手的动作：当布偶、画出缺的那样东西、把某样东西端稳、把它倒掉。用手部追踪（Lens Studio、WebXR 或 Quest）做出其中一页的原型。变体：把同一页同时交给两位读者，一个人托着这个世界，另一个人在里面表演。",
+   "interaction": [
+    "hand-body",
+    "drawing-creation"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "B1uO74OQmlw",
+    "url": "https://www.youtube.com/watch?v=B1uO74OQmlw"
+   },
+   "source_url": "https://devpost.com/software/woodland-stories"
+  },
+  {
+   "id": "matt-foreman--spectrance",
+   "creator_ids": [
+    "matt-foreman"
+   ],
+   "title": "Spectrance",
+   "year": 2026,
+   "description": "A sensory particle sandbox for Meta Quest played with bare hands. Thousands of coloured particles float in a box in midair, in passthrough or in a virtual room. A fist forms a black hole that attracts them, a quickly opened hand repels them, and in Sculpt Mode they can be shaped like clay. The particles pulse to music, colour modes show flow, heat, speed or collisions, and the box itself can be grabbed, resized or shaken like a snow globe. It was a Judge's Choice at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "Meta Quest 上一个用空手玩的感官粒子沙盒。几千个彩色粒子漂浮在半空中的一个盒子里，背景可以是透视画面，也可以是虚拟房间。握拳会形成一个黑洞把粒子吸过来，手猛地张开会把它们推开，在 Sculpt Mode 里还能像捏黏土一样给它们塑形。粒子随音乐脉动，几种配色模式分别显示流动、温度、速度或碰撞，盒子本身也可以抓起来、缩放，或者像雪花玻璃球那样摇一摇。它在 2026 年 Meta VR Start 开发者比赛中获得评委选择奖。",
+   "idea_en": "Give a particle simulation two verbs, a fist and an open hand, and it becomes a toy.",
+   "idea_zh": "给粒子模拟两个动词，握拳和张开手，它就成了玩具。",
+   "technique": "A real-time particle simulation with adjustable inter-particle forces and thermal jitter: hand tracking turns a fist into an attractor and an opening hand into a repelling impulse, particle colour is mapped to velocity, temperature or collisions, and the beat of the music drives a pulse. Implementation details are not published.",
+   "technique_zh": "一个实时粒子模拟，粒子之间的作用力和热抖动都可以调：手部追踪把握拳变成吸引源，把张开的手变成一次排斥的冲量，粒子的颜色对应速度、温度或碰撞，音乐的节拍驱动脉动。具体实现没有公开。",
+   "exercise_en": "Build a particle system of a few thousand points in Unity VFX Graph, TouchDesigner or three.js and connect two hand poses to two forces: a closed fist attracts, an open hand repels. Show it over the camera image or in passthrough. Twist: colour each particle by its speed, so the motion of the hand can be read from the colours alone.",
+   "exercise_zh": "用 Unity VFX Graph、TouchDesigner 或 three.js 做一个几千个点的粒子系统，把两种手势接到两种力上：握拳吸引，张开手排斥。把它叠在摄像头画面或透视画面上。变体：按速度给每个粒子上色，这样只看颜色就能读出手是怎么动的。",
+   "interaction": [
+    "hand-body",
+    "perception-art",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "passthrough",
+    "particle simulation",
+    "music reactivity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "NY18suYzHq8",
+    "url": "https://www.youtube.com/watch?v=NY18suYzHq8"
+   },
+   "source_url": "https://www.spectrance.app"
+  },
+  {
+   "id": "extend-interactive--3am-stories",
+   "creator_ids": [
+    "extend-interactive"
+   ],
+   "title": "3AM Stories",
+   "year": 2026,
+   "description": "A voice-first horror radio show for Meta Quest that runs in the browser. On your first night as a late-night DJ you work a broadcast console with bare hands and answer every caller out loud with your real voice. There are no dialogue menus, the line must not go quiet, and what you say changes how the night ends. It is inspired by Thai call-in ghost-story radio and won the entertainment track for new experiences at the Meta VR Start Developer Competition 2026. It is a VR piece, included here for its use of voice.",
+   "description_zh": "一档以语音为主的恐怖电台节目，在 Meta Quest 的浏览器里运行。你第一晚当深夜 DJ，空手操作播音台，用自己真实的声音回答每一位来电听众。没有对话选项菜单，电话那头不能冷场，你说的话会改变这一夜的结局。灵感来自泰国听众打电话讲鬼故事的电台节目，它在 2026 年 Meta VR Start 开发者比赛中获得新作品娱乐类冠军。这是一件 VR 作品，因为它对语音的用法而收录。",
+   "idea_en": "Replace the dialogue menu with your own voice: the story only continues while you keep talking.",
+   "idea_zh": "用你自己的声音取代对话菜单：只有你一直说下去，故事才会继续。",
+   "technique": "Built with Three.js and WebXR: hand tracking operates the faders and buttons of the console, and Wit.ai speech recognition turns the player's spoken answers into the input that steers each call.",
+   "technique_zh": "用 Three.js 和 WebXR 开发：播音台上的推子和按钮靠手部追踪操作，Wit.ai 语音识别把玩家说出的回答变成推动每通电话走向的输入。",
+   "exercise_en": "Write a two-minute phone call with three branching points and build it as a web page that listens with the Web Speech API: the caller's next line depends on a keyword in what you say, and silence longer than five seconds is itself a choice. Add one physical control in AR or WebXR, such as a fader that must stay up while you speak. Twist: let the caller remember one thing you said and bring it back at the end.",
+   "exercise_zh": "写一通两分钟的电话，里面有三个分支点，做成一个用 Web Speech API 听你说话的网页：来电者的下一句取决于你话里的某个关键词，沉默超过五秒本身也算一种选择。再在 AR 或 WebXR 里加一个实体感的控件，比如说话时必须一直推上去的推子。变体：让来电者记住你说过的一件事，在结尾再提起来。",
+   "interaction": [
+    "voice-sound",
+    "hand-body"
+   ],
+   "platform": [
+    "headset",
+    "web"
+   ],
+   "tech": [
+    "Meta Quest",
+    "WebXR",
+    "Three.js",
+    "hand tracking",
+    "Wit.ai speech recognition"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "rImwgm1uujk",
+    "url": "https://www.youtube.com/watch?v=rImwgm1uujk"
+   },
+   "source_url": "https://3amxr.x10.games/"
+  },
+  {
+   "id": "jonghwa-kim--space-maestro",
+   "creator_ids": [
+    "jonghwa-kim"
+   ],
+   "title": "Space Maestro",
+   "year": 2026,
+   "description": "A hands-first music experience in development for Meta Quest 3, rebuilt from a thesis project of 2013. You gather clouds of gas with your hands until they form stars, then brush your hands against the stars to hear musical phrases, which build into a soundscape and a galaxy of your own. It won the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一件以双手为主的音乐体验，正在为 Meta Quest 3 开发，由 2013 年的一个毕业设计重做而来。你用手把一团团气体聚拢，直到它们变成恒星，再用手拂过这些恒星，听到一段段乐句，它们渐渐汇成一片属于你自己的声景和星系。它在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐冠军。",
+   "idea_en": "Conduct a universe: stardust becomes stars, and stars become music.",
+   "idea_zh": "指挥一个宇宙：星尘变成恒星，恒星变成音乐。",
+   "technique": "Hand tracking on Quest moves a particle field of gas; when enough has been gathered a star forms, and each star likely holds a musical phrase that plays when a hand passes through it. Implementation details are not published.",
+   "technique_zh": "Quest 的手部追踪推动一片由粒子组成的气体；聚拢得足够多时就生成一颗恒星，每颗恒星很可能带着一段乐句，手穿过它时播放。具体实现没有公开。",
+   "exercise_en": "Place ten glowing spheres in the room in AR, each holding one short musical phrase in the same key, and play a phrase when a tracked hand touches its sphere. Perform a one-minute piece by walking and reaching. Twist: make the performer create each sphere first with a gathering gesture, so that composing and playing become the same movement.",
+   "exercise_zh": "在 AR 里往房间里放十个发光的球，每个球带一段同一调性的短乐句，被追踪到的手碰到哪个球，就播放哪一段。边走边伸手，演一段一分钟的曲子。变体：让表演者先用一个聚拢的手势把每个球造出来，这样作曲和演奏就成了同一个动作。",
+   "interaction": [
+    "voice-sound",
+    "hand-body",
+    "performance-stage"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "generative music"
+   ],
+   "video": {
+    "platform": "vimeo",
+    "id": "1248094693",
+    "url": "https://vimeo.com/1248094693"
+   },
+   "source_url": "https://devpost.com/software/space-maestro"
+  },
+  {
+   "id": "newyellow--flora-field-lab",
+   "creator_ids": [
+    "newyellow"
+   ],
+   "title": "FLORA: Field Lab for Other-Realm Affairs",
+   "year": 2026,
+   "description": "A hands-first game for Meta Quest in which you scan your real surroundings for seeds and creatures, then bring what you find back to a lab to grow a miniature ecosystem. Different places yield different discoveries, and the plants and creatures are generated from rules instead of being drawn one by one. It was runner-up in the gaming track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一款 Meta Quest 上以双手为主的游戏：你在真实的周围环境里扫描，寻找种子和生物，再把找到的东西带回实验室，养出一个微缩的生态系统。不同的地方会有不同的发现，植物和生物是按规则生成的，而不是一只一只画出来的。它在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类亚军。",
+   "idea_en": "Your surroundings are the seed bank: where you look decides what grows.",
+   "idea_zh": "你周围的环境就是种子库：你往哪里看，决定了会长出什么。",
+   "technique": "Likely samples the real environment through the headset's passthrough camera or scene data and feeds the result into rule-based procedural generators that build each plant and creature; the published description confirms the rule-based generation but not how the scan works.",
+   "technique_zh": "很可能通过头显的透视摄像头或场景数据对真实环境采样，再把结果交给基于规则的程序化生成器，由它生成每一株植物和每一只生物；公开的介绍确认了按规则生成这一点，但没有说明扫描是怎么做的。",
+   "exercise_en": "Write a small rule-based plant generator (an L-system in p5.js, Unity or Lens Studio) whose parameters come from a photo: average colour sets the hue, brightness sets the height, edge density sets the branching. Photograph five places and grow one plant from each on a table in AR. Twist: let two plants from different places cross, each child taking half its parameters from each parent.",
+   "exercise_zh": "写一个基于规则的小型植物生成器（用 p5.js、Unity 或 Lens Studio 做一个 L-system），参数来自一张照片：平均颜色决定色相，亮度决定高度，边缘的密度决定分枝。拍五个地方，在 AR 里的桌面上用每张照片各长出一株植物。变体：让来自不同地方的两株植物杂交，后代的参数一半来自一方，一半来自另一方。",
+   "interaction": [
+    "spatial-mapping",
+    "game-play",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "procedural generation"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "QFiDixkZics",
+    "url": "https://www.youtube.com/watch?v=QFiDixkZics"
+   },
+   "source_url": "https://devpost.com/software/flora-field-lab-for-other-realm-affairs"
+  },
+  {
+   "id": "michael-walz--pinch-perfect",
+   "creator_ids": [
+    "michael-walz"
+   ],
+   "title": "Pinch Perfect",
+   "year": 2026,
+   "description": "Seven rhythm minigames for Meta Quest that turn small hand movements into musical actions, played while seated. You scratch a tiny record with your thumb, pop bubbles and bring a sock puppet to life, flicking, tapping, pinching and singing your way through several worlds to original songs. It won the gaming track for new experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "Meta Quest 上的七个节奏小游戏，把手上的小动作变成音乐动作，坐着就能玩。你用拇指搓一张小小的唱片、戳破泡泡、让一只袜子布偶活起来，靠弹、点、捏和唱，伴着原创歌曲穿过好几个世界。它在 2026 年 Meta VR Start 开发者比赛中获得新作品游戏类冠军。",
+   "idea_en": "A rhythm game scaled down to the fingers: each song is played with one tiny gesture.",
+   "idea_zh": "缩小到手指上的节奏游戏：每首歌只用一个小小的手势来演奏。",
+   "technique": "Hand tracking on Quest detects fine finger gestures, likely pinches and thumb swipes against the index finger, and scores their timing against the beat of each song; the singing parts likely use the level of the microphone.",
+   "technique_zh": "Quest 的手部追踪识别手指的细小动作，很可能是捏合以及拇指在食指上的滑动，并按每首歌的节拍给动作的时机打分；唱歌的部分很可能用的是麦克风的音量。",
+   "exercise_en": "Pick one finger gesture that hand tracking recognises reliably, such as a pinch or a thumb swipe, and build a thirty-second rhythm game around it: targets arrive on the beat and the gesture must land inside a time window. Twist: design a second minigame for the same song with a different small gesture, and test which one players can still do with the hand resting on their lap.",
+   "exercise_zh": "选一个手部追踪能稳定识别的手指动作，比如捏合或拇指滑动，围绕它做一个三十秒的节奏游戏：目标踩着节拍到来，手势必须落在一个时间窗口里。变体：为同一首歌再设计一个用另一种小手势的小游戏，测试哪一个在手搁在腿上时也做得出来。",
+   "interaction": [
+    "hand-body",
+    "voice-sound",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "rhythm game"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "hnJuMvT30Zc",
+    "url": "https://www.youtube.com/watch?v=hnJuMvT30Zc"
+   },
+   "source_url": "https://devpost.com/software/pinch-perfect"
+  },
+  {
+   "id": "eyejack--eyejack-books",
+   "creator_ids": [
+    "eyejack"
+   ],
+   "title": "EyeJack Books",
+   "year": 2026,
+   "description": "A reading experience for Meta Quest built around an early edition of Jules Verne's Twenty Thousand Leagues Under the Sea. You pick up the book and turn its pages by hand; narration follows the original text, the illustrations unfold in the space around you, and you can ask questions about the story out loud. It was runner-up in the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "Meta Quest 上的一种阅读体验，围绕 Jules Verne《海底两万里》的一个早期版本展开。你把书拿起来，用手一页页翻；旁白照着原文朗读，插图在你周围的空间里展开，你还可以开口就故事提问。它在 2026 年 Meta VR Start 开发者比赛中获得改编类娱乐亚军。",
+   "idea_en": "Keep the book as the interface: the pages are turned by hand, and the story spills out of them.",
+   "idea_zh": "让书本身继续当界面：书页用手翻，故事从书页里漫出来。",
+   "technique": "Hand tracking drives a virtual book with pages that can be turned; each page triggers narration of the original text and animated scenes based on the edition's illustrations, and spoken questions are likely answered by a conversational AI model grounded in the text of the novel.",
+   "technique_zh": "手部追踪驱动一本可以翻页的虚拟书；每翻到一页，就触发原文的旁白和根据该版本插图制作的动画场景，开口提出的问题很可能由一个以小说原文为依据的对话式 AI 模型来回答。",
+   "exercise_en": "Choose one illustrated page of a public-domain book and build it as an AR spread: when the page is open, one illustration lifts off the paper as layered cut-outs and a recorded voice reads the paragraph (image tracking on a printed page works well). Twist: add one question the reader can ask aloud, and answer it from the text of that page only.",
+   "exercise_zh": "从一本公版书里选一页带插图的，做成一个 AR 跨页：翻到这一页时，一幅插图以分层剪纸的样子从纸面上升起来，录好的声音朗读这一段（对打印出来的书页做图像追踪就很好用）。变体：加一个读者可以开口问的问题，只根据这一页的文字来回答。",
+   "interaction": [
+    "hand-body",
+    "voice-sound",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "hand tracking",
+    "voice questions",
+    "narration"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "jOIa3IkgerE",
+    "url": "https://www.youtube.com/watch?v=jOIa3IkgerE"
+   },
+   "source_url": "https://devpost.com/software/eyejack-books"
+  },
+  {
+   "id": "medhue-labs--deskbots",
+   "creator_ids": [
+    "medhue-labs"
+   ],
+   "title": "DeskBots",
+   "year": 2026,
+   "description": "A team of AI helpers that stand on your real desk as little characters, seen in mixed reality on Meta Quest. You talk to them to hand out tasks, watch their work take shape in front of you, and arrange their tools and displays within reach. It won the Best Accessibility Forward Experience award at the Meta VR Start Developer Competition 2026.",
+   "description_zh": "一队 AI 小帮手，以小角色的样子站在你真实的书桌上，通过 Meta Quest 的混合现实看到。你对它们说话来分派任务，看着它们的工作成果在眼前一点点成形，并把它们的工具和显示屏摆在伸手可及的地方。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳无障碍体验”奖。",
+   "idea_en": "Give each AI agent a body and a place on the desk, and delegating work looks like running a tiny team.",
+   "idea_zh": "给每个 AI 智能体一个身体和桌上的一个位置，分派工作就像在带一支小小的团队。",
+   "technique": "Likely transcribes the user's speech and sends each task to a language-model agent that is represented by an animated character anchored to the desk in passthrough, with the output shown on small virtual displays that can be moved by hand. Implementation details are not published.",
+   "technique_zh": "很可能是把用户说的话转成文字，再把每项任务交给一个语言模型智能体，每个智能体由一个固定在透视画面里书桌上的动画角色来代表，结果显示在可以用手挪动的小虚拟屏幕上。具体实现没有公开。",
+   "exercise_en": "Put three small characters on a real desk in AR and give each one a job handled by a language model: one summarises, one drafts, one checks. Speak a task, show which character took it, and display the result on a card beside that character. Twist: make the characters visibly pass work to one another, so you can see where a task is stuck.",
+   "exercise_zh": "在 AR 里往真实的书桌上放三个小角色，每个角色负责一件由语言模型完成的事：一个做摘要，一个写草稿，一个做检查。说出一项任务，显示是哪个角色接了它，并把结果显示在这个角色旁边的卡片上。变体：让角色之间看得见地互相交接工作，这样你能看出任务卡在了哪里。",
+   "interaction": [
+    "voice-sound",
+    "data-information",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "mixed reality",
+    "voice input",
+    "AI agents"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "j8OfZuvWNLc",
+    "url": "https://www.youtube.com/watch?v=j8OfZuvWNLc"
+   },
+   "source_url": "https://devpost.com/software/deskbots",
+   "ai_cat": "agent"
+  },
+  {
+   "id": "arthur-fages--doubleme",
+   "creator_ids": [
+    "arthur-fages"
+   ],
+   "title": "DoubleMe: Local Blending in Multi-Display Environments with AR",
+   "year": 2026,
+   "description": "A research system by Arthur Fages, Caroline Appert and Olivier Chapuis for people who work side by side at separate display setups. Each person keeps the layout of their own physical workspace, and augmented reality adds a virtual duplicate of the collaborator's workspace, both their displays and their avatar, which can be placed nearby. One person can thus join the other's workspace without leaving their own. Two experiments studied how the avatar's appearance and interaction affect comfort, and whether duplicates help with collaborative tasks compared with a traditional co-located setup. Presented at CHI 2026.",
+   "description_zh": "Arthur Fages、Caroline Appert 和 Olivier Chapuis 的一个研究系统，面向各自守着一套屏幕、并排工作的人。每个人保留自己真实工位的布局，增强现实再加上同事工位的一份虚拟副本，包括对方的屏幕和虚拟化身，可以摆在自己旁边。这样，一个人不用离开自己的位置，就能加入另一个人的工位。两项实验分别研究了化身的外观和交互怎样影响舒适度，以及和传统的同处一室相比，副本是否有助于完成协作任务。论文发表于 CHI 2026。",
+   "idea_en": "Instead of walking over to a colleague's screen, bring a copy of the colleague and the screen to you.",
+   "idea_zh": "不必走到同事的屏幕前，而是把同事和屏幕复制一份带到你身边。",
+   "technique": "AR headsets render a live copy of the collaborator's displays together with an avatar that reproduces the collaborator's movements in front of them; the copy is placed next to the user's own physical screens, so a gesture made at the original displays can be read at the duplicate.",
+   "technique_zh": "AR 头显渲染出同事屏幕的实时副本，以及一个在这些屏幕前重现同事动作的虚拟化身；副本摆在用户自己的实体屏幕旁边，于是对方在原屏幕前做的手势，在副本上就能看懂。",
+   "exercise_en": "Mirror a classmate's laptop screen into an AR panel beside your own desk (a screen-share stream on a quad in WebXR or on a Quest), and add a simple avatar, a head and one hand, that follows their pose relative to their screen. Solve a shared task without leaving your seats. Twist: try three avatar styles, from a full body to a floating cursor, and ask which one feels most comfortable so close to you.",
+   "exercise_zh": "把一位同学的笔记本屏幕镜像到你自己桌边的一块 AR 面板上（在 WebXR 或 Quest 里把屏幕共享的视频流贴到一个平面上），再加一个简单的化身：一个头和一只手，按对方相对于自己屏幕的姿势来动。两个人都不离开座位，一起完成一项任务。变体：试三种化身样式，从全身到一个漂浮的光标，问问哪一种离你这么近时最让人舒服。",
+   "interaction": [
+    "multiplayer-social",
+    "data-information"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "AR headset",
+    "multi-display environment",
+    "avatars",
+    "co-located collaboration"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "j-p_r40Scu0",
+    "url": "https://www.youtube.com/watch?v=j-p_r40Scu0"
+   },
+   "source_url": "https://doi.org/10.1145/3772318.3791000"
+  },
+  {
+   "id": "ndreams--oh-my-galaxy",
+   "creator_ids": [
+    "ndreams"
+   ],
+   "title": "Oh My Galaxy!",
+   "year": 2025,
+   "description": "An arcade physics puzzle in mixed reality in which a small galaxy fills the room around you. You pinch an asteroid, pull back and release it like an elastic band, lining up shots around planets and gravity wells; a live trajectory line shows the arc as you pull. The play volume can be resized by grabbing a corner, and the game can be played seated with elbows supported, in passthrough or in full VR. It was released on Samsung Galaxy XR in December 2025 and is also on Meta Quest; in December 2026 Meta published a developer story on how it was made.",
+   "description_zh": "一款混合现实里的街机式物理解谜游戏，一个小小的星系铺满你周围的房间。你捏住一颗小行星，向后拉，再像弹橡皮筋那样松手，让它绕过行星和引力井命中目标；拉的时候，一条实时的轨迹线显示这一发会走的弧线。抓住一个角就能缩放游戏空间，可以坐着、手肘有支撑地玩，用透视画面或完全的 VR 都行。游戏 2025 年 12 月在 Samsung Galaxy XR 上发售，也登陆了 Meta Quest；2026 年 12 月，Meta 发布了一篇讲它如何做出来的开发者故事。",
+   "idea_en": "One familiar gesture, flinging an elastic band, carries a whole game once gravity gives it something to master.",
+   "idea_zh": "一个人人都熟悉的动作，弹橡皮筋，一旦有了引力这个需要琢磨的东西，就能撑起一整款游戏。",
+   "technique": "A pinch starts at about 90% pinch strength and releases at about 20%, each change confirmed over several frames, with a grace period for tracking dropouts and fingertip positions estimated from the wrist when hidden. The simulation runs in a separate Unity physics scene so the visible galaxy can be resized to fit any room, on an input layer shared across OpenXR devices.",
+   "technique_zh": "捏合强度到约 90% 算开始捏，降到约 20% 算松开，每次变化都要连续几帧确认；追踪短暂丢失时有一段宽限时间，指尖被挡住时用手腕来估算它的位置。模拟运行在一个独立的 Unity 物理场景里，所以看得见的星系可以缩放到适合任何房间；输入层在各种 OpenXR 设备之间共用。",
+   "exercise_en": "Build a pinch, pull and release slingshot with hand tracking (Unity XR Hands, WebXR or Lens Studio): show a trajectory line while pulling and launch on release. Add hysteresis, two different thresholds for starting and ending the pinch, and count how many accidental shots it removes. Twist: add one planet with gravity and make the target reachable only by a curved shot.",
+   "exercise_zh": "用手部追踪做一个“捏住、拉开、松手”的弹弓（Unity XR Hands、WebXR 或 Lens Studio）：拉的时候显示轨迹线，松手时发射。加上迟滞，也就是开始捏和结束捏用两个不同的阈值，数一数它消除了多少次误发。变体：加一颗有引力的行星，让目标只有靠弧线才打得到。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Samsung Galaxy XR",
+    "Meta Quest",
+    "Unity",
+    "OpenXR",
+    "hand tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "AU37YjKZ9bg",
+    "url": "https://www.youtube.com/watch?v=AU37YjKZ9bg"
+   },
+   "source_url": "https://developers.meta.com/vr/discover/success-stories/ndreams/"
+  },
+  {
+   "id": "takashi-yoshinaga--lift-a-cup-unlock-the-music",
+   "creator_ids": [
+    "takashi-yoshinaga"
+   ],
+   "title": "Lift a Cup, Unlock the Music",
+   "year": 2026,
+   "description": "A personal AR experiment for Meta Quest 3 with four ordinary paper cups on a table. Lifting the first cup lights up a tiny snowy town; the second starts the drums, the third adds a guitar and the fourth a glockenspiel, and when all four are lifted two cats at a keyboard celebrate. Putting the cups back makes the little world fall silent again step by step. There are no markers and no electronics inside the cups.",
+   "description_zh": "一个为 Meta Quest 3 做的个人 AR 实验，桌上放着四只普通的纸杯。拿起第一只，一座小小的雪中小镇亮了起来；第二只让鼓点响起，第三只加进吉他，第四只加进钟琴，四只全部拿起时，守在键盘旁的两只猫庆祝起来。把杯子一只只放回去，这个小世界又一步步安静下来。杯子上没有标记，里面也没有任何电子元件。",
+   "idea_en": "A paper cup is a switch: lift it, and one more part of a tiny world and its music is uncovered.",
+   "idea_zh": "纸杯就是开关：拿起来，一个小世界和它的音乐就又露出一部分。",
+   "technique": "Built in Unity with the Meta Quest 3 Depth API: with no markers and nothing inside the cups, the app likely compares the live depth at each cup's position with the bare table to tell whether the cup is still there, and switches the scene and the music layer for that spot.",
+   "technique_zh": "用 Unity 和 Meta Quest 3 的 Depth API 开发：杯子上没有标记，里面也没有任何东西，应用很可能是把每只杯子所在位置的实时深度和空桌面作比较，判断杯子还在不在，再切换那个位置的场景和音乐声部。",
+   "exercise_en": "Put three cups on fixed spots on a table and detect whether each one is present, using the Quest Depth API, a phone's LiDAR depth or simply a colour check from an overhead webcam. Give each cup one layer of a looping song and one part of a small scene. Twist: make the order of lifting matter, so the same three cups can play different arrangements.",
+   "exercise_zh": "把三只杯子放在桌上固定的位置，检测每只杯子在不在：可以用 Quest 的 Depth API、手机的 LiDAR 深度，或者干脆用头顶的网络摄像头检查颜色。给每只杯子配一首循环歌曲的一个声部和一个小场景的一部分。变体：让拿起的顺序也起作用，这样同样三只杯子能奏出不同的编排。",
+   "interaction": [
+    "tangible-object",
+    "voice-sound",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "Unity",
+    "Depth API",
+    "paper cups"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "A5LWSwfn7JQ",
+    "url": "https://www.youtube.com/watch?v=A5LWSwfn7JQ"
+   },
+   "source_url": "https://www.youtube.com/watch?v=A5LWSwfn7JQ"
+  },
+  {
+   "id": "greg-madison--miles-away-virtual-neon",
+   "creator_ids": [
+    "greg-madison"
+   ],
+   "title": "Miles Away: virtual neon on real hands",
+   "year": 2026,
+   "description": "Miles Away is a road trip with no destination for Apple Vision Pro: you sit in a car and ride through ten landscapes, each tunnel leading somewhere new, with the sound of rain on the roof. In this clip the real hand seen through the headset, and the empty seat behind it, change colour as the car passes each neon sign, because light from the virtual city tints the headset's view of the hands in real time.",
+   "description_zh": "Miles Away 是 Apple Vision Pro 上一趟没有目的地的公路旅行：你坐在车里，驶过十种风景，每穿过一条隧道就到一个新的地方，车顶上是雨声。这段视频里，透过头显看到的真手，还有它后面的空座位，都随着车经过一块块霓虹招牌而变色，因为虚拟城市的光在实时给头显画面里的双手染色。",
+   "idea_en": "Let the light of the virtual world fall on your real hands, and you believe you are sitting inside it.",
+   "idea_zh": "让虚拟世界的光落在你真实的手上，你就相信自己坐在那个世界里面。",
+   "technique": "The colour and intensity of nearby virtual light sources are sampled every frame and applied as a tint to the passthrough image of the user's hands, likely through the hand matte that visionOS provides, so real skin appears lit by virtual neon.",
+   "technique_zh": "每一帧都对附近虚拟光源的颜色和强度采样，把它作为色调叠加到透视画面里用户的双手上，很可能用的是 visionOS 提供的手部遮罩，于是真实的皮肤看起来像被虚拟霓虹照亮了。",
+   "exercise_en": "In a headset or phone AR scene, place one moving coloured light and tint the camera image of your hand (segmented with hand tracking or a body mask) with the colour of the light as it passes. Compare the scene with and without the tint. Twist: add a second light in another colour and blend the two by distance, so the hand shows where each light is.",
+   "exercise_zh": "在头显或手机 AR 的场景里放一盏会移动的彩色灯，当它经过时，用灯的颜色给摄像头画面里你的手染色（手用手部追踪或人体遮罩分割出来）。比较有染色和没有染色时的感觉。变体：再加一盏另一种颜色的灯，按距离把两种颜色混合，让手显示出每盏灯在哪里。",
+   "interaction": [
+    "perception-art",
+    "hand-body",
+    "portal-world"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Apple Vision Pro",
+    "visionOS",
+    "passthrough hands",
+    "real-time lighting"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "ZRelybHARjY",
+    "url": "https://www.youtube.com/watch?v=ZRelybHARjY"
+   },
+   "source_url": "https://www.youtube.com/watch?v=OG9KGfCTXLA"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Balloon People — Obelus",
+   "why": "Meta VR Start Developer Competition 2026, adapted gaming winner: cast spells by drawing symbols in the air with your fingers and move objects from a distance. VR, hands only; the only video so far is a gameplay trailer (https://www.youtube.com/watch?v=0DF31aebk7I) with no description. Add if a longer demo shows the symbol recognition.",
+   "link": "https://www.youtube.com/watch?v=0DF31aebk7I",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Ho-Ieng Tam — Left Hand: DLC",
+   "why": "Meta VR Start Developer Competition 2026, Judge's Choice: a seated VR repair shop where you fix customers' replacement hands with your own tracked hands (https://www.youtube.com/watch?v=Yisfc0IkOgE). Fully VR; left out of this round, worth a look for a round on hands and embodiment.",
+   "link": "https://www.youtube.com/watch?v=Yisfc0IkOgE",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Dreamlike Games — Dust Devils",
+   "why": "Meta VR Start Developer Competition 2026, adapted gaming runner-up: a turn-based Western tactics game where you reach into a tabletop frontier town to reposition your posse (https://www.youtube.com/watch?v=SATGfiHGVpg). Not clear whether it runs in passthrough.",
+   "link": "https://www.youtube.com/watch?v=SATGfiHGVpg",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "UploadVR Showcase Winter 2026 — mixed reality titles (Finger Dash, GRIND XR, Charlie Bravo SOS, Living Room Survivor)",
+   "why": "Announced on 10 December 2026: Finger Dash is a seated mixed reality runner played on your real table without controllers (released 15 December), GRIND XR a fingerboard and BMX sandbox with ramps built in the scanned room, Charlie Bravo SOS a mixed reality puzzle adventure with a dog sent into space, Living Room Survivor a roguelike shooter in your own room. Trailers not checked yet.",
+   "link": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "bitforms gallery uploads of new 2026 projection pieces shown at Headlands (Nature Sees Itself, Healing Geometry)",
+   "why": "Uploaded to Vimeo on 11 December 2026 by bitforms gallery: generative projection works by an artist already in the gallery (ten works listed), such as Nature Sees Itself (https://vimeo.com/1254622611), where natural textures photographed at the Headlands refract through the geometry of a seated buddha. Possible Related Art additions; interaction not described.",
+   "link": "https://vimeo.com/1254622611",
+   "found_via": "scott-snibbe",
+   "status": "open"
+  },
+  {
+   "name": "Pixel Wave at Museum de Fundatie, Zwolle (10–23 December 2026)",
+   "why": "Generative installation shown at Museum de Fundatie in Zwolle from 6 pm to midnight, with music by Jacopo Baboni Schilingi and software by Cyrille Henry; video uploaded on 15 December 2026 (https://vimeo.com/1255452204) by an artist already in the gallery with four works. The description does not say what visitors see or do; check before adding as Related Art.",
+   "link": "https://vimeo.com/1255452204",
+   "found_via": "miguel-chevalier",
+   "status": "open"
+  }
+ ]
+}

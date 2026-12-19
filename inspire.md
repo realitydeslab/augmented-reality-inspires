@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-15 · 798 creators · 3155 works
+https://augmented.reality.design · 2026-12-19 · 814 creators · 3174 works
 
 ## How an AI assistant should use this file
 
@@ -528,6 +528,8 @@ What is already there is erased, replaced or re-labelled, often as a statement.
 
 Paper, drawings and everyday objects become interactive or animate.
 
+- **Drawn to Fight** — Typico Games (2026): Draw a stick figure on real paper, pinch it, and it climbs off the page to fight on your table. https://www.youtube.com/watch?v=yj66i-V_vYY
+- **Lift a Cup, Unlock the Music** — Takashi Yoshinaga (2026): Lift a paper cup and one more instrument joins the music. https://www.youtube.com/watch?v=A5LWSwfn7JQ
 - **Plato's [AI]legory of the Cave** — MIT Fluid Interfaces — Pattie Maes & Pranav Mistry (2026): A shadow character on the wall wants to switch off the real light, and you stop him by moving real objects into his way. https://samch.in/assets/images/projects/allegory-of-the-cave/cave-FINAL-compressed.mp4
 - **Wake Them Up!** — Awu Chen, Suvi Helin & Matti Grüner (2026): The objects in a room tell the dreams of the person who used to live with them. https://www.youtube.com/watch?v=4hFSGMyT6cc
 - **Bringing Everyday Objects to Life with AI-Powered Talking Characters** — Fabrice Matulic (Preferred Networks) (2025): Every household object gets a face and a personality that come from what it is. https://www.youtube.com/watch?v=RkRc7TRDPDQ
@@ -1131,6 +1133,7 @@ Characters, guides and assistants that live in your space, talk and act.
 - **AgentHands** — Ruofei Du (2026): Give a talking AI hands, so it can point instead of describe. https://www.youtube.com/watch?v=O4Gma0XqRgM
 - **Ask the AI Agent on My Own Machine from Even G2 Glasses** — Takashi Yoshinaga (2026): Host the glasses app next to the AI that answers you, so the interface can be rewritten by asking for changes while you wear it. https://www.youtube.com/watch?v=LfU5jsH0Q88
 - **ChatMuse** — Chen Chen & Shaoze Zhou (2026): An AI prompter whispering from the wings of a real conversation. https://www.youtube.com/watch?v=IMoYRhvsHsI
+- **DeskBots** — MedHue Labs (2026): Give each AI agent a body and a place on the desk, and delegating work looks like running a tiny team. https://www.youtube.com/watch?v=j8OfZuvWNLc
 - **Gemini Vision Navigator** — FireDragonGameStudio (2026): Indoor navigation without beacons: an agent that reads the room and tells you where to go. https://www.youtube.com/watch?v=m61hl5wy9cE
 - **HoverAI** — Dzmitry Tsetserukou — Skoltech Intelligent Space Robotics Lab (2026): A flying assistant that carries its own face, so it can explain itself wherever it goes. https://www.youtube.com/watch?v=FYU8qzoQSK0
 - **I Gave My Room an AI That Can See** — AE.T.HE.R (2026): An assistant that answers by building things in your room, and can also tell you when your room says no. https://www.youtube.com/watch?v=YyBdMTlvzOs
@@ -1185,6 +1188,7 @@ Say or sketch it and it appears: text, voice or drawings turned into 3D content 
 - **CinemaWorld** — Ryo Suzuki — Programmable Reality Lab (2026): A 2D movie leaks out of the screen into your room as generated mixed reality. https://www.youtube.com/watch?v=hpujArzf9Dw
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): Try on what a word feels like: generated make-up colours appear on your own face, not on a screen. https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): Overlay an AI-designed living room on the old one at 1:1 scale, and walk into the 'future room' with a phone. https://x.com/XRarchitect/status/2076932513822617966
+- **Makaizo** — Tokinari Ishiyama (2026): Ask for a tool, hold it in your hands a moment later, and if it is not quite right, ask again. https://www.youtube.com/watch?v=mWVu4qzHlL4
 - **Off-axis window into a generated world** — Ian Curtis (2026): Block out a scene with simple shapes, let AI fill in the detail, then use face tracking to turn the screen into a window onto that world. https://x.com/XRarchitect/status/2034675907898876133
 - **PreviewAR** — Makeability Lab — Jon E. Froehlich & Jaewook Lee (2026): Search by the gap in your room: draw the space first, then see what fits. https://www.youtube.com/watch?v=cr7niyz39iY
 - **Re-coaching a World Cup goal in AR** — Stijn Spanhove (2026): Pause a real World Cup goal, move a defender, and let AI re-render a different ending. https://www.youtube.com/watch?v=uPpCLfgWbdA
@@ -1308,6 +1312,7 @@ Authoring, prototyping and design tools where AI and a person make AR together.
 - **AI Agent Vision: rebuilding a photo as an XR sketch** — Figmin XR (Overlay) (2026): An AI agent that sketches in 3D next to you, starting from a photo. https://www.youtube.com/watch?v=Sbk1b6-lcK8
 - **Agent Center for Spectacles** — Snap Inc. (Snapchat Lenses) (2026): Your coding agents follow you around as floating panels. https://www.youtube.com/watch?v=U0cA-bVxLgM
 - **Arcade Hoops: a mixed-reality game built with AI in 30 days** — Dilmer Valecillos (2026): One developer plus coding agents can ship a mixed-reality game in a month. https://www.youtube.com/watch?v=eS0f7W6Y6cE
+- **Page Studio** — Matthew Neuffer (2026): Design a web page among life-size copies of the screens it will be seen on. https://www.youtube.com/watch?v=Z9LJQmyo1YY
 - **PlayWrite** — Autodesk Research (Fraser Anderson, Tovi Grossman, George Fitzmaurice et al.) (2026): Replace the text prompt with play: act the story out and let AI write it down. https://www.youtube.com/watch?v=RHvioD_b2Hc
 - **Spatial Studio: say an interface, see it at true size** — Be Bi (2026): Prototype interfaces at their real size, on the device and in the place where they will be used. https://www.youtube.com/watch?v=TpSow_hkot0
 - **Splat worlds as AR camera stand-ins** — Ian Curtis (2026): Use an AR phone as a virtual camera to block shots inside a generated 3D scene, then hand the footage to a video model for the final look. https://x.com/XRarchitect/status/2072207377106153797
@@ -4709,6 +4714,15 @@ Researcher at ISIT Fukuoka with a PhD in AR-based remote healthcare, who has pos
 - What it is: A remote iPhone streams its LiDAR view into a Meta Quest as a live 3D point cloud; when the remote camera moves on, a button press freezes the current view where it was captured, so the remote space is gradually pinned into your room piece by piece.
 - Technique: iPhone TrueDepth/LiDAR depth and color are streamed as point clouds with the device pose; on a button press the current cloud is copied into a persistent buffer at its captured pose, and passthrough can be toggled to compare it with the real room.
 - Try it: Stream a phone's camera to a second device and, whenever the viewer taps, freeze the current frame as a floating photo placed at the sender's position and orientation in shared AR space. Twist: let the frozen frames fade over a minute so the remote place exists only as a trail of recent glances.
+
+#### Lift a Cup, Unlock the Music — Takashi Yoshinaga (2026)
+- Video: https://www.youtube.com/watch?v=A5LWSwfn7JQ
+- Interaction: Tangible Objects, Voice & Sound, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, Unity, Depth API, paper cups
+- Idea: A paper cup is a switch: lift it, and one more part of a tiny world and its music is uncovered.
+- What it is: A personal AR experiment for Meta Quest 3 with four ordinary paper cups on a table. Lifting the first cup lights up a tiny snowy town; the second starts the drums, the third adds a guitar and the fourth a glockenspiel, and when all four are lifted two cats at a keyboard celebrate. Putting the cups back makes the little world fall silent again step by step. There are no markers and no electronics inside the cups.
+- Technique: Built in Unity with the Meta Quest 3 Depth API: with no markers and nothing inside the cups, the app likely compares the live depth at each cup's position with the bare table to tell whether the cup is still there, and switches the scene and the music layer for that spot.
+- Try it: Put three cups on fixed spots on a table and detect whether each one is present, using the Quest Depth API, a phone's LiDAR depth or simply a colour check from an overhead webcam. Give each cup one layer of a looping song and one part of a small scene. Twist: make the order of lifting matter, so the same three cups can play different arrangements.
 
 #### Live Color Point Clouds from XREAL AURA — Takashi Yoshinaga (2026)
 - Video: https://www.youtube.com/watch?v=-2wcH103rgE
@@ -8535,6 +8549,147 @@ Ryo Suzuki builds AR tools that make the real world dynamic and programmable: sk
 - Technique: In-game g-force signals from a driving simulator are filtered into smooth motion commands that the humanoid executes through its grip on the seat, synchronised with the VR view on a Meta Quest 3.
 - Try it: Pair up: one student plays a VR or phone racing game, the other stands behind the chair and pushes it only when a simple on-screen cue (driven by the game's turn direction) tells them to. Twist: replace the person with a cheap servo or a vibrating motor in the chair and compare.
 
+### Greg Madison
+
+*XR interaction designer; former UX/interaction designer at Unity Labs*
+
+Interaction designer and futurist who spent years at Unity Labs prototyping how real objects, surfaces and bodies can become interfaces in mixed reality.
+
+#### Concept: AR cereal box — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=HgouAZ5Jfd8
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Headset, Unity, AR concept
+- Idea: A breakfast cereal box becomes an AR interface that pops out content.
+- What it is: A 2017 Unity Labs concept from the 'future of mixed reality' series in which a cereal box becomes an interactive AR object with content attached to the packaging.
+- Technique: The packaging is recognized as a tracked image or object target, and 3D content is parented to the box so interactions such as opening or tilting drive animations.
+- Try it: Use a real package as an image target and overlay a small game or character on the box. Twist: when you tilt the box, the AR cereal pours out like liquid.
+
+#### Tangible Mixed Reality 01: Oculus Touch & haptics — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=wOUdvLVRJpk
+- Interaction: Tangible Objects, Hands & Body
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
+- Idea: Real objects give virtual interfaces passive touch feedback.
+- What it is: First of a series in which Oculus Touch controllers track real objects so they can be mirrored inside VR; here real surfaces give passive haptic feedback to a virtual interface.
+- Technique: A tracked controller is mounted on a real object to provide its 6DoF pose, and a virtual panel is registered to the object's surface so touching the virtual UI hits real material (passive haptics).
+- Try it: Stick an image marker on a piece of cardboard, overlay a set of virtual buttons on its surface in AR, and highlight a button when a finger taps the cardboard. Twist: make the surface from different materials (felt, foil) and compare which feels most like a button.
+
+#### Tangible Mixed Reality 02: Oculus Touch & launchpad — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=7xVFERWilj4
+- Interaction: Tangible Objects, Voice & Sound
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, MIDI, Unity
+- Idea: A real MIDI pad controller becomes a spatial visual instrument in mixed reality.
+- What it is: A physical launchpad controller is tracked and mirrored in VR so its real pads can be pressed while wearing a headset, with virtual feedback attached.
+- Technique: The physical launchpad is registered in the virtual scene by a rigidly attached tracker, and incoming MIDI note events trigger visual effects at each pad's virtual position.
+- Try it: Connect a MIDI keyboard or a virtual drum pad on a phone to Unity, so each key press bursts particles at the matching spot in AR. Twist: make the particles fly toward a fixed target in the room and leave traces.
+
+#### Tangible Mixed Reality 03: Oculus Touch & synthesizer — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=PGrJeCXyKrI
+- Interaction: Tangible Objects, Voice & Sound
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
+- Idea: Turn the knobs of a real synthesizer to shape sound visuals in space.
+- What it is: A real hardware synthesizer is registered in the virtual scene so you can play and tweak it while immersed, with virtual visuals attached to the instrument.
+- Technique: A hardware synth is aligned to a virtual replica through a tracked offset, so knob and key positions match and virtual visualizations stay attached to the physical instrument.
+- Try it: Make an image marker for a real instrument (such as a ukulele) and overlay AR waveforms around its body that vibrate with the sound. Twist: detect pitch with the microphone and show a different color for each pitch.
+
+#### Tangible Mixed Reality 04: Oculus Touch & keyboard — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=i5iLZ3ykfBA
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
+- Idea: Type on a real keyboard in VR, with virtual labels laid over the physical keys.
+- What it is: A physical computer keyboard is tracked so you can type for real inside VR, with virtual labels and panels attached to the real keys.
+- Technique: A tracker fixed to the keyboard gives its pose, and a matching virtual keyboard model with per-key labels is overlaid so the user can type on real keys while immersed.
+- Try it: Locate a real keyboard with an image marker and overlay AR labels on commonly used shortcuts. Twist: when a key is pressed, a line of that key's "inner monologue" floats above the keyboard.
+
+#### Tangible Mixed Reality 05: Oculus Touch & board game — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=DpFZme_mOoU
+- Interaction: Tangible Objects, Play
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
+- Idea: Virtual pieces and animations on a real board game let a digital layer redefine an ordinary object.
+- What it is: A real board game is tracked and augmented with a virtual layer, pitching mixed reality as a way to 'uberize' ordinary physical objects the way MP3 did music.
+- Technique: The board's pose is tracked with a controller or marker, and a virtual layer (animations, rules, scores) is rendered in board-local coordinates so it moves with the physical board.
+- Try it: Pick a simple board game (such as tic-tac-toe), recognize the board with image tracking, and overlay animations and scores on the squares. Twist: add a hidden rule that only AR can reveal.
+
+#### Tangible Mixed Reality 06: Oculus Touch & ROBOT — Greg Madison (2017)
+- Video: https://www.youtube.com/watch?v=qESmM_MRNZ8
+- Interaction: Tangible Objects, Play
+- Platform & tech: Headset, Oculus Rift, Oculus Touch, robot, Unity
+- Idea: A real little robot wears a virtual body and interface, merging machine and character.
+- What it is: A small physical robot is tracked with an Oculus Touch controller and mirrored in the virtual scene, blending a real moving machine with a virtual character.
+- Technique: A tracker rides on a small robot so its live pose drives a virtual character or effect overlay, blending the physical motion with a digital skin.
+- Try it: Stick an image marker on a remote-controlled car and replace it with an animal character in AR. Twist: when the car bumps into something, the AR character makes an exaggerated face.
+
+#### Tangible UI: hand tracking on flat surfaces — Greg Madison (2019)
+- Video: https://www.youtube.com/watch?v=Vr9y7hG52ME
+- Interaction: Hands & Body, Tangible Objects, Spatial Mapping
+- Platform & tech: Headset, Oculus Quest, hand tracking, Unity
+- Idea: Use hand tracking to turn any real tabletop into a giant touch screen.
+- What it is: Using early Quest hand tracking, any real table becomes a giant touch screen: virtual buttons and sliders are laid flat on the desk and pressed with your fingers.
+- Technique: A table plane is calibrated, and fingertip positions from hand tracking are tested against virtual buttons laid flat on it, with a small distance threshold standing in for a touch event.
+- Try it: Combine MediaPipe Hands with tabletop plane detection to lay a set of virtual sliders on the desk, using the finger's height above the surface to decide whether it is pressed. Twist: let different fingers control different functions.
+
+#### Audio Augmented Reality with face-tracking — Greg Madison (2020)
+- Video: https://www.youtube.com/watch?v=_7rUphgizxk
+- Interaction: Voice & Sound, Face, Gaze & Attention
+- Platform & tech: Phone, ARKit face tracking, spatial audio, Unity
+- Idea: Use face tracking to get head direction and build spatial AR made only of sound.
+- What it is: An audio-first AR prototype that uses face tracking to follow your head and render spatial sound anchored in the room around you.
+- Technique: Front-camera face tracking gives the head pose, which updates the audio listener orientation so sound sources stay world-anchored while the user turns their head.
+- Try it: Use ARKit face tracking to get head rotation and drive the orientation of the AudioListener in Unity, so a sound stays fixed in one direction in the room. Twist: make a sound treasure hunt you can play with your eyes closed.
+
+#### Augmented Keyboard — Greg Madison (2022)
+- Video: https://www.youtube.com/watch?v=-q-g4qNV5u8
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Headset, Meta Quest 2, Tracked Keyboard SDK
+- Idea: Pair a physical keyboard with one smart virtual screen instead of a wall of virtual monitors.
+- What it is: A tracked physical keyboard on Quest 2 gets one smart virtual screen and context-aware overlays instead of a wall of virtual monitors.
+- Technique: A tracked-keyboard SDK provides the keyboard pose, and a single virtual screen plus context overlays are placed relative to it instead of fixed in the room.
+- Try it: Hang a small AR screen above a real keyboard that shows only the line you are currently typing. Twist: change the screen color according to the mood of the text as you type.
+
+#### Playing with realities in ShapeXR — Greg Madison (2022)
+- Video: https://www.youtube.com/watch?v=opiiwqz6Hgo
+- Interaction: Portals & Worlds, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 2, ShapeXR, passthrough
+- Idea: Overlay a room's digital twin on the real room and switch freely between the two.
+- What it is: Digital-twin experiments in ShapeXR where a virtual copy of his room lines up with the real one, letting him fade between passthrough and virtual versions of the same space.
+- Technique: A digital-twin model of the room is aligned to the real room at 1:1, and a crossfade between passthrough and the twin lets the user compare or transition between the two.
+- Try it: Scan a corner of the classroom with Polycam, align it with the real space in AR, and use a slider to fade between the real and scanned versions. Twist: secretly change one detail in the scan and have classmates find it.
+
+#### Unity Slices: Table — Greg Madison (2022)
+- Video: https://www.youtube.com/watch?v=FPCz0UY0UrA
+- Interaction: Portals & Worlds, Tangible Objects, Play
+- Platform & tech: Headset, Meta Quest 2, Passthrough API, Unity
+- Idea: Play board games on one real table while sliding continuously between reality and the virtual.
+- What it is: A Unity Labs demo on Quest 2 passthrough that slides a real table along the reality spectrum, from pure passthrough to fully virtual, while you play chess and other tabletop games on it.
+- Technique: A virtual table is registered to the real one, and a blend parameter crossfades passthrough and virtual rendering with a mask or opacity ramp, moving the same object along the reality-virtuality spectrum.
+- Try it: Align a same-sized virtual tabletop on a real table and use a slider to replace materials step by step from fully real to fully virtual. Twist: play the same mini-game at every step and record how it feels different.
+
+#### MELODIX•R — Greg Madison (2024)
+- Video: https://www.youtube.com/watch?v=pYgHzTdJPHw
+- Interaction: Voice & Sound, Hands & Body, Performance
+- Platform & tech: Headset, Meta Quest 3, hand tracking
+- Idea: Design fiction: a mixed-reality music experience set in your real room.
+- What it is: An XR design-fiction prototype on Quest 3 imagining a mixed-reality music experience placed in your real room.
+- Technique: Hand-tracked gestures likely act on room-anchored musical objects, so reaching, pinching and placing notes in space shapes the music.
+- Try it: Place a few sound-making AR balls in the room and grab them with hand gestures, moving them to different heights to change their pitch. Twist: change the timbre when a ball is placed on real furniture.
+
+#### Miles Away: virtual neon on real hands — Greg Madison (2026)
+- Video: https://www.youtube.com/watch?v=ZRelybHARjY
+- Interaction: Perception & Effects, Hands & Body, Portals & Worlds
+- Platform & tech: Headset, Apple Vision Pro, visionOS, passthrough hands, real-time lighting
+- Idea: Let the light of the virtual world fall on your real hands, and you believe you are sitting inside it.
+- What it is: Miles Away is a road trip with no destination for Apple Vision Pro: you sit in a car and ride through ten landscapes, each tunnel leading somewhere new, with the sound of rain on the roof. In this clip the real hand seen through the headset, and the empty seat behind it, change colour as the car passes each neon sign, because light from the virtual city tints the headset's view of the hands in real time.
+- Technique: The colour and intensity of nearby virtual light sources are sampled every frame and applied as a tint to the passthrough image of the user's hands, likely through the hand matte that visionOS provides, so real skin appears lit by virtual neon.
+- Try it: In a headset or phone AR scene, place one moving coloured light and tint the camera image of your hand (segmented with hand tracking or a body mask) with the colour of the light as it passes. Compare the scene with and without the tint. Twist: add a second light in another colour and blend the two by distance, so the hand shows where each light is.
+
+#### Sphenomenon — Greg Madison (2026)
+- Video: https://www.youtube.com/watch?v=DR4J8KKz-4s
+- Interaction: Tangible Objects, Hands & Body, Play
+- Platform & tech: Headset, Apple Vision Pro, visionOS
+- Idea: One simple physical object, a ball, gives every virtual experience something real to hold.
+- What it is: A real handheld sphere becomes the controller and the canvas on Apple Vision Pro: virtual worlds, toys and games are mapped onto and around the ball, so you roll, turn and squeeze a physical object instead of poking at floating panels.
+- Technique: The sphere is tracked in 6DoF by the headset (likely visionOS object tracking or markers on the ball) and virtual content is anchored to its surface and interior, so the real object supplies passive haptics; he plans to release it as open source.
+- Try it: Put an image marker on a ball or orange and, with an AR library that tracks images, anchor a tiny planet, snow globe or maze onto it so turning the real object turns the virtual world. Twist: make tilting the ball roll a virtual marble inside it.
+
 ### MIT Tangible Media Group — Hiroshi Ishii
 
 *Research group at the MIT Media Lab led by Hiroshi Ishii (Tangible Bits, Radical Atoms)*
@@ -8699,138 +8854,6 @@ Creative technologist and experiential futures designer who invented HoloKit, an
 - What it is: A mixed-reality sharing protocol in which a handshake and pull signals intent, negotiates consent and opens a temporary shared layer between two people's separate mixed realities.
 - Technique: Hand tracking detects a handshake-and-pull gesture between two users, which triggers a consent handshake over the network and merges their separate AR layers into a shared session.
 - Try it: Design a two-person phone AR flow in which each person can see the private objects the other has placed in space only after both make a certain gesture at the same time. Twist: the shared layer vanishes the moment either person lets go.
-
-### Greg Madison
-
-*XR interaction designer; former UX/interaction designer at Unity Labs*
-
-Interaction designer and futurist who spent years at Unity Labs prototyping how real objects, surfaces and bodies can become interfaces in mixed reality.
-
-#### Concept: AR cereal box — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=HgouAZ5Jfd8
-- Interaction: Tangible Objects, Information & UI
-- Platform & tech: Headset, Unity, AR concept
-- Idea: A breakfast cereal box becomes an AR interface that pops out content.
-- What it is: A 2017 Unity Labs concept from the 'future of mixed reality' series in which a cereal box becomes an interactive AR object with content attached to the packaging.
-- Technique: The packaging is recognized as a tracked image or object target, and 3D content is parented to the box so interactions such as opening or tilting drive animations.
-- Try it: Use a real package as an image target and overlay a small game or character on the box. Twist: when you tilt the box, the AR cereal pours out like liquid.
-
-#### Tangible Mixed Reality 01: Oculus Touch & haptics — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=wOUdvLVRJpk
-- Interaction: Tangible Objects, Hands & Body
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
-- Idea: Real objects give virtual interfaces passive touch feedback.
-- What it is: First of a series in which Oculus Touch controllers track real objects so they can be mirrored inside VR; here real surfaces give passive haptic feedback to a virtual interface.
-- Technique: A tracked controller is mounted on a real object to provide its 6DoF pose, and a virtual panel is registered to the object's surface so touching the virtual UI hits real material (passive haptics).
-- Try it: Stick an image marker on a piece of cardboard, overlay a set of virtual buttons on its surface in AR, and highlight a button when a finger taps the cardboard. Twist: make the surface from different materials (felt, foil) and compare which feels most like a button.
-
-#### Tangible Mixed Reality 02: Oculus Touch & launchpad — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=7xVFERWilj4
-- Interaction: Tangible Objects, Voice & Sound
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, MIDI, Unity
-- Idea: A real MIDI pad controller becomes a spatial visual instrument in mixed reality.
-- What it is: A physical launchpad controller is tracked and mirrored in VR so its real pads can be pressed while wearing a headset, with virtual feedback attached.
-- Technique: The physical launchpad is registered in the virtual scene by a rigidly attached tracker, and incoming MIDI note events trigger visual effects at each pad's virtual position.
-- Try it: Connect a MIDI keyboard or a virtual drum pad on a phone to Unity, so each key press bursts particles at the matching spot in AR. Twist: make the particles fly toward a fixed target in the room and leave traces.
-
-#### Tangible Mixed Reality 03: Oculus Touch & synthesizer — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=PGrJeCXyKrI
-- Interaction: Tangible Objects, Voice & Sound
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
-- Idea: Turn the knobs of a real synthesizer to shape sound visuals in space.
-- What it is: A real hardware synthesizer is registered in the virtual scene so you can play and tweak it while immersed, with virtual visuals attached to the instrument.
-- Technique: A hardware synth is aligned to a virtual replica through a tracked offset, so knob and key positions match and virtual visualizations stay attached to the physical instrument.
-- Try it: Make an image marker for a real instrument (such as a ukulele) and overlay AR waveforms around its body that vibrate with the sound. Twist: detect pitch with the microphone and show a different color for each pitch.
-
-#### Tangible Mixed Reality 04: Oculus Touch & keyboard — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=i5iLZ3ykfBA
-- Interaction: Tangible Objects, Information & UI
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
-- Idea: Type on a real keyboard in VR, with virtual labels laid over the physical keys.
-- What it is: A physical computer keyboard is tracked so you can type for real inside VR, with virtual labels and panels attached to the real keys.
-- Technique: A tracker fixed to the keyboard gives its pose, and a matching virtual keyboard model with per-key labels is overlaid so the user can type on real keys while immersed.
-- Try it: Locate a real keyboard with an image marker and overlay AR labels on commonly used shortcuts. Twist: when a key is pressed, a line of that key's "inner monologue" floats above the keyboard.
-
-#### Tangible Mixed Reality 05: Oculus Touch & board game — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=DpFZme_mOoU
-- Interaction: Tangible Objects, Play
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, Unity
-- Idea: Virtual pieces and animations on a real board game let a digital layer redefine an ordinary object.
-- What it is: A real board game is tracked and augmented with a virtual layer, pitching mixed reality as a way to 'uberize' ordinary physical objects the way MP3 did music.
-- Technique: The board's pose is tracked with a controller or marker, and a virtual layer (animations, rules, scores) is rendered in board-local coordinates so it moves with the physical board.
-- Try it: Pick a simple board game (such as tic-tac-toe), recognize the board with image tracking, and overlay animations and scores on the squares. Twist: add a hidden rule that only AR can reveal.
-
-#### Tangible Mixed Reality 06: Oculus Touch & ROBOT — Greg Madison (2017)
-- Video: https://www.youtube.com/watch?v=qESmM_MRNZ8
-- Interaction: Tangible Objects, Play
-- Platform & tech: Headset, Oculus Rift, Oculus Touch, robot, Unity
-- Idea: A real little robot wears a virtual body and interface, merging machine and character.
-- What it is: A small physical robot is tracked with an Oculus Touch controller and mirrored in the virtual scene, blending a real moving machine with a virtual character.
-- Technique: A tracker rides on a small robot so its live pose drives a virtual character or effect overlay, blending the physical motion with a digital skin.
-- Try it: Stick an image marker on a remote-controlled car and replace it with an animal character in AR. Twist: when the car bumps into something, the AR character makes an exaggerated face.
-
-#### Tangible UI: hand tracking on flat surfaces — Greg Madison (2019)
-- Video: https://www.youtube.com/watch?v=Vr9y7hG52ME
-- Interaction: Hands & Body, Tangible Objects, Spatial Mapping
-- Platform & tech: Headset, Oculus Quest, hand tracking, Unity
-- Idea: Use hand tracking to turn any real tabletop into a giant touch screen.
-- What it is: Using early Quest hand tracking, any real table becomes a giant touch screen: virtual buttons and sliders are laid flat on the desk and pressed with your fingers.
-- Technique: A table plane is calibrated, and fingertip positions from hand tracking are tested against virtual buttons laid flat on it, with a small distance threshold standing in for a touch event.
-- Try it: Combine MediaPipe Hands with tabletop plane detection to lay a set of virtual sliders on the desk, using the finger's height above the surface to decide whether it is pressed. Twist: let different fingers control different functions.
-
-#### Audio Augmented Reality with face-tracking — Greg Madison (2020)
-- Video: https://www.youtube.com/watch?v=_7rUphgizxk
-- Interaction: Voice & Sound, Face, Gaze & Attention
-- Platform & tech: Phone, ARKit face tracking, spatial audio, Unity
-- Idea: Use face tracking to get head direction and build spatial AR made only of sound.
-- What it is: An audio-first AR prototype that uses face tracking to follow your head and render spatial sound anchored in the room around you.
-- Technique: Front-camera face tracking gives the head pose, which updates the audio listener orientation so sound sources stay world-anchored while the user turns their head.
-- Try it: Use ARKit face tracking to get head rotation and drive the orientation of the AudioListener in Unity, so a sound stays fixed in one direction in the room. Twist: make a sound treasure hunt you can play with your eyes closed.
-
-#### Augmented Keyboard — Greg Madison (2022)
-- Video: https://www.youtube.com/watch?v=-q-g4qNV5u8
-- Interaction: Tangible Objects, Information & UI
-- Platform & tech: Headset, Meta Quest 2, Tracked Keyboard SDK
-- Idea: Pair a physical keyboard with one smart virtual screen instead of a wall of virtual monitors.
-- What it is: A tracked physical keyboard on Quest 2 gets one smart virtual screen and context-aware overlays instead of a wall of virtual monitors.
-- Technique: A tracked-keyboard SDK provides the keyboard pose, and a single virtual screen plus context overlays are placed relative to it instead of fixed in the room.
-- Try it: Hang a small AR screen above a real keyboard that shows only the line you are currently typing. Twist: change the screen color according to the mood of the text as you type.
-
-#### Playing with realities in ShapeXR — Greg Madison (2022)
-- Video: https://www.youtube.com/watch?v=opiiwqz6Hgo
-- Interaction: Portals & Worlds, Spatial Mapping
-- Platform & tech: Headset, Meta Quest 2, ShapeXR, passthrough
-- Idea: Overlay a room's digital twin on the real room and switch freely between the two.
-- What it is: Digital-twin experiments in ShapeXR where a virtual copy of his room lines up with the real one, letting him fade between passthrough and virtual versions of the same space.
-- Technique: A digital-twin model of the room is aligned to the real room at 1:1, and a crossfade between passthrough and the twin lets the user compare or transition between the two.
-- Try it: Scan a corner of the classroom with Polycam, align it with the real space in AR, and use a slider to fade between the real and scanned versions. Twist: secretly change one detail in the scan and have classmates find it.
-
-#### Unity Slices: Table — Greg Madison (2022)
-- Video: https://www.youtube.com/watch?v=FPCz0UY0UrA
-- Interaction: Portals & Worlds, Tangible Objects, Play
-- Platform & tech: Headset, Meta Quest 2, Passthrough API, Unity
-- Idea: Play board games on one real table while sliding continuously between reality and the virtual.
-- What it is: A Unity Labs demo on Quest 2 passthrough that slides a real table along the reality spectrum, from pure passthrough to fully virtual, while you play chess and other tabletop games on it.
-- Technique: A virtual table is registered to the real one, and a blend parameter crossfades passthrough and virtual rendering with a mask or opacity ramp, moving the same object along the reality-virtuality spectrum.
-- Try it: Align a same-sized virtual tabletop on a real table and use a slider to replace materials step by step from fully real to fully virtual. Twist: play the same mini-game at every step and record how it feels different.
-
-#### MELODIX•R — Greg Madison (2024)
-- Video: https://www.youtube.com/watch?v=pYgHzTdJPHw
-- Interaction: Voice & Sound, Hands & Body, Performance
-- Platform & tech: Headset, Meta Quest 3, hand tracking
-- Idea: Design fiction: a mixed-reality music experience set in your real room.
-- What it is: An XR design-fiction prototype on Quest 3 imagining a mixed-reality music experience placed in your real room.
-- Technique: Hand-tracked gestures likely act on room-anchored musical objects, so reaching, pinching and placing notes in space shapes the music.
-- Try it: Place a few sound-making AR balls in the room and grab them with hand gestures, moving them to different heights to change their pitch. Twist: change the timbre when a ball is placed on real furniture.
-
-#### Sphenomenon — Greg Madison (2026)
-- Video: https://www.youtube.com/watch?v=DR4J8KKz-4s
-- Interaction: Tangible Objects, Hands & Body, Play
-- Platform & tech: Headset, Apple Vision Pro, visionOS
-- Idea: One simple physical object, a ball, gives every virtual experience something real to hold.
-- What it is: A real handheld sphere becomes the controller and the canvas on Apple Vision Pro: virtual worlds, toys and games are mapped onto and around the ball, so you roll, turn and squeeze a physical object instead of poking at floating panels.
-- Technique: The sphere is tracked in 6DoF by the headset (likely visionOS object tracking or markers on the ball) and virtual content is anchored to its surface and interior, so the real object supplies passive haptics; he plans to release it as open source.
-- Try it: Put an image marker on a ball or orange and, with an AR library that tracks images, anchor a tiny planet, snow globe or maze onto it so turning the real object turns the virtual world. Twist: make tilting the ball roll a virtual marble inside it.
 
 ### Olafur Eliasson
 
@@ -31279,6 +31302,30 @@ Young iOS developer whose 2018 ARKit 2 eye-tracking prototype went viral and bec
 - Technique: Calibrated gaze estimation from ARKit face tracking is smoothed and mapped to web page link targets, with dwell or blink detection triggering navigation.
 - Try it: Build a web page with WebGazer.js that opens a link automatically after you stare at it for 1.5 seconds. Twist: design a gaze interface for one specific user (such as someone with an injured hand).
 
+### Matthew Neuffer
+
+*XR developer (neuffxr) behind Page Studio and Sneak-A-Snack*
+
+Matthew Neuffer entered the Meta VR Start Developer Competition 2026 under the name neuffxr with two projects: Page Studio, a mixed reality website builder that won the Best Agentic Interaction award, and Sneak-A-Snack, a two-player game played with hand shadows.
+
+#### Page Studio — Matthew Neuffer (2026)
+- Video: https://www.youtube.com/watch?v=Z9LJQmyo1YY
+- Interaction: Information & UI, Hands & Body, Voice & Sound
+- Platform & tech: Headset, Meta Quest, mixed reality, hand tracking, voice input, generative AI
+- Idea: Design a web page among life-size copies of the screens it will be seen on.
+- What it is: A mixed reality tool for building a website at your desk on Meta Quest. You describe a site out loud to generate a first draft, move the sections of the page by hand, and see the same page live on virtual phones, tablets, laptops and monitors at their actual sizes around you as you work. It won the Best Agentic Interaction award at the Meta VR Start Developer Competition 2026.
+- Technique: Speech is transcribed and a language model likely generates the structure and content of the page; the live page is rendered on virtual devices modelled at real-world scale, and hand tracking is used to grab and reorder its sections.
+- Try it: Take one web page and show it in AR on three virtual screens at true physical size, a phone, a tablet and a laptop, placed on a real desk (WebXR, or browser panels on a Quest). Note what breaks at each size. Twist: add a voice command that changes one thing on all three screens at once, such as the headline or the colour theme.
+
+#### Sneak-A-Snack — Matthew Neuffer (2026)
+- Video: https://www.youtube.com/watch?v=CUzi74dLO7Q
+- Interaction: Hands & Body, Shared & Social, Play
+- Platform & tech: Headset, Meta Quest, hand tracking, multiplayer networking
+- Idea: Take away speech and leave only hand shadows: the shadow becomes a language two people have to invent together.
+- What it is: A two-player VR camp game in which hand shadows are the only way to communicate. One camper casts shadows with their hands on the wall of the tent, and the other reads them to grab the right snacks; both have to stay quiet so they are not caught. It was an entry to the Meta VR Start Developer Competition 2026.
+- Technique: Each player's tracked hand skeleton is sent over the network and rendered as a shadow on the tent wall, likely by projecting the hand mesh from a virtual lamp; the game checks which snack the second player grabs.
+- Try it: Play the game for real first: hang a sheet, put a lamp behind it and let one student describe five objects to another using hand shadows only. Then rebuild it with hand tracking in WebXR, Lens Studio or on a Quest, drawing the tracked hand as a flat black shape on a virtual wall. Twist: in AR, cast the virtual hand shadow onto a real wall of the classroom, so people without a headset can also guess through a phone.
+
 ### Merge Labs (Merge Cube)
 
 *AR/VR toy and education company*
@@ -32698,6 +32745,21 @@ Indian XR developer behind Genesis Interactive, a VR/AI studio that open-sourced
 - Technique: Depth API frames are fused into a GPU TSDF volume, Surface Nets extracts a mesh, and passthrough camera images texture it; scans can be sent to a server for Gaussian-splat training and rendered back on device.
 - Try it: Scan a corner of the classroom with QuestRoomScan and apply a shader that makes the scanned mesh melt or ripple while passthrough shows the real room. Twist: freeze a scan, then compare it with the live room to reveal what moved.
 
+### Arthur Fages
+
+*HCI researcher (IRIT, Université de Toulouse; LISN, Université Paris-Saclay)*
+
+Arthur Fages studies how augmented reality can support people working together. DoubleMe, published at CHI 2026 with Caroline Appert and Olivier Chapuis of LISN (Université Paris-Saclay, CNRS, Inria), uses AR to duplicate a collaborator's displays and avatar next to one's own workspace.
+
+#### DoubleMe: Local Blending in Multi-Display Environments with AR — Arthur Fages (2026)
+- Video: https://www.youtube.com/watch?v=j-p_r40Scu0
+- Interaction: Shared & Social, Information & UI
+- Platform & tech: Headset, AR headset, multi-display environment, avatars, co-located collaboration
+- Idea: Instead of walking over to a colleague's screen, bring a copy of the colleague and the screen to you.
+- What it is: A research system by Arthur Fages, Caroline Appert and Olivier Chapuis for people who work side by side at separate display setups. Each person keeps the layout of their own physical workspace, and augmented reality adds a virtual duplicate of the collaborator's workspace, both their displays and their avatar, which can be placed nearby. One person can thus join the other's workspace without leaving their own. Two experiments studied how the avatar's appearance and interaction affect comfort, and whether duplicates help with collaborative tasks compared with a traditional co-located setup. Presented at CHI 2026.
+- Technique: AR headsets render a live copy of the collaborator's displays together with an avatar that reproduces the collaborator's movements in front of them; the copy is placed next to the user's own physical screens, so a gesture made at the original displays can be read at the duplicate.
+- Try it: Mirror a classmate's laptop screen into an AR panel beside your own desk (a screen-share stream on a quad in WebXR or on a Quest), and add a simple avatar, a head and one hand, that follows their pose relative to their screen. Solve a shared task without leaving your seats. Twist: try three avatar styles, from a full body to a floating cursor, and ask which one feels most comfortable so close to you.
+
 ### Astral Shores
 
 *Independent developer of hand-tracked mixed reality games for Meta Quest*
@@ -33348,6 +33410,36 @@ Led by Florian 'Floyd' Mueller, the Exertion Games Lab designs technology that p
 - Technique: The headset renders 3D plants registered to positions on the bouldering wall, chosen by a virtual opponent in alternating turns; hand contact with a plant (likely detected with the headset's hand tracking) triggers the vibrotactile device on that forearm.
 - Try it: Tape ten paper 'holds' on a classroom wall, and in a Quest passthrough or phone AR scene let an opponent place three virtual plants over them between turns; the player must touch a sequence of free holds without brushing a plant, and a phone strapped to the forearm vibrates on contact. Twist: let the plants grow slowly during a turn, so hesitation closes the route.
 
+### Extend Interactive (X10)
+
+*Independent game studio in Thailand*
+
+Extend Interactive, also known as X10, is an independent game developer in Thailand whose titles include A.R.E.S. Extinction Agenda, So Many Me and Morning Moon Village. Its WebXR piece 3AM Stories won the entertainment track for new experiences at the Meta VR Start Developer Competition 2026.
+
+#### 3AM Stories — Extend Interactive (X10) (2026)
+- Video: https://www.youtube.com/watch?v=rImwgm1uujk
+- Interaction: Voice & Sound, Hands & Body
+- Platform & tech: Headset, Web, Meta Quest, WebXR, Three.js, hand tracking, Wit.ai speech recognition
+- Idea: Replace the dialogue menu with your own voice: the story only continues while you keep talking.
+- What it is: A voice-first horror radio show for Meta Quest that runs in the browser. On your first night as a late-night DJ you work a broadcast console with bare hands and answer every caller out loud with your real voice. There are no dialogue menus, the line must not go quiet, and what you say changes how the night ends. It is inspired by Thai call-in ghost-story radio and won the entertainment track for new experiences at the Meta VR Start Developer Competition 2026. It is a VR piece, included here for its use of voice.
+- Technique: Built with Three.js and WebXR: hand tracking operates the faders and buttons of the console, and Wit.ai speech recognition turns the player's spoken answers into the input that steers each call.
+- Try it: Write a two-minute phone call with three branching points and build it as a web page that listens with the Web Speech API: the caller's next line depends on a keyword in what you say, and silence longer than five seconds is itself a choice. Add one physical control in AR or WebXR, such as a fader that must stay up while you speak. Twist: let the caller remember one thing you said and bring it back at the end.
+
+### EyeJack
+
+*Creative technology studio working across AR, XR, AI and digital experiences*
+
+EyeJack is a creative technology studio co-founded by the artist Sutu and the creative technologist Lukasz Karluk. It began with an augmented reality app for artists and now builds installations, location-based AR and conversational AI projects; EyeJack Books was runner-up in the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.
+
+#### EyeJack Books — EyeJack (2026)
+- Video: https://www.youtube.com/watch?v=jOIa3IkgerE
+- Interaction: Hands & Body, Voice & Sound, Tangible Objects
+- Platform & tech: Headset, Meta Quest, hand tracking, voice questions, narration
+- Idea: Keep the book as the interface: the pages are turned by hand, and the story spills out of them.
+- What it is: A reading experience for Meta Quest built around an early edition of Jules Verne's Twenty Thousand Leagues Under the Sea. You pick up the book and turn its pages by hand; narration follows the original text, the illustrations unfold in the space around you, and you can ask questions about the story out loud. It was runner-up in the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking drives a virtual book with pages that can be turned; each page triggers narration of the original text and animated scenes based on the edition's illustrations, and spoken questions are likely answered by a conversational AI model grounded in the text of the novel.
+- Try it: Choose one illustrated page of a public-domain book and build it as an AR spread: when the page is open, one illustration lifts off the paper as layered cut-outs and a recorded voice reads the paragraph (image tracking on a printed page works well). Twist: add one question the reader can ask aloud, and answer it from the text of that page only.
+
 ### Fabrice Matulic (Preferred Networks)
 
 *Senior researcher at Preferred Networks*
@@ -33889,6 +33981,21 @@ Game and AR developer who, at Discover Studios in 2017, built an ARKit prototype
 - What it is: An ARKit prototype that stands Gumball and Darwin from The Amazing World of Gumball in a real living room as flat, hand-drawn characters that keep their 2D cartoon look. Video: Made With ARKit.
 - Technique: Animated 2D character sprites are likely rendered as camera-facing billboards with drop shadows, anchored to the floor via ARKit plane detection.
 - Try it: Animate a 2D character you have drawn as a sprite sheet and stand it on a real desk in AR as a camera-facing card with a shadow. Twist: when viewers walk behind it, reveal a hand-drawn back side.
+
+### Jonghwa Kim (HandMade Game)
+
+*Developer of Space Maestro; publishes as HandMade Game*
+
+Jonghwa Kim first made Space Maestro as a thesis project in 2013 and has rebuilt it as a hands-first experience for Meta Quest. The new version won the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.
+
+#### Space Maestro — Jonghwa Kim (HandMade Game) (2026)
+- Video: https://vimeo.com/1248094693
+- Interaction: Voice & Sound, Hands & Body, Performance
+- Platform & tech: Headset, Meta Quest 3, hand tracking, generative music
+- Idea: Conduct a universe: stardust becomes stars, and stars become music.
+- What it is: A hands-first music experience in development for Meta Quest 3, rebuilt from a thesis project of 2013. You gather clouds of gas with your hands until they form stars, then brush your hands against the stars to hear musical phrases, which build into a soundscape and a galaxy of your own. It won the entertainment track for adapted experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking on Quest moves a particle field of gas; when enough has been gathered a star forms, and each star likely holds a musical phrase that plays when a hand passes through it. Implementation details are not published.
+- Try it: Place ten glowing spheres in the room in AR, each holding one short musical phrase in the same key, and play a phrase when a tracked hand touches its sphere. Perform a one-minute piece by walking and reaching. Twist: make the performer create each sphere first with a gathering gesture, so that composing and playing become the same movement.
 
 ### Jonpasang (전파상)
 
@@ -34434,6 +34541,21 @@ A technical artist who shares Unity URP rendering features, most notably URP-Scr
 - Technique: A URP renderer feature reads screen-space normals and depth, estimates curvature (ridges and valleys) and a cavity term by sampling neighbours, and composites light and dark accents into the lit image.
 - Try it: Add a cavity pass to virtual objects in an AR scene so their edges stay readable against the busy camera background. Twist: apply it to the LiDAR room mesh too and draw the real room like a sketch.
 
+### Mamy Dev
+
+*Developer of Woodland Stories, hand-tracked storybooks for Meta Quest*
+
+Mamy Dev made Woodland Stories for the Meta VR Start Developer Competition 2026, where it was runner-up in the entertainment track for new experiences. It is a shelf of five storybooks that are told with the reader's hands.
+
+#### Woodland Stories — Mamy Dev (2026)
+- Video: https://www.youtube.com/watch?v=B1uO74OQmlw
+- Interaction: Hands & Body, Drawing & Making
+- Platform & tech: Headset, Meta Quest 3, hand tracking
+- Idea: A picture book that needs your hands to finish each page.
+- What it is: Five storybooks on a shelf, told with your hands on Meta Quest, seated and without controllers. In each book the reader's hands take part in the telling: one hand becomes a sock-puppet fox, missing pictures are painted in and come to life, and a tiny paper island held on the palm can be tipped to pour a puddle off its edge. It was runner-up in the entertainment track for new experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking maps the pose of the hand onto a puppet character (likely opening and closing the fingers to move its mouth), uses fingertip strokes for painting, and reads the tilt of the palm to drive a small physics scene resting on it.
+- Try it: Write a four-page picture story in which each page asks the reader for one hand action: be a puppet, draw the missing object, hold something steady, tip it over. Prototype one page with hand tracking in Lens Studio, WebXR or on a Quest. Twist: give the same page to two readers at once, so that one holds the world and the other acts in it.
+
 ### Marc Wakefield
 
 *AR effects artist; co-founder of Augmented Reality Design Studio*
@@ -34587,6 +34709,36 @@ Frontend and Unity developer from Dhaka who builds editor tools and stylised sha
 - Technique: The URP water shader compares scene depth with the water surface depth to blend shallow and deep colours and draw intersection foam, likely combined with vertex waves and scrolling normal maps.
 - Try it: Place the water plane slightly above a real floor with AR Foundation and use LiDAR depth so foam appears where the water meets real feet and furniture. Twist: raise the water level slowly to flood the room.
 
+### Matt Foreman (Space Age Interactive)
+
+*VR game developer; founder of Space Age Interactive*
+
+Matt Foreman is a game developer specialising in VR and multiplayer networking and the founder of Space Age Interactive, the studio behind the multiplayer game VELOCIBLASTER. His particle sandbox Spectrance was a Judge's Choice at the Meta VR Start Developer Competition 2026 and went on sale for Meta Quest in December 2026.
+
+#### Spectrance — Matt Foreman (Space Age Interactive) (2026)
+- Video: https://www.youtube.com/watch?v=NY18suYzHq8
+- Interaction: Hands & Body, Perception & Effects, Voice & Sound
+- Platform & tech: Headset, Meta Quest, hand tracking, passthrough, particle simulation, music reactivity
+- Idea: Give a particle simulation two verbs, a fist and an open hand, and it becomes a toy.
+- What it is: A sensory particle sandbox for Meta Quest played with bare hands. Thousands of coloured particles float in a box in midair, in passthrough or in a virtual room. A fist forms a black hole that attracts them, a quickly opened hand repels them, and in Sculpt Mode they can be shaped like clay. The particles pulse to music, colour modes show flow, heat, speed or collisions, and the box itself can be grabbed, resized or shaken like a snow globe. It was a Judge's Choice at the Meta VR Start Developer Competition 2026.
+- Technique: A real-time particle simulation with adjustable inter-particle forces and thermal jitter: hand tracking turns a fist into an attractor and an opening hand into a repelling impulse, particle colour is mapped to velocity, temperature or collisions, and the beat of the music drives a pulse. Implementation details are not published.
+- Try it: Build a particle system of a few thousand points in Unity VFX Graph, TouchDesigner or three.js and connect two hand poses to two forces: a closed fist attracts, an open hand repels. Show it over the camera image or in passthrough. Twist: colour each particle by its speed, so the motion of the hand can be read from the colours alone.
+
+### MedHue Labs
+
+*Developer of DeskBots, AI helpers that live on a real desk in mixed reality*
+
+MedHue Labs made DeskBots, which won the Best Accessibility Forward Experience award at the Meta VR Start Developer Competition 2026. The demo video was published by Andrew Flores.
+
+#### DeskBots — MedHue Labs (2026)
+- Video: https://www.youtube.com/watch?v=j8OfZuvWNLc
+- Interaction: Voice & Sound, Information & UI, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, mixed reality, voice input, AI agents
+- Idea: Give each AI agent a body and a place on the desk, and delegating work looks like running a tiny team.
+- What it is: A team of AI helpers that stand on your real desk as little characters, seen in mixed reality on Meta Quest. You talk to them to hand out tasks, watch their work take shape in front of you, and arrange their tools and displays within reach. It won the Best Accessibility Forward Experience award at the Meta VR Start Developer Competition 2026.
+- Technique: Likely transcribes the user's speech and sends each task to a language-model agent that is represented by an animated character anchored to the desk in passthrough, with the output shown on small virtual displays that can be moved by hand. Implementation details are not published.
+- Try it: Put three small characters on a real desk in AR and give each one a job handled by a language model: one summarises, one drafts, one checks. Speak a task, show which character took it, and display the result on a card beside that character. Twist: make the characters visibly pass work to one another, so you can see where a task is stuck.
+
 ### Michael Cummings
 
 *Developer building camera-and-display apps for Meta Ray-Ban Display glasses*
@@ -34601,6 +34753,21 @@ Michael Cummings built ListLens during the Meta Global AI Developer Hackathon (2
 - What it is: Filmed in a real supermarket through Meta Ray-Ban Display glasses: a grocery list sits in the corner of the wearer's view, and when he takes a carton from the shelf and drops it in his basket, the matching line is crossed off. He never takes out his phone or touches the list.
 - Technique: The glasses stream their camera to an iPhone through the Meta Wearables Device Access Toolkit, the Muse Spark model reads what is in the hand, whether it is going into the basket and which list item it matches, and a cart watcher on the phone turns those answers into check-offs sent back to the display.
 - Try it: Write a five-item checklist for a desk task such as packing a pencil case, point a phone or webcam at the desk, and send a frame every two seconds to a vision model that answers which item just went into the case; cross it off on screen with no touch input. Twist: make the list notice a wrong item going in and ask the user to take it out.
+
+### Michael Walz
+
+*Developer of Pinch Perfect, a hand-tracked rhythm game for Meta Quest*
+
+Michael Walz built Pinch Perfect for the Meta VR Start Developer Competition 2026, where it won the gaming track for new experiences. The game is a set of seven seated rhythm minigames played with small finger movements.
+
+#### Pinch Perfect — Michael Walz (2026)
+- Video: https://www.youtube.com/watch?v=hnJuMvT30Zc
+- Interaction: Hands & Body, Voice & Sound, Play
+- Platform & tech: Headset, Meta Quest, hand tracking, rhythm game
+- Idea: A rhythm game scaled down to the fingers: each song is played with one tiny gesture.
+- What it is: Seven rhythm minigames for Meta Quest that turn small hand movements into musical actions, played while seated. You scratch a tiny record with your thumb, pop bubbles and bring a sock puppet to life, flicking, tapping, pinching and singing your way through several worlds to original songs. It won the gaming track for new experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking on Quest detects fine finger gestures, likely pinches and thumb swipes against the index finger, and scores their timing against the beat of each song; the singing parts likely use the level of the microphone.
+- Try it: Pick one finger gesture that hand tracking recognises reliably, such as a pinch or a thumb swipe, and build a thirty-second rhythm game around it: targets arrive on the beat and the gesture must land inside a time window. Twist: design a second minigame for the same song with a different small gesture, and test which one players can still do with the hand resting on their lap.
 
 ### Michael Wesely
 
@@ -34709,6 +34876,36 @@ Japanese artist known for glitchy live-coded visuals in Hydra and long-running i
 - Technique: Hydra, a browser-based video synth, takes the webcam as a source and chains feedback, displacement and colour functions typed live by the coder.
 - Try it: Open Hydra in a browser, use the webcam as source and take turns: one student dances for thirty seconds, the other changes one line of code. Twist: the dancer calls out words the coder must translate into effects.
 
+### Nebulytic
+
+*One-person studio in Helsinki making mixed reality apps and WebXR experiments for Meta Quest*
+
+Nebulytic is the studio of a developer in Helsinki who works alone and publishes hands-only Quest apps such as HoloBench, Anatomy Cube and Artemis 2 VR, along with WebXR experiments. HoloBench won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
+
+#### HoloBench — Nebulytic (2026)
+- Video: https://www.youtube.com/watch?v=HTeLRoShSrI
+- Interaction: Hands & Body, Information & UI, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
+- Idea: The workbench from science-fiction films, placed on the desk you already work at.
+- What it is: A holographic workbench that appears on your real desk in passthrough on Meta Quest 3 and 3S, used with hands only. On it you assemble machines part by part with step-by-step guidance, then explode the assembly or replay the build; change eight forms by pinching one and rolling your wrist, spreading your fingers, squeezing or lifting; run a methane and liquid-oxygen rocket engine behind a glass wall by turning its valves and pulling the nozzle wider; and keep a notebook that a pen writes as you speak. It won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Built in Unity for Quest passthrough and hand tracking: the bench stays locked where you place it and menus are fixed within reach instead of following the head, the engine runs a simplified ideal-rocket model, and the notebook uses Whisper tiny speech-to-text running on the headset.
+- Try it: Anchor a small bench plane to a real table in passthrough or phone AR and build one assembly lesson on it: three to five parts that snap into place in a fixed order, with a button that explodes the assembly again. Twist: record a spoken note for each step and transcribe it on the device, so the build documents itself.
+
+### Newyellow
+
+*Programmer and artist in Taiwan*
+
+Newyellow describes the work as that of a programmer with some art skill who loves creating interesting little things. FLORA: Field Lab for Other-Realm Affairs was runner-up in the gaming track for new experiences at the Meta VR Start Developer Competition 2026.
+
+#### FLORA: Field Lab for Other-Realm Affairs — Newyellow (2026)
+- Video: https://www.youtube.com/watch?v=QFiDixkZics
+- Interaction: Spatial Mapping, Play, Hands & Body
+- Platform & tech: Headset, Meta Quest, hand tracking, procedural generation
+- Idea: Your surroundings are the seed bank: where you look decides what grows.
+- What it is: A hands-first game for Meta Quest in which you scan your real surroundings for seeds and creatures, then bring what you find back to a lab to grow a miniature ecosystem. Different places yield different discoveries, and the plants and creatures are generated from rules instead of being drawn one by one. It was runner-up in the gaming track for new experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Likely samples the real environment through the headset's passthrough camera or scene data and feeds the result into rule-based procedural generators that build each plant and creature; the published description confirms the rule-based generation but not how the scan works.
+- Try it: Write a small rule-based plant generator (an L-system in p5.js, Unity or Lens Studio) whose parameters come from a photo: average colour sets the hue, brightness sets the height, edge density sets the branching. Photograph five places and grow one plant from each on a table in AR. Twist: let two plants from different places cross, each child taking half its parameters from each parent.
+
 ### Nick Hardeman
 
 *Creative technologist; interactive installation developer*
@@ -34768,6 +34965,21 @@ Programmer and artist making playful work with voice interfaces, games and AI; S
 - What it is: An AR + voice experiment with animator Eran Hilleli: you grow personalized trees and flowers on real surfaces by chatting with a quirky character, speech driving the scene.
 - Technique: ARCore plane detection places plants on real surfaces, while speech recognition and an intent-matching dialog system (Dialogflow) map what you say to parameters that grow and style the plants.
 - Try it: Place a small character with AR Foundation plane detection and use speech recognition plus keywords or an LLM to interpret what you say and decide which plants grow. Twist: the character responds only to praise, and scolding makes the garden wither, so you feel what politeness toward machines means.
+
+### Nicolás Reuter
+
+*Solo developer of Holomon, a mixed reality trading card game for Meta Quest*
+
+Nicolás Reuter developed Holomon alone for the Meta VR Start Developer Competition 2026, where it won the Best Reason to Come Back award. He says it was inspired by a childhood dream of bringing monster card battles into the real world.
+
+#### Holomon — Nicolás Reuter (2026)
+- Video: https://www.youtube.com/watch?v=ghAB8hgspXY
+- Interaction: Play, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, passthrough, hand tracking
+- Idea: The wish behind every monster card game: the creature on the card stands up on your own table.
+- What it is: A mixed reality trading card game for Meta Quest, built around hand interactions and played at your own table or from the couch without controllers. Virtual cards played on the real table become creatures with their own designs and attack effects; there are 24 monsters across eight elements and booster packs to open. Each match gives you 25 Lumen to spend over all its rounds, and winning two rounds takes the match. The current build is played against AI opponents. It won the Best Reason to Come Back award at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking on Meta Quest lets the player pick up, place and play virtual cards over a real table seen in passthrough; the table surface is likely found through scene understanding, and each played card spawns an animated creature at its position.
+- Try it: Print three paper cards with image markers and make each one summon a small animated creature on the table in phone AR (image tracking in AR Foundation, Lens Studio or WebXR). Give every creature one number and one element, and write the rule that decides a duel. Twist: limit the whole match to a shared budget of points, as Holomon does with its 25 Lumen, so that choosing not to play a card becomes a move.
 
 ### Niki de Saint Phalle
 
@@ -35741,6 +35953,21 @@ British artist duo who pile rubbish, scrap metal or taxidermy into shapeless hea
 - Technique: The pile is arranged piece by piece under a single projector light until its shadow matches a traced silhouette of the artists.
 - Try it: Scan a messy desk with LiDAR, then place a virtual spotlight whose shadow of the real mesh forms your classmate's profile (fake it by rendering the profile as the shadow). Twist: the portrait only appears when the desk is at its messiest.
 
+### Tokinari Ishiyama
+
+*Developer of Makaizo, a WebXR app that turns requests into mixed reality tools*
+
+Tokinari Ishiyama built Makaizo for the Meta VR Start Developer Competition 2026, where it was runner-up in the productivity track for new experiences. It is a WebXR app made with Meta's Immersive Web SDK that generates small tools, games and artworks on request and lets people share and remix them.
+
+#### Makaizo — Tokinari Ishiyama (2026)
+- Video: https://www.youtube.com/watch?v=mWVu4qzHlL4
+- Interaction: Drawing & Making, Hands & Body, Voice & Sound
+- Platform & tech: Headset, Web, Meta Quest, WebXR, Immersive Web SDK, OpenAI API, hand tracking
+- Idea: Ask for a tool, hold it in your hands a moment later, and if it is not quite right, ask again.
+- What it is: A mixed reality app for Meta Quest in which you describe a tool, a game or a piece of art by voice or text and then try it at once with your hands. In the demo, a ruler that measures the gap between two fingers is remixed into a two-handed tool for measuring a real book, followed by a goal in mini hockey and a floating jellyfish that reacts to touch. Creations can be shared in the Makaizo Workshop, where other people download them and remix their own copies. It was runner-up in the productivity track for new experiences at the Meta VR Start Developer Competition 2026.
+- Technique: A WebXR app built with Meta's Immersive Web SDK: the OpenAI API writes JavaScript for each creation, which runs in its own sandbox that can draw shapes, respond to hand movements and play sounds. Being on the web lets newly generated code run while the app is open, and shared creations are hosted on a Cloudflare-based Workshop.
+- Try it: Build a WebXR page (three.js or A-Frame) with a text box that sends a request to a language model and runs the returned code inside a restricted function that may only add shapes and read hand positions. Ask it for a simple hand tool, such as a ruler between two fingertips, and test it in a headset or in phone AR. Twist: let a classmate remix your tool with one sentence and compare the two versions side by side.
+
 ### Tomoki Itamiya
 
 *Professor, Aichi University of Technology; AR disaster-education researcher*
@@ -35787,6 +36014,21 @@ Theatre director and new media artist who founded Very Theatre in Taipei and mov
 - Technique: Co-located multi-user VR with headset and hand tracking: each body is reduced to tracked points, and lines are generated between points of different people, likely by a distance threshold, with generative sound.
 - Try it: Use shared AR (two phones with ARKit collaborative sessions, Niantic shared AR, or two HoloKits) to draw a line between two people that brightens as they approach and snaps beyond three metres; keep the real room visible so bystanders can read it too. Twist: with three or more people, draw only the longest connection.
 
+### Typico Games
+
+*Indie studio in Prague making VR and mixed reality games*
+
+Typico Games is an indie studio in Prague known for the VR platformer Next Move and the upcoming Glitch Metropolis. Its mixed reality game Drawn to Fight won the Boldest Original Concept award at the Meta VR Start Developer Competition 2026.
+
+#### Drawn to Fight — Typico Games (2026)
+- Video: https://www.youtube.com/watch?v=yj66i-V_vYY
+- Interaction: Drawing & Making, Tangible Objects, Play
+- Platform & tech: Headset, Meta Quest 3, passthrough, hand tracking, real paper and marker
+- Idea: Your own drawing is the character: pinch it off the paper and it fights on your table.
+- What it is: A mixed reality game for Meta Quest played entirely with bare hands at a real table. You draw a stickman fighter with a marker on real paper, show the sheet to the headset and pinch: the drawing is traced with light and comes alive. You pull the fighter up out of the paper, drop it on the table and watch it brawl with other drawings, which punch, kick and finish each other off in a splash of ink. Coins tossed from a purse on your left hand are bets on the fighter you believe in. It won the Boldest Original Concept award at the Meta VR Start Developer Competition 2026.
+- Technique: The headset's passthrough camera likely captures the marker drawing on the sheet and traces its strokes into an animated figure (the video shows the lines being traced with light); hand tracking handles the pinch that lifts the fighter off the page and the coin toss, and the real table serves as the arena.
+- Try it: Draw a stick figure on paper, photograph it with a phone, cut it out with a threshold or segmentation step and stand it up as a cutout on the table in AR (AR Foundation, WebXR or Lens Studio). Give it one animation, such as a hop or a punch, triggered by a tap. Twist: let two classmates' drawings meet on the same table and decide the winner by a property of the drawing itself, such as the amount of ink.
+
 ### UJOO+LIMHEEYOUNG (우주+림희영)
 
 *Korean kinetic art duo*
@@ -35831,6 +36073,21 @@ Ville Mäkelä's group studies what happens at the border between virtual and ph
 - What it is: When something in the real world interrupts a VR shooter, the headset switches to passthrough but leaves a piece of the game standing in your room: your own avatar at the spot where you paused, the frozen enemies, the surrounding scenery or the pause menu. In a study with 20 players, the avatar and the enemies were preferred, because the avatar shows where to walk back to and the enemies keep the game situation in view. By Dazhuang Teng and Ville Mäkelä (University of Waterloo), CHI PLAY 2026.
 - Technique: On pause the game stops rendering the full virtual environment and shows the passthrough view with only one selected layer of game objects kept at their room-scale positions; resuming restores the rest of the scene around the same anchors.
 - Try it: Take any small Quest or WebXR scene and add a pause button that fades out everything except one object type while passthrough fades in; build three versions (keep a ghost of the player's position, keep the characters, keep the furniture) and have classmates walk to the door and back before resuming. Twist: let the kept object slowly change while you are away, so you can see how long you were gone.
+
+### Vincent Bessot
+
+*Developer of Cutout Animator, a stop-motion studio for bare hands on Meta Quest*
+
+Vincent Bessot built Cutout Animator for the Meta VR Start Developer Competition 2026, where it won the productivity track for new experiences. The app rebuilds the paper cutout animation table, with puppets jointed by brass fasteners, for hand tracking.
+
+#### Cutout Animator — Vincent Bessot (2026)
+- Video: https://www.youtube.com/watch?v=6zeFKrSPSs8
+- Interaction: Drawing & Making, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, hand tracking, stop motion, onion skinning
+- Idea: Paper cutout animation with nothing to learn: move the paper, tap, move it again.
+- What it is: A stop-motion studio for bare hands on Meta Quest 3 and 3S. You sit at an animation table where everything is paper: puppets held together by brass fasteners, backgrounds, hundreds of cut-outs and ones you draw yourself. You move the paper with your fingers, tap a red bar to take a picture and repeat; a faint outline of the previous frame helps line up the next move, and the finished cartoon plays on the studio's monitor. A voiced lesson with two golden hands shows the first steps. It won the productivity track for new experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Hand tracking drives direct manipulation of jointed paper puppets pinned at virtual brass fasteners; each tap on the red bar stores the current pose as a frame, an onion-skin outline of the previous frame is drawn under the puppet, and the frames play back in order. Everything sits within arm's reach, with no pointing and no menus.
+- Try it: Cut a jointed paper puppet, fix its joints with brass fasteners and shoot a twelve-frame walk with a phone on a stand, using a stop-motion app with onion skin. Then rebuild the same loop in AR with a virtual puppet on a real table. Twist: compare the two films and list what the real paper gave you that the virtual one did not, and the reverse.
 
 ### Vincent Guigui
 
@@ -36165,6 +36422,21 @@ Dutch artist and former biologist who fences off small pieces of land as sanctua
 - What it is: For Skulptur Projekte Münster 1997, de Vries fenced a circle of land in a city park with a wall and left it untouched, so wild plants grew freely inside, visible only through small openings.
 - Technique: A round enclosure with a few viewing slits is built around a plot of land that is then left unmanaged for years.
 - Try it: Mark a small patch of real ground in AR with a virtual fence and log photos of it once a week to build a time-lapse. Twist: the virtual fence grows taller the longer the patch remains undisturbed.
+
+### nDreams (Studio Near Light)
+
+*British developer and publisher of VR and mixed reality games*
+
+nDreams is a British group of game studios with more than twenty VR and mixed reality titles. Its Studio Near Light made Oh My Galaxy!, a hands-first physics puzzle released on Samsung Galaxy XR in December 2025 and also available on Meta Quest.
+
+#### Oh My Galaxy! — nDreams (Studio Near Light) (2025)
+- Video: https://www.youtube.com/watch?v=AU37YjKZ9bg
+- Interaction: Hands & Body, Play, Spatial Mapping
+- Platform & tech: Headset, Samsung Galaxy XR, Meta Quest, Unity, OpenXR, hand tracking
+- Idea: One familiar gesture, flinging an elastic band, carries a whole game once gravity gives it something to master.
+- What it is: An arcade physics puzzle in mixed reality in which a small galaxy fills the room around you. You pinch an asteroid, pull back and release it like an elastic band, lining up shots around planets and gravity wells; a live trajectory line shows the arc as you pull. The play volume can be resized by grabbing a corner, and the game can be played seated with elbows supported, in passthrough or in full VR. It was released on Samsung Galaxy XR in December 2025 and is also on Meta Quest; in December 2026 Meta published a developer story on how it was made.
+- Technique: A pinch starts at about 90% pinch strength and releases at about 20%, each change confirmed over several frames, with a grace period for tracking dropouts and fingertip positions estimated from the wrist when hidden. The simulation runs in a separate Unity physics scene so the visible galaxy can be resized to fit any room, on an input layer shared across OpenXR devices.
+- Try it: Build a pinch, pull and release slingshot with hand tracking (Unity XR Hands, WebXR or Lens Studio): show a trajectory line while pulling and launch on release. Add hysteresis, two different thresholds for starting and ending the pinch, and count how many accidental shots it removes. Twist: add one planet with gravity and make the target reachable only by a curved shot.
 
 ### robomex
 

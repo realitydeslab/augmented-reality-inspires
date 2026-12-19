@@ -216,20 +216,52 @@
   "batch": "latest-2026-12c"
  },
  {
-  "name": "Arthur Fages, Caroline Appert & Olivier Chapuis — DoubleMe",
-  "why": "CHI 2026: AR duplicates of a collaborator's displays and avatar, so one person can join another's workspace without leaving their own. Video uploaded December 2026.",
-  "link": "https://www.youtube.com/watch?v=j-p_r40Scu0",
+  "name": "Balloon People — Obelus",
+  "why": "Meta VR Start Developer Competition 2026, adapted gaming winner: cast spells by drawing symbols in the air with your fingers and move objects from a distance. VR, hands only; the only video so far is a gameplay trailer (https://www.youtube.com/watch?v=0DF31aebk7I) with no description. Add if a longer demo shows the symbol recognition.",
+  "link": "https://www.youtube.com/watch?v=0DF31aebk7I",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12c"
+  "batch": "latest-2026-12d"
  },
  {
-  "name": "nDreams (Studio Near Light) — Oh My Galaxy!",
-  "why": "Mixed reality physics puzzle built on one gesture, pinch, pull, release; Meta Developers published a making-of on 15 December 2026 (https://www.youtube.com/watch?v=dbTwADBzhBk). Release trailer: AU37YjKZ9bg.",
-  "link": "https://www.youtube.com/watch?v=AU37YjKZ9bg",
+  "name": "Ho-Ieng Tam — Left Hand: DLC",
+  "why": "Meta VR Start Developer Competition 2026, Judge's Choice: a seated VR repair shop where you fix customers' replacement hands with your own tracked hands (https://www.youtube.com/watch?v=Yisfc0IkOgE). Fully VR; left out of this round, worth a look for a round on hands and embodiment.",
+  "link": "https://www.youtube.com/watch?v=Yisfc0IkOgE",
   "found_via": "seed",
   "status": "open",
-  "batch": "latest-2026-12c"
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Dreamlike Games — Dust Devils",
+  "why": "Meta VR Start Developer Competition 2026, adapted gaming runner-up: a turn-based Western tactics game where you reach into a tabletop frontier town to reposition your posse (https://www.youtube.com/watch?v=SATGfiHGVpg). Not clear whether it runs in passthrough.",
+  "link": "https://www.youtube.com/watch?v=SATGfiHGVpg",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "UploadVR Showcase Winter 2026 — mixed reality titles (Finger Dash, GRIND XR, Charlie Bravo SOS, Living Room Survivor)",
+  "why": "Announced on 10 December 2026: Finger Dash is a seated mixed reality runner played on your real table without controllers (released 15 December), GRIND XR a fingerboard and BMX sandbox with ramps built in the scanned room, Charlie Bravo SOS a mixed reality puzzle adventure with a dog sent into space, Living Room Survivor a roguelike shooter in your own room. Trailers not checked yet.",
+  "link": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "bitforms gallery uploads of new 2026 projection pieces shown at Headlands (Nature Sees Itself, Healing Geometry)",
+  "why": "Uploaded to Vimeo on 11 December 2026 by bitforms gallery: generative projection works by an artist already in the gallery (ten works listed), such as Nature Sees Itself (https://vimeo.com/1254622611), where natural textures photographed at the Headlands refract through the geometry of a seated buddha. Possible Related Art additions; interaction not described.",
+  "link": "https://vimeo.com/1254622611",
+  "found_via": "scott-snibbe",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Pixel Wave at Museum de Fundatie, Zwolle (10–23 December 2026)",
+  "why": "Generative installation shown at Museum de Fundatie in Zwolle from 6 pm to midnight, with music by Jacopo Baboni Schilingi and software by Cyrille Henry; video uploaded on 15 December 2026 (https://vimeo.com/1255452204) by an artist already in the gallery with four works. The description does not say what visitors see or do; check before adding as Related Art.",
+  "link": "https://vimeo.com/1255452204",
+  "found_via": "miguel-chevalier",
+  "status": "open",
+  "batch": "latest-2026-12d"
  },
  {
   "name": "Mike Kim — Sunpatch",
@@ -283,14 +315,6 @@
   "name": "Sushant Srikrish — Chartrise",
   "why": "Meta VR Start 2026 entry: a strategy game laid flat on the real desk like a giant tablet, so every virtual button has a solid surface under the finger; the battle can rise into a hologram or be entered at full scale. Real Quest 3 footage (Bobl1g3LGKI); a good passive-haptics example if a further Quest round is wanted.",
   "link": "https://www.youtube.com/watch?v=Bobl1g3LGKI",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "platforms-2026-11b"
- },
- {
-  "name": "Matthew Neuffer — Sneak-A-Snack",
-  "why": "Meta VR Start 2026 entry: a two-player camp game where hand shadows on a tent wall are the only way to communicate which snacks to grab. Fully VR rather than mixed reality (CUzi74dLO7Q), but a strong hand-shadow-as-language idea next to the existing hand-shadow lead.",
-  "link": "https://www.youtube.com/watch?v=CUzi74dLO7Q",
   "found_via": "seed",
   "status": "open",
   "batch": "platforms-2026-11b"

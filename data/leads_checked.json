@@ -896,6 +896,22 @@
   "status": "covered"
  },
  {
+  "name": "Arthur Fages, Caroline Appert & Olivier Chapuis — DoubleMe",
+  "why": "CHI 2026: AR duplicates of a collaborator's displays and avatar, so one person can join another's workspace without leaving their own. Video uploaded December 2026.",
+  "link": "https://www.youtube.com/watch?v=j-p_r40Scu0",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "nDreams (Studio Near Light) — Oh My Galaxy!",
+  "why": "Mixed reality physics puzzle built on one gesture, pinch, pull, release; Meta Developers published a making-of on 15 December 2026 (https://www.youtube.com/watch?v=dbTwADBzhBk). Release trailer: AU37YjKZ9bg.",
+  "link": "https://www.youtube.com/watch?v=AU37YjKZ9bg",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12c"
+ },
+ {
   "name": "Koizumi Laboratory (UEC) — Ghost in the Refraction",
   "why": "SIGGRAPH Asia 2026 poster: undistorted mid-air images inside transparent objects. No video found yet.",
   "link": "https://www.media.lab.uec.ac.jp/",
@@ -1084,6 +1100,14 @@
   "why": "AI-coded Specs Lenses with strong single ideas: a ring showing where a sound comes from (2AH9xMOYwoA), salsa footprints lighting on the floor on the count (n4pGnXYn0ys), a countdown ring on the pan rim for rolling tamagoyaki (K7lrDOghO_E), taking a copy of an everyday object apart (APZkHGdODLE), a Tang-dynasty gimbal incense ball you roll and dismantle (1XNjROSSUHc). All are Lens Studio preview recordings that have not run on glasses; revisit after the hackathon results.",
   "link": "https://www.youtube.com/watch?v=2AH9xMOYwoA",
   "found_via": "snap-inc",
+  "status": "covered",
+  "batch": "platforms-2026-11b"
+ },
+ {
+  "name": "Matthew Neuffer — Sneak-A-Snack",
+  "why": "Meta VR Start 2026 entry: a two-player camp game where hand shadows on a tent wall are the only way to communicate which snacks to grab. Fully VR rather than mixed reality (CUzi74dLO7Q), but a strong hand-shadow-as-language idea next to the existing hand-shadow lead.",
+  "link": "https://www.youtube.com/watch?v=CUzi74dLO7Q",
+  "found_via": "seed",
   "status": "covered",
   "batch": "platforms-2026-11b"
  },
