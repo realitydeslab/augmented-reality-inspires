@@ -1,0 +1,649 @@
+{
+ "batch": "latest-2026-12e",
+ "creators": [
+  {
+   "id": "vilegacy-games",
+   "name": "Vilegacy Games",
+   "role": "Independent game studio",
+   "bio": "Vilegacy Games is a small independent studio that develops and publishes its own games, including the camera-based rhythm game Catch Flex, where the player's whole body is the controller. Finger Dash, its mixed reality runner for Meta Quest, came out in December 2026.",
+   "why": "Turns two tapping fingers into a runner's legs, so a whole game is played by one hand resting on a real table.",
+   "links": {
+    "site": "https://vilegacy.com",
+    "youtube": "https://www.youtube.com/channel/UC5U2CZGbmAkbGqMeFqJXRrw"
+   },
+   "role_zh": "独立游戏工作室",
+   "bio_zh": "Vilegacy Games 是一家小型独立工作室，自己开发并发行游戏，作品包括用摄像头捕捉全身动作的节奏游戏 Catch Flex。它在 Meta Quest 上的混合现实跑酷游戏 Finger Dash 于 2026 年 12 月发售。",
+   "why_zh": "把两根敲桌子的手指变成跑步者的腿，一只搁在真桌上的手就能玩完整个游戏。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jason-turpin",
+   "name": "Jason Turpin (Destroy Technology)",
+   "role": "Independent developer of games and software",
+   "bio": "Jason Turpin publishes independent games and software as Destroy Technology. The Moon Looks In, a hands-only mixed reality game for Meta Quest 3, is an entry in the Meta VR Start Developer Competition 2026 and was shown at the UploadVR Winter Showcase 2026.",
+   "why": "Puts a dollhouse copy of the player's own room on the table and lets each world grow over the miniature and the real room at once.",
+   "links": {
+    "site": "https://destroytechnology.dev",
+    "youtube": "https://www.youtube.com/channel/UCFjh10HxjD5-JflB9Smickw"
+   },
+   "role_zh": "独立游戏与软件开发者",
+   "bio_zh": "Jason Turpin 以 Destroy Technology 的名义发布独立游戏和软件。The Moon Looks In 是一款只用双手玩的 Meta Quest 3 混合现实游戏，参加了 2026 年 Meta VR Start 开发者比赛，并在 2026 年 UploadVR 冬季发布会上亮相。",
+   "why_zh": "把玩家自己房间的一座娃娃屋放到桌上，让每个世界同时长在微缩模型和真实的房间里。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "milan-wulf",
+   "name": "Milan Wulf",
+   "role": "Interaction designer and developer working on extended reality",
+   "based": "Berlin, Germany",
+   "bio": "Milan Wulf is a Berlin-based designer and developer who studied interface design at the University of Applied Sciences Potsdam after years of work in video production. The projects on the portfolio include mixed reality prototypes, interactive installations and physical computing.",
+   "why": "Built one motorised knob that takes on the feel of whichever virtual control the user is looking at.",
+   "links": {
+    "site": "https://www.milanwulf.com",
+    "youtube": "https://www.youtube.com/@milanwulf",
+    "instagram": "https://www.instagram.com/milan_wulf/"
+   },
+   "role_zh": "交互设计师、开发者，专注扩展现实",
+   "bio_zh": "Milan Wulf 是常驻柏林的设计师和开发者，做过多年视频制作，之后在波茨坦应用科学大学学习界面设计。作品集里有混合现实原型、互动装置和实体交互项目。",
+   "why_zh": "做了一个带电机的旋钮：用户看向哪个虚拟控件，它就变成那个控件的手感。",
+   "based_zh": "柏林，德国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rocketman-studios",
+   "name": "Rocketman Studios",
+   "role": "Independent studio for VR and mixed reality games, film and visual effects",
+   "bio": "Rocketman Studios is an independent creative studio that makes hands-on VR and mixed reality games alongside film and visual effects work. Its game Hang Ten Canyon was made for the Meta VR Start Developer Competition 2026.",
+   "why": "Casts the player as a friendly giant whose bare hands catch, lift and shield thumb-sized climbers.",
+   "links": {
+    "site": "https://rocketmanstudios.com",
+    "youtube": "https://www.youtube.com/@KoogsCreates"
+   },
+   "role_zh": "独立工作室，制作 VR 与混合现实游戏、影片和视觉特效",
+   "bio_zh": "Rocketman Studios 是一家独立创意工作室，做需要动手的 VR 和混合现实游戏，也做影片和视觉特效。它的游戏 Hang Ten Canyon 是为 2026 年 Meta VR Start 开发者比赛制作的。",
+   "why_zh": "让玩家当一个好心的巨人，用一双手去接住、托起和保护拇指大小的攀岩者。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nerobe-interactive",
+   "name": "Nerobe Interactive",
+   "role": "Indie studio making mixed reality apps",
+   "based": "Kyiv, Ukraine",
+   "bio": "Nerobe Interactive is a small family studio in Kyiv. Dusty, a mixed reality app for Meta Quest that turns vacuuming into a game, is its first project.",
+   "why": "Covers the real floor with a virtual layer that the player's own vacuum cleaner wipes away, so a chore shows its progress.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCB4_skAGFDnbeZYBpBj_GQQ"
+   },
+   "role_zh": "制作混合现实应用的独立工作室",
+   "bio_zh": "Nerobe Interactive 是基辅的一家家庭小工作室。Dusty 是它的第一个项目：一款把吸尘变成游戏的 Meta Quest 混合现实应用。",
+   "why_zh": "给真实的地板铺上一层虚拟覆盖物，由玩家自己的吸尘器把它擦掉，于是家务有了看得见的进度。",
+   "based_zh": "基辅，乌克兰",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ouiro-labs",
+   "name": "Ouiro Labs",
+   "role": "Independent game studio",
+   "bio": "Ouiro Labs is a small independent studio that makes games for Meta Quest, among them Salon de Monster, Igloopy and the MRcade series of tabletop arcade games in mixed reality.",
+   "why": "Stages retro arcade games inside a glowing diorama box on the real desk, with a virtual arcade stick under the player's hand.",
+   "links": {
+    "site": "https://ouirolabs.com",
+    "youtube": "https://www.youtube.com/@ouirolabs"
+   },
+   "role_zh": "独立游戏工作室",
+   "bio_zh": "Ouiro Labs 是一家小型独立工作室，为 Meta Quest 做游戏，作品有 Salon de Monster、Igloopy，以及混合现实桌面街机系列 MRcade。",
+   "why_zh": "把复古街机游戏装进真实书桌上一个发光的小景箱里，玩家手底下是一根虚拟的街机摇杆。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tenstud",
+   "name": "Tenstud (Argi Tendo)",
+   "role": "Creative technologist; founder of Tenstud; lecturer at Universitas Indonesia",
+   "based": "Indonesia",
+   "bio": "Argi Tendo is a creative technologist who runs the studio Tenstud and lectures at Universitas Indonesia. Tenstud made the hand-tracked mixed reality experience THROUGH for the Meta VR Start Developer Competition 2026.",
+   "why": "Hides a fading garden behind the player's own wall and lets bare hands bring it back until the flowers grow into the room.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCm3ATg2K0xbrwABRT8KdUJw"
+   },
+   "role_zh": "创意技术人；Tenstud 创办人；Universitas Indonesia 讲师",
+   "bio_zh": "Argi Tendo 是一位创意技术人，经营工作室 Tenstud，并在 Universitas Indonesia 任教。Tenstud 为 2026 年 Meta VR Start 开发者比赛做了用手部追踪的混合现实体验 THROUGH。",
+   "why_zh": "把一座正在枯萎的花园藏在玩家自己的墙后面，让一双手把它救回来，直到花长进房间里。",
+   "based_zh": "印度尼西亚",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sushant-srikrish",
+   "name": "Sushant Srikrish",
+   "role": "Independent mixed reality developer",
+   "bio": "Sushant Srikrish is a developer who built Chartrise, a hands-only strategy game for Meta Quest 3, as an entry in the Meta VR Start Developer Competition 2026.",
+   "why": "Lays the whole interface flat on the real desk, so every virtual button has a solid surface under the finger.",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCPILcYDj99xgi_67x72e0yA"
+   },
+   "role_zh": "独立混合现实开发者",
+   "bio_zh": "Sushant Srikrish 是一位开发者，做了只用双手玩的 Meta Quest 3 策略游戏 Chartrise，参加 2026 年 Meta VR Start 开发者比赛。",
+   "why_zh": "把整个界面平铺在真实的桌面上，让每个虚拟按钮底下都有实在的表面。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kelly-lane",
+   "name": "Kelly Lane (Alla Prima MR)",
+   "role": "Painter and creator of Alla Prima MR",
+   "bio": "Kelly Lane is a painter and painting teacher who built Alla Prima MR, a Meta Quest 3 app for oil and acrylic painters, to bring the reference and colour tools kept around the easel into the headset.",
+   "why": "Uses mixed reality to guide a painting made with real brushes and paint on a real canvas, which stays on the easel when the headset comes off.",
+   "links": {
+    "site": "https://allaprimamr.com",
+    "youtube": "https://www.youtube.com/@AllaPrimaMR"
+   },
+   "role_zh": "画家，Alla Prima MR 的作者",
+   "bio_zh": "Kelly Lane 是一位画家，也教绘画。为了把画架周围常用的参考图和调色工具搬进头显，做了面向油画和丙烯画家的 Meta Quest 3 应用 Alla Prima MR。",
+   "why_zh": "用混合现实来指导一幅用真画笔、真颜料画在真画布上的画，摘下头显，画还留在画架上。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "vilegacy-games--finger-dash",
+   "creator_ids": [
+    "vilegacy-games"
+   ],
+   "title": "Finger Dash",
+   "year": 2026,
+   "description": "A mixed reality runner for Meta Quest 3 and 3S, played seated at a real table. You rest one hand on the table and tap your fingers like tiny legs, and a wind-up toy robot runs along a track on the table in the same rhythm. Lifting the hand makes it jump, a flat palm makes it slide, a finger gun shoots, a fist blocks and a shaka sign glides. There are 20 levels in five toy worlds, with a dragon, a boulder and a vacuum cleaner to outrun and a game of table hockey against a crab. It was shown at the UploadVR Winter Showcase and released on 15 December 2026.",
+   "description_zh": "Meta Quest 3 和 3S 上的一款混合现实跑酷游戏，坐在真实的桌子前玩。你把一只手搁在桌上，让手指像两条小腿一样交替敲击，一个发条玩具机器人就按同样的节奏，沿着桌上的跑道跑起来。把手抬起来是跳，手掌放平是滑铲，比出手枪是射击，握拳是格挡，伸出拇指和小指的 shaka 手势是滑翔。游戏有五个玩具世界、20 个关卡，要甩掉一条龙、一块滚石和一台吸尘器，还要和一只螃蟹打一场桌上冰球。它在 UploadVR 冬季发布会上亮相，2026 年 12 月 15 日发售。",
+   "idea_en": "Your tapping fingers are the runner's legs: the hand is the controller and the table is the level.",
+   "idea_zh": "敲桌子的手指就是跑步者的腿：手是手柄，桌子是关卡。",
+   "technique": "Quest hand tracking likely reads the rhythm of the fingers tapping on the table and sets the robot's running pace to it, and recognises a few distinct hand poses (hand lifted, flat palm, finger gun, fist, shaka) as actions; the track is anchored to the real table in passthrough, so the hand always rests on a solid surface.",
+   "technique_zh": "Quest 的手部追踪很可能读取手指敲桌子的节奏，用它决定机器人跑动的步频，并把几种差别明显的手势（抬手、平掌、手枪、握拳、shaka）识别成动作；跑道在透视画面里固定在真实的桌面上，所以手始终搁在实实在在的表面上。",
+   "exercise_en": "Track one hand with MediaPipe Hands in the browser or with hand tracking on a Quest, detect the index and middle fingertips taking turns to touch the table, and use the tapping rhythm to set the walking speed of a small character on an AR track. Add one pose, such as a lifted hand, for a jump. Twist: give the two fingers different jobs, so that tapping only the index finger turns the character left and only the middle finger turns it right.",
+   "exercise_zh": "用浏览器里的 MediaPipe Hands 或 Quest 的手部追踪跟踪一只手，检测食指和中指的指尖轮流碰到桌面，用敲击的节奏决定 AR 跑道上一个小角色的行走速度。再加一个手势，比如把手抬起来表示跳。变体：给两根手指分配不同的任务，只敲食指时角色向左转，只敲中指时向右转。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "tabletop"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "lm7W2d5plIk",
+    "url": "https://www.youtube.com/watch?v=lm7W2d5plIk"
+   },
+   "source_url": "https://www.meta.com/experiences/finger-dash/1482338594943258/"
+  },
+  {
+   "id": "nerobe-interactive--dusty",
+   "creator_ids": [
+    "nerobe-interactive"
+   ],
+   "title": "Dusty: Mixed-Reality Cleaning",
+   "year": 2026,
+   "description": "A mixed reality app for Meta Quest 3 that turns vacuuming into a game, released in December 2026 by a family studio in Kyiv. Seen through the headset, the real floor is covered with a virtual layer, such as water, grass, lava or a night sky, and the head of your real vacuum cleaner wipes a path through it, so the floor you have already cleaned shows through and no spot is missed. A game mode hides dust bunnies and treasure in the layer, and a Zen mode leaves only the cleaning.",
+   "description_zh": "Meta Quest 3 上一款把吸尘变成游戏的混合现实应用，由基辅的一家家庭工作室在 2026 年 12 月发布。透过头显看，真实的地板被一层虚拟的东西盖住了，可以是水、草地、岩浆或夜空；你的真吸尘器的吸头在上面擦出一条路，吸过的地方露出原来的地板，于是不会漏掉任何一块。游戏模式会在这层东西里藏灰尘团子和宝物，禅模式则只留下打扫本身。",
+   "idea_en": "Cover the floor with a virtual layer that only your real vacuum cleaner can wipe away, and the chore shows its own progress.",
+   "idea_zh": "给地板铺上一层只有你的真吸尘器才能擦掉的虚拟覆盖物，家务就自己显示出进度。",
+   "technique": "The floor comes from the headset's room scan and is covered with a textured layer; the app likely tracks where the vacuum head has passed, probably from a controller or the tracked hand on the handle, and erases the layer there by painting into a mask. How the vacuum is tracked has not been published.",
+   "technique_zh": "地板来自头显的房间扫描，上面盖了一层带贴图的覆盖物；应用很可能在追踪吸头经过的位置（大概是靠手柄，或握着把手的那只被追踪的手），并通过往一张遮罩上涂抹，把那里的覆盖物擦掉。吸尘器具体怎么追踪，作者没有公开。",
+   "exercise_en": "Cover a detected floor plane in phone or headset AR with a semi-transparent texture and erase it wherever a tracked object has been: a controller taped to a broom, or the phone itself held low. Show the percentage still left. Twist: hide three small rewards under the layer in the places people usually skip, such as corners and under a table.",
+   "exercise_zh": "在手机或头显 AR 里，给检测到的地面铺一层半透明的贴图，凡是某个被追踪的物体经过的地方就把它擦掉：可以是绑在扫帚上的手柄，也可以是压低了拿着的手机本身。显示还剩百分之多少没擦。变体：在这层贴图下面、人们平时最容易漏掉的地方（墙角、桌子底下）藏三个小奖励。",
+   "interaction": [
+    "tangible-object",
+    "spatial-mapping",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "room scan",
+    "real vacuum cleaner"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "s2RLNWVRuUM",
+    "url": "https://www.youtube.com/watch?v=s2RLNWVRuUM"
+   },
+   "source_url": "https://www.youtube.com/watch?v=s2RLNWVRuUM"
+  },
+  {
+   "id": "jason-turpin--the-moon-looks-in",
+   "creator_ids": [
+    "jason-turpin"
+   ],
+   "title": "The Moon Looks In",
+   "year": 2026,
+   "description": "A hands-only mixed reality game for Meta Quest 3 and 3S, played seated at a table without controllers. The game builds a dollhouse of your own room on a tray in front of you, and each of seven worlds grows over this miniature while passthrough shows the same world growing over the real room around you. You paint, rake, light, throw and plant with your bare hands: Karesansui is a dry garden raked with the fingers, and Tranquility is the 1969 moon landing flown by hand. The moon watches from every sky, and her rabbit Mochi tries each world first and gets it slightly wrong. It is an entry in the Meta VR Start Developer Competition 2026, was shown at the UploadVR Winter Showcase in December 2026 and is due in spring 2027.",
+   "description_zh": "Meta Quest 3 和 3S 上一款只用双手玩的混合现实游戏，坐在桌前玩，不用手柄。游戏在你面前的托盘上搭出你自己房间的一座娃娃屋，七个世界依次在这个微缩模型上长出来，同时透过头显可以看到同一个世界也长满你身边真实的房间。涂色、耙沙、点灯、投掷、栽种，全都用手完成：Karesansui 是一座用手指耙出纹路的枯山水，Tranquility 是用手驾驶的 1969 年登月。月亮在每一片天空里看着你，她的兔子 Mochi 会先把每个世界试一遍，而且总会弄错一点。它参加了 2026 年 Meta VR Start 开发者比赛，2026 年 12 月在 UploadVR 冬季发布会上亮相，预计 2027 年春季发售。",
+   "idea_en": "A dollhouse of your own room sits on the table, and whatever grows on the miniature also grows over the real room around you.",
+   "idea_zh": "桌上放着你自己房间的一座娃娃屋，在这个微缩模型上长出来的东西，也同时长满你身边真实的房间。",
+   "technique": "The game likely uses the room scan stored on the Quest to build a scaled-down copy of the room on a virtual tray, then renders each world twice, at dollhouse scale on the tray and at full scale over the passthrough view; all interaction is hand tracking, with gestures such as pinching, raking with spread fingers and throwing.",
+   "technique_zh": "游戏很可能用 Quest 里保存的房间扫描，在一个虚拟托盘上搭出按比例缩小的房间，然后把每个世界渲染两遍：一遍以娃娃屋的大小在托盘上，一遍以原大盖在透视画面上；所有交互都靠手部追踪，手势包括捏、张开手指耙和投掷。",
+   "exercise_en": "Scan a room with a Quest or a phone with LiDAR, shrink the mesh to the size of a tray and place it on a table in AR. Add one effect, such as snow or grass, and show it at both scales at once: on the miniature and on the real room. Twist: let a touch on the miniature place an object in the full-size room, so the dollhouse becomes a remote control for the space you are sitting in.",
+   "exercise_zh": "用 Quest 或带 LiDAR 的手机扫描一个房间，把网格缩小到托盘大小，在 AR 里放到桌上。加一种效果，比如雪或草，并让它同时以两种比例出现：在微缩模型上，也在真实的房间里。变体：在微缩模型上点一下，就在原大的房间里放下一个物体，这样娃娃屋就成了你所坐的这个空间的遥控器。",
+   "interaction": [
+    "spatial-mapping",
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "room scan",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "UDNBSiDvcSA",
+    "url": "https://www.youtube.com/watch?v=UDNBSiDvcSA"
+   },
+   "source_url": "https://destroytechnology.dev/the-moon-looks-in/"
+  },
+  {
+   "id": "kelly-lane--alla-prima-mr",
+   "creator_ids": [
+    "kelly-lane"
+   ],
+   "title": "Alla Prima MR",
+   "year": 2026,
+   "description": "A mixed reality app for Meta Quest 3 for people who paint in oils or acrylics, built by the painter Kelly Lane and available in early access. You work on a physical canvas with real brushes and paint. The app finds the canvas and fits a grid to it, then lays a reference photo on the canvas so the main shapes can be traced in pencil; a value image shows where the lights and darks go. Picking a spot in the reference brings its colour up beside the brush, and a mixing chart suggests a starting mix from the paints you own. A pinch hides the overlay to check the real brushwork. Optional virtual studios, such as a garden, surround the easel while the canvas and palette stay visible.",
+   "description_zh": "一款面向油画和丙烯画家的 Meta Quest 3 混合现实应用，由画家 Kelly Lane 制作，目前处于抢先体验阶段。你用真画笔和真颜料在一块实体画布上作画。应用会找到画布，给它套上一个网格，再把参考照片铺在画布上，让你用铅笔描出主要的形状；一张明度图告诉你亮部和暗部在哪里。在参考图上点一处，这个颜色就出现在画笔旁边，调色表会根据你手头的颜料给出一个起步的配比。捏一下手指可以把叠加的图像隐藏，看看真实的笔触。还可以选择一个虚拟画室，比如一座花园，把画架围在中间，而画布和调色板始终看得见。",
+   "idea_en": "Put the reference on the real canvas and the colour recipe beside the brush, and let the headset guide a painting that stays on the easel when you take it off.",
+   "idea_zh": "把参考图放到真画布上，把调色配方放在画笔旁边，让头显来指导一幅摘下头显后仍留在画架上的画。",
+   "technique": "The app detects the physical canvas in the passthrough view and lets the painter fine-tune a grid until it lies flat on it; the reference photo, a value version of it and the grid are rendered on that plane, a colour picked from the reference is shown as a swatch next to the brush, and a chart turns it into a starting mix of the paints the painter has selected.",
+   "technique_zh": "应用在透视画面里找到实体画布，画家再把一个网格微调到平贴在画布上；参考照片、它的明度版本和网格都渲染在这个平面上，从参考图里取出的颜色以色块的形式显示在画笔旁边，一张表再把它换算成画家所选颜料的起步配比。",
+   "exercise_en": "Align a photo to a sheet of paper taped to the wall in headset or phone AR (four corner taps), fade it to 50 percent and trace the main outlines in pencil. Then switch the overlay to three flat tones (dark, middle, light) and block them in with real paint or markers. Twist: add a colour picker that shows the picked colour as a swatch beside your hand, and try to mix it by eye before checking.",
+   "exercise_zh": "在头显或手机 AR 里，把一张照片对齐到贴在墙上的一张纸上（点四个角），把它调到 50% 透明，用铅笔描出主要轮廓。然后把叠加的图像换成三个平涂的色阶（暗、中、亮），用真颜料或马克笔把它们铺上去。变体：加一个取色器，把取到的颜色以色块显示在手边，先凭眼睛调出这个颜色，再对照检查。",
+   "interaction": [
+    "drawing-creation",
+    "tangible-object",
+    "data-information"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "canvas alignment",
+    "colour picking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "EqKNVmbOT18",
+    "url": "https://www.youtube.com/watch?v=EqKNVmbOT18"
+   },
+   "source_url": "https://allaprimamr.com/"
+  },
+  {
+   "id": "milan-wulf--gazeknob",
+   "creator_ids": [
+    "milan-wulf"
+   ],
+   "title": "GazeKnob",
+   "year": 2026,
+   "description": "A haptic input device for extended reality, designed and built by Milan Wulf for a master's thesis in Design at the University of Applied Sciences Potsdam. You look at a virtual control and turn or press a real knob, and a motor makes the knob feel like that control, with detents, resistance, end stops or a spring. The video shows it scrubbing a video player, steering a tower crane, cracking a safe and working a mixing console, with swappable magnetic caps for different grips, and ends with a user study.",
+   "description_zh": "一个用于扩展现实的触觉输入设备，由 Milan Wulf 为波茨坦应用科学大学的设计硕士论文设计并制作。你看向一个虚拟控件，然后转动或按下一个真实的旋钮，电机就让旋钮摸起来像那个控件：有刻度感、阻力、止挡，或者像弹簧一样回弹。视频里用它拖动视频播放器的进度、操纵塔吊、开保险箱、操作调音台，旋钮帽靠磁吸，可以换成不同的握感，最后是一项用户研究。",
+   "idea_en": "One real knob stands in for every virtual control: look at a dial and the knob in your hand takes on its feel.",
+   "idea_zh": "一个真实的旋钮可以充当所有虚拟控件：看向哪个旋钮，你手里的旋钮就变成它的手感。",
+   "technique": "Eye tracking in the headset selects the virtual control being looked at, and a brushless motor under the knob, driven with field-oriented control (SimpleFOC on an ESP32 board, in the manner of Scott Bezek's SmartKnob), renders that control's detents, friction, end stops or spring-back as torque.",
+   "technique_zh": "头显里的眼动追踪选中正被注视的虚拟控件，旋钮下面的无刷电机用磁场定向控制来驱动（在 ESP32 板上运行 SimpleFOC，做法参考了 Scott Bezek 的 SmartKnob），把这个控件的刻度感、摩擦、止挡或回弹以力矩的形式呈现出来。",
+   "exercise_en": "Build a simpler version with a rotary encoder or a phone's gyroscope as the knob: in a headset or phone AR scene, place three virtual controls (a volume dial, a timeline, a lamp dimmer), select one by looking at it or pointing the head at it, and let the one physical knob drive whichever is selected. Twist: add a small vibration motor and give each control its own click pattern, so they can be told apart with eyes closed.",
+   "exercise_zh": "做一个简化版，用旋转编码器或手机的陀螺仪当旋钮：在头显或手机 AR 的场景里放三个虚拟控件（音量旋钮、时间轴、台灯调光器），用眼睛看或把头对准来选中其中一个，让这一个实体旋钮去控制被选中的那个。变体：加一个小振动电机，给每个控件一种不同的咔嗒节奏，闭上眼睛也能分清是哪一个。",
+   "interaction": [
+    "gaze-attention",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "eye tracking",
+    "haptic knob",
+    "brushless motor",
+    "SimpleFOC",
+    "ESP32"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "T_6P9P5yAds",
+    "url": "https://www.youtube.com/watch?v=T_6P9P5yAds"
+   },
+   "source_url": "https://www.milanwulf.com/"
+  },
+  {
+   "id": "wenhao-yang--mr-beam",
+   "creator_ids": [
+    "wenhao-yang"
+   ],
+   "title": "MR-Beam",
+   "year": 2026,
+   "description": "An open-source mixed reality app for beam analysis by Wenhao Yang at Lamar University, recorded in passthrough on a Meta Quest 3S and running on the headset alone. A virtual beam is laid at full scale on the girder of a real laboratory gantry crane by touching two points with the controller. Loads are simulated, so the crane itself is never loaded: point loads and uniform loads can be added and moved, supports pinned or fixed at any position, and the beam shows a colour map of bending stress, an exaggerated deflected shape, and shear force and bending moment diagrams drawn right under it. A guided mode takes students through predict, observe and explain steps with short questionnaires in the headset.",
+   "description_zh": "Lamar University 的 Wenhao Yang 做的一款开源混合现实梁分析应用，在 Meta Quest 3S 的透视画面里录制，完全在头显上运行。用手柄点两个点，一根虚拟的梁就以原大叠在实验室里一台真实龙门吊的主梁上。荷载是模拟的，所以吊车本身并没有受力：可以添加和移动集中荷载、均布荷载，在任意位置设置铰支座或固定支座，梁上会显示弯曲应力的颜色图、放大了的挠曲形状，以及画在梁正下方的剪力图和弯矩图。引导模式带着学生一步步预测、观察、解释，并在头显里填简短的问卷。",
+   "idea_en": "Lay the textbook beam on the real girder, so the stress colours and the moment diagram appear on the structure itself.",
+   "idea_zh": "把课本里的梁叠到真实的钢梁上，应力的颜色和弯矩图就直接出现在结构本身上。",
+   "technique": "Two points touched with the controller align a virtual beam 1:1 with the real girder; the beam is solved in closed form with Euler–Bernoulli beam theory on the headset, and the stress colour map, deflected shape and shear and moment diagrams are redrawn as loads and supports are moved.",
+   "technique_zh": "用手柄点两个点，就把虚拟的梁按 1:1 对齐到真实的主梁上；梁在头显上用欧拉–伯努利梁理论求出解析解，荷载和支座一移动，应力颜色图、挠曲形状以及剪力图和弯矩图就重新画一遍。",
+   "exercise_en": "Pick a real beam-like object, such as a shelf or a ruler across two books, align a virtual beam to it in AR with two taps, and let students drag a point load along it while the bending moment diagram updates (for a simply supported beam the formula fits in a few lines). Ask them to predict where the maximum is before they look. Twist: add a third support under the middle and have them sketch the new diagram on paper first.",
+   "exercise_zh": "找一个像梁一样的真实物体，比如一块搁板，或者架在两本书上的一把尺子，在 AR 里点两下把一根虚拟的梁对齐上去，让学生沿着它拖动一个集中荷载，同时弯矩图随之更新（简支梁的公式几行就能写完）。先让他们预测最大值在哪里，再看结果。变体：在中间加第三个支座，让他们先在纸上画出新的弯矩图。",
+   "interaction": [
+    "data-information",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3S",
+    "passthrough",
+    "Unity",
+    "beam theory"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "pJq4xYF4J_c",
+    "url": "https://www.youtube.com/watch?v=pJq4xYF4J_c"
+   },
+   "source_url": "https://github.com/VinkoYang/AR-Beam-Stress-Analysis",
+   "code_url": "https://github.com/VinkoYang/AR-Beam-Stress-Analysis"
+  },
+  {
+   "id": "sushant-srikrish--chartrise",
+   "creator_ids": [
+    "sushant-srikrish"
+   ],
+   "title": "Chartrise",
+   "year": 2026,
+   "description": "A hands-only strategy game for Meta Quest 3, made for the Meta VR Start Developer Competition 2026. A sea war is laid out on your real desk like a giant tablet: every button is a key that sits flat on the desk, so a finger always lands on something solid. You tap a unit to pick it, tap the map to send it and slide a palm to scroll. The same battle has three views: Screen, a sharp game map on the table; Holo, where the battle rises off the table as a hologram you can lean into; and Dive, where you step inside among tanks the size of real tanks and fight from the cockpit of a walking mech.",
+   "description_zh": "一款只用双手玩的 Meta Quest 3 策略游戏，为 2026 年 Meta VR Start 开发者比赛制作。一场海战像一块巨大的平板电脑一样铺在你真实的书桌上：每个按钮都是平贴在桌面上的按键，手指落下去总能碰到实在的东西。点一下单位是选中，点一下地图是派它过去，手掌一滑是滚动。同一场战斗有三种视图：Screen 是桌上一张清晰的游戏地图；Holo 让战场从桌面升起来，变成可以凑近看的全息图；Dive 则让你走进去，身边的坦克和真坦克一样大，你坐在一台步行机甲的驾驶舱里作战。",
+   "idea_en": "Lay the interface flat on the real desk and every virtual button gets a solid surface under the finger; then let the same battle rise into a hologram or surround you at full scale.",
+   "idea_zh": "把界面平铺在真实的桌面上，每个虚拟按钮底下就都有了实在的表面；同一场战斗还可以升起来变成全息图，或者以真实大小把你包在里面。",
+   "technique": "The game board is likely anchored to the real desk surface with the Quest's depth sensing and spatial anchors, and hand tracking detects fingertips touching that plane, so the desk supplies the haptic feedback for free; the same simulation is then re-rendered at tabletop, hologram and life-size scale.",
+   "technique_zh": "游戏面板很可能是靠 Quest 的深度感知和空间锚点固定在真实桌面上的，手部追踪检测指尖碰到这个平面，于是桌子白白提供了触觉反馈；同一套模拟再分别以桌面、全息图和真实大小三种比例重新渲染。",
+   "exercise_en": "Anchor a simple control panel (four buttons and a slider) flat on a real table in headset AR and detect a press when a tracked fingertip comes within a centimetre of the surface. Compare speed and error rate with the same panel floating in mid-air. Twist: let one button lift a flat map off the table into a 3D model, and ask which view people prefer for which task.",
+   "exercise_zh": "在头显 AR 里把一个简单的控制面板（四个按钮和一个滑块）平贴在真实的桌面上，当被追踪的指尖离桌面不到一厘米时算作按下。和悬在半空的同一个面板比较操作速度和出错率。变体：让其中一个按钮把桌上的平面地图升起来变成三维模型，问问大家做哪种任务时更喜欢哪种视图。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "Depth API",
+    "spatial anchors",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "Bobl1g3LGKI",
+    "url": "https://www.youtube.com/watch?v=Bobl1g3LGKI"
+   },
+   "source_url": "https://www.youtube.com/watch?v=Bobl1g3LGKI"
+  },
+  {
+   "id": "arghya-sur--they-live-here",
+   "creator_ids": [
+    "arghya-sur"
+   ],
+   "title": "They Live Here",
+   "year": 2026,
+   "description": "An upcoming mixed reality and VR game for Meta Quest 3 by Genesis Interactive, shown as a work in progress. You scan your bedroom, and a small guide called Iris opens a bridge to a world that has always had the room's exact shape: an island where a plane has just come down. Eight survivors need your hands to get out, and everything is done with bare hands, from opening the plane's latch to putting a hand into their river. The video is real gameplay recorded on a Quest 3, with AI-generated narration.",
+   "description_zh": "Genesis Interactive 正在开发的一款 Meta Quest 3 混合现实与 VR 游戏，目前展示的是未完成的版本。你扫描自己的卧室，一个叫 Iris 的小向导就搭起一座桥，通向一个形状一直和这个房间一模一样的世界：一座刚有飞机坠落的小岛。八名幸存者需要你伸手相助才能脱身，一切都用双手完成，从打开机舱的门闩，到把手伸进他们的河里。视频是在 Quest 3 上录制的真实游戏画面，旁白由 AI 生成。",
+   "idea_en": "The scan of your bedroom becomes the land of a tiny world, so somewhere there is an island with exactly the shape of your room.",
+   "idea_zh": "你卧室的扫描结果成了一个小世界的地形：某个地方有一座岛，形状和你的房间一模一样。",
+   "technique": "The studio's open-source QuestRoomScan builds a textured mesh of the room on the headset; the game shapes the miniature world from that scan, and hand tracking lets the player reach in and handle its objects and people.",
+   "technique_zh": "工作室开源的 QuestRoomScan 在头显上生成房间的带贴图网格；游戏用这份扫描来塑造微缩世界的形状，手部追踪让玩家可以伸手进去摆弄里面的物体和人。",
+   "exercise_en": "Scan a room (Quest room scan, or a phone LiDAR app that exports a mesh), flatten the mesh into a height map and turn it into the terrain of a small island: the bed becomes a plateau, the desk a cliff. Put the island on a table in AR and add a few tiny inhabitants. Twist: move a chair in the real room, scan again and show what the change did to the island.",
+   "exercise_zh": "扫描一个房间（用 Quest 的房间扫描，或能导出网格的手机 LiDAR 应用），把网格压成一张高度图，再把它变成一座小岛的地形：床成了高原，书桌成了悬崖。在 AR 里把小岛放到桌上，加几个小小的居民。变体：在真实的房间里挪动一把椅子，重新扫描，看看岛上发生了什么变化。",
+   "interaction": [
+    "spatial-mapping",
+    "hand-body",
+    "portal-world"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "room scanning",
+    "QuestRoomScan",
+    "hand tracking",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "GDqg3YnIFI8",
+    "url": "https://www.youtube.com/watch?v=GDqg3YnIFI8"
+   },
+   "source_url": "https://genesisinteractive.in/"
+  },
+  {
+   "id": "tenstud--through",
+   "creator_ids": [
+    "tenstud"
+   ],
+   "title": "THROUGH",
+   "year": 2026,
+   "description": "A hand-tracked mixed reality experience for Meta Quest 3, made by Tenstud for the Meta VR Start Developer Competition 2026. Behind your walls a garden is losing its light. Using only your hands, you open a portal in the wall onto the hidden garden, rescue fragile sprouts and guide rain and light to help them grow. Every flower brought to life restores a part of the fading garden, until giant blooms emerge into your own room. The video shows a player at a real wall and gameplay captured in the headset.",
+   "description_zh": "一款用手部追踪的 Meta Quest 3 混合现实体验，由 Tenstud 为 2026 年 Meta VR Start 开发者比赛制作。在你家的墙后面，有一座花园正在失去光。你只用双手，在墙上打开一道通往这座隐秘花园的传送门，救起脆弱的嫩芽，引来雨水和光让它们长大。每救活一朵花，正在枯萎的花园就恢复一部分，直到巨大的花朵探进你自己的房间。视频里有玩家站在真实墙前的画面，也有头显里录下的游戏画面。",
+   "idea_en": "A fading garden is hidden behind your own wall: open it with your hands, tend it, and the flowers grow back into your room.",
+   "idea_zh": "你家的墙后面藏着一座正在枯萎的花园：用双手把墙打开、照料它，花就一路长回你的房间。",
+   "technique": "The app likely takes a wall from the Quest's room scan and cuts a portal into it with a stencil or depth mask, so the garden appears to lie behind the real surface; hand tracking turns gestures into opening the portal and steering rain and light, and at the end the virtual plants are rendered on the room side of the wall.",
+   "technique_zh": "应用很可能从 Quest 的房间扫描里取出一面墙，用模板或深度遮罩在上面开出一道传送门，让花园看起来就在真实墙面的后面；手部追踪把手势变成打开传送门、引导雨水和光的动作，到最后，虚拟植物被渲染到墙的房间这一侧。",
+   "exercise_en": "In headset or phone AR, cut a window into a detected wall and show a small garden behind it. Let a hand gesture, such as an open palm held over a sprout, pour rain or light on it until it grows. Twist: when the plant is fully grown, let it lean out through the window and cast a shadow on the real wall.",
+   "exercise_zh": "在头显或手机 AR 里，在检测到的墙面上开一扇窗，窗后是一座小花园。让一个手势，比如把张开的手掌停在嫩芽上方，给它浇下雨水或光，直到它长大。变体：植物长成之后，让它从窗口探出来，并在真实的墙上投下影子。",
+   "interaction": [
+    "portal-world",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "_xMdysRSQIE",
+    "url": "https://www.youtube.com/watch?v=_xMdysRSQIE"
+   },
+   "source_url": "https://www.youtube.com/watch?v=_xMdysRSQIE"
+  },
+  {
+   "id": "rocketman-studios--hang-ten-canyon",
+   "creator_ids": [
+    "rocketman-studios"
+   ],
+   "title": "Hang Ten Canyon",
+   "year": 2026,
+   "description": "A hands-only comedy game for Meta Quest 3, made for the Meta VR Start Developer Competition 2026 and released in December 2026. You play a friendly giant seated in a ring of canyon cliffs while thumb-sized climbers try to reach the summit. With bare hands you pinch climbers by their backpacks and lift them onto better holds, catch them in mid-air when they slip, block falling rocks with a palm and flick away saboteurs who arrive by parachute. Fallen climbers come back as ghosts on a bench behind you, cheering, heckling and shouting advice. In the mixed reality mode the canyon is anchored to your real floor or table.",
+   "description_zh": "一款只用双手玩的 Meta Quest 3 喜剧游戏，为 2026 年 Meta VR Start 开发者比赛制作，2026 年 12 月发售。你是一个好心的巨人，坐在一圈峡谷峭壁中间，拇指大小的攀岩者正努力爬向山顶。你用手捏住他们的背包，把他们提到更好的抓点上，在他们失手时凌空接住，用手掌挡住落石，再把跳伞而来的捣乱分子弹开。掉下去的攀岩者会变成幽灵，坐在你身后的长椅上，给你喝彩、起哄，还大声出主意。在混合现实模式下，峡谷固定在你真实的地板或桌子上。",
+   "idea_en": "You are a friendly giant, and your bare hands are the safety net for thumb-sized climbers.",
+   "idea_zh": "你是一个好心的巨人，你的一双手就是拇指大小的攀岩者的安全网。",
+   "technique": "Hand tracking on the Quest drives pinch, catch, block and flick interactions with the small climbers; in the mixed reality mode Meta's MR Utility Kit places the canyon on the real floor or table found in the room scan.",
+   "technique_zh": "Quest 的手部追踪负责和小攀岩者之间的捏、接、挡、弹这些交互；在混合现实模式下，Meta 的 MR Utility Kit 把峡谷放到房间扫描里找到的真实地板或桌子上。",
+   "exercise_en": "Make a small AR scene in which three tiny characters climb a wall or a stack of books, and let a tracked hand interact with them in two ways: pinch to pick one up and an open palm to shelter them from a falling object. Twist: give the characters opinions, so that those you failed to catch sit on the sideline and comment on your next attempts.",
+   "exercise_zh": "做一个小的 AR 场景，让三个小角色爬一面墙或一摞书，并让被追踪的手用两种方式和他们互动：捏起来提走一个，张开手掌替他们挡住落下来的东西。变体：让角色有自己的看法，没被你接住的那些坐到场边，对你接下来的表现评头论足。",
+   "interaction": [
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "hand tracking",
+    "passthrough",
+    "MR Utility Kit",
+    "Unity"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "UP_9AHpBi7E",
+    "url": "https://www.youtube.com/watch?v=UP_9AHpBi7E"
+   },
+   "source_url": "https://rocketmanstudios.com"
+  },
+  {
+   "id": "ouiro-labs--mrcade",
+   "creator_ids": [
+    "ouiro-labs"
+   ],
+   "title": "MRcade",
+   "year": 2026,
+   "description": "A series of retro arcade games for Meta Quest that live in a small glowing diorama box on your real table: Table Blaster is a side-scrolling shoot-'em-up, Table Rush a racing game and Table Fighters a one-on-one fighting game. Because the game is a little 3D stage, you can lean to the left or walk round to the side and keep playing from any angle, and the box can be moved, turned and resized to fit the table. With hand tracking you play on a virtual arcade stick and buttons that sit on the table in front of the box.",
+   "description_zh": "Meta Quest 上的一系列复古街机游戏，它们住在你真实桌面上一个发光的小景箱里：Table Blaster 是横版射击，Table Rush 是赛车，Table Fighters 是一对一格斗。因为游戏本身是一个三维的小舞台，你可以把身子往左探，或者绕到侧面，从任何角度接着玩；景箱可以移动、转向、缩放，好配合你的桌子。用手部追踪时，你操作的是放在景箱前面桌面上的一根虚拟街机摇杆和几个按钮。",
+   "idea_en": "Take the arcade cabinet's flat screen and make it a small 3D stage on your desk that you can lean around while you play.",
+   "idea_zh": "把街机柜上那块平的屏幕，变成你桌上的一个三维小舞台，一边玩一边可以探头从旁边看。",
+   "technique": "Each game's side-scrolling action is staged in depth inside a box anchored to the real table in passthrough, so head movement gives real parallax; hand tracking drives a virtual arcade stick and buttons placed on the table surface, where the hand has something solid to rest on.",
+   "technique_zh": "每个游戏的横版动作都在一个箱子里按前后层次摆开，箱子在透视画面里固定在真实的桌面上，所以头一动就有真实的视差；手部追踪驱动放在桌面上的虚拟街机摇杆和按钮，手在那里有实在的东西可以搁。",
+   "exercise_en": "Take a simple 2D game (Pong or a one-screen platformer), spread its background, sprites and score over three depth layers inside a shoebox-sized frame, and place the frame on a table in AR. Check that the game still reads when you look from 45 degrees to the side. Twist: hide a bonus that can only be seen by leaning round the side of the box.",
+   "exercise_zh": "拿一个简单的二维游戏（Pong，或一个单屏的平台跳跃游戏），把它的背景、角色和分数分到一个鞋盒大小的框里的三个前后层上，再在 AR 里把这个框放到桌上。检查一下从侧面 45 度看时游戏是否还看得懂。变体：藏一个只有探头绕到箱子侧面才看得见的奖励。",
+   "interaction": [
+    "game-play",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "passthrough",
+    "hand tracking",
+    "tabletop"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "KeYeYfVsFmc",
+    "url": "https://www.youtube.com/watch?v=KeYeYfVsFmc"
+   },
+   "source_url": "https://ouirolabs.com/"
+  },
+  {
+   "id": "paris-ar-studio--living-legacies",
+   "creator_ids": [
+    "paris-ar-studio"
+   ],
+   "title": "Living Legacies (Louvre Abu Dhabi)",
+   "year": 2026,
+   "description": "An augmented reality Lens made by Snap's AR Studio Paris with Louvre Abu Dhabi and ALIPH, the International Alliance for the Protection of Heritage, for the exhibition Living Legacies: Protecting Heritage, Building Hope, which marks ALIPH's tenth anniversary. Visitors raise their phones in the gallery and watch digital fragments come together to reveal two Lamassu, the monumental winged bulls with human heads from ancient Assyria, at full scale and in colours based on historical research.",
+   "description_zh": "Snap 的巴黎 AR 工作室与 Louvre Abu Dhabi、ALIPH（国际文化遗产保护联盟）合作制作的一个增强现实镜头，配合纪念 ALIPH 成立十周年的展览 Living Legacies: Protecting Heritage, Building Hope。观众在展厅里举起手机，看着数字碎片一块块拼合，显现出两尊 Lamassu：古代亚述的人首翼牛巨像，原大，颜色依据历史研究复原。",
+   "idea_en": "Fragments fly together in front of you until a monumental sculpture stands whole again, at full size and in its original colours.",
+   "idea_zh": "碎片在你眼前一块块飞到一起，直到一尊巨大的雕像重新完整地立起来：原大，带着原本的颜色。",
+   "technique": "A Snapchat Lens built in Lens Studio places a 3D reconstruction of the sculptures at 1:1 scale in the gallery, likely anchored with world tracking or a marker at the exhibit, and animates the model as fragments that assemble; the colours follow research into the original paint.",
+   "technique_zh": "一个用 Lens Studio 制作的 Snapchat 镜头，把雕像的三维复原模型按 1:1 的比例放进展厅，很可能靠世界追踪或展品旁的标记来定位，并把模型做成一块块碎片拼合起来的动画；颜色依据对原有彩绘的研究。",
+   "exercise_en": "Choose a broken or faded object, such as a chipped plaster cast, a worn sign or a ruined wall near school, model the missing parts roughly, and build a phone AR scene (Lens Studio or WebXR) in which the pieces fly in and settle on the real object at full scale. Twist: add a slider between 'as found' and 'as made', and state on screen which parts are evidence and which are guesses.",
+   "exercise_zh": "选一件残缺或褪色的东西，比如缺了角的石膏像、磨损的招牌，或学校附近的一段残墙，粗略地给缺失的部分建模，再做一个手机 AR 场景（Lens Studio 或 WebXR），让这些部分飞进来，以原大落在真实的物体上。变体：加一个在“现状”和“原貌”之间拖动的滑块，并在屏幕上写明哪些部分有依据、哪些是推测。",
+   "interaction": [
+    "location-geo",
+    "data-information",
+    "perception-art"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "Snapchat Lens",
+    "Lens Studio",
+    "3D reconstruction",
+    "world tracking"
+   ],
+   "video": {
+    "platform": "youtube",
+    "id": "cXrT3jrHqfo",
+    "url": "https://www.youtube.com/watch?v=cXrT3jrHqfo"
+   },
+   "source_url": "https://www.youtube.com/watch?v=cXrT3jrHqfo"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Ruya Baraz — Spectopatronum (SPECS Hack Brussels '26, 1st place)",
+   "why": "Winner of the first SPECS Hack in Brussels (December 2026). The team's own 45-second video (https://www.youtube.com/watch?v=LiH1N-2NbRo) has no description and Devpost could not be read, so what the lens does is not verified. The other winners, Ombromanie (2nd place and People's Choice) and Beyond the Meal (3rd place), had no video that a YouTube search could find. Add once the project descriptions can be read.",
+   "link": "https://www.youtube.com/watch?v=LiH1N-2NbRo",
+   "found_via": "kris-pilcher",
+   "status": "open"
+  },
+  {
+   "name": "Te Tee — Umbra",
+   "why": "Learn AR with SPECS hackathon: trains new cath-lab nurses where to stand by letting X-ray scatter bloom on the real floor at real scale, amber to magenta where it is hot, with a replay and an assessed run. Code is public (github.com/te-tee/Umbra). The video (BUvIndKWQ-k) is recorded in the Lens Studio preview, not on glasses; add when on-device footage exists.",
+   "link": "https://www.youtube.com/watch?v=BUvIndKWQ-k",
+   "found_via": "snap-inc",
+   "status": "open"
+  },
+  {
+   "name": "Szonja Czutor — Word by Word",
+   "why": "Learn AR with SPECS hackathon: look at an object and its name appears on it in the language you are learning; tap the word to hear it, save it, or get the sentence to ask for it. The demo (3xIkErMdKm4) is recorded in the Lens Studio preview, with a 3D street standing in for the real world; add when on-device footage exists.",
+   "link": "https://www.youtube.com/watch?v=3xIkErMdKm4",
+   "found_via": "snap-inc",
+   "status": "open"
+  },
+  {
+   "name": "Damp Gnat — Charlie Bravo SOS",
+   "why": "Mixed reality puzzle adventure for Meta Quest due on 21 January 2027: a search-and-rescue space dog plays fetch through openings in your living-room walls that look onto space. The studio's 52-second gameplay sneak peek (RaoH3XrYaDQ) shows real footage but does not explain the puzzles; revisit at launch.",
+   "link": "https://www.youtube.com/watch?v=RaoH3XrYaDQ",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Quad Hemispheres, In-Head Particle ASMR (SIGGRAPH Asia 2026 XR)",
+   "why": "Two body-illusion demos shown in the XR programme of SIGGRAPH Asia 2026 by a lab already in the gallery with one work. The lab's own videos (jkGP_LQiie8 and VoM-CFsffuA, uploaded on 25 November 2026) have no description, so the method has to be read from the abstracts before adding.",
+   "link": "https://www.youtube.com/watch?v=jkGP_LQiie8",
+   "found_via": "kenri-kodaka",
+   "status": "open"
+  },
+  {
+   "name": "QVerse interactive wall demo (18 December 2026)",
+   "why": "Uploaded by a studio already in the gallery with four works: a video wall on which a visitor's silhouette throws particle trails, with seasonal scenes (hIrXPqfY47Q). The video has no description and the studio's site does not list the piece yet; add when it is documented.",
+   "link": "https://www.youtube.com/watch?v=hIrXPqfY47Q",
+   "found_via": "kuflex",
+   "status": "open"
+  },
+  {
+   "name": "Akshansh Mishra — LatticeRubikXR",
+   "why": "WebXR on Meta Quest: a Rubik's cube built from lattice unit cells that is twisted layer by layer with bare hands, repainted from a floating palette and exported for a compression simulation (uaOc2c1nCZg, code on GitHub). The description says it runs in passthrough AR, but the frames checked show a dark VR scene; add if passthrough footage appears.",
+   "link": "https://www.youtube.com/watch?v=uaOc2c1nCZg",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "tocoonApp — Capsule Planet",
+   "why": "A merge puzzle built for XREAL Aura (Android XR): pinch to aim and drop planets into a capsule, and merging two Suns dims the room. The trailer (mgXsSBv8igY, 17 December 2026) uses staged promotional images, not see-through footage; add if a real recording appears.",
+   "link": "https://www.youtube.com/watch?v=mgXsSBv8igY",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

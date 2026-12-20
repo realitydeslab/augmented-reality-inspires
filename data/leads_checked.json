@@ -920,6 +920,14 @@
   "batch": "latest-2026-12c"
  },
  {
+  "name": "UploadVR Showcase Winter 2026 — mixed reality titles (Finger Dash, GRIND XR, Charlie Bravo SOS, Living Room Survivor)",
+  "why": "Announced on 10 December 2026: Finger Dash is a seated mixed reality runner played on your real table without controllers (released 15 December), GRIND XR a fingerboard and BMX sandbox with ramps built in the scanned room, Charlie Bravo SOS a mixed reality puzzle adventure with a dog sent into space, Living Room Survivor a roguelike shooter in your own room. Trailers not checked yet.",
+  "link": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12d"
+ },
+ {
   "name": "Clay Weishaar (@wabisabi / Fake Artists)",
   "why": "Influential Spark AR / Lens creator and founder of Fake Artists studio; works live mostly on Instagram, no verified video found this round.",
   "link": "https://www.youtube.com/watch?v=UPQSdOEIH6c",
@@ -1104,9 +1112,25 @@
   "batch": "platforms-2026-11b"
  },
  {
+  "name": "Sushant Srikrish — Chartrise",
+  "why": "Meta VR Start 2026 entry: a strategy game laid flat on the real desk like a giant tablet, so every virtual button has a solid surface under the finger; the battle can rise into a hologram or be entered at full scale. Real Quest 3 footage (Bobl1g3LGKI); a good passive-haptics example if a further Quest round is wanted.",
+  "link": "https://www.youtube.com/watch?v=Bobl1g3LGKI",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "platforms-2026-11b"
+ },
+ {
   "name": "Matthew Neuffer — Sneak-A-Snack",
   "why": "Meta VR Start 2026 entry: a two-player camp game where hand shadows on a tent wall are the only way to communicate which snacks to grab. Fully VR rather than mixed reality (CUzi74dLO7Q), but a strong hand-shadow-as-language idea next to the existing hand-shadow lead.",
   "link": "https://www.youtube.com/watch?v=CUzi74dLO7Q",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "platforms-2026-11b"
+ },
+ {
+  "name": "Tenstud (Argi Tendo) — THROUGH",
+  "why": "Meta VR Start 2026 entry: open a portal in your wall onto a fading garden, rescue sprouts and guide rain and light with bare hands until giant blooms grow into your own room (_xMdysRSQIE, actual gameplay according to the description). Check the footage before adding.",
+  "link": "https://www.youtube.com/watch?v=_xMdysRSQIE",
   "found_via": "seed",
   "status": "covered",
   "batch": "platforms-2026-11b"

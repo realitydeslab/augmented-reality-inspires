@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-19 · 814 creators · 3174 works
+https://augmented.reality.design · 2026-12-20 · 823 creators · 3186 works
 
 ## How an AI assistant should use this file
 
@@ -339,6 +339,7 @@ Sound gets a place, a shape or a body in space.
 
 Your body is changed, extended, swapped or turned into something else.
 
+- **Finger Dash** — Vilegacy Games (2026): Tap two fingers on the table like tiny legs and a toy robot runs in the same rhythm. https://www.youtube.com/watch?v=lm7W2d5plIk
 - **Generative Muscle Stimulation** — Pedro Lopes (2026): Ask the AI for help and it answers by moving your own hand through your muscles. https://www.youtube.com/watch?v=pJM2Z8mmwAw
 - **Tech Deck for Specs** — Hart Woolery (2020CV) (2026): Two fingers become a skater riding a tiny skatepark on a café table. https://x.com/hartspecs/status/2107548240245895271
 - **CHIMERIA** — Shin Hanagata (花形槙) (2025): Your eye moves to your toes, and your feet become your head. https://www.youtube.com/watch?v=B7U_7kTxUWA
@@ -432,6 +433,7 @@ A frame, door or hole opens onto another place.
 
 The past stays in place, replays, or leaves a visible trace.
 
+- **Dusty: Mixed-Reality Cleaning** — Nerobe Interactive (2026): The floor is under water until your real vacuum cleaner wipes it away. https://www.youtube.com/watch?v=s2RLNWVRuUM
 - **Pause and Play** — Ville Mäkelä — University of Waterloo (2026): Pause VR and your avatar stays standing in your real room like a bookmark. https://www.youtube.com/watch?v=goS8BD629GY
 - **Remapping Time in Augmented Reality** — Yukang Yan — University of Rochester (2026): The headset slows reality down for a moment so you catch what flashed by. https://www.youtube.com/watch?v=eJDhAbtXmT4
 - **No Bird** — UJOO+LIMHEEYOUNG (우주+림희영) (2025): One machine leaves a bird's footprints and another erases them. https://www.youtube.com/watch?v=sgRFfaVz2X8
@@ -8987,6 +8989,138 @@ Icelandic-Danish artist whose light, colour and perception installations (The We
 - Technique: Face tracking captures the child's expressions and voice, which are mapped onto AR 'faces' placed on real objects detected through the phone camera.
 - Try it: Use AR face puppeteering, for example a Snap Lens or Reality Composer, to put your expressions on a tree on campus and record one line of what the tree wants to say. Twist: the whole class's trees form a conversation.
 
+### Paris AR Studio (Snap)
+
+*Snap's in-house augmented reality studio for culture, museums and music*
+
+Opened by Snap in 2022, the studio co-creates Lenses and Spectacles experiences with institutions and artists such as the Louvre, Versailles, Centre Pompidou, JR, Daft Punk and the Royal Philharmonic Orchestra.
+
+#### 8 Mars 8 Femmes — Paris AR Studio (Snap) (2023)
+- Video: https://www.youtube.com/watch?v=pXp_CRjJp1I
+- Interaction: Location & City, Information & UI
+- Platform & tech: Phone, Snapchat Lenses, Lens Studio
+- Idea: Put forgotten women back into the city as life-size AR portraits.
+- What it is: For International Women's Day 2023, AR Lenses bring eight women from French history, including Simone Veil, Simone de Beauvoir, Joséphine Baker and Olympe de Gouges, to life as illustrated figures with their stories, likely placed at locations around Paris.
+- Technique: Snapchat Lenses likely combine location-based placement around Paris with illustrated 2D/3D characters and short narrated stories.
+- Try it: Choose five people connected to your school or neighbourhood and place an AR portrait of each at a meaningful spot with 8th Wall or Lens Studio. Twist: each portrait only speaks when the visitor stands where that person once stood.
+
+#### Daft Punk: Memories Unlocked — Paris AR Studio (Snap) (2023)
+- Video: https://www.youtube.com/watch?v=B--2KoWqBJc
+- Interaction: Location & City, Voice & Sound, Tangible Objects
+- Platform & tech: Phone, Lens Studio, Snapchat, Image Tracking
+- Idea: Turn an album release into a worldwide AR treasure hunt where the cover art itself is a key.
+- What it is: For the 10th anniversary of Random Access Memories, fans hunt AR treasures across ten global locations to unlock a music video, scan the 2013 album cover to hear a hidden track, and see billboards come alive.
+- Technique: Snap Lenses combine Landmarker location triggers, image-marker tracking of the album cover and billboards, and spatial audio playback.
+- Try it: Design a three-stop AR scavenger hunt around your building where scanning posters unlocks pieces of one song. Twist: the final stem only plays when all three pieces have been found by different people.
+
+#### Le Louvre: Egypt Augmented — Paris AR Studio (Snap) (2023)
+- Video: https://www.youtube.com/watch?v=tWwvSAxCbSo
+- Interaction: Location & City, Information & UI, Portals & Worlds
+- Platform & tech: Phone, Lens Studio, Custom Landmarker, Snapchat
+- Idea: Use AR to show a monument as it looked on the day it was made, right on top of how it looks now.
+- What it is: Snapchat Lenses made with the Louvre bring ancient Egypt back to life: pointing the phone at the Obelisk on Place de la Concorde and at Egyptian antiquities restores their original gilding, colours and surroundings.
+- Technique: Custom Landmarker / custom location tracking built from 3D scans locks restored models onto the real obelisk and artefacts in Lens Studio.
+- Try it: Scan a statue, doorway or old building on campus with a phone and build a Lens or AR scene that restores a missing part or its original colour. Twist: let a slider move the viewer through three different centuries.
+
+#### The Fool Tour (Jain) — Paris AR Studio (Snap) (2023)
+- Video: https://www.youtube.com/watch?v=d4xsSAjNt70
+- Interaction: Performance, Face, Voice & Sound
+- Platform & tech: Phone, Lens Studio, Snapchat
+- Idea: Give a concert crowd a shared AR layer that only exists during the show.
+- What it is: Two Lenses for singer Jain's live show: the 'Jain Machine' deals anyone a playful prediction of their future, and a second Lens opens a cosmic world that fans see during the concert itself.
+- Technique: A face-tracked fortune-telling Lens plus a world Lens timed to the live set, which likely anchors large-scale cosmic visuals to the stage direction.
+- Try it: Create a Lens for a school performance that shows a different AR sky during each song of a three-song set. Twist: the audience's cheering volume decides how intense the sky becomes.
+
+#### Augmented Burtonesque (The World of Tim Burton) — Paris AR Studio (Snap) (2024)
+- Video: https://www.youtube.com/watch?v=CmBZcQVAWkE
+- Interaction: Location & City, Portals & Worlds, Perception & Effects
+- Platform & tech: Phone, Lens Studio, Snapchat
+- Idea: Extend an artist's exhibition beyond the gallery walls into the shared public space of the museum.
+- What it is: In the atrium of London's Design Museum, visitors raise their phones to open a space-themed Burtonesque fantasy world that extends Tim Burton's exhibition into the building itself.
+- Technique: A location-anchored world Lens (likely a custom Landmarker of the atrium) places large animated Burton-style characters and sets at architectural scale.
+- Try it: Pick a lobby or stairwell and design an AR 'takeover' in the visual style of an artist you admire, sized to the real architecture. Twist: the takeover only appears when the space is almost empty.
+
+#### Paris 1924 — Paris AR Studio (Snap) (2024)
+- Video: https://www.youtube.com/watch?v=XqI0etsPbKo
+- Interaction: Location & City, Portals & Worlds
+- Platform & tech: Phone, Lens Studio, City Landmarker, Camera Kit
+- Idea: Time-travel the street you are standing on back exactly one hundred years.
+- What it is: Marking 100 years since Paris last hosted the Olympics, fans in the city see the streets around them transform into 1924 Paris, while fans elsewhere are transported to the 1924 Yves-du-Manoir stadium.
+- Technique: Two modes of one Lens: City/Landmarker tracking re-skins real Paris buildings on site, and a portal scene reconstructs the stadium for remote users.
+- Try it: Find an old photo of a spot on campus and build an AR view that overlays the historical scene aligned to the present. Twist: add a portal for people who are not on site.
+
+#### Un banquet augmenté (Château de Chantilly) — Paris AR Studio (Snap) (2024)
+- Video: https://www.youtube.com/watch?v=OAARNyLOYtA
+- Interaction: Tangible Objects, Information & UI, Spatial Mapping
+- Platform & tech: Phone, Lens Studio, Snapchat
+- Idea: Serve a historical feast on a real table so visitors learn food history by looking at their plate.
+- What it is: At the Château de Chantilly, visitors use a Lens to discover 19th-century court cooking as dishes and banquet scenes appear on the castle's real tables.
+- Technique: World and surface tracking place animated 3D dishes and table settings, likely recreated from historical recipes with a chef partner, at true scale on the château's tables.
+- Try it: Build an AR placemat that serves a dish from your family's or city's history, with labels for each ingredient's origin. Twist: the dish changes era every time someone takes a bite of real food.
+
+#### Dansez Versailles — Paris AR Studio (Snap) (2025)
+- Video: https://www.youtube.com/watch?v=-E68tunQe0E
+- Interaction: Hands & Body, Location & City, Performance
+- Platform & tech: Phone, Lens Studio, Camera Kit, Body Tracking
+- Idea: Let visitors physically perform history in the exact place it happened.
+- What it is: Four Lenses placed in the gardens of the Palace of Versailles dress visitors in Baroque costume and put them into historical court dances, with wigs and hats on the front camera and full-body dancers on the rear camera.
+- Technique: Face tracking dresses the selfie view while full-body tracking and garment/body-mesh templates restyle the whole figure, triggered at specific garden locations inside the palace app via Camera Kit.
+- Try it: Build a body-tracked Lens that teaches one historical or folk dance step by showing a ghost dancer to copy and a costume that appears only when you match the pose. Twist: two people must dance mirrored to unlock the full costume.
+
+#### Seven Wonders of the Ancient World — Paris AR Studio (Snap) (2025)
+- Video: https://www.youtube.com/watch?v=HZ0sseutYoE
+- Interaction: Information & UI, Spatial Mapping
+- Platform & tech: Phone, Snapchat Lenses, Lens Studio
+- Idea: Let a TV documentary spill its monuments into the viewer's room.
+- What it is: An 'augmented documentary series' made with Sandstone Global: Snapchat Lenses accompany the TV programme and rebuild the Seven Wonders, from the pyramids to the Colossus, as 3D models viewers can explore around them.
+- Technique: Snapchat world Lenses likely place detailed reconstructions of each wonder on the floor or table, paired with each episode of the programme.
+- Try it: Pick a documentary topic and build a companion AR scene (Lens Studio or model-viewer) that places one reconstructed object at true scale in the classroom. Twist: the object is revealed layer by layer as the documentary narration progresses.
+
+#### Spectacular: The Art of Jonathan Yeo in Augmented Reality — Paris AR Studio (Snap) (2025)
+- Video: https://www.youtube.com/watch?v=kEoDvmKSR5E
+- Interaction: Gaze & Attention, Perception & Effects, Tangible Objects
+- Platform & tech: Headset, Snap Spectacles, Lens Studio, Image Tracking
+- Idea: Paintings that know you are looking and answer back.
+- What it is: The first AR art exhibition on Snap Spectacles: as visitors approach Jonathan Yeo's royal, celebrity and self-portraits, the paintings are recognised and transform and respond around the frame.
+- Technique: Snap trained recognition models on each painting so Spectacles detect and track the canvas, then play spatial animations registered to it.
+- Try it: Choose one portrait and build an image-tracked AR layer where the subject reacts differently depending on how close the viewer stands. Twist: the portrait remembers the last visitor and greets the next one about them.
+
+#### The Colours of Music (Royal Philharmonic Orchestra) — Paris AR Studio (Snap) (2025)
+- Video: https://www.youtube.com/watch?v=QDbd0_9HcmI
+- Interaction: Voice & Sound, Perception & Effects, Performance
+- Platform & tech: Phone, Lens Studio, SnapML, Audio Analysis
+- Idea: Let everyone, including people who are hard of hearing, see music the way synaesthetes do.
+- What it is: Scanning a musician or instrument with this Lens turns the notes being played into evolving 3D colours and shapes around the performer, inspired by chromesthesia.
+- Technique: Machine learning detects instruments and analyses live audio pitch and timbre, mapping them to colour, form and motion of spatial particles anchored near the player.
+- Try it: Build an AR visualiser that maps pitch to colour and loudness to size for sounds from one real instrument in class. Twist: each classmate designs their own colour mapping, and the class compares whose feels most 'right'.
+
+#### Echoes (JR, La Caverne du Pont Neuf) — Paris AR Studio (Snap) (2026)
+- Video: https://www.youtube.com/watch?v=9BntUCcWbWQ
+- Interaction: Hands & Body, Location & City, Perception & Effects
+- Platform & tech: Phone, Headset, Lens Studio, Snap Spectacles, Body Tracking
+- Idea: Layer an invisible, living cave over a physical monumental artwork so the installation keeps changing as people walk through it.
+- What it is: Inside JR's 120-metre artificial cave wrapped around the Pont Neuf, visitors on phones or Spectacles see bats leaving sculptural light trails, echoes of the bodies around them, and a story told through a rift in the rock.
+- Technique: Three Lenses run on both Snapchat and Spectacles, using body tracking to create delayed 'echo' copies of visitors and world tracking to anchor bats and story scenes in the cave.
+- Try it: Prototype a Lens that leaves a fading ghost copy of anyone who walks through a corridor, delayed by three seconds. Twist: ghosts from different people merge when their paths cross.
+
+#### Living Legacies (Louvre Abu Dhabi) — Paris AR Studio (Snap) (2026)
+- Video: https://www.youtube.com/watch?v=cXrT3jrHqfo
+- Interaction: Location & City, Information & UI, Perception & Effects
+- Platform & tech: Phone, Snapchat Lens, Lens Studio, 3D reconstruction, world tracking
+- Idea: Fragments fly together in front of you until a monumental sculpture stands whole again, at full size and in its original colours.
+- What it is: An augmented reality Lens made by Snap's AR Studio Paris with Louvre Abu Dhabi and ALIPH, the International Alliance for the Protection of Heritage, for the exhibition Living Legacies: Protecting Heritage, Building Hope, which marks ALIPH's tenth anniversary. Visitors raise their phones in the gallery and watch digital fragments come together to reveal two Lamassu, the monumental winged bulls with human heads from ancient Assyria, at full scale and in colours based on historical research.
+- Technique: A Snapchat Lens built in Lens Studio places a 3D reconstruction of the sculptures at 1:1 scale in the gallery, likely anchored with world tracking or a marker at the exhibit, and animates the model as fragments that assemble; the colours follow research into the original paint.
+- Try it: Choose a broken or faded object, such as a chipped plaster cast, a worn sign or a ruined wall near school, model the missing parts roughly, and build a phone AR scene (Lens Studio or WebXR) in which the pieces fly in and settle on the real object at full scale. Twist: add a slider between 'as found' and 'as made', and state on screen which parts are evidence and which are guesses.
+
+#### The Incredible Unknowns of the Louvre — Paris AR Studio (Snap) (2026)
+- Video: https://www.youtube.com/watch?v=F0HUDsG6lCI
+- Interaction: Information & UI, Tangible Objects, Gaze & Attention
+- Platform & tech: Phone, Lens Studio, Snapchat
+- Idea: Make visitors stop at the works everyone walks past by giving each one an AR secret.
+- What it is: Six overlooked Louvre masterpieces, including the Code of Hammurabi and the Kore of Samos, get a QR-code Lens that restores their lost shapes and colours and animates hidden details live on camera.
+- Technique: Each Lens tracks a specific artwork (likely 3D object or image tracking from museum scans) and overlays curator-validated reconstructions built from historical archives.
+- Try it: Pick the most ignored object in a local museum or school display and build an AR layer that reveals one fact nobody knows about it. Twist: the reveal only triggers if the viewer stands still for ten seconds.
+
 ### Pedro Lopes
 
 *Associate Professor, University of Chicago; directs the Human Computer Integration Lab*
@@ -9452,129 +9586,6 @@ Paris collective founded in 2007 by Gobelins graduates including Béatrice Larti
 - What it is: A 55-metre-wide projection shows invasive species spreading across a landscape. Real-time tracking detects people and boats, and the growth reacts to them.
 - Technique: An object-detection model classifies people and boats in a camera feed under infrared light, and their positions steer a generative growth simulation projected across a huge surface.
 - Try it: Run a YOLO or COCO-SSD detector in the browser on a window view and let each detected person or car seed a growing pattern on screen. Twist: the pattern only grows where nobody has walked for a while.
-
-### Paris AR Studio (Snap)
-
-*Snap's in-house augmented reality studio for culture, museums and music*
-
-Opened by Snap in 2022, the studio co-creates Lenses and Spectacles experiences with institutions and artists such as the Louvre, Versailles, Centre Pompidou, JR, Daft Punk and the Royal Philharmonic Orchestra.
-
-#### 8 Mars 8 Femmes — Paris AR Studio (Snap) (2023)
-- Video: https://www.youtube.com/watch?v=pXp_CRjJp1I
-- Interaction: Location & City, Information & UI
-- Platform & tech: Phone, Snapchat Lenses, Lens Studio
-- Idea: Put forgotten women back into the city as life-size AR portraits.
-- What it is: For International Women's Day 2023, AR Lenses bring eight women from French history, including Simone Veil, Simone de Beauvoir, Joséphine Baker and Olympe de Gouges, to life as illustrated figures with their stories, likely placed at locations around Paris.
-- Technique: Snapchat Lenses likely combine location-based placement around Paris with illustrated 2D/3D characters and short narrated stories.
-- Try it: Choose five people connected to your school or neighbourhood and place an AR portrait of each at a meaningful spot with 8th Wall or Lens Studio. Twist: each portrait only speaks when the visitor stands where that person once stood.
-
-#### Daft Punk: Memories Unlocked — Paris AR Studio (Snap) (2023)
-- Video: https://www.youtube.com/watch?v=B--2KoWqBJc
-- Interaction: Location & City, Voice & Sound, Tangible Objects
-- Platform & tech: Phone, Lens Studio, Snapchat, Image Tracking
-- Idea: Turn an album release into a worldwide AR treasure hunt where the cover art itself is a key.
-- What it is: For the 10th anniversary of Random Access Memories, fans hunt AR treasures across ten global locations to unlock a music video, scan the 2013 album cover to hear a hidden track, and see billboards come alive.
-- Technique: Snap Lenses combine Landmarker location triggers, image-marker tracking of the album cover and billboards, and spatial audio playback.
-- Try it: Design a three-stop AR scavenger hunt around your building where scanning posters unlocks pieces of one song. Twist: the final stem only plays when all three pieces have been found by different people.
-
-#### Le Louvre: Egypt Augmented — Paris AR Studio (Snap) (2023)
-- Video: https://www.youtube.com/watch?v=tWwvSAxCbSo
-- Interaction: Location & City, Information & UI, Portals & Worlds
-- Platform & tech: Phone, Lens Studio, Custom Landmarker, Snapchat
-- Idea: Use AR to show a monument as it looked on the day it was made, right on top of how it looks now.
-- What it is: Snapchat Lenses made with the Louvre bring ancient Egypt back to life: pointing the phone at the Obelisk on Place de la Concorde and at Egyptian antiquities restores their original gilding, colours and surroundings.
-- Technique: Custom Landmarker / custom location tracking built from 3D scans locks restored models onto the real obelisk and artefacts in Lens Studio.
-- Try it: Scan a statue, doorway or old building on campus with a phone and build a Lens or AR scene that restores a missing part or its original colour. Twist: let a slider move the viewer through three different centuries.
-
-#### The Fool Tour (Jain) — Paris AR Studio (Snap) (2023)
-- Video: https://www.youtube.com/watch?v=d4xsSAjNt70
-- Interaction: Performance, Face, Voice & Sound
-- Platform & tech: Phone, Lens Studio, Snapchat
-- Idea: Give a concert crowd a shared AR layer that only exists during the show.
-- What it is: Two Lenses for singer Jain's live show: the 'Jain Machine' deals anyone a playful prediction of their future, and a second Lens opens a cosmic world that fans see during the concert itself.
-- Technique: A face-tracked fortune-telling Lens plus a world Lens timed to the live set, which likely anchors large-scale cosmic visuals to the stage direction.
-- Try it: Create a Lens for a school performance that shows a different AR sky during each song of a three-song set. Twist: the audience's cheering volume decides how intense the sky becomes.
-
-#### Augmented Burtonesque (The World of Tim Burton) — Paris AR Studio (Snap) (2024)
-- Video: https://www.youtube.com/watch?v=CmBZcQVAWkE
-- Interaction: Location & City, Portals & Worlds, Perception & Effects
-- Platform & tech: Phone, Lens Studio, Snapchat
-- Idea: Extend an artist's exhibition beyond the gallery walls into the shared public space of the museum.
-- What it is: In the atrium of London's Design Museum, visitors raise their phones to open a space-themed Burtonesque fantasy world that extends Tim Burton's exhibition into the building itself.
-- Technique: A location-anchored world Lens (likely a custom Landmarker of the atrium) places large animated Burton-style characters and sets at architectural scale.
-- Try it: Pick a lobby or stairwell and design an AR 'takeover' in the visual style of an artist you admire, sized to the real architecture. Twist: the takeover only appears when the space is almost empty.
-
-#### Paris 1924 — Paris AR Studio (Snap) (2024)
-- Video: https://www.youtube.com/watch?v=XqI0etsPbKo
-- Interaction: Location & City, Portals & Worlds
-- Platform & tech: Phone, Lens Studio, City Landmarker, Camera Kit
-- Idea: Time-travel the street you are standing on back exactly one hundred years.
-- What it is: Marking 100 years since Paris last hosted the Olympics, fans in the city see the streets around them transform into 1924 Paris, while fans elsewhere are transported to the 1924 Yves-du-Manoir stadium.
-- Technique: Two modes of one Lens: City/Landmarker tracking re-skins real Paris buildings on site, and a portal scene reconstructs the stadium for remote users.
-- Try it: Find an old photo of a spot on campus and build an AR view that overlays the historical scene aligned to the present. Twist: add a portal for people who are not on site.
-
-#### Un banquet augmenté (Château de Chantilly) — Paris AR Studio (Snap) (2024)
-- Video: https://www.youtube.com/watch?v=OAARNyLOYtA
-- Interaction: Tangible Objects, Information & UI, Spatial Mapping
-- Platform & tech: Phone, Lens Studio, Snapchat
-- Idea: Serve a historical feast on a real table so visitors learn food history by looking at their plate.
-- What it is: At the Château de Chantilly, visitors use a Lens to discover 19th-century court cooking as dishes and banquet scenes appear on the castle's real tables.
-- Technique: World and surface tracking place animated 3D dishes and table settings, likely recreated from historical recipes with a chef partner, at true scale on the château's tables.
-- Try it: Build an AR placemat that serves a dish from your family's or city's history, with labels for each ingredient's origin. Twist: the dish changes era every time someone takes a bite of real food.
-
-#### Dansez Versailles — Paris AR Studio (Snap) (2025)
-- Video: https://www.youtube.com/watch?v=-E68tunQe0E
-- Interaction: Hands & Body, Location & City, Performance
-- Platform & tech: Phone, Lens Studio, Camera Kit, Body Tracking
-- Idea: Let visitors physically perform history in the exact place it happened.
-- What it is: Four Lenses placed in the gardens of the Palace of Versailles dress visitors in Baroque costume and put them into historical court dances, with wigs and hats on the front camera and full-body dancers on the rear camera.
-- Technique: Face tracking dresses the selfie view while full-body tracking and garment/body-mesh templates restyle the whole figure, triggered at specific garden locations inside the palace app via Camera Kit.
-- Try it: Build a body-tracked Lens that teaches one historical or folk dance step by showing a ghost dancer to copy and a costume that appears only when you match the pose. Twist: two people must dance mirrored to unlock the full costume.
-
-#### Seven Wonders of the Ancient World — Paris AR Studio (Snap) (2025)
-- Video: https://www.youtube.com/watch?v=HZ0sseutYoE
-- Interaction: Information & UI, Spatial Mapping
-- Platform & tech: Phone, Snapchat Lenses, Lens Studio
-- Idea: Let a TV documentary spill its monuments into the viewer's room.
-- What it is: An 'augmented documentary series' made with Sandstone Global: Snapchat Lenses accompany the TV programme and rebuild the Seven Wonders, from the pyramids to the Colossus, as 3D models viewers can explore around them.
-- Technique: Snapchat world Lenses likely place detailed reconstructions of each wonder on the floor or table, paired with each episode of the programme.
-- Try it: Pick a documentary topic and build a companion AR scene (Lens Studio or model-viewer) that places one reconstructed object at true scale in the classroom. Twist: the object is revealed layer by layer as the documentary narration progresses.
-
-#### Spectacular: The Art of Jonathan Yeo in Augmented Reality — Paris AR Studio (Snap) (2025)
-- Video: https://www.youtube.com/watch?v=kEoDvmKSR5E
-- Interaction: Gaze & Attention, Perception & Effects, Tangible Objects
-- Platform & tech: Headset, Snap Spectacles, Lens Studio, Image Tracking
-- Idea: Paintings that know you are looking and answer back.
-- What it is: The first AR art exhibition on Snap Spectacles: as visitors approach Jonathan Yeo's royal, celebrity and self-portraits, the paintings are recognised and transform and respond around the frame.
-- Technique: Snap trained recognition models on each painting so Spectacles detect and track the canvas, then play spatial animations registered to it.
-- Try it: Choose one portrait and build an image-tracked AR layer where the subject reacts differently depending on how close the viewer stands. Twist: the portrait remembers the last visitor and greets the next one about them.
-
-#### The Colours of Music (Royal Philharmonic Orchestra) — Paris AR Studio (Snap) (2025)
-- Video: https://www.youtube.com/watch?v=QDbd0_9HcmI
-- Interaction: Voice & Sound, Perception & Effects, Performance
-- Platform & tech: Phone, Lens Studio, SnapML, Audio Analysis
-- Idea: Let everyone, including people who are hard of hearing, see music the way synaesthetes do.
-- What it is: Scanning a musician or instrument with this Lens turns the notes being played into evolving 3D colours and shapes around the performer, inspired by chromesthesia.
-- Technique: Machine learning detects instruments and analyses live audio pitch and timbre, mapping them to colour, form and motion of spatial particles anchored near the player.
-- Try it: Build an AR visualiser that maps pitch to colour and loudness to size for sounds from one real instrument in class. Twist: each classmate designs their own colour mapping, and the class compares whose feels most 'right'.
-
-#### Echoes (JR, La Caverne du Pont Neuf) — Paris AR Studio (Snap) (2026)
-- Video: https://www.youtube.com/watch?v=9BntUCcWbWQ
-- Interaction: Hands & Body, Location & City, Perception & Effects
-- Platform & tech: Phone, Headset, Lens Studio, Snap Spectacles, Body Tracking
-- Idea: Layer an invisible, living cave over a physical monumental artwork so the installation keeps changing as people walk through it.
-- What it is: Inside JR's 120-metre artificial cave wrapped around the Pont Neuf, visitors on phones or Spectacles see bats leaving sculptural light trails, echoes of the bodies around them, and a story told through a rift in the rock.
-- Technique: Three Lenses run on both Snapchat and Spectacles, using body tracking to create delayed 'echo' copies of visitors and world tracking to anchor bats and story scenes in the cave.
-- Try it: Prototype a Lens that leaves a fading ghost copy of anyone who walks through a corridor, delayed by three seconds. Twist: ghosts from different people merge when their paths cross.
-
-#### The Incredible Unknowns of the Louvre — Paris AR Studio (Snap) (2026)
-- Video: https://www.youtube.com/watch?v=F0HUDsG6lCI
-- Interaction: Information & UI, Tangible Objects, Gaze & Attention
-- Platform & tech: Phone, Lens Studio, Snapchat
-- Idea: Make visitors stop at the works everyone walks past by giving each one an AR secret.
-- What it is: Six overlooked Louvre masterpieces, including the Code of Hammurabi and the Kore of Samos, get a QR-code Lens that restores their lost shapes and colours and animates hidden details live on camera.
-- Technique: Each Lens tracks a specific artwork (likely 3D object or image tracking from museum scans) and overlays curator-validated reconstructions built from historical archives.
-- Try it: Pick the most ignored object in a local museum or school display and build an AR layer that reveals one fact nobody knows about it. Twist: the reveal only triggers if the viewer stands still for ten seconds.
 
 ### Steven Feiner — Columbia Computer Graphics & User Interfaces Lab
 
@@ -29975,6 +29986,31 @@ Paris-based artist who moved from viral GIFs and Vines into face filters in 2019
 - Technique: Images made with text-to-image tools are cleaned up and mapped as face textures, 2D layers and environment art inside Lens Studio.
 - Try it: Generate five images with an AI tool from one prompt theme and build a face Lens that cycles through them when the user opens their mouth. Twist: the prompt must describe a feeling, not an object.
 
+### Arghya Sur (Genesis Interactive)
+
+*XR developer; founder of Genesis Interactive*
+
+Indian XR developer behind Genesis Interactive, a VR/AI studio that open-sourced QuestRoomScan, a real-time room reconstruction and Gaussian-splat pipeline for Meta Quest 3.
+
+#### QuestRoomScan — Arghya Sur (Genesis Interactive) (2026)
+- Video: https://www.youtube.com/watch?v=lEn3GkH7Yao
+- Source code: https://github.com/genesisinteractive/QuestRoomScan
+- Interaction: Spatial Mapping
+- Platform & tech: Headset, Unity, Meta Quest 3, Depth API, Gaussian Splatting, Sentis
+- Idea: The headset can scan the room while you use it, so the real space becomes editable material.
+- What it is: Wearing a Meta Quest 3, the user looks around and the room is rebuilt as a colored 3D mesh in real time, then refined and optionally turned into Gaussian splats.
+- Technique: Depth API frames are fused into a GPU TSDF volume, Surface Nets extracts a mesh, and passthrough camera images texture it; scans can be sent to a server for Gaussian-splat training and rendered back on device.
+- Try it: Scan a corner of the classroom with QuestRoomScan and apply a shader that makes the scanned mesh melt or ripple while passthrough shows the real room. Twist: freeze a scan, then compare it with the live room to reveal what moved.
+
+#### They Live Here — Arghya Sur (Genesis Interactive) (2026)
+- Video: https://www.youtube.com/watch?v=GDqg3YnIFI8
+- Interaction: Spatial Mapping, Hands & Body, Portals & Worlds
+- Platform & tech: Headset, Meta Quest 3, room scanning, QuestRoomScan, hand tracking, Unity
+- Idea: The scan of your bedroom becomes the land of a tiny world, so somewhere there is an island with exactly the shape of your room.
+- What it is: An upcoming mixed reality and VR game for Meta Quest 3 by Genesis Interactive, shown as a work in progress. You scan your bedroom, and a small guide called Iris opens a bridge to a world that has always had the room's exact shape: an island where a plane has just come down. Eight survivors need your hands to get out, and everything is done with bare hands, from opening the plane's latch to putting a hand into their river. The video is real gameplay recorded on a Quest 3, with AI-generated narration.
+- Technique: The studio's open-source QuestRoomScan builds a textured mesh of the room on the headset; the game shapes the miniature world from that scan, and hand tracking lets the player reach in and handle its objects and people.
+- Try it: Scan a room (Quest room scan, or a phone LiDAR app that exports a mesh), flatten the mesh into a height map and turn it into the terrain of a small island: the bed becomes a plateau, the desk a cliff. Put the island on a table in AR and add a few tiny inhabitants. Twist: move a chair in the real room, scan again and show what the change did to the island.
+
 ### Ars Electronica Futurelab (Spaxels)
 
 *Art-and-technology lab; drone swarm pioneers*
@@ -32304,6 +32340,31 @@ Disney's design and engineering arm. For the Haunted Mansion (Disneyland, 1969),
 - Technique: Film of actress Leota Toombs' face is projected from a hidden projector onto a white face-shaped sculpture, aligned so the features land on the sculpted nose, eyes and mouth.
 - Try it: Print or model a small white mask, film a classmate's face straight-on, and use a pico projector or phone AR with image tracking to lay the video onto the mask so it speaks a line. Twist: make the mask answer with a different face each time someone asks it a question.
 
+### Wenhao Yang (XRAI Lab, Lamar University)
+
+*Researcher; lead of the XRAI Lab at Lamar University*
+
+Wenhao Yang leads the XRAI Lab at Lamar University, which builds mixed reality prototypes for training and learning and publishes walkthroughs of them on his channel.
+
+#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- Video: https://www.youtube.com/watch?v=MKlYjTE5Nm4
+- Interaction: Spatial Mapping, Information & UI, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, passthrough, room mesh, session logging
+- Idea: Your own room becomes the scene: a procedure is learned by walking, crouching and choosing what to do next among real furniture.
+- What it is: A mixed reality training prototype for Meta Quest 3. Virtual evidence is placed around the trainee's own room, and the trainee documents the scene step by step: photographs before touching anything, flags, numbered markers and photo scales, the right packaging for each item, a UV light for a hidden stain, dusting for a fingerprint, and no-step zones to avoid. A report at the end scores each step from the session log.
+- Technique: Virtual evidence is anchored to the scanned room in Quest passthrough, virtual tools (camera, UV light, brush) are operated by hand, and events, head pose, gaze and photos are logged to score a checklist automatically.
+- Try it: Take a procedure with a strict order (first aid, a lab safety check, packing a fragile parcel) and build a phone AR or Quest prototype that places four virtual items in the room and logs the order in which the user handles them. Show a score from the log at the end. Twist: add one distractor item that should be left alone.
+
+#### MR-Beam — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- Video: https://www.youtube.com/watch?v=pJq4xYF4J_c
+- Source code: https://github.com/VinkoYang/AR-Beam-Stress-Analysis
+- Interaction: Information & UI, Tangible Objects
+- Platform & tech: Headset, Meta Quest 3S, passthrough, Unity, beam theory
+- Idea: Lay the textbook beam on the real girder, so the stress colours and the moment diagram appear on the structure itself.
+- What it is: An open-source mixed reality app for beam analysis by Wenhao Yang at Lamar University, recorded in passthrough on a Meta Quest 3S and running on the headset alone. A virtual beam is laid at full scale on the girder of a real laboratory gantry crane by touching two points with the controller. Loads are simulated, so the crane itself is never loaded: point loads and uniform loads can be added and moved, supports pinned or fixed at any position, and the beam shows a colour map of bending stress, an exaggerated deflected shape, and shear force and bending moment diagrams drawn right under it. A guided mode takes students through predict, observe and explain steps with short questionnaires in the headset.
+- Technique: Two points touched with the controller align a virtual beam 1:1 with the real girder; the beam is solved in closed form with Euler–Bernoulli beam theory on the headset, and the stress colour map, deflected shape and shear and moment diagrams are redrawn as loads and supports are moved.
+- Try it: Pick a real beam-like object, such as a shelf or a ruler across two books, align a virtual beam to it in AR with two taps, and let students drag a point load along it while the bending moment diagram updates (for a simply supported beam the formula fits in a few lines). Ask them to predict where the maximum is before they look. Twist: add a third support under the middle and have them sketch the new diagram on paper first.
+
 ### Xulipa (Allan Yde)
 
 *AR/XR game developer and Lens Studio educator*
@@ -32728,22 +32789,6 @@ One of Unity's earliest graphics engineers, who worked on the engine from 2006 t
 - What it is: A photographed garden scene with tools is flown through in real time, rendered from millions of soft coloured splats and compressed to under 8 MB.
 - Technique: Trained 3D Gaussian Splatting data is compressed into GPU buffers, a compute shader sorts the splats by depth every frame, and each Gaussian is drawn as a screen-space ellipse blended back to front.
 - Try it: Capture a classroom object as a Gaussian splat (Luma, Polycam or Scaniverse) and place it back in the same room in AR. Twist: let the splats scatter like dust when you walk through the object.
-
-### Arghya Sur (Genesis Interactive)
-
-*XR developer; founder of Genesis Interactive*
-
-Indian XR developer behind Genesis Interactive, a VR/AI studio that open-sourced QuestRoomScan, a real-time room reconstruction and Gaussian-splat pipeline for Meta Quest 3.
-
-#### QuestRoomScan — Arghya Sur (Genesis Interactive) (2026)
-- Video: https://www.youtube.com/watch?v=lEn3GkH7Yao
-- Source code: https://github.com/genesisinteractive/QuestRoomScan
-- Interaction: Spatial Mapping
-- Platform & tech: Headset, Unity, Meta Quest 3, Depth API, Gaussian Splatting, Sentis
-- Idea: The headset can scan the room while you use it, so the real space becomes editable material.
-- What it is: Wearing a Meta Quest 3, the user looks around and the room is rebuilt as a colored 3D mesh in real time, then refined and optionally turned into Gaussian splats.
-- Technique: Depth API frames are fused into a GPU TSDF volume, Surface Nets extracts a mesh, and passthrough camera images texture it; scans can be sent to a server for Gaussian-splat training and rendered back on device.
-- Try it: Scan a corner of the classroom with QuestRoomScan and apply a shader that makes the scanned mesh melt or ripple while passthrough shows the real room. Twist: freeze a scan, then compare it with the live room to reveal what moved.
 
 ### Arthur Fages
 
@@ -33847,6 +33892,21 @@ Jan Gugenheimer's group studies how passthrough AR can quietly rewrite what peop
 - Technique: An LLM interprets the spoken request, an object detector (YOLO) finds the targeted regions in the passthrough image, and the LLM writes a pixel shader that is injected into the passthrough pipeline and masked to those regions in real time.
 - Try it: Build a phone camera filter that takes a typed sentence, sends it to a language model with the instruction 'reply only with a GLSL fragment shader', and applies the result to the live camera feed in the browser (WebGL or p5.js); collect the funniest and most useful prompts from the class. Twist: limit each shader to one detected object class, so the effect only touches people, cups or plants.
 
+### Jason Turpin (Destroy Technology)
+
+*Independent developer of games and software*
+
+Jason Turpin publishes independent games and software as Destroy Technology. The Moon Looks In, a hands-only mixed reality game for Meta Quest 3, is an entry in the Meta VR Start Developer Competition 2026 and was shown at the UploadVR Winter Showcase 2026.
+
+#### The Moon Looks In — Jason Turpin (Destroy Technology) (2026)
+- Video: https://www.youtube.com/watch?v=UDNBSiDvcSA
+- Interaction: Spatial Mapping, Hands & Body, Play
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, room scan, Unity
+- Idea: A dollhouse of your own room sits on the table, and whatever grows on the miniature also grows over the real room around you.
+- What it is: A hands-only mixed reality game for Meta Quest 3 and 3S, played seated at a table without controllers. The game builds a dollhouse of your own room on a tray in front of you, and each of seven worlds grows over this miniature while passthrough shows the same world growing over the real room around you. You paint, rake, light, throw and plant with your bare hands: Karesansui is a dry garden raked with the fingers, and Tranquility is the 1969 moon landing flown by hand. The moon watches from every sky, and her rabbit Mochi tries each world first and gets it slightly wrong. It is an entry in the Meta VR Start Developer Competition 2026, was shown at the UploadVR Winter Showcase in December 2026 and is due in spring 2027.
+- Technique: The game likely uses the room scan stored on the Quest to build a scaled-down copy of the room on a virtual tray, then renders each world twice, at dollhouse scale on the tray and at full scale over the passthrough view; all interaction is hand tracking, with gestures such as pinching, raking with spread fingers and throwing.
+- Try it: Scan a room with a Quest or a phone with LiDAR, shrink the mesh to the size of a tray and place it on a table in AR. Add one effect, such as snow or grass, and show it at both scales at once: on the miniature and on the real room. Twist: let a touch on the miniature place an object in the full-size room, so the dollhouse becomes a remote control for the space you are sitting in.
+
 ### Jeff Koons
 
 *Artist*
@@ -34117,6 +34177,21 @@ Cross-dimensional collective that builds online worlds, Instagram AR face filter
 - What it is: An exhibition at FACT Liverpool built around Instagram AR face filters and installations that let visitors wear speculative future bodies and try on the feelings of other species.
 - Technique: Face-tracked effects built in Spark AR are published as Instagram filters and paired with gallery installations, so the work continues on visitors' own phones.
 - Try it: Design a face filter that shows how a non-human (a tree, a bat, a river) might 'feel' today, using Lens Studio or Effect House. Twist: the filter changes only when two faces are in frame together.
+
+### Kelly Lane (Alla Prima MR)
+
+*Painter and creator of Alla Prima MR*
+
+Kelly Lane is a painter and painting teacher who built Alla Prima MR, a Meta Quest 3 app for oil and acrylic painters, to bring the reference and colour tools kept around the easel into the headset.
+
+#### Alla Prima MR — Kelly Lane (Alla Prima MR) (2026)
+- Video: https://www.youtube.com/watch?v=EqKNVmbOT18
+- Interaction: Drawing & Making, Tangible Objects, Information & UI
+- Platform & tech: Headset, Meta Quest 3, passthrough, canvas alignment, colour picking
+- Idea: Put the reference on the real canvas and the colour recipe beside the brush, and let the headset guide a painting that stays on the easel when you take it off.
+- What it is: A mixed reality app for Meta Quest 3 for people who paint in oils or acrylics, built by the painter Kelly Lane and available in early access. You work on a physical canvas with real brushes and paint. The app finds the canvas and fits a grid to it, then lays a reference photo on the canvas so the main shapes can be traced in pencil; a value image shows where the lights and darks go. Picking a spot in the reference brings its colour up beside the brush, and a mixing chart suggests a starting mix from the paints you own. A pinch hides the overlay to check the real brushwork. Optional virtual studios, such as a garden, surround the easel while the canvas and palette stay visible.
+- Technique: The app detects the physical canvas in the passthrough view and lets the painter fine-tune a grid until it lies flat on it; the reference photo, a value version of it and the grid are rendered on that plane, a colour picked from the reference is shown as a swatch next to the brush, and a chart turns it into a starting mix of the paints the painter has selected.
+- Try it: Align a photo to a sheet of paper taped to the wall in headset or phone AR (four corner taps), fade it to 50 percent and trace the main outlines in pencil. Then switch the overlay to three flat tones (dark, middle, light) and block them in with real paint or markers. Twist: add a colour picker that shows the picked colour as a swatch beside your hand, and try to mix it by eye before checking.
 
 ### Kenri Kodaka — Kodaka Lab (Nagoya City University)
 
@@ -34815,6 +34890,21 @@ Indie studio that made 57° North, a choose-your-own-adventure story played on t
 - Technique: The Merge Cube's patterned faces are tracked as a multi-face image target, so a diorama follows the cube's rotation and choices are made by turning it.
 - Try it: Make your own Merge Cube by putting image markers on all six faces of a paper box, show a small story scene on it, and let each face you turn to trigger a different choice. Twist: shaking the box makes it rain in the scene.
 
+### Milan Wulf
+
+*Interaction designer and developer working on extended reality*
+
+Milan Wulf is a Berlin-based designer and developer who studied interface design at the University of Applied Sciences Potsdam after years of work in video production. The projects on the portfolio include mixed reality prototypes, interactive installations and physical computing.
+
+#### GazeKnob — Milan Wulf (2026)
+- Video: https://www.youtube.com/watch?v=T_6P9P5yAds
+- Interaction: Gaze & Attention, Tangible Objects
+- Platform & tech: Headset, eye tracking, haptic knob, brushless motor, SimpleFOC, ESP32
+- Idea: One real knob stands in for every virtual control: look at a dial and the knob in your hand takes on its feel.
+- What it is: A haptic input device for extended reality, designed and built by Milan Wulf for a master's thesis in Design at the University of Applied Sciences Potsdam. You look at a virtual control and turn or press a real knob, and a motor makes the knob feel like that control, with detents, resistance, end stops or a spring. The video shows it scrubbing a video player, steering a tower crane, cracking a safe and working a mixing console, with swappable magnetic caps for different grips, and ends with a user study.
+- Technique: Eye tracking in the headset selects the virtual control being looked at, and a brushless motor under the knob, driven with field-oriented control (SimpleFOC on an ESP32 board, in the manner of Scott Bezek's SmartKnob), renders that control's detents, friction, end stops or spring-back as torque.
+- Try it: Build a simpler version with a rotary encoder or a phone's gyroscope as the knob: in a headset or phone AR scene, place three virtual controls (a volume dial, a timeline, a lamp dimmer), select one by looking at it or pointing the head at it, and let the one physical knob drive whichever is selected. Twist: add a small vibration motor and give each control its own click pattern, so they can be told apart with eyes closed.
+
 ### Minchen Li — Simulation Intelligence Group, CMU
 
 *Assistant Professor, Computer Science Department, Carnegie Mellon University*
@@ -34890,6 +34980,21 @@ Nebulytic is the studio of a developer in Helsinki who works alone and publishes
 - What it is: A holographic workbench that appears on your real desk in passthrough on Meta Quest 3 and 3S, used with hands only. On it you assemble machines part by part with step-by-step guidance, then explode the assembly or replay the build; change eight forms by pinching one and rolling your wrist, spreading your fingers, squeezing or lifting; run a methane and liquid-oxygen rocket engine behind a glass wall by turning its valves and pulling the nozzle wider; and keep a notebook that a pen writes as you speak. It won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
 - Technique: Built in Unity for Quest passthrough and hand tracking: the bench stays locked where you place it and menus are fixed within reach instead of following the head, the engine runs a simplified ideal-rocket model, and the notebook uses Whisper tiny speech-to-text running on the headset.
 - Try it: Anchor a small bench plane to a real table in passthrough or phone AR and build one assembly lesson on it: three to five parts that snap into place in a fixed order, with a button that explodes the assembly again. Twist: record a spoken note for each step and transcribe it on the device, so the build documents itself.
+
+### Nerobe Interactive
+
+*Indie studio making mixed reality apps*
+
+Nerobe Interactive is a small family studio in Kyiv. Dusty, a mixed reality app for Meta Quest that turns vacuuming into a game, is its first project.
+
+#### Dusty: Mixed-Reality Cleaning — Nerobe Interactive (2026)
+- Video: https://www.youtube.com/watch?v=s2RLNWVRuUM
+- Interaction: Tangible Objects, Spatial Mapping, Play
+- Platform & tech: Headset, Meta Quest 3, passthrough, room scan, real vacuum cleaner
+- Idea: Cover the floor with a virtual layer that only your real vacuum cleaner can wipe away, and the chore shows its own progress.
+- What it is: A mixed reality app for Meta Quest 3 that turns vacuuming into a game, released in December 2026 by a family studio in Kyiv. Seen through the headset, the real floor is covered with a virtual layer, such as water, grass, lava or a night sky, and the head of your real vacuum cleaner wipes a path through it, so the floor you have already cleaned shows through and no spot is missed. A game mode hides dust bunnies and treasure in the layer, and a Zen mode leaves only the cleaning.
+- Technique: The floor comes from the headset's room scan and is covered with a textured layer; the app likely tracks where the vacuum head has passed, probably from a controller or the tracked hand on the handle, and erases the layer there by painting into a mask. How the vacuum is tracked has not been published.
+- Try it: Cover a detected floor plane in phone or headset AR with a semi-transparent texture and erase it wherever a tracked object has been: a controller taped to a broom, or the phone itself held low. Show the percentage still left. Twist: hide three small rewards under the layer in the places people usually skip, such as corners and under a table.
 
 ### Newyellow
 
@@ -35148,6 +35253,21 @@ Studio founded by Ferdi Alıcı and Eylül Duranağaç, known for AI and data-dr
 - What it is: Animated patterns and 'dreams' are projected onto a performer's face in real time, staying locked to her features as she moves.
 - Technique: Real-time face tracking (with Fikirbazzenger) estimates the face mesh each frame and re-renders the content from the projector's calibrated viewpoint.
 - Try it: Use a webcam face-mesh tracker and a projector aligned next to it to project a simple pattern onto a volunteer's face; calibrate with four points. Twist: the pattern reacts when the person closes their eyes.
+
+### Ouiro Labs
+
+*Independent game studio*
+
+Ouiro Labs is a small independent studio that makes games for Meta Quest, among them Salon de Monster, Igloopy and the MRcade series of tabletop arcade games in mixed reality.
+
+#### MRcade — Ouiro Labs (2026)
+- Video: https://www.youtube.com/watch?v=KeYeYfVsFmc
+- Interaction: Play, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, passthrough, hand tracking, tabletop
+- Idea: Take the arcade cabinet's flat screen and make it a small 3D stage on your desk that you can lean around while you play.
+- What it is: A series of retro arcade games for Meta Quest that live in a small glowing diorama box on your real table: Table Blaster is a side-scrolling shoot-'em-up, Table Rush a racing game and Table Fighters a one-on-one fighting game. Because the game is a little 3D stage, you can lean to the left or walk round to the side and keep playing from any angle, and the box can be moved, turned and resized to fit the table. With hand tracking you play on a virtual arcade stick and buttons that sit on the table in front of the box.
+- Technique: Each game's side-scrolling action is staged in depth inside a box anchored to the real table in passthrough, so head movement gives real parallax; hand tracking drives a virtual arcade stick and buttons placed on the table surface, where the hand has something solid to rest on.
+- Try it: Take a simple 2D game (Pong or a one-screen platformer), spread its background, sprites and score over three depth layers inside a shoebox-sized frame, and place the frame on a table in AR. Check that the game still reads when you look from 45 degrees to the side. Twist: hide a bonus that can only be seen by leaning round the side of the box.
 
 ### Owlchemy Labs
 
@@ -35433,6 +35553,21 @@ German composer (Monolake) and co-developer of Ableton Live who makes precise la
 - What it is: In a dark hall, high-power lasers draw fast abstract vector shapes on a screen while each flash is fused with a sound, performed live by Robert Henke.
 - Technique: Custom software generates vector shapes for lasers and the matching synthesized sound from the same events, so image and audio stay locked together.
 - Try it: Build an AR instrument where tapping the air spawns a laser-like line shape and a matching synthesized note at that point in space. Twist: make the shape's size follow the pitch and ask others to play a duet.
+
+### Rocketman Studios
+
+*Independent studio for VR and mixed reality games, film and visual effects*
+
+Rocketman Studios is an independent creative studio that makes hands-on VR and mixed reality games alongside film and visual effects work. Its game Hang Ten Canyon was made for the Meta VR Start Developer Competition 2026.
+
+#### Hang Ten Canyon — Rocketman Studios (2026)
+- Video: https://www.youtube.com/watch?v=UP_9AHpBi7E
+- Interaction: Hands & Body, Play
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, MR Utility Kit, Unity
+- Idea: You are a friendly giant, and your bare hands are the safety net for thumb-sized climbers.
+- What it is: A hands-only comedy game for Meta Quest 3, made for the Meta VR Start Developer Competition 2026 and released in December 2026. You play a friendly giant seated in a ring of canyon cliffs while thumb-sized climbers try to reach the summit. With bare hands you pinch climbers by their backpacks and lift them onto better holds, catch them in mid-air when they slip, block falling rocks with a palm and flick away saboteurs who arrive by parachute. Fallen climbers come back as ghosts on a bench behind you, cheering, heckling and shouting advice. In the mixed reality mode the canyon is anchored to your real floor or table.
+- Technique: Hand tracking on the Quest drives pinch, catch, block and flick interactions with the small climbers; in the mixed reality mode Meta's MR Utility Kit places the canyon on the real floor or table found in the room scan.
+- Try it: Make a small AR scene in which three tiny characters climb a wall or a stack of books, and let a tracked hand interact with them in two ways: pinch to pick one up and an open palm to shelter them from a falling object. Twist: give the characters opinions, so that those you failed to catch sit on the sideline and comment on your next attempts.
 
 ### Rune Skovbo Johansen
 
@@ -35768,6 +35903,21 @@ French creator of THE PARTY, a collective walk-through mixed reality experience 
 - Technique: Co-located, free-roaming passthrough mixed reality for a group, with hand tracking drawing trails from each participant; headsets likely share one spatial anchor so effects line up for everyone, with live performers cueing scenes.
 - Try it: Build a two-headset passthrough scene (Quest with shared spatial anchors, or two HoloKits) in which a ribbon grows between two people's hands and changes colour when they come within one metre. Twist: the ribbon only appears while both people are moving, so standing still makes the party disappear.
 
+### Sushant Srikrish
+
+*Independent mixed reality developer*
+
+Sushant Srikrish is a developer who built Chartrise, a hands-only strategy game for Meta Quest 3, as an entry in the Meta VR Start Developer Competition 2026.
+
+#### Chartrise — Sushant Srikrish (2026)
+- Video: https://www.youtube.com/watch?v=Bobl1g3LGKI
+- Interaction: Hands & Body, Play, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, Depth API, spatial anchors, Unity
+- Idea: Lay the interface flat on the real desk and every virtual button gets a solid surface under the finger; then let the same battle rise into a hologram or surround you at full scale.
+- What it is: A hands-only strategy game for Meta Quest 3, made for the Meta VR Start Developer Competition 2026. A sea war is laid out on your real desk like a giant tablet: every button is a key that sits flat on the desk, so a finger always lands on something solid. You tap a unit to pick it, tap the map to send it and slide a palm to scroll. The same battle has three views: Screen, a sharp game map on the table; Holo, where the battle rises off the table as a hologram you can lean into; and Dive, where you step inside among tanks the size of real tanks and fight from the cockpit of a walking mech.
+- Technique: The game board is likely anchored to the real desk surface with the Quest's depth sensing and spatial anchors, and hand tracking detects fingertips touching that plane, so the desk supplies the haptic feedback for free; the same simulation is then re-rendered at tabletop, hologram and life-size scale.
+- Try it: Anchor a simple control panel (four buttons and a slider) flat on a real table in headset AR and detect a press when a tracked fingertip comes within a centimetre of the surface. Compare speed and error rate with the same panel floating in mid-air. Twist: let one button lift a flat map off the table into a 3D model, and ask which view people prefer for which task.
+
 ### Sutu (Stuart Campbell)
 
 *Artist, comic creator and XR director*
@@ -35889,6 +36039,21 @@ Studio led by Samantha Gorman and Danny Cannizzaro that makes experimental VR an
 - What it is: An ARCore pet game where a talking guppy fish lives in the camera view and feeds on the player's emotions, read from their facial expressions, and asks them to show objects around them.
 - Technique: Front-camera facial expression classification feeds the pet's emotional state, while rear-camera object recognition checks whether the player shows the requested item.
 - Try it: Use expression recognition (MediaPipe or ARKit blend shapes) to tell whether you are smiling, and have an AR fish feed on your emotions. Twist: the fish asks you to photograph a specific object and checks it with object recognition.
+
+### Tenstud (Argi Tendo)
+
+*Creative technologist; founder of Tenstud; lecturer at Universitas Indonesia*
+
+Argi Tendo is a creative technologist who runs the studio Tenstud and lectures at Universitas Indonesia. Tenstud made the hand-tracked mixed reality experience THROUGH for the Meta VR Start Developer Competition 2026.
+
+#### THROUGH — Tenstud (Argi Tendo) (2026)
+- Video: https://www.youtube.com/watch?v=_xMdysRSQIE
+- Interaction: Portals & Worlds, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, Unity
+- Idea: A fading garden is hidden behind your own wall: open it with your hands, tend it, and the flowers grow back into your room.
+- What it is: A hand-tracked mixed reality experience for Meta Quest 3, made by Tenstud for the Meta VR Start Developer Competition 2026. Behind your walls a garden is losing its light. Using only your hands, you open a portal in the wall onto the hidden garden, rescue fragile sprouts and guide rain and light to help them grow. Every flower brought to life restores a part of the fading garden, until giant blooms emerge into your own room. The video shows a player at a real wall and gameplay captured in the headset.
+- Technique: The app likely takes a wall from the Quest's room scan and cuts a portal into it with a stencil or depth mask, so the garden appears to lie behind the real surface; hand tracking turns gestures into opening the portal and steering rain and light, and at the end the virtual plants are rendered on the room side of the wall.
+- Try it: In headset or phone AR, cut a window into a detected wall and show a small garden behind it. Let a hand gesture, such as an open palm held over a sprout, pour rain or light on it until it grows. Twist: when the plant is fully grown, let it lean out through the window and cast a shadow on the real wall.
 
 ### Thibaud Goiffon (HeyTibo)
 
@@ -36059,6 +36224,21 @@ Ubac Studio is the duo Jiyun Park and Hyeunjoo Woo, who combine VR cinema with c
 - Technique: A custom pneumatic vest with air bladders, driven by valves and a pump, is timed to the VR film so inflation tracks the creature's breathing and the size of the virtual space.
 - Try it: Strap a blood-pressure cuff or a small inflatable bag (driven by an aquarium pump and Arduino relay) around a volunteer's arm, and sync its inflation to a virtual room that grows and shrinks in AR. Twist: map the pressure to how many people are in the real room instead.
 
+### Vilegacy Games
+
+*Independent game studio*
+
+Vilegacy Games is a small independent studio that develops and publishes its own games, including the camera-based rhythm game Catch Flex, where the player's whole body is the controller. Finger Dash, its mixed reality runner for Meta Quest, came out in December 2026.
+
+#### Finger Dash — Vilegacy Games (2026)
+- Video: https://www.youtube.com/watch?v=lm7W2d5plIk
+- Interaction: Hands & Body, Play, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, hand tracking, passthrough, tabletop
+- Idea: Your tapping fingers are the runner's legs: the hand is the controller and the table is the level.
+- What it is: A mixed reality runner for Meta Quest 3 and 3S, played seated at a real table. You rest one hand on the table and tap your fingers like tiny legs, and a wind-up toy robot runs along a track on the table in the same rhythm. Lifting the hand makes it jump, a flat palm makes it slide, a finger gun shoots, a fist blocks and a shaka sign glides. There are 20 levels in five toy worlds, with a dragon, a boulder and a vacuum cleaner to outrun and a game of table hockey against a crab. It was shown at the UploadVR Winter Showcase and released on 15 December 2026.
+- Technique: Quest hand tracking likely reads the rhythm of the fingers tapping on the table and sets the robot's running pace to it, and recognises a few distinct hand poses (hand lifted, flat palm, finger gun, fist, shaka) as actions; the track is anchored to the real table in passthrough, so the hand always rests on a solid surface.
+- Try it: Track one hand with MediaPipe Hands in the browser or with hand tracking on a Quest, detect the index and middle fingertips taking turns to touch the table, and use the tapping rhythm to set the walking speed of a small character on an AR track. Add one pose, such as a lifted hand, for a jump. Twist: give the two fingers different jobs, so that tapping only the index finger turns the character left and only the middle finger turns it right.
+
 ### Ville Mäkelä — University of Waterloo
 
 *Assistant Professor at the University of Waterloo; HCI researcher working on cross-reality interaction and games*
@@ -36148,21 +36328,6 @@ Wenbo Tao makes Apple Vision Pro apps such as Magic Room, which repaints the sca
 - What it is: An AI model reconstructs virtual objects located and sized exactly like the real furniture of a room, which can then be restyled, here as a Studio Ghibli scene, in real time on Vision Pro.
 - Technique: Room-scanning data and camera views are given to a multimodal model that proposes matching 3D objects, which are then placed over the real furniture and re-textured in a chosen style.
 - Try it: Scan a corner of a room with a phone LiDAR app, replace each piece of furniture by a primitive of the same size, and texture them with AI images in one art style. Twist: every visitor sees a different style.
-
-### Wenhao Yang (XRAI Lab, Lamar University)
-
-*Researcher; lead of the XRAI Lab at Lamar University*
-
-Wenhao Yang leads the XRAI Lab at Lamar University, which builds mixed reality prototypes for training and learning and publishes walkthroughs of them on his channel.
-
-#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
-- Video: https://www.youtube.com/watch?v=MKlYjTE5Nm4
-- Interaction: Spatial Mapping, Information & UI, Hands & Body
-- Platform & tech: Headset, Meta Quest 3, passthrough, room mesh, session logging
-- Idea: Your own room becomes the scene: a procedure is learned by walking, crouching and choosing what to do next among real furniture.
-- What it is: A mixed reality training prototype for Meta Quest 3. Virtual evidence is placed around the trainee's own room, and the trainee documents the scene step by step: photographs before touching anything, flags, numbered markers and photo scales, the right packaging for each item, a UV light for a hidden stain, dusting for a fingerprint, and no-step zones to avoid. A report at the end scores each step from the session log.
-- Technique: Virtual evidence is anchored to the scanned room in Quest passthrough, virtual tools (camera, UV light, brush) are operated by hand, and events, head pose, gaze and photos are logged to score a checklist automatically.
-- Try it: Take a procedure with a strict order (first aid, a lab safety check, packing a fragile parcel) and build a phone AR or Quest prototype that places four virtual items in the room and logs the order in which the user handles them. Show a score from the log at the end. Twist: add one distractor item that should be left alone.
 
 ### William Forsythe
 

@@ -239,7 +239,8 @@
   "Tung-Yen Chou (Very Theatre) — Shifting Connections": "covered",
   "William Forsythe — Uplifting Instruction": "covered",
   "Tomoki Noguchi & Naoya Koizumi (University of Electro-Communications) — CAST-Table": "covered",
-  "Tomoki Noguchi, Naoya Koizumi et al. (UEC) — CAST-Table": "covered"
+  "Tomoki Noguchi, Naoya Koizumi et al. (UEC) — CAST-Table": "covered",
+  "UploadVR Showcase Winter 2026 — mixed reality titles (Finger Dash, GRIND XR, Charlie Bravo SOS, Living Room Survivor)": "covered"
  },
  "audit_ignore": [
   "julian-triveri--lasertag|theo-watson--l-a-s-e-r-tag",
@@ -276,6 +277,7 @@
   "enrico-rukzio--mirage|raymond-salvatore-harmon--mirage",
   "chris-harrison-figlab--soundbubble|space10--sound-bubbles",
   "inseok-hwang--chameleon|universal-everything--chameleon",
-  "camille-utterback--drawing-from-life|umn-iv-lab--drawing-from-life"
+  "camille-utterback--drawing-from-life|umn-iv-lab--drawing-from-life",
+  "carsten-holler--through|tenstud--through"
  ]
 }

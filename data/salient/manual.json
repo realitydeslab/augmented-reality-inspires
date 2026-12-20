@@ -164,5 +164,15 @@
   "why_en": "Lift a paper cup and one more instrument joins the music.",
   "why_zh": "拿起一只纸杯，音乐里就多一件乐器。",
   "cat": "alive"
+ },
+ "vilegacy-games--finger-dash": {
+  "why_en": "Tap two fingers on the table like tiny legs and a toy robot runs in the same rhythm.",
+  "why_zh": "两根手指像小腿一样敲桌子，玩具机器人就跟着同样的节奏跑起来。",
+  "cat": "body"
+ },
+ "nerobe-interactive--dusty": {
+  "why_en": "The floor is under water until your real vacuum cleaner wipes it away.",
+  "why_zh": "地板泡在水里，直到你的真吸尘器把水一道道擦掉。",
+  "cat": "time"
  }
 }

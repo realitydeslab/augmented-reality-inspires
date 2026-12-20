@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-20",
+   "title_en": "20 December update",
+   "title_zh": "12 月 20 日更新",
+   "note_en": "Hands and real tables: Finger Dash, where two tapping fingers are a toy robot's legs; The Moon Looks In, which grows worlds over a dollhouse of your own room; and Chartrise, a strategy game whose buttons lie flat on the desk. Dusty, where your real vacuum cleaner wipes a virtual layer off the floor; Alla Prima MR for painting on a real canvas; GazeKnob and MR-Beam from the research side; and Snap's Lamassu Lens at Louvre Abu Dhabi.",
+   "note_zh": "手和真实的桌子：Finger Dash 里，两根敲桌子的手指就是玩具机器人的腿；The Moon Looks In 让一个个世界长在你自己房间的娃娃屋上；Chartrise 是一款按钮平贴在桌面上的策略游戏。还有用真吸尘器把地板上的虚拟覆盖物擦掉的 Dusty、在真画布上作画的 Alla Prima MR、来自研究一侧的 GazeKnob 和 MR-Beam，以及 Snap 在 Louvre Abu Dhabi 做的 Lamassu 镜头。",
+   "batches": [
+    "latest-2026-12e"
+   ]
+  },
+  {
    "date": "2026-12-19",
    "title_en": "19 December update",
    "title_zh": "12 月 19 日更新",

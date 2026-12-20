@@ -240,14 +240,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "UploadVR Showcase Winter 2026 — mixed reality titles (Finger Dash, GRIND XR, Charlie Bravo SOS, Living Room Survivor)",
-  "why": "Announced on 10 December 2026: Finger Dash is a seated mixed reality runner played on your real table without controllers (released 15 December), GRIND XR a fingerboard and BMX sandbox with ramps built in the scanned room, Charlie Bravo SOS a mixed reality puzzle adventure with a dog sent into space, Living Room Survivor a roguelike shooter in your own room. Trailers not checked yet.",
-  "link": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
   "name": "bitforms gallery uploads of new 2026 projection pieces shown at Headlands (Nature Sees Itself, Healing Geometry)",
   "why": "Uploaded to Vimeo on 11 December 2026 by bitforms gallery: generative projection works by an artist already in the gallery (ten works listed), such as Nature Sees Itself (https://vimeo.com/1254622611), where natural textures photographed at the Headlands refract through the geometry of a seated buddha. Possible Related Art additions; interaction not described.",
   "link": "https://vimeo.com/1254622611",
@@ -262,6 +254,70 @@
   "found_via": "miguel-chevalier",
   "status": "open",
   "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Ruya Baraz — Spectopatronum (SPECS Hack Brussels '26, 1st place)",
+  "why": "Winner of the first SPECS Hack in Brussels (December 2026). The team's own 45-second video (https://www.youtube.com/watch?v=LiH1N-2NbRo) has no description and Devpost could not be read, so what the lens does is not verified. The other winners, Ombromanie (2nd place and People's Choice) and Beyond the Meal (3rd place), had no video that a YouTube search could find. Add once the project descriptions can be read.",
+  "link": "https://www.youtube.com/watch?v=LiH1N-2NbRo",
+  "found_via": "kris-pilcher",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Te Tee — Umbra",
+  "why": "Learn AR with SPECS hackathon: trains new cath-lab nurses where to stand by letting X-ray scatter bloom on the real floor at real scale, amber to magenta where it is hot, with a replay and an assessed run. Code is public (github.com/te-tee/Umbra). The video (BUvIndKWQ-k) is recorded in the Lens Studio preview, not on glasses; add when on-device footage exists.",
+  "link": "https://www.youtube.com/watch?v=BUvIndKWQ-k",
+  "found_via": "snap-inc",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Szonja Czutor — Word by Word",
+  "why": "Learn AR with SPECS hackathon: look at an object and its name appears on it in the language you are learning; tap the word to hear it, save it, or get the sentence to ask for it. The demo (3xIkErMdKm4) is recorded in the Lens Studio preview, with a 3D street standing in for the real world; add when on-device footage exists.",
+  "link": "https://www.youtube.com/watch?v=3xIkErMdKm4",
+  "found_via": "snap-inc",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Damp Gnat — Charlie Bravo SOS",
+  "why": "Mixed reality puzzle adventure for Meta Quest due on 21 January 2027: a search-and-rescue space dog plays fetch through openings in your living-room walls that look onto space. The studio's 52-second gameplay sneak peek (RaoH3XrYaDQ) shows real footage but does not explain the puzzles; revisit at launch.",
+  "link": "https://www.youtube.com/watch?v=RaoH3XrYaDQ",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Quad Hemispheres, In-Head Particle ASMR (SIGGRAPH Asia 2026 XR)",
+  "why": "Two body-illusion demos shown in the XR programme of SIGGRAPH Asia 2026 by a lab already in the gallery with one work. The lab's own videos (jkGP_LQiie8 and VoM-CFsffuA, uploaded on 25 November 2026) have no description, so the method has to be read from the abstracts before adding.",
+  "link": "https://www.youtube.com/watch?v=jkGP_LQiie8",
+  "found_via": "kenri-kodaka",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "QVerse interactive wall demo (18 December 2026)",
+  "why": "Uploaded by a studio already in the gallery with four works: a video wall on which a visitor's silhouette throws particle trails, with seasonal scenes (hIrXPqfY47Q). The video has no description and the studio's site does not list the piece yet; add when it is documented.",
+  "link": "https://www.youtube.com/watch?v=hIrXPqfY47Q",
+  "found_via": "kuflex",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Akshansh Mishra — LatticeRubikXR",
+  "why": "WebXR on Meta Quest: a Rubik's cube built from lattice unit cells that is twisted layer by layer with bare hands, repainted from a floating palette and exported for a compression simulation (uaOc2c1nCZg, code on GitHub). The description says it runs in passthrough AR, but the frames checked show a dark VR scene; add if passthrough footage appears.",
+  "link": "https://www.youtube.com/watch?v=uaOc2c1nCZg",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "tocoonApp — Capsule Planet",
+  "why": "A merge puzzle built for XREAL Aura (Android XR): pinch to aim and drop planets into a capsule, and merging two Suns dims the room. The trailer (mgXsSBv8igY, 17 December 2026) uses staged promotional images, not see-through footage; add if a real recording appears.",
+  "link": "https://www.youtube.com/watch?v=mgXsSBv8igY",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
  },
  {
   "name": "Mike Kim — Sunpatch",
@@ -312,25 +368,9 @@
   "batch": "platforms-2026-11b"
  },
  {
-  "name": "Sushant Srikrish — Chartrise",
-  "why": "Meta VR Start 2026 entry: a strategy game laid flat on the real desk like a giant tablet, so every virtual button has a solid surface under the finger; the battle can rise into a hologram or be entered at full scale. Real Quest 3 footage (Bobl1g3LGKI); a good passive-haptics example if a further Quest round is wanted.",
-  "link": "https://www.youtube.com/watch?v=Bobl1g3LGKI",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "platforms-2026-11b"
- },
- {
   "name": "Clarke Plumo Dev — Soothing Bots",
   "why": "Meta VR Start 2026 entry: sixteen floating robot heads sing a story song in mixed reality, each voice coming from its own head; wake them with a pinch, carry them around the room, and they answer a peace sign, a wave or a high five (ZVg9R9TkKnc). Not viewed frame by frame in this round.",
   "link": "https://www.youtube.com/watch?v=ZVg9R9TkKnc",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "platforms-2026-11b"
- },
- {
-  "name": "Tenstud (Argi Tendo) — THROUGH",
-  "why": "Meta VR Start 2026 entry: open a portal in your wall onto a fading garden, rescue sprouts and guide rain and light with bare hands until giant blooms grow into your own room (_xMdysRSQIE, actual gameplay according to the description). Check the footage before adding.",
-  "link": "https://www.youtube.com/watch?v=_xMdysRSQIE",
   "found_via": "seed",
   "status": "open",
   "batch": "platforms-2026-11b"

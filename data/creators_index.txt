@@ -58,7 +58,7 @@ apple | Apple (ARKit / visionOS teams) | 9 works
 appletea | Appletea | 1 works
 aras-pranckevicius | Aras Pranckevičius | 1 works
 arcade-ltd | Arcade (Arcade Ltd) | 4 works
-arghya-sur | Arghya Sur (Genesis Interactive) | 1 works
+arghya-sur | Arghya Sur (Genesis Interactive) | 2 works
 ars-electronica-futurelab | Ars Electronica Futurelab (Spaxels) | 2 works
 art-com | ART+COM Studios (Joachim Sauter) | 6 works
 arthur-bouffard | Arthur Bouffard | 2 works
@@ -307,6 +307,7 @@ janet-echelman | Janet Echelman | 5 works
 jason-bruges-studio | Jason Bruges Studio | 3 works
 jason-decaires-taylor | Jason deCaires Taylor | 4 works
 jason-orlosky | Jason Orlosky | 11 works
+jason-turpin | Jason Turpin (Destroy Technology) | 1 works
 jaume-plensa | Jaume Plensa | 6 works
 jaume-sanchez-elias | Jaume Sanchez Elias | 3 works
 jayson-haebich | Jayson Haebich | 3 works
@@ -371,6 +372,7 @@ keiichi-matsuda | Keiichi Matsuda | 10 works
 keijiro-takahashi | Keijiro Takahashi | 147 works
 keiken | Keiken (Hana Omori, Isabel Ramos, Tanya Cruz) | 1 works
 keita-higuchi | Keita Higuchi | 2 works
+kelly-lane | Kelly Lane (Alla Prima MR) | 1 works
 ken-nakagaki | Ken Nakagaki | 7 works
 ken-perlin | Ken Perlin — NYU Future Reality Lab | 5 works
 kenri-kodaka | Kenri Kodaka — Kodaka Lab (Nagoya City University) | 1 works
@@ -489,6 +491,7 @@ microsoft-hololens | Microsoft HoloLens team (Alex Kipman, Kudo Tsunoda & Micros
 mighty-coconut | Mighty Coconut | 1 works
 miguel-chevalier | Miguel Chevalier | 4 works
 mikko-haapoja | Mikko Haapoja | 5 works
+milan-wulf | Milan Wulf | 1 works
 minchen-li | Minchen Li — Simulation Intelligence Group, CMU | 1 works
 ming-wai-chan | Ming Wai Chan (cinight) | 4 works
 mirza-beig | Mirza Beig | 6 works
@@ -523,6 +526,7 @@ ndreams | nDreams (Studio Near Light) | 1 works
 nebulytic | Nebulytic | 1 works
 ned-kahn | Ned Kahn | 5 works
 neil-mendoza | Neil Mendoza | 3 works
+nerobe-interactive | Nerobe Interactive | 1 works
 newyellow | Newyellow | 1 works
 nexus-studios | Nexus Studios | 9 works
 niantic | Niantic (John Hanke) | 18 works
@@ -567,13 +571,14 @@ oscar-falmer | Oscar Falmer | 5 works
 otavio-good | Otavio Good (Quest Visual) | 2 works
 otto-piene | Otto Piene | 2 works
 ouchhh | Ouchhh (Ferdi Alıcı & Eylül Duranağaç) | 1 works
+ouiro-labs | Ouiro Labs | 1 works
 owen-yuwono | Owen (owenyuwono) | 3 works
 owlchemy-labs | Owlchemy Labs | 1 works
 pablo-valbuena | Pablo Valbuena | 4 works
 pablo-ventura | Pablo Ventura | 4 works
 paige-piskin | Paige Piskin | 4 works
 palindrome | Palindrome (Robert Wechsler) | 11 works
-paris-ar-studio | Paris AR Studio (Snap) | 13 works
+paris-ar-studio | Paris AR Studio (Snap) | 14 works
 parratoro | PARRATORO (Rafael Parra Toro) | 1 works
 patrick-dougherty | Patrick Dougherty | 1 works
 patrick-hughes | Patrick Hughes | 1 works
@@ -631,6 +636,7 @@ robert-xiao | Robert Xiao | 5 works
 roberto-coviello | Roberto Coviello | 4 works
 robin-seibold | Robin Seibold | 2 works
 robomex | robomex | 1 works
+rocketman-studios | Rocketman Studios | 1 works
 roelof-knol | Roelof Knol | 17 works
 romain-tardy | Romain Tardy | 4 works
 rubaiat-habib-kazi | Rubaiat Habib Kazi | 4 works
@@ -698,6 +704,7 @@ studio-roosegaarde | Studio Roosegaarde (Daan Roosegaarde) | 5 works
 studio-swine | Studio Swine / A.A. Murakami (Azusa Murakami & Alexander Groves) | 2 works
 sung-hee-lee | Sung-Hee Lee — Motion Computing Lab, KAIST | 2 works
 supermassive-games | Supermassive Games | 2 works
+sushant-srikrish | Sushant Srikrish | 1 works
 sutu | Sutu (Stuart Campbell) | 1 works
 table-connect | Table Connect | 1 works
 tadashi-kawamata | Tadashi Kawamata (川俣正) | 1 works
@@ -714,6 +721,7 @@ tatzu-nishi | Tatzu Nishi | 2 works
 teamlab | teamLab | 14 works
 teehan-lax-labs | Teehan+Lax Labs | 3 works
 tender-claws | Tender Claws (Samantha Gorman & Danny Cannizzaro) | 1 works
+tenstud | Tenstud (Argi Tendo) | 1 works
 thad-starner | Thad Starner | 9 works
 the-macula | The Macula | 5 works
 theo-jansen | Theo Jansen | 3 works
@@ -762,6 +770,7 @@ usc-world-building-media-lab | USC World Building Media Lab (Alex McDowell, Brad
 valentin-heun | Valentin Heun | 7 works
 velan-studios | Velan Studios (Karthik & Guha Bala) | 3 works
 velvet-spectrum | Velvet Spectrum (Luke & Morgan Choice) | 2 works
+vilegacy-games | Vilegacy Games | 1 works
 ville-makela | Ville Mäkelä — University of Waterloo | 1 works
 vincent-bessot | Vincent Bessot | 1 works
 vincent-guigui | Vincent Guigui | 1 works
@@ -774,7 +783,7 @@ walt-disney-imagineering | Walt Disney Imagineering (Haunted Mansion team: Yale 
 walter-de-maria | Walter De Maria | 3 works
 wayne-piekarski | Wayne Piekarski | 4 works
 wenbo-tao | Wenbo Tao | 1 works
-wenhao-yang | Wenhao Yang (XRAI Lab, Lamar University) | 1 works
+wenhao-yang | Wenhao Yang (XRAI Lab, Lamar University) | 2 works
 will-pappenheimer | Will Pappenheimer | 20 works
 william-forsythe | William Forsythe | 1 works
 wingnut-ar | Wingnut AR (Peter Jackson, Alasdair Coull) | 1 works

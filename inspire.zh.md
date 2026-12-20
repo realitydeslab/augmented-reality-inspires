@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-19 · 814 位创作者 · 3174 件作品
+https://augmented.reality.design · 2026-12-20 · 823 位创作者 · 3186 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -339,6 +339,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 你的身体被改变、延伸、交换，或变成别的东西。
 
+- **Finger Dash** — Vilegacy Games (2026): 两根手指像小腿一样敲桌子，玩具机器人就跟着同样的节奏跑起来。 https://www.youtube.com/watch?v=lm7W2d5plIk
 - **Generative Muscle Stimulation** — Pedro Lopes (2026): 向 AI 求助，它不用说话，而是通过肌肉电刺激直接带着你的手去做。 https://www.youtube.com/watch?v=pJM2Z8mmwAw
 - **Tech Deck for Specs** — Hart Woolery (2020CV) (2026): 两根手指变成滑板手，在咖啡桌上的迷你滑板场里滑行。 https://x.com/hartspecs/status/2107548240245895271
 - **CHIMERIA** — Shin Hanagata (花形槙) (2025): 眼睛搬到脚趾上，脚就成了头。 https://www.youtube.com/watch?v=B7U_7kTxUWA
@@ -432,6 +433,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 过去停留在原地、重新播放，或留下看得见的痕迹。
 
+- **Dusty: Mixed-Reality Cleaning** — Nerobe Interactive (2026): 地板泡在水里，直到你的真吸尘器把水一道道擦掉。 https://www.youtube.com/watch?v=s2RLNWVRuUM
 - **Pause and Play** — Ville Mäkelä — University of Waterloo (2026): 暂停 VR，你的化身留在真实房间里，像一枚书签。 https://www.youtube.com/watch?v=goS8BD629GY
 - **Remapping Time in Augmented Reality** — Yukang Yan — University of Rochester (2026): 头显把现实放慢片刻，让你看清一闪而过的东西。 https://www.youtube.com/watch?v=eJDhAbtXmT4
 - **No Bird** — UJOO+LIMHEEYOUNG (우주+림희영) (2025): 一台机器留下鸟的脚印，另一台把它们抹掉。 https://www.youtube.com/watch?v=sgRFfaVz2X8
@@ -8987,6 +8989,138 @@ Hiroshi Ishii（石井裕）的 Tangible Media Group 长期探索“Tangible Bit
 - 关键技术: 面部追踪捕捉孩子的表情和声音，并将其映射到手机摄像头检测到的真实物体上放置的 AR“脸”上。
 - 课堂练习: 用AR面部驱动（如Snap Lens或Reality Composer）把自己的表情贴到校园的一棵树上，录一句“树想说的话”；变化：全班的树组成一场对话。
 
+### Paris AR Studio (Snap)
+
+*Snap 旗下专注文化、博物馆与音乐的 AR 工作室*
+
+Snap 于 2022 年在巴黎成立的内部工作室，与卢浮宫、凡尔赛宫、蓬皮杜中心、JR、Daft Punk、英国皇家爱乐乐团等机构和艺术家合作开发 Lens 与 Spectacles 体验。
+
+#### 8 Mars 8 Femmes — Paris AR Studio (Snap) (2023)
+- 视频: https://www.youtube.com/watch?v=pXp_CRjJp1I
+- 交互类型: 地点与城市, 信息与界面
+- 平台与技术: 手机, Snapchat Lenses, Lens Studio
+- 创意点子: 让被忽略的女性以真人大小的 AR 肖像重回城市。
+- 作品内容: 为 2023 年国际妇女节制作的 AR 镜头，把 Simone Veil、Simone de Beauvoir、Joséphine Baker、Olympe de Gouges 等八位法国历史女性以插画形象呈现并讲述她们的故事，很可能分布在巴黎各处的相关地点。
+- 关键技术: Snapchat 镜头很可能结合巴黎各地的定位摆放、插画风格的 2D/3D 人物和简短的讲述。
+- 课堂练习: 选五位与学校或街区有关的人物，用 8th Wall 或 Lens Studio 在有意义的地点放置他们的 AR 肖像。变体：只有当观众站在那个人曾经站过的位置时，肖像才开口说话。
+
+#### Daft Punk: Memories Unlocked — Paris AR Studio (Snap) (2023)
+- 视频: https://www.youtube.com/watch?v=B--2KoWqBJc
+- 交互类型: 地点与城市, 声音, 实体物件
+- 平台与技术: 手机, Lens Studio, Snapchat, Image Tracking
+- 创意点子: 把专辑发行变成一场全球 AR 寻宝，专辑封面本身就是钥匙。
+- 作品内容: 为纪念专辑 Random Access Memories 发行十周年，歌迷在全球十个地点寻找 AR 宝藏来解锁一支 MV，扫描 2013 年的专辑封面还能听到隐藏曲目，街头广告牌也会“活”过来。
+- 关键技术: Snap Lens 结合地标定位触发、对专辑封面和广告牌的图像标记追踪，以及空间音频播放。
+- 课堂练习: 围绕教学楼设计一个三站式 AR 寻宝，扫描海报即可解锁同一首歌的不同片段；变体：只有当三段分别被不同的人找到后，最后一段音轨才会播放。
+
+#### Le Louvre: Egypt Augmented — Paris AR Studio (Snap) (2023)
+- 视频: https://www.youtube.com/watch?v=tWwvSAxCbSo
+- 交互类型: 地点与城市, 信息与界面, 传送门与世界替换
+- 平台与技术: 手机, Lens Studio, Custom Landmarker, Snapchat
+- 创意点子: 用 AR 把文物“刚完成那天”的样子叠加在它今天的样子上。
+- 作品内容: 与卢浮宫合作的 Snapchat Lens 让古埃及“复活”：把手机对准协和广场上的方尖碑或埃及文物，就能看到它们原本的鎏金、色彩和周边环境。
+- 关键技术: 在 Lens Studio 中用基于 3D 扫描的自定义地标（Custom Landmarker）追踪，把修复后的模型精准贴合到真实的方尖碑和文物上。
+- 课堂练习: 用手机扫描校园里的一尊雕像、一道门或一栋老建筑，制作一个 Lens 或 AR 场景，补全它缺失的部分或还原原本的颜色；变体：加一个滑块，让观者在三个不同世纪之间切换。
+
+#### The Fool Tour (Jain) — Paris AR Studio (Snap) (2023)
+- 视频: https://www.youtube.com/watch?v=d4xsSAjNt70
+- 交互类型: 表演与舞台, 面部, 声音
+- 平台与技术: 手机, Lens Studio, Snapchat
+- 创意点子: 给演唱会观众一层只在演出期间存在的共享 AR 世界。
+- 作品内容: 为歌手 Jain 的巡演制作的两个 Lens：“Jain Machine”给每个人抽一张俏皮的未来预言，另一个 Lens 则在演唱会现场为歌迷打开一个宇宙般的世界。
+- 关键技术: 一个基于人脸追踪的占卜 Lens，加上一个与演出同步的世界 Lens，后者很可能把大尺度宇宙视觉锚定在舞台方向。
+- 课堂练习: 为一场学校演出做一个 Lens，三首歌分别对应三种不同的 AR 天空；变体：观众欢呼的音量决定天空的强烈程度。
+
+#### Augmented Burtonesque (The World of Tim Burton) — Paris AR Studio (Snap) (2024)
+- 视频: https://www.youtube.com/watch?v=CmBZcQVAWkE
+- 交互类型: 地点与城市, 传送门与世界替换, 感知与视觉艺术
+- 平台与技术: 手机, Lens Studio, Snapchat
+- 创意点子: 把艺术家的展览延伸到展厅之外，进入博物馆的公共空间。
+- 作品内容: 在伦敦设计博物馆的中庭，观众举起手机就能打开一个太空主题的“伯顿风”奇幻世界，把 Tim Burton 的展览延伸到整栋建筑中。
+- 关键技术: 用锚定在特定地点的世界 Lens（很可能是中庭的自定义地标）以建筑尺度摆放伯顿风格的大型动画角色与布景。
+- 课堂练习: 选一个大厅或楼梯间，按照你欣赏的艺术家的风格设计一次与真实建筑尺度匹配的 AR“占领”；变体：只有当空间几乎没人时，这次占领才会出现。
+
+#### Paris 1924 — Paris AR Studio (Snap) (2024)
+- 视频: https://www.youtube.com/watch?v=XqI0etsPbKo
+- 交互类型: 地点与城市, 传送门与世界替换
+- 平台与技术: 手机, Lens Studio, City Landmarker, Camera Kit
+- 创意点子: 把你脚下这条街倒回整整一百年前。
+- 作品内容: 为纪念巴黎上一次举办奥运会一百周年，身在巴黎的人能看到身边街道变回 1924 年的样子，其他地方的人则被“传送”到 1924 年的 Yves-du-Manoir 体育场。
+- 关键技术: 同一 Lens 有两种模式：现场用城市级地标追踪给真实巴黎建筑“换皮”，异地用户则通过传送门场景进入重建的体育场。
+- 课堂练习: 找一张校园某处的老照片，做一个 AR 视图，把历史画面与当下场景对齐叠加；变体：为不在现场的人加一个传送门入口。
+
+#### Un banquet augmenté (Château de Chantilly) — Paris AR Studio (Snap) (2024)
+- 视频: https://www.youtube.com/watch?v=OAARNyLOYtA
+- 交互类型: 实体物件, 信息与界面, 空间理解
+- 平台与技术: 手机, Lens Studio, Snapchat
+- 创意点子: 在真实餐桌上“上菜”一场历史盛宴，让人看着盘子就学到饮食史。
+- 作品内容: 在尚蒂伊城堡，游客通过 Lens 了解 19 世纪的宫廷烹饪，菜肴和宴会场景会出现在城堡真实的餐桌上。
+- 关键技术: 用世界与平面追踪把动画 3D 菜肴和餐具按真实尺寸放到城堡餐桌上，菜品很可能由合作厨师依据历史食谱复原。
+- 课堂练习: 做一张 AR 餐垫，端上一道来自你家族或城市历史的菜，并标注每种食材的来源；变体：每当有人咬一口真实食物，菜肴就换一个时代。
+
+#### Dansez Versailles — Paris AR Studio (Snap) (2025)
+- 视频: https://www.youtube.com/watch?v=-E68tunQe0E
+- 交互类型: 手势与身体, 地点与城市, 表演与舞台
+- 平台与技术: 手机, Lens Studio, Camera Kit, Body Tracking
+- 创意点子: 让游客在历史发生的原地，用身体把历史“跳”一遍。
+- 作品内容: 凡尔赛宫花园里的四个 Lens 让游客换上巴洛克服装、跳起宫廷舞：前置摄像头戴上假发和帽子，后置摄像头则把整个人变成舞者。
+- 关键技术: 前置镜头用人脸追踪做装扮，后置镜头用全身追踪和服装/身体网格模板重塑整个人，并通过 Camera Kit 集成进凡尔赛官方应用，在花园特定地点触发。
+- 课堂练习: 制作一个人体追踪 Lens，展示一个“幽灵舞者”教你跳一段历史或民间舞步，只有动作对上时服装才会出现；变体：必须两个人镜像对跳才能解锁完整服装。
+
+#### Seven Wonders of the Ancient World — Paris AR Studio (Snap) (2025)
+- 视频: https://www.youtube.com/watch?v=HZ0sseutYoE
+- 交互类型: 信息与界面, 空间理解
+- 平台与技术: 手机, Snapchat Lenses, Lens Studio
+- 创意点子: 让电视纪录片里的古迹走进观众的房间。
+- 作品内容: 与 Sandstone Global 合作的“增强纪录片系列”：Snapchat 镜头配合电视节目播出，把从金字塔到太阳神巨像的古代七大奇迹重建成观众可以在身边探索的 3D 模型。
+- 关键技术: Snapchat 世界镜头很可能把每处奇迹的精细复原模型放在地面或桌面上，与节目的每一集配套。
+- 课堂练习: 选一个纪录片主题，做一个配套 AR 场景（Lens Studio 或 model-viewer），在教室里按真实比例放一个复原物体。变体：随着纪录片旁白推进，物体一层层显现。
+
+#### Spectacular: The Art of Jonathan Yeo in Augmented Reality — Paris AR Studio (Snap) (2025)
+- 视频: https://www.youtube.com/watch?v=kEoDvmKSR5E
+- 交互类型: 注视, 感知与视觉艺术, 实体物件
+- 平台与技术: 头显, Snap Spectacles, Lens Studio, Image Tracking
+- 创意点子: 画作知道你在看它，并且会回应你。
+- 作品内容: 首个基于 Snap Spectacles 的 AR 艺术展：观众走近 Jonathan Yeo 的皇室、名人与自画像时，眼镜会识别画作，让画面在画框内外变化并对观众作出回应。
+- 关键技术: Snap 针对每幅画训练了识别模型，让 Spectacles 检测并追踪画布，再播放与画面精确对齐的空间动画。
+- 课堂练习: 选一幅肖像，做一个图像追踪的 AR 图层，让画中人根据观者站得远近作出不同反应；变体：肖像会记住上一位观者，并向下一位观者“讲述”他。
+
+#### The Colours of Music (Royal Philharmonic Orchestra) — Paris AR Studio (Snap) (2025)
+- 视频: https://www.youtube.com/watch?v=QDbd0_9HcmI
+- 交互类型: 声音, 感知与视觉艺术, 表演与舞台
+- 平台与技术: 手机, Lens Studio, SnapML, Audio Analysis
+- 创意点子: 让每个人（包括听力不便的人）都能像联觉者一样“看见”音乐。
+- 作品内容: 用这个 Lens 扫描乐手或乐器，正在演奏的音符就会在演奏者周围化作不断变化的 3D 色彩与形状，灵感来自“色听联觉”。
+- 关键技术: 用机器学习识别乐器并分析现场音频的音高与音色，映射到锚定在演奏者附近的空间粒子的颜色、形态和运动上。
+- 课堂练习: 为课堂上的一件真实乐器做一个 AR 可视化：音高对应颜色、音量对应大小；变体：每位同学设计自己的颜色映射，全班比较谁的最“对味”。
+
+#### Echoes (JR, La Caverne du Pont Neuf) — Paris AR Studio (Snap) (2026)
+- 视频: https://www.youtube.com/watch?v=9BntUCcWbWQ
+- 交互类型: 手势与身体, 地点与城市, 感知与视觉艺术
+- 平台与技术: 手机, 头显, Lens Studio, Snap Spectacles, Body Tracking
+- 创意点子: 在一件实体巨型艺术装置上叠加一层看不见的“活洞穴”，让作品随观众走动不断变化。
+- 作品内容: 在 JR 包裹巴黎新桥、长达 120 米的人造洞穴里，观众用手机或 Spectacles 眼镜可以看到蝙蝠拖出雕塑般的光轨、身边人的身体留下“回声”，以及从岩壁裂缝中展开的故事。
+- 关键技术: 三个 Lens 同时支持 Snapchat 手机端和 Spectacles，用人体追踪生成观众的延迟“回声”分身，用世界追踪把蝙蝠和故事场景固定在洞穴里。
+- 课堂练习: 制作一个原型 Lens：走过走廊的人都会留下一个延迟三秒、逐渐消散的“幽灵”分身；变体：不同人的幽灵在路径交叉时会融合在一起。
+
+#### Living Legacies (Louvre Abu Dhabi) — Paris AR Studio (Snap) (2026)
+- 视频: https://www.youtube.com/watch?v=cXrT3jrHqfo
+- 交互类型: 地点与城市, 信息与界面, 感知与视觉艺术
+- 平台与技术: 手机, Snapchat Lens, Lens Studio, 3D reconstruction, world tracking
+- 创意点子: 碎片在你眼前一块块飞到一起，直到一尊巨大的雕像重新完整地立起来：原大，带着原本的颜色。
+- 作品内容: Snap 的巴黎 AR 工作室与 Louvre Abu Dhabi、ALIPH（国际文化遗产保护联盟）合作制作的一个增强现实镜头，配合纪念 ALIPH 成立十周年的展览 Living Legacies: Protecting Heritage, Building Hope。观众在展厅里举起手机，看着数字碎片一块块拼合，显现出两尊 Lamassu：古代亚述的人首翼牛巨像，原大，颜色依据历史研究复原。
+- 关键技术: 一个用 Lens Studio 制作的 Snapchat 镜头，把雕像的三维复原模型按 1:1 的比例放进展厅，很可能靠世界追踪或展品旁的标记来定位，并把模型做成一块块碎片拼合起来的动画；颜色依据对原有彩绘的研究。
+- 课堂练习: 选一件残缺或褪色的东西，比如缺了角的石膏像、磨损的招牌，或学校附近的一段残墙，粗略地给缺失的部分建模，再做一个手机 AR 场景（Lens Studio 或 WebXR），让这些部分飞进来，以原大落在真实的物体上。变体：加一个在“现状”和“原貌”之间拖动的滑块，并在屏幕上写明哪些部分有依据、哪些是推测。
+
+#### The Incredible Unknowns of the Louvre — Paris AR Studio (Snap) (2026)
+- 视频: https://www.youtube.com/watch?v=F0HUDsG6lCI
+- 交互类型: 信息与界面, 实体物件, 注视
+- 平台与技术: 手机, Lens Studio, Snapchat
+- 创意点子: 给每件被人匆匆走过的作品藏一个 AR 秘密，让观众停下来。
+- 作品内容: 卢浮宫六件“被忽视的杰作”（如《汉谟拉比法典》石碑、萨摩斯少女像）旁各有一个二维码，扫码打开 Lens，就能在镜头里看到它们失落的形状与色彩被复原，隐藏细节也动了起来。
+- 关键技术: 每个 Lens 追踪一件特定作品（很可能基于博物馆扫描做 3D 物体或图像追踪），叠加经策展人核实、依据历史档案制作的复原模型。
+- 课堂练习: 在本地博物馆或学校展柜中挑一件最没人看的展品，做一个 AR 图层揭示一个没人知道的事实；变体：只有观者站定十秒后才会触发揭示。
+
 ### Pedro Lopes
 
 *芝加哥大学副教授；主持 Human Computer Integration Lab*
@@ -9452,129 +9586,6 @@ Hiroshi Ishii（石井裕）的 Tangible Media Group 长期探索“Tangible Bit
 - 作品内容: 一幅 55 米宽的投影展示入侵物种在大地上蔓延。实时追踪系统识别出人和船只，生长的形态随之作出反应。
 - 关键技术: 目标检测模型在红外照明下的摄像画面中识别人和船只，把它们的位置输入生成式生长模拟，再投影到巨大的表面上。
 - 课堂练习: 在浏览器里用 YOLO 或 COCO-SSD 检测窗外画面，让每个被识别出的人或车在屏幕上播下一个生长图案；变体：图案只在很久没人走过的地方生长。
-
-### Paris AR Studio (Snap)
-
-*Snap 旗下专注文化、博物馆与音乐的 AR 工作室*
-
-Snap 于 2022 年在巴黎成立的内部工作室，与卢浮宫、凡尔赛宫、蓬皮杜中心、JR、Daft Punk、英国皇家爱乐乐团等机构和艺术家合作开发 Lens 与 Spectacles 体验。
-
-#### 8 Mars 8 Femmes — Paris AR Studio (Snap) (2023)
-- 视频: https://www.youtube.com/watch?v=pXp_CRjJp1I
-- 交互类型: 地点与城市, 信息与界面
-- 平台与技术: 手机, Snapchat Lenses, Lens Studio
-- 创意点子: 让被忽略的女性以真人大小的 AR 肖像重回城市。
-- 作品内容: 为 2023 年国际妇女节制作的 AR 镜头，把 Simone Veil、Simone de Beauvoir、Joséphine Baker、Olympe de Gouges 等八位法国历史女性以插画形象呈现并讲述她们的故事，很可能分布在巴黎各处的相关地点。
-- 关键技术: Snapchat 镜头很可能结合巴黎各地的定位摆放、插画风格的 2D/3D 人物和简短的讲述。
-- 课堂练习: 选五位与学校或街区有关的人物，用 8th Wall 或 Lens Studio 在有意义的地点放置他们的 AR 肖像。变体：只有当观众站在那个人曾经站过的位置时，肖像才开口说话。
-
-#### Daft Punk: Memories Unlocked — Paris AR Studio (Snap) (2023)
-- 视频: https://www.youtube.com/watch?v=B--2KoWqBJc
-- 交互类型: 地点与城市, 声音, 实体物件
-- 平台与技术: 手机, Lens Studio, Snapchat, Image Tracking
-- 创意点子: 把专辑发行变成一场全球 AR 寻宝，专辑封面本身就是钥匙。
-- 作品内容: 为纪念专辑 Random Access Memories 发行十周年，歌迷在全球十个地点寻找 AR 宝藏来解锁一支 MV，扫描 2013 年的专辑封面还能听到隐藏曲目，街头广告牌也会“活”过来。
-- 关键技术: Snap Lens 结合地标定位触发、对专辑封面和广告牌的图像标记追踪，以及空间音频播放。
-- 课堂练习: 围绕教学楼设计一个三站式 AR 寻宝，扫描海报即可解锁同一首歌的不同片段；变体：只有当三段分别被不同的人找到后，最后一段音轨才会播放。
-
-#### Le Louvre: Egypt Augmented — Paris AR Studio (Snap) (2023)
-- 视频: https://www.youtube.com/watch?v=tWwvSAxCbSo
-- 交互类型: 地点与城市, 信息与界面, 传送门与世界替换
-- 平台与技术: 手机, Lens Studio, Custom Landmarker, Snapchat
-- 创意点子: 用 AR 把文物“刚完成那天”的样子叠加在它今天的样子上。
-- 作品内容: 与卢浮宫合作的 Snapchat Lens 让古埃及“复活”：把手机对准协和广场上的方尖碑或埃及文物，就能看到它们原本的鎏金、色彩和周边环境。
-- 关键技术: 在 Lens Studio 中用基于 3D 扫描的自定义地标（Custom Landmarker）追踪，把修复后的模型精准贴合到真实的方尖碑和文物上。
-- 课堂练习: 用手机扫描校园里的一尊雕像、一道门或一栋老建筑，制作一个 Lens 或 AR 场景，补全它缺失的部分或还原原本的颜色；变体：加一个滑块，让观者在三个不同世纪之间切换。
-
-#### The Fool Tour (Jain) — Paris AR Studio (Snap) (2023)
-- 视频: https://www.youtube.com/watch?v=d4xsSAjNt70
-- 交互类型: 表演与舞台, 面部, 声音
-- 平台与技术: 手机, Lens Studio, Snapchat
-- 创意点子: 给演唱会观众一层只在演出期间存在的共享 AR 世界。
-- 作品内容: 为歌手 Jain 的巡演制作的两个 Lens：“Jain Machine”给每个人抽一张俏皮的未来预言，另一个 Lens 则在演唱会现场为歌迷打开一个宇宙般的世界。
-- 关键技术: 一个基于人脸追踪的占卜 Lens，加上一个与演出同步的世界 Lens，后者很可能把大尺度宇宙视觉锚定在舞台方向。
-- 课堂练习: 为一场学校演出做一个 Lens，三首歌分别对应三种不同的 AR 天空；变体：观众欢呼的音量决定天空的强烈程度。
-
-#### Augmented Burtonesque (The World of Tim Burton) — Paris AR Studio (Snap) (2024)
-- 视频: https://www.youtube.com/watch?v=CmBZcQVAWkE
-- 交互类型: 地点与城市, 传送门与世界替换, 感知与视觉艺术
-- 平台与技术: 手机, Lens Studio, Snapchat
-- 创意点子: 把艺术家的展览延伸到展厅之外，进入博物馆的公共空间。
-- 作品内容: 在伦敦设计博物馆的中庭，观众举起手机就能打开一个太空主题的“伯顿风”奇幻世界，把 Tim Burton 的展览延伸到整栋建筑中。
-- 关键技术: 用锚定在特定地点的世界 Lens（很可能是中庭的自定义地标）以建筑尺度摆放伯顿风格的大型动画角色与布景。
-- 课堂练习: 选一个大厅或楼梯间，按照你欣赏的艺术家的风格设计一次与真实建筑尺度匹配的 AR“占领”；变体：只有当空间几乎没人时，这次占领才会出现。
-
-#### Paris 1924 — Paris AR Studio (Snap) (2024)
-- 视频: https://www.youtube.com/watch?v=XqI0etsPbKo
-- 交互类型: 地点与城市, 传送门与世界替换
-- 平台与技术: 手机, Lens Studio, City Landmarker, Camera Kit
-- 创意点子: 把你脚下这条街倒回整整一百年前。
-- 作品内容: 为纪念巴黎上一次举办奥运会一百周年，身在巴黎的人能看到身边街道变回 1924 年的样子，其他地方的人则被“传送”到 1924 年的 Yves-du-Manoir 体育场。
-- 关键技术: 同一 Lens 有两种模式：现场用城市级地标追踪给真实巴黎建筑“换皮”，异地用户则通过传送门场景进入重建的体育场。
-- 课堂练习: 找一张校园某处的老照片，做一个 AR 视图，把历史画面与当下场景对齐叠加；变体：为不在现场的人加一个传送门入口。
-
-#### Un banquet augmenté (Château de Chantilly) — Paris AR Studio (Snap) (2024)
-- 视频: https://www.youtube.com/watch?v=OAARNyLOYtA
-- 交互类型: 实体物件, 信息与界面, 空间理解
-- 平台与技术: 手机, Lens Studio, Snapchat
-- 创意点子: 在真实餐桌上“上菜”一场历史盛宴，让人看着盘子就学到饮食史。
-- 作品内容: 在尚蒂伊城堡，游客通过 Lens 了解 19 世纪的宫廷烹饪，菜肴和宴会场景会出现在城堡真实的餐桌上。
-- 关键技术: 用世界与平面追踪把动画 3D 菜肴和餐具按真实尺寸放到城堡餐桌上，菜品很可能由合作厨师依据历史食谱复原。
-- 课堂练习: 做一张 AR 餐垫，端上一道来自你家族或城市历史的菜，并标注每种食材的来源；变体：每当有人咬一口真实食物，菜肴就换一个时代。
-
-#### Dansez Versailles — Paris AR Studio (Snap) (2025)
-- 视频: https://www.youtube.com/watch?v=-E68tunQe0E
-- 交互类型: 手势与身体, 地点与城市, 表演与舞台
-- 平台与技术: 手机, Lens Studio, Camera Kit, Body Tracking
-- 创意点子: 让游客在历史发生的原地，用身体把历史“跳”一遍。
-- 作品内容: 凡尔赛宫花园里的四个 Lens 让游客换上巴洛克服装、跳起宫廷舞：前置摄像头戴上假发和帽子，后置摄像头则把整个人变成舞者。
-- 关键技术: 前置镜头用人脸追踪做装扮，后置镜头用全身追踪和服装/身体网格模板重塑整个人，并通过 Camera Kit 集成进凡尔赛官方应用，在花园特定地点触发。
-- 课堂练习: 制作一个人体追踪 Lens，展示一个“幽灵舞者”教你跳一段历史或民间舞步，只有动作对上时服装才会出现；变体：必须两个人镜像对跳才能解锁完整服装。
-
-#### Seven Wonders of the Ancient World — Paris AR Studio (Snap) (2025)
-- 视频: https://www.youtube.com/watch?v=HZ0sseutYoE
-- 交互类型: 信息与界面, 空间理解
-- 平台与技术: 手机, Snapchat Lenses, Lens Studio
-- 创意点子: 让电视纪录片里的古迹走进观众的房间。
-- 作品内容: 与 Sandstone Global 合作的“增强纪录片系列”：Snapchat 镜头配合电视节目播出，把从金字塔到太阳神巨像的古代七大奇迹重建成观众可以在身边探索的 3D 模型。
-- 关键技术: Snapchat 世界镜头很可能把每处奇迹的精细复原模型放在地面或桌面上，与节目的每一集配套。
-- 课堂练习: 选一个纪录片主题，做一个配套 AR 场景（Lens Studio 或 model-viewer），在教室里按真实比例放一个复原物体。变体：随着纪录片旁白推进，物体一层层显现。
-
-#### Spectacular: The Art of Jonathan Yeo in Augmented Reality — Paris AR Studio (Snap) (2025)
-- 视频: https://www.youtube.com/watch?v=kEoDvmKSR5E
-- 交互类型: 注视, 感知与视觉艺术, 实体物件
-- 平台与技术: 头显, Snap Spectacles, Lens Studio, Image Tracking
-- 创意点子: 画作知道你在看它，并且会回应你。
-- 作品内容: 首个基于 Snap Spectacles 的 AR 艺术展：观众走近 Jonathan Yeo 的皇室、名人与自画像时，眼镜会识别画作，让画面在画框内外变化并对观众作出回应。
-- 关键技术: Snap 针对每幅画训练了识别模型，让 Spectacles 检测并追踪画布，再播放与画面精确对齐的空间动画。
-- 课堂练习: 选一幅肖像，做一个图像追踪的 AR 图层，让画中人根据观者站得远近作出不同反应；变体：肖像会记住上一位观者，并向下一位观者“讲述”他。
-
-#### The Colours of Music (Royal Philharmonic Orchestra) — Paris AR Studio (Snap) (2025)
-- 视频: https://www.youtube.com/watch?v=QDbd0_9HcmI
-- 交互类型: 声音, 感知与视觉艺术, 表演与舞台
-- 平台与技术: 手机, Lens Studio, SnapML, Audio Analysis
-- 创意点子: 让每个人（包括听力不便的人）都能像联觉者一样“看见”音乐。
-- 作品内容: 用这个 Lens 扫描乐手或乐器，正在演奏的音符就会在演奏者周围化作不断变化的 3D 色彩与形状，灵感来自“色听联觉”。
-- 关键技术: 用机器学习识别乐器并分析现场音频的音高与音色，映射到锚定在演奏者附近的空间粒子的颜色、形态和运动上。
-- 课堂练习: 为课堂上的一件真实乐器做一个 AR 可视化：音高对应颜色、音量对应大小；变体：每位同学设计自己的颜色映射，全班比较谁的最“对味”。
-
-#### Echoes (JR, La Caverne du Pont Neuf) — Paris AR Studio (Snap) (2026)
-- 视频: https://www.youtube.com/watch?v=9BntUCcWbWQ
-- 交互类型: 手势与身体, 地点与城市, 感知与视觉艺术
-- 平台与技术: 手机, 头显, Lens Studio, Snap Spectacles, Body Tracking
-- 创意点子: 在一件实体巨型艺术装置上叠加一层看不见的“活洞穴”，让作品随观众走动不断变化。
-- 作品内容: 在 JR 包裹巴黎新桥、长达 120 米的人造洞穴里，观众用手机或 Spectacles 眼镜可以看到蝙蝠拖出雕塑般的光轨、身边人的身体留下“回声”，以及从岩壁裂缝中展开的故事。
-- 关键技术: 三个 Lens 同时支持 Snapchat 手机端和 Spectacles，用人体追踪生成观众的延迟“回声”分身，用世界追踪把蝙蝠和故事场景固定在洞穴里。
-- 课堂练习: 制作一个原型 Lens：走过走廊的人都会留下一个延迟三秒、逐渐消散的“幽灵”分身；变体：不同人的幽灵在路径交叉时会融合在一起。
-
-#### The Incredible Unknowns of the Louvre — Paris AR Studio (Snap) (2026)
-- 视频: https://www.youtube.com/watch?v=F0HUDsG6lCI
-- 交互类型: 信息与界面, 实体物件, 注视
-- 平台与技术: 手机, Lens Studio, Snapchat
-- 创意点子: 给每件被人匆匆走过的作品藏一个 AR 秘密，让观众停下来。
-- 作品内容: 卢浮宫六件“被忽视的杰作”（如《汉谟拉比法典》石碑、萨摩斯少女像）旁各有一个二维码，扫码打开 Lens，就能在镜头里看到它们失落的形状与色彩被复原，隐藏细节也动了起来。
-- 关键技术: 每个 Lens 追踪一件特定作品（很可能基于博物馆扫描做 3D 物体或图像追踪），叠加经策展人核实、依据历史档案制作的复原模型。
-- 课堂练习: 在本地博物馆或学校展柜中挑一件最没人看的展品，做一个 AR 图层揭示一个没人知道的事实；变体：只有观者站定十秒后才会触发揭示。
 
 ### Steven Feiner — Columbia Computer Graphics & User Interfaces Lab
 
@@ -29975,6 +29986,31 @@ Anhong Guo 领导 Human-AI Lab，研究面向无障碍与物理世界交互的 A
 - 关键技术: 用文生图工具生成图像，经过清理后在 Lens Studio 中作为脸部贴图、2D 图层和环境美术使用。
 - 课堂练习: 用 AI 工具围绕一个提示词主题生成五张图像，做一个张嘴就切换图像的脸部 Lens；变体：提示词必须描述一种感受，而不是一个物体。
 
+### Arghya Sur (Genesis Interactive)
+
+*XR 开发者，Genesis Interactive 创始人*
+
+印度 XR 开发者，创办 VR/AI 工作室 Genesis Interactive，开源了 QuestRoomScan：一套在 Meta Quest 3 上实时重建房间并生成高斯泼溅的管线。
+
+#### QuestRoomScan — Arghya Sur (Genesis Interactive) (2026)
+- 视频: https://www.youtube.com/watch?v=lEn3GkH7Yao
+- 源代码: https://github.com/genesisinteractive/QuestRoomScan
+- 交互类型: 空间理解
+- 平台与技术: 头显, Unity, Meta Quest 3, Depth API, Gaussian Splatting, Sentis
+- 创意点子: 头显在你使用的同时就能扫描房间，让真实空间成为可编辑的材料。
+- 作品内容: 戴上 Meta Quest 3 四处看看，房间就被实时重建成一个带颜色的三维网格，随后可以进一步细化，并可选择转换成高斯泼溅。
+- 关键技术: 把 Depth API 的深度帧融合进 GPU 上的 TSDF 体积，用 Surface Nets 提取网格，再用透视摄像头图像给它贴图；扫描结果可发送到服务器训练高斯泼溅，再回到设备上渲染。
+- 课堂练习: 用 QuestRoomScan 扫描教室一角，给扫描网格加一个让它融化或波动的着色器，同时透视画面显示真实房间。变体：冻结一次扫描，再与实时房间对比，找出哪些东西移动过。
+
+#### They Live Here — Arghya Sur (Genesis Interactive) (2026)
+- 视频: https://www.youtube.com/watch?v=GDqg3YnIFI8
+- 交互类型: 空间理解, 手势与身体, 传送门与世界替换
+- 平台与技术: 头显, Meta Quest 3, room scanning, QuestRoomScan, hand tracking, Unity
+- 创意点子: 你卧室的扫描结果成了一个小世界的地形：某个地方有一座岛，形状和你的房间一模一样。
+- 作品内容: Genesis Interactive 正在开发的一款 Meta Quest 3 混合现实与 VR 游戏，目前展示的是未完成的版本。你扫描自己的卧室，一个叫 Iris 的小向导就搭起一座桥，通向一个形状一直和这个房间一模一样的世界：一座刚有飞机坠落的小岛。八名幸存者需要你伸手相助才能脱身，一切都用双手完成，从打开机舱的门闩，到把手伸进他们的河里。视频是在 Quest 3 上录制的真实游戏画面，旁白由 AI 生成。
+- 关键技术: 工作室开源的 QuestRoomScan 在头显上生成房间的带贴图网格；游戏用这份扫描来塑造微缩世界的形状，手部追踪让玩家可以伸手进去摆弄里面的物体和人。
+- 课堂练习: 扫描一个房间（用 Quest 的房间扫描，或能导出网格的手机 LiDAR 应用），把网格压成一张高度图，再把它变成一座小岛的地形：床成了高原，书桌成了悬崖。在 AR 里把小岛放到桌上，加几个小小的居民。变体：在真实的房间里挪动一把椅子，重新扫描，看看岛上发生了什么变化。
+
 ### Ars Electronica Futurelab (Spaxels)
 
 *艺术科技实验室；无人机编队先驱*
@@ -32304,6 +32340,31 @@ LEGO 的 Hidden Side 系列（2019）把实体积木套装与手机应用相结�
 - 关键技术: 演员 Leota Toombs 的面部影像由隐藏的投影机投到一个白色脸形雕塑上，对准位置，让五官正好落在雕出的鼻子、眼睛和嘴上。
 - 课堂练习: 打印或做一个白色小面具，正面拍一段同学的脸，用微型投影仪或带图像追踪的手机 AR 把视频贴到面具上，让它说一句台词；变体：每当有人向它提问，面具就换一张脸来回答。
 
+### Wenhao Yang (XRAI Lab, Lamar University)
+
+*研究者；Lamar University XRAI Lab 负责人*
+
+Wenhao Yang 主持 Lamar University 的 XRAI Lab，做面向培训和学习的混合现实原型，并在自己的频道上发布演示。
+
+#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- 视频: https://www.youtube.com/watch?v=MKlYjTE5Nm4
+- 交互类型: 空间理解, 信息与界面, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, passthrough, room mesh, session logging
+- 创意点子: 自己的房间变成了现场：在真实的家具之间走动、蹲下、决定下一步，流程就这样学会了。
+- 作品内容: 一个 Meta Quest 3 上的混合现实培训原型。虚拟证物被摆在学员自己的房间里，学员一步步完成现场记录：动手之前先拍照，插旗、放编号牌和比例尺，为每件证物选对包装，用紫外灯找出隐藏的痕迹，刷粉提取指纹，还要避开不能踩的区域。结束时的报告根据操作记录给每一步打分。
+- 关键技术: 虚拟证物在 Quest 透视画面里锚定到扫描出的房间上，虚拟工具（相机、紫外灯、刷子）用手操作，事件、头部姿态、视线和照片都被记录下来，用于自动给检查清单打分。
+- 课堂练习: 选一套顺序严格的流程（急救、实验室安全检查、打包易碎品），做一个手机 AR 或 Quest 原型：在房间里放四件虚拟物品，并记录用户处理它们的顺序。结束时根据记录显示分数。变体：加一件不该去碰的干扰物。
+
+#### MR-Beam — Wenhao Yang (XRAI Lab, Lamar University) (2026)
+- 视频: https://www.youtube.com/watch?v=pJq4xYF4J_c
+- 源代码: https://github.com/VinkoYang/AR-Beam-Stress-Analysis
+- 交互类型: 信息与界面, 实体物件
+- 平台与技术: 头显, Meta Quest 3S, passthrough, Unity, beam theory
+- 创意点子: 把课本里的梁叠到真实的钢梁上，应力的颜色和弯矩图就直接出现在结构本身上。
+- 作品内容: Lamar University 的 Wenhao Yang 做的一款开源混合现实梁分析应用，在 Meta Quest 3S 的透视画面里录制，完全在头显上运行。用手柄点两个点，一根虚拟的梁就以原大叠在实验室里一台真实龙门吊的主梁上。荷载是模拟的，所以吊车本身并没有受力：可以添加和移动集中荷载、均布荷载，在任意位置设置铰支座或固定支座，梁上会显示弯曲应力的颜色图、放大了的挠曲形状，以及画在梁正下方的剪力图和弯矩图。引导模式带着学生一步步预测、观察、解释，并在头显里填简短的问卷。
+- 关键技术: 用手柄点两个点，就把虚拟的梁按 1:1 对齐到真实的主梁上；梁在头显上用欧拉–伯努利梁理论求出解析解，荷载和支座一移动，应力颜色图、挠曲形状以及剪力图和弯矩图就重新画一遍。
+- 课堂练习: 找一个像梁一样的真实物体，比如一块搁板，或者架在两本书上的一把尺子，在 AR 里点两下把一根虚拟的梁对齐上去，让学生沿着它拖动一个集中荷载，同时弯矩图随之更新（简支梁的公式几行就能写完）。先让他们预测最大值在哪里，再看结果。变体：在中间加第三个支座，让他们先在纸上画出新的弯矩图。
+
 ### Xulipa (Allan Yde)
 
 *AR/XR 游戏开发者，Lens Studio 教程作者*
@@ -32728,22 +32789,6 @@ Unity 最早的一批图形工程师之一，2006 至 2021 年参与引擎开发
 - 作品内容: 一个拍摄得到的花园工具场景可以实时穿行，由数百万个柔和的彩色泼溅点渲染，数据被压缩到 8 MB 以内。
 - 关键技术: 训练好的 3D 高斯泼溅数据被压缩进 GPU 缓冲区，计算着色器每帧按深度对泼溅点排序，每个高斯被画成屏幕空间椭圆并从后往前混合。
 - 课堂练习: 用 Luma、Polycam 或 Scaniverse 把教室里的一件物品拍成高斯泼溅，再在 AR 中把它放回同一个房间。变体：当你穿过物体时，让泼溅点像尘埃一样散开。
-
-### Arghya Sur (Genesis Interactive)
-
-*XR 开发者，Genesis Interactive 创始人*
-
-印度 XR 开发者，创办 VR/AI 工作室 Genesis Interactive，开源了 QuestRoomScan：一套在 Meta Quest 3 上实时重建房间并生成高斯泼溅的管线。
-
-#### QuestRoomScan — Arghya Sur (Genesis Interactive) (2026)
-- 视频: https://www.youtube.com/watch?v=lEn3GkH7Yao
-- 源代码: https://github.com/genesisinteractive/QuestRoomScan
-- 交互类型: 空间理解
-- 平台与技术: 头显, Unity, Meta Quest 3, Depth API, Gaussian Splatting, Sentis
-- 创意点子: 头显在你使用的同时就能扫描房间，让真实空间成为可编辑的材料。
-- 作品内容: 戴上 Meta Quest 3 四处看看，房间就被实时重建成一个带颜色的三维网格，随后可以进一步细化，并可选择转换成高斯泼溅。
-- 关键技术: 把 Depth API 的深度帧融合进 GPU 上的 TSDF 体积，用 Surface Nets 提取网格，再用透视摄像头图像给它贴图；扫描结果可发送到服务器训练高斯泼溅，再回到设备上渲染。
-- 课堂练习: 用 QuestRoomScan 扫描教室一角，给扫描网格加一个让它融化或波动的着色器，同时透视画面显示真实房间。变体：冻结一次扫描，再与实时房间对比，找出哪些东西移动过。
 
 ### Arthur Fages
 
@@ -33847,6 +33892,21 @@ Jan Gugenheimer 的团队研究视频透视 AR 如何悄悄改写人所看到的
 - 关键技术: 大语言模型理解口头指令，目标检测模型（YOLO）在透视画面中找出目标区域，再由大语言模型写出像素着色器，实时注入透视渲染管线并只作用于这些区域。
 - 课堂练习: 做一个手机摄像头滤镜：输入一句话，把它连同“只回复一段 GLSL 片元着色器”的指令发给语言模型，再在浏览器里（WebGL 或 p5.js）把结果套到实时摄像头画面上；收集全班最好玩、最有用的提示语。变体：让每个着色器只作用于一种检测到的物体类别，比如只改变人、杯子或植物。
 
+### Jason Turpin (Destroy Technology)
+
+*独立游戏与软件开发者*
+
+Jason Turpin 以 Destroy Technology 的名义发布独立游戏和软件。The Moon Looks In 是一款只用双手玩的 Meta Quest 3 混合现实游戏，参加了 2026 年 Meta VR Start 开发者比赛，并在 2026 年 UploadVR 冬季发布会上亮相。
+
+#### The Moon Looks In — Jason Turpin (Destroy Technology) (2026)
+- 视频: https://www.youtube.com/watch?v=UDNBSiDvcSA
+- 交互类型: 空间理解, 手势与身体, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, room scan, Unity
+- 创意点子: 桌上放着你自己房间的一座娃娃屋，在这个微缩模型上长出来的东西，也同时长满你身边真实的房间。
+- 作品内容: Meta Quest 3 和 3S 上一款只用双手玩的混合现实游戏，坐在桌前玩，不用手柄。游戏在你面前的托盘上搭出你自己房间的一座娃娃屋，七个世界依次在这个微缩模型上长出来，同时透过头显可以看到同一个世界也长满你身边真实的房间。涂色、耙沙、点灯、投掷、栽种，全都用手完成：Karesansui 是一座用手指耙出纹路的枯山水，Tranquility 是用手驾驶的 1969 年登月。月亮在每一片天空里看着你，她的兔子 Mochi 会先把每个世界试一遍，而且总会弄错一点。它参加了 2026 年 Meta VR Start 开发者比赛，2026 年 12 月在 UploadVR 冬季发布会上亮相，预计 2027 年春季发售。
+- 关键技术: 游戏很可能用 Quest 里保存的房间扫描，在一个虚拟托盘上搭出按比例缩小的房间，然后把每个世界渲染两遍：一遍以娃娃屋的大小在托盘上，一遍以原大盖在透视画面上；所有交互都靠手部追踪，手势包括捏、张开手指耙和投掷。
+- 课堂练习: 用 Quest 或带 LiDAR 的手机扫描一个房间，把网格缩小到托盘大小，在 AR 里放到桌上。加一种效果，比如雪或草，并让它同时以两种比例出现：在微缩模型上，也在真实的房间里。变体：在微缩模型上点一下，就在原大的房间里放下一个物体，这样娃娃屋就成了你所坐的这个空间的遥控器。
+
 ### Jeff Koons
 
 *艺术家*
@@ -34117,6 +34177,21 @@ Karthik Ramani 的 Convergence Design Lab 推出过大量 AR 创作、实体交�
 - 作品内容: 在 FACT 利物浦举办的展览，以 Instagram AR 人脸滤镜和装置为核心，让观众“穿上”推想中的未来身体，试着感受其他物种的情绪。
 - 关键技术: 用 Spark AR 制作的人脸追踪特效发布为 Instagram 滤镜，并与展厅装置配套，作品由此延续到观众自己的手机上。
 - 课堂练习: 用 Lens Studio 或 Effect House 设计一个人脸滤镜，表现一个非人类（一棵树、一只蝙蝠、一条河）今天的“心情”；变体：只有两张脸同时入镜时滤镜才会变化。
+
+### Kelly Lane (Alla Prima MR)
+
+*画家，Alla Prima MR 的作者*
+
+Kelly Lane 是一位画家，也教绘画。为了把画架周围常用的参考图和调色工具搬进头显，做了面向油画和丙烯画家的 Meta Quest 3 应用 Alla Prima MR。
+
+#### Alla Prima MR — Kelly Lane (Alla Prima MR) (2026)
+- 视频: https://www.youtube.com/watch?v=EqKNVmbOT18
+- 交互类型: 空间绘画与创作, 实体物件, 信息与界面
+- 平台与技术: 头显, Meta Quest 3, passthrough, canvas alignment, colour picking
+- 创意点子: 把参考图放到真画布上，把调色配方放在画笔旁边，让头显来指导一幅摘下头显后仍留在画架上的画。
+- 作品内容: 一款面向油画和丙烯画家的 Meta Quest 3 混合现实应用，由画家 Kelly Lane 制作，目前处于抢先体验阶段。你用真画笔和真颜料在一块实体画布上作画。应用会找到画布，给它套上一个网格，再把参考照片铺在画布上，让你用铅笔描出主要的形状；一张明度图告诉你亮部和暗部在哪里。在参考图上点一处，这个颜色就出现在画笔旁边，调色表会根据你手头的颜料给出一个起步的配比。捏一下手指可以把叠加的图像隐藏，看看真实的笔触。还可以选择一个虚拟画室，比如一座花园，把画架围在中间，而画布和调色板始终看得见。
+- 关键技术: 应用在透视画面里找到实体画布，画家再把一个网格微调到平贴在画布上；参考照片、它的明度版本和网格都渲染在这个平面上，从参考图里取出的颜色以色块的形式显示在画笔旁边，一张表再把它换算成画家所选颜料的起步配比。
+- 课堂练习: 在头显或手机 AR 里，把一张照片对齐到贴在墙上的一张纸上（点四个角），把它调到 50% 透明，用铅笔描出主要轮廓。然后把叠加的图像换成三个平涂的色阶（暗、中、亮），用真颜料或马克笔把它们铺上去。变体：加一个取色器，把取到的颜色以色块显示在手边，先凭眼睛调出这个颜色，再对照检查。
 
 ### Kenri Kodaka — Kodaka Lab (Nagoya City University)
 
@@ -34815,6 +34890,21 @@ Michael Walz 为 2026 年 Meta VR Start 开发者比赛制作了 Pinch Perfect�
 - 关键技术: Merge Cube 各面的图案被当作多面图像目标进行追踪，立体场景跟随方块旋转，玩家通过转动方块来做出选择。
 - 课堂练习: 用纸盒六面贴图像标记做一个自制 Merge Cube，在盒子上显示一个小故事场景，转到不同面时做出不同选择；变体：摇晃盒子会让场景里下雨。
 
+### Milan Wulf
+
+*交互设计师、开发者，专注扩展现实*
+
+Milan Wulf 是常驻柏林的设计师和开发者，做过多年视频制作，之后在波茨坦应用科学大学学习界面设计。作品集里有混合现实原型、互动装置和实体交互项目。
+
+#### GazeKnob — Milan Wulf (2026)
+- 视频: https://www.youtube.com/watch?v=T_6P9P5yAds
+- 交互类型: 注视, 实体物件
+- 平台与技术: 头显, eye tracking, haptic knob, brushless motor, SimpleFOC, ESP32
+- 创意点子: 一个真实的旋钮可以充当所有虚拟控件：看向哪个旋钮，你手里的旋钮就变成它的手感。
+- 作品内容: 一个用于扩展现实的触觉输入设备，由 Milan Wulf 为波茨坦应用科学大学的设计硕士论文设计并制作。你看向一个虚拟控件，然后转动或按下一个真实的旋钮，电机就让旋钮摸起来像那个控件：有刻度感、阻力、止挡，或者像弹簧一样回弹。视频里用它拖动视频播放器的进度、操纵塔吊、开保险箱、操作调音台，旋钮帽靠磁吸，可以换成不同的握感，最后是一项用户研究。
+- 关键技术: 头显里的眼动追踪选中正被注视的虚拟控件，旋钮下面的无刷电机用磁场定向控制来驱动（在 ESP32 板上运行 SimpleFOC，做法参考了 Scott Bezek 的 SmartKnob），把这个控件的刻度感、摩擦、止挡或回弹以力矩的形式呈现出来。
+- 课堂练习: 做一个简化版，用旋转编码器或手机的陀螺仪当旋钮：在头显或手机 AR 的场景里放三个虚拟控件（音量旋钮、时间轴、台灯调光器），用眼睛看或把头对准来选中其中一个，让这一个实体旋钮去控制被选中的那个。变体：加一个小振动电机，给每个控件一种不同的咔嗒节奏，闭上眼睛也能分清是哪一个。
+
 ### Minchen Li — Simulation Intelligence Group, CMU
 
 *卡内基梅隆大学计算机科学系助理教授*
@@ -34890,6 +34980,21 @@ Nebulytic 是赫尔辛基一位独立开发者的工作室，发布了 HoloBench
 - 作品内容: 一张全息工作台，在 Meta Quest 3 和 3S 的透视画面里出现在你真实的书桌上，只用双手操作。你可以在上面按步骤提示把机器一个零件一个零件装起来，再把它炸开成分解图或重放装配过程；捏住八种形体中的一种，转动手腕、张开手指、握紧或抬起来改变它；在一面玻璃墙后面拧阀门、把喷管拉宽，亲手运行一台甲烷液氧火箭发动机；还有一本笔记本，你开口说话，一支笔就把话写在纸页上。它在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
 - 关键技术: 用 Unity 为 Quest 的透视和手部追踪开发：工作台放好后就固定在原地，菜单固定在伸手可及的位置而不跟着头转，发动机运行的是简化的理想火箭模型，笔记本用的是在头显本机运行的 Whisper tiny 语音转文字。
 - 课堂练习: 在透视头显或手机 AR 里把一小块“工作台”平面固定在真实的桌子上，在上面做一节装配课：三到五个零件按固定顺序吸附到位，再加一个按钮把装好的东西重新炸开。变体：每一步录一句口头笔记，在设备本机转成文字，让装配过程自己留下记录。
+
+### Nerobe Interactive
+
+*制作混合现实应用的独立工作室*
+
+Nerobe Interactive 是基辅的一家家庭小工作室。Dusty 是它的第一个项目：一款把吸尘变成游戏的 Meta Quest 混合现实应用。
+
+#### Dusty: Mixed-Reality Cleaning — Nerobe Interactive (2026)
+- 视频: https://www.youtube.com/watch?v=s2RLNWVRuUM
+- 交互类型: 实体物件, 空间理解, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, passthrough, room scan, real vacuum cleaner
+- 创意点子: 给地板铺上一层只有你的真吸尘器才能擦掉的虚拟覆盖物，家务就自己显示出进度。
+- 作品内容: Meta Quest 3 上一款把吸尘变成游戏的混合现实应用，由基辅的一家家庭工作室在 2026 年 12 月发布。透过头显看，真实的地板被一层虚拟的东西盖住了，可以是水、草地、岩浆或夜空；你的真吸尘器的吸头在上面擦出一条路，吸过的地方露出原来的地板，于是不会漏掉任何一块。游戏模式会在这层东西里藏灰尘团子和宝物，禅模式则只留下打扫本身。
+- 关键技术: 地板来自头显的房间扫描，上面盖了一层带贴图的覆盖物；应用很可能在追踪吸头经过的位置（大概是靠手柄，或握着把手的那只被追踪的手），并通过往一张遮罩上涂抹，把那里的覆盖物擦掉。吸尘器具体怎么追踪，作者没有公开。
+- 课堂练习: 在手机或头显 AR 里，给检测到的地面铺一层半透明的贴图，凡是某个被追踪的物体经过的地方就把它擦掉：可以是绑在扫帚上的手柄，也可以是压低了拿着的手机本身。显示还剩百分之多少没擦。变体：在这层贴图下面、人们平时最容易漏掉的地方（墙角、桌子底下）藏三个小奖励。
 
 ### Newyellow
 
@@ -35148,6 +35253,21 @@ Onat Hekimoglu 与 Tobias Kreter 在科隆游戏实验室（Cologne Game Lab）�
 - 作品内容: 动态图案和“梦境”被实时投影到表演者脸上，她移动时影像始终紧贴五官。
 - 关键技术: 与 Fikirbazzenger 合作的实时人脸追踪每帧估计面部网格，再从标定过的投影仪视角重新渲染内容。
 - 课堂练习: 用摄像头人脸网格追踪，配合旁边对齐的投影仪，把简单图案投到志愿者脸上，用四个点完成标定；变体：当人闭上眼睛时，图案做出反应。
+
+### Ouiro Labs
+
+*独立游戏工作室*
+
+Ouiro Labs 是一家小型独立工作室，为 Meta Quest 做游戏，作品有 Salon de Monster、Igloopy，以及混合现实桌面街机系列 MRcade。
+
+#### MRcade — Ouiro Labs (2026)
+- 视频: https://www.youtube.com/watch?v=KeYeYfVsFmc
+- 交互类型: 游戏与玩法, 手势与身体, 空间理解
+- 平台与技术: 头显, Meta Quest, passthrough, hand tracking, tabletop
+- 创意点子: 把街机柜上那块平的屏幕，变成你桌上的一个三维小舞台，一边玩一边可以探头从旁边看。
+- 作品内容: Meta Quest 上的一系列复古街机游戏，它们住在你真实桌面上一个发光的小景箱里：Table Blaster 是横版射击，Table Rush 是赛车，Table Fighters 是一对一格斗。因为游戏本身是一个三维的小舞台，你可以把身子往左探，或者绕到侧面，从任何角度接着玩；景箱可以移动、转向、缩放，好配合你的桌子。用手部追踪时，你操作的是放在景箱前面桌面上的一根虚拟街机摇杆和几个按钮。
+- 关键技术: 每个游戏的横版动作都在一个箱子里按前后层次摆开，箱子在透视画面里固定在真实的桌面上，所以头一动就有真实的视差；手部追踪驱动放在桌面上的虚拟街机摇杆和按钮，手在那里有实在的东西可以搁。
+- 课堂练习: 拿一个简单的二维游戏（Pong，或一个单屏的平台跳跃游戏），把它的背景、角色和分数分到一个鞋盒大小的框里的三个前后层上，再在 AR 里把这个框放到桌上。检查一下从侧面 45 度看时游戏是否还看得懂。变体：藏一个只有探头绕到箱子侧面才看得见的奖励。
 
 ### Owlchemy Labs
 
@@ -35433,6 +35553,21 @@ Pixels of Eight 是一人 XR 工作室。它的手指滑板模拟器 Desk Sessio
 - 作品内容: 在昏暗的大厅里，大功率激光在屏幕上画出快速的抽象矢量图形，每一次闪光都与一个声音融为一体，由 Robert Henke 现场演出。
 - 关键技术: 定制软件从同一组事件中同时生成激光矢量图形和对应的合成声音，让图像和声音始终锁定在一起。
 - 课堂练习: 做一个 AR 乐器：在空中点击时，在该点生成一个激光般的线形和一个与之对应的合成音。变体：让形状的大小跟随音高，并请另一个人一起合奏。
+
+### Rocketman Studios
+
+*独立工作室，制作 VR 与混合现实游戏、影片和视觉特效*
+
+Rocketman Studios 是一家独立创意工作室，做需要动手的 VR 和混合现实游戏，也做影片和视觉特效。它的游戏 Hang Ten Canyon 是为 2026 年 Meta VR Start 开发者比赛制作的。
+
+#### Hang Ten Canyon — Rocketman Studios (2026)
+- 视频: https://www.youtube.com/watch?v=UP_9AHpBi7E
+- 交互类型: 手势与身体, 游戏与玩法
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, MR Utility Kit, Unity
+- 创意点子: 你是一个好心的巨人，你的一双手就是拇指大小的攀岩者的安全网。
+- 作品内容: 一款只用双手玩的 Meta Quest 3 喜剧游戏，为 2026 年 Meta VR Start 开发者比赛制作，2026 年 12 月发售。你是一个好心的巨人，坐在一圈峡谷峭壁中间，拇指大小的攀岩者正努力爬向山顶。你用手捏住他们的背包，把他们提到更好的抓点上，在他们失手时凌空接住，用手掌挡住落石，再把跳伞而来的捣乱分子弹开。掉下去的攀岩者会变成幽灵，坐在你身后的长椅上，给你喝彩、起哄，还大声出主意。在混合现实模式下，峡谷固定在你真实的地板或桌子上。
+- 关键技术: Quest 的手部追踪负责和小攀岩者之间的捏、接、挡、弹这些交互；在混合现实模式下，Meta 的 MR Utility Kit 把峡谷放到房间扫描里找到的真实地板或桌子上。
+- 课堂练习: 做一个小的 AR 场景，让三个小角色爬一面墙或一摞书，并让被追踪的手用两种方式和他们互动：捏起来提走一个，张开手掌替他们挡住落下来的东西。变体：让角色有自己的看法，没被你接住的那些坐到场边，对你接下来的表现评头论足。
 
 ### Rune Skovbo Johansen
 
@@ -35768,6 +35903,21 @@ Sophia Bulgakova 用拾得材料搭建聆听装置，例如《Sonic Sprawl》，
 - 关键技术: 多人同场、自由走动的透视混合现实，手部追踪从每位参与者身上拉出轨迹；头显很可能共用同一个空间锚点，让所有人看到的特效位置一致，现场表演者负责触发各个场景。
 - 课堂练习: 做一个双头显的透视场景（Quest 共享空间锚点，或两台 HoloKit）：两个人的手之间长出一条丝带，距离小于一米时变色。变体：只有两个人都在动的时候丝带才出现——站着不动，派对就消失了。
 
+### Sushant Srikrish
+
+*独立混合现实开发者*
+
+Sushant Srikrish 是一位开发者，做了只用双手玩的 Meta Quest 3 策略游戏 Chartrise，参加 2026 年 Meta VR Start 开发者比赛。
+
+#### Chartrise — Sushant Srikrish (2026)
+- 视频: https://www.youtube.com/watch?v=Bobl1g3LGKI
+- 交互类型: 手势与身体, 游戏与玩法, 空间理解
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, Depth API, spatial anchors, Unity
+- 创意点子: 把界面平铺在真实的桌面上，每个虚拟按钮底下就都有了实在的表面；同一场战斗还可以升起来变成全息图，或者以真实大小把你包在里面。
+- 作品内容: 一款只用双手玩的 Meta Quest 3 策略游戏，为 2026 年 Meta VR Start 开发者比赛制作。一场海战像一块巨大的平板电脑一样铺在你真实的书桌上：每个按钮都是平贴在桌面上的按键，手指落下去总能碰到实在的东西。点一下单位是选中，点一下地图是派它过去，手掌一滑是滚动。同一场战斗有三种视图：Screen 是桌上一张清晰的游戏地图；Holo 让战场从桌面升起来，变成可以凑近看的全息图；Dive 则让你走进去，身边的坦克和真坦克一样大，你坐在一台步行机甲的驾驶舱里作战。
+- 关键技术: 游戏面板很可能是靠 Quest 的深度感知和空间锚点固定在真实桌面上的，手部追踪检测指尖碰到这个平面，于是桌子白白提供了触觉反馈；同一套模拟再分别以桌面、全息图和真实大小三种比例重新渲染。
+- 课堂练习: 在头显 AR 里把一个简单的控制面板（四个按钮和一个滑块）平贴在真实的桌面上，当被追踪的指尖离桌面不到一厘米时算作按下。和悬在半空的同一个面板比较操作速度和出错率。变体：让其中一个按钮把桌上的平面地图升起来变成三维模型，问问大家做哪种任务时更喜欢哪种视图。
+
 ### Sutu (Stuart Campbell)
 
 *艺术家、漫画创作者、XR 导演*
@@ -35889,6 +36039,21 @@ Zhennan Du、Weiwei Xu、Zhuo Zhong、Xuefen Jiang 和 Yang Yang 把体积捕捉
 - 作品内容: 一款 ARCore 宠物游戏：一条会说话的孔雀鱼住在相机画面里，靠读取玩家面部表情得到的情绪为食，还会让玩家把周围的物品拿给它看。
 - 关键技术: 前置摄像头的面部表情分类决定宠物的情绪状态，后置摄像头的物体识别则检查玩家是否展示了它要求的物品。
 - 课堂练习: 用表情识别（MediaPipe 或 ARKit blendshape）判断你是否在笑，AR 小鱼以你的情绪为食；变体：小鱼会请你拍一个指定物体，并用物体识别验证。
+
+### Tenstud (Argi Tendo)
+
+*创意技术人；Tenstud 创办人；Universitas Indonesia 讲师*
+
+Argi Tendo 是一位创意技术人，经营工作室 Tenstud，并在 Universitas Indonesia 任教。Tenstud 为 2026 年 Meta VR Start 开发者比赛做了用手部追踪的混合现实体验 THROUGH。
+
+#### THROUGH — Tenstud (Argi Tendo) (2026)
+- 视频: https://www.youtube.com/watch?v=_xMdysRSQIE
+- 交互类型: 传送门与世界替换, 手势与身体, 空间理解
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, Unity
+- 创意点子: 你家的墙后面藏着一座正在枯萎的花园：用双手把墙打开、照料它，花就一路长回你的房间。
+- 作品内容: 一款用手部追踪的 Meta Quest 3 混合现实体验，由 Tenstud 为 2026 年 Meta VR Start 开发者比赛制作。在你家的墙后面，有一座花园正在失去光。你只用双手，在墙上打开一道通往这座隐秘花园的传送门，救起脆弱的嫩芽，引来雨水和光让它们长大。每救活一朵花，正在枯萎的花园就恢复一部分，直到巨大的花朵探进你自己的房间。视频里有玩家站在真实墙前的画面，也有头显里录下的游戏画面。
+- 关键技术: 应用很可能从 Quest 的房间扫描里取出一面墙，用模板或深度遮罩在上面开出一道传送门，让花园看起来就在真实墙面的后面；手部追踪把手势变成打开传送门、引导雨水和光的动作，到最后，虚拟植物被渲染到墙的房间这一侧。
+- 课堂练习: 在头显或手机 AR 里，在检测到的墙面上开一扇窗，窗后是一座小花园。让一个手势，比如把张开的手掌停在嫩芽上方，给它浇下雨水或光，直到它长大。变体：植物长成之后，让它从窗口探出来，并在真实的墙上投下影子。
 
 ### Thibaud Goiffon (HeyTibo)
 
@@ -36059,6 +36224,21 @@ Ubac Studio 由 Jiyun Park 和 Hyeunjoo Woo 组成，把 VR 电影和自制的�
 - 关键技术: 一件内含气囊的定制气动背心，由阀门和气泵驱动，与 VR 影片同步，充气节奏跟随生物的呼吸和虚拟空间的大小。
 - 课堂练习: 在志愿者手臂上绑一个血压计袖带或小气囊（用鱼缸气泵和 Arduino 继电器驱动），让它的充气与 AR 中一个时大时小的虚拟房间同步。变体：改为让压力对应真实房间里的人数。
 
+### Vilegacy Games
+
+*独立游戏工作室*
+
+Vilegacy Games 是一家小型独立工作室，自己开发并发行游戏，作品包括用摄像头捕捉全身动作的节奏游戏 Catch Flex。它在 Meta Quest 上的混合现实跑酷游戏 Finger Dash 于 2026 年 12 月发售。
+
+#### Finger Dash — Vilegacy Games (2026)
+- 视频: https://www.youtube.com/watch?v=lm7W2d5plIk
+- 交互类型: 手势与身体, 游戏与玩法, 空间理解
+- 平台与技术: 头显, Meta Quest 3, hand tracking, passthrough, tabletop
+- 创意点子: 敲桌子的手指就是跑步者的腿：手是手柄，桌子是关卡。
+- 作品内容: Meta Quest 3 和 3S 上的一款混合现实跑酷游戏，坐在真实的桌子前玩。你把一只手搁在桌上，让手指像两条小腿一样交替敲击，一个发条玩具机器人就按同样的节奏，沿着桌上的跑道跑起来。把手抬起来是跳，手掌放平是滑铲，比出手枪是射击，握拳是格挡，伸出拇指和小指的 shaka 手势是滑翔。游戏有五个玩具世界、20 个关卡，要甩掉一条龙、一块滚石和一台吸尘器，还要和一只螃蟹打一场桌上冰球。它在 UploadVR 冬季发布会上亮相，2026 年 12 月 15 日发售。
+- 关键技术: Quest 的手部追踪很可能读取手指敲桌子的节奏，用它决定机器人跑动的步频，并把几种差别明显的手势（抬手、平掌、手枪、握拳、shaka）识别成动作；跑道在透视画面里固定在真实的桌面上，所以手始终搁在实实在在的表面上。
+- 课堂练习: 用浏览器里的 MediaPipe Hands 或 Quest 的手部追踪跟踪一只手，检测食指和中指的指尖轮流碰到桌面，用敲击的节奏决定 AR 跑道上一个小角色的行走速度。再加一个手势，比如把手抬起来表示跳。变体：给两根手指分配不同的任务，只敲食指时角色向左转，只敲中指时向右转。
+
 ### Ville Mäkelä — University of Waterloo
 
 *滑铁卢大学助理教授，研究跨现实交互与游戏的人机交互学者*
@@ -36148,21 +36328,6 @@ Wenbo Tao 开发 Apple Vision Pro 应用，例如用实时特效重绘房间网�
 - 作品内容: AI 模型重建出与房间真实家具位置、尺寸完全一致的虚拟物体，并能实时重新风格化，这里在 Vision Pro 上被变成吉卜力动画风格。
 - 关键技术: 把房间扫描数据和摄像头画面交给多模态模型，由它生成对应的三维物体，放在真实家具上，再按选定风格重新贴图。
 - 课堂练习: 用手机 LiDAR 应用扫描房间一角，把每件家具替换成同尺寸的基础形体，用同一画风的 AI 图像贴图。变体：每位访客看到的画风都不一样。
-
-### Wenhao Yang (XRAI Lab, Lamar University)
-
-*研究者；Lamar University XRAI Lab 负责人*
-
-Wenhao Yang 主持 Lamar University 的 XRAI Lab，做面向培训和学习的混合现实原型，并在自己的频道上发布演示。
-
-#### Crime Scene MR — Wenhao Yang (XRAI Lab, Lamar University) (2026)
-- 视频: https://www.youtube.com/watch?v=MKlYjTE5Nm4
-- 交互类型: 空间理解, 信息与界面, 手势与身体
-- 平台与技术: 头显, Meta Quest 3, passthrough, room mesh, session logging
-- 创意点子: 自己的房间变成了现场：在真实的家具之间走动、蹲下、决定下一步，流程就这样学会了。
-- 作品内容: 一个 Meta Quest 3 上的混合现实培训原型。虚拟证物被摆在学员自己的房间里，学员一步步完成现场记录：动手之前先拍照，插旗、放编号牌和比例尺，为每件证物选对包装，用紫外灯找出隐藏的痕迹，刷粉提取指纹，还要避开不能踩的区域。结束时的报告根据操作记录给每一步打分。
-- 关键技术: 虚拟证物在 Quest 透视画面里锚定到扫描出的房间上，虚拟工具（相机、紫外灯、刷子）用手操作，事件、头部姿态、视线和照片都被记录下来，用于自动给检查清单打分。
-- 课堂练习: 选一套顺序严格的流程（急救、实验室安全检查、打包易碎品），做一个手机 AR 或 Quest 原型：在房间里放四件虚拟物品，并记录用户处理它们的顺序。结束时根据记录显示分数。变体：加一件不该去碰的干扰物。
 
 ### William Forsythe
 
