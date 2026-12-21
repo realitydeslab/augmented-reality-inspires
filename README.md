@@ -35,6 +35,8 @@ The gallery is drawn by JavaScript, which AI crawlers (GPTBot, ClaudeBot, Perple
 - `creators/<id>/index.html`: one page per creator; pages of creators who disappear are deleted.
 - `sitemap.xml` (a page's `lastmod` changes only when its content changes) and `llms-full.txt`.
 
+Optional, after a publish is live: `python3 tools/indexnow.py` sends every URL in the live `sitemap.xml` to IndexNow (Bing, Yandex, Seznam, Naver). Its key file is `3270cca7e9ed6df965bbdca2cbdec689.txt` at the site root; keep it. Google is not part of IndexNow: submit the sitemap in Google Search Console.
+
 Hand-made, not generated: `robots.txt` (allows all search and AI crawlers), `assets/og.png` (1200×630 share image), `favicon.svg`, `favicon.png`, `apple-touch-icon.png`, and the Open Graph / Twitter tags in `index.html`.
 
 ## How it was made
