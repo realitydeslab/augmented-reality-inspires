@@ -187,24 +187,45 @@ def catalog_md(data: dict, lang: str) -> str:
 
 
 def llms_txt(data: dict) -> str:
+    names = {c["id"]: c["name"] for c in data["creators"]}
+    keys = data.get("keys", {}).get("creators", [])
+    works = data["works"]
+    count = lambda f: sum(bool(w.get(f)) for w in works)  # noqa: E731
     return "\n".join([
         "# Reality Design Inspire",
         "",
         f"> {T['en']['intro']}",
         "",
-        f"{len(data['creators'])} creators, {len(data['works'])} works "
-        f"({sum(bool(w.get('vfx_cat')) for w in data['works'])} visual effects, "
-        f"{sum(bool(w.get('code_url')) for w in data['works'])} with source code), updated {data['generated']}. "
-        "Bilingual (English / Simplified Chinese).",
+        f"{len(data['creators'])} creators, {len(works)} works "
+        f"({count('vfx_cat')} visual effects, {count('code_url')} with source code), updated {data['generated']}. "
+        "Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).",
+        "",
+        f"How to cite: Reality Design Lab. Reality Design Inspire: Thirty years of augmented-reality ideas. {SITE}/ (updated {data['generated']}).",
         "",
         "## Full catalog",
         "",
-        f"- [English catalog]({SITE}/inspire.md): key creator tours, then every creator with all works",
+        f"- [English catalog]({SITE}/inspire.md): key creator tours, salient works, AI × AR, visual effects, related art, then every creator with all works",
         f"- [Chinese catalog]({SITE}/inspire.zh.md): 中文版完整目录",
-        f"- [Raw data (JSON)]({SITE}/data/entries.json)",
+        f"- [llms-full.txt]({SITE}/llms-full.txt): the English catalog as one plain-text file",
+        f"- [Raw data (JSON)]({SITE}/data/entries.json): every creator and work with all fields",
         "",
         "## Website",
         "",
-        f"- [{SITE}]({SITE}): playable videos, guided tours, starring and SKILL.md export",
+        f"- [{SITE}/]({SITE}/): interactive gallery with playable videos, guided tours, starring and SKILL.md export; "
+        "the page also carries a static summary and a list of every creator",
+        f"- [Creator pages]({SITE}/creators/zach-lieberman/): one static page per creator at {SITE}/creators/<id>/ "
+        "with every work; each work has an anchor (#<work-id>)",
+        f"- [Sitemap]({SITE}/sitemap.xml): every public page",
+        "",
+        "## Key creators",
+        "",
+        *[f"- [{k.get('name') or names.get(k['creator_ids'][0], k['id'])}]({SITE}/creators/{k['creator_ids'][0]}/): {k['tagline_en']}" for k in keys],
+        "",
+        "## Sections",
+        "",
+        f"- Salient ({count('salient')} works): simple works where the concept jumps out",
+        f"- AI × AR ({count('ai_cat')} works): AR where AI is central to the idea",
+        f"- Visual Effects ({count('vfx_cat')} works): real-time effects from the Unity VFX community, most with source code",
+        f"- Related Art ({count('related_cat')} works): not AR, but inspires AR",
         "",
     ])

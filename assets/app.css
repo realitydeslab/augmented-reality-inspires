@@ -364,3 +364,11 @@ main { padding: 22px clamp(16px, 4vw, 56px) 60px; min-height: 60vh; }
 .code-mark { color: var(--accent-text); margin-right: 6px; font-size: .72em; letter-spacing: 0; vertical-align: .1em; }
 .watch--code { color: var(--ink); font-weight: 500; }
 .vfx-code { margin-top: 10px; }
+
+/* Static catalogue for crawlers and readers without JavaScript (tools/static_site.py); app.js removes it. */
+.js .prerender { display: none; }
+.prerender { max-width: 72ch; padding: 0 0 48px; }
+.prerender h2 { margin: 40px 0 12px; font-weight: 500; }
+.prerender h3, .prerender h4 { margin: 24px 0 8px; font-weight: 500; }
+.prerender p, .prerender li { color: var(--muted); }
+.prerender a { color: var(--ink); }

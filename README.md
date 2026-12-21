@@ -21,9 +21,21 @@ Thirty years of augmented-reality ideas. A gallery of the most inventive AR crea
 ## For AI assistants
 
 - [`llms.txt`](llms.txt): index
+- [`llms-full.txt`](llms-full.txt): full catalog in English as one file (same text as `inspire.md`)
 - [`inspire.md`](inspire.md): full catalog in English
 - [`inspire.zh.md`](inspire.zh.md): full catalog in Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- `creators/<id>/`: one static HTML page per creator with every work (anchor `#<work-id>`)
+
+## Search engines and AI crawlers (SEO / GEO)
+
+The gallery is drawn by JavaScript, which AI crawlers (GPTBot, ClaudeBot, PerplexityBot…) do not run. So every build also writes plain HTML with the same content, via `tools/static_site.py` (called by `tools/build_data.py`; run it alone with `python3 tools/static_site.py` after editing `data/entries.json` by hand):
+
+- `index.html`: the block between `<!-- prerender:start -->` and `<!-- prerender:end -->` (about, how to cite, key creators, latest update, salient works, every creator) and the JSON-LD between `<!-- jsonld:start -->` and `<!-- jsonld:end -->`. `app.js` removes the static block on load, so visitors see the normal gallery. Do not edit inside the markers by hand.
+- `creators/<id>/index.html`: one page per creator; pages of creators who disappear are deleted.
+- `sitemap.xml` (a page's `lastmod` changes only when its content changes) and `llms-full.txt`.
+
+Hand-made, not generated: `robots.txt` (allows all search and AI crawlers), `assets/og.png` (1200×630 share image), `favicon.svg`, `favicon.png`, `apple-touch-icon.png`, and the Open Graph / Twitter tags in `index.html`.
 
 ## How it was made
 
@@ -57,7 +69,8 @@ The scripts the commands rely on can also be run by hand:
 |---|---|
 | `python3 tools/check_video.py <url>…` | Check that a YouTube / Vimeo / X / mp4 video is live and embeddable |
 | `python3 tools/validate.py data/raw/<file>.json` | Check a new batch file: required fields, both languages, vocabulary, duplicates |
-| `python3 tools/build_data.py` | Merge everything, verify videos, write `data/entries.*`, `inspire.md`, `inspire.zh.md`, `llms.txt` |
+| `python3 tools/build_data.py` | Merge everything, verify videos, write `data/entries.*`, `inspire.md`, `inspire.zh.md`, `llms.txt`, then the static pages below |
+| `python3 tools/static_site.py` | Rewrite only the static HTML (index.html prerender + JSON-LD, `creators/`), `sitemap.xml`, `llms-full.txt` from `data/entries.json` |
 | `python3 tools/audit.py [--recheck]` | Read-only report of duplicates and gaps |
 | `python3 tools/salient.py stats\|candidates\|reviewed\|list` | Salient helper: counts, works still to review, mark reviewed, list picks |
 

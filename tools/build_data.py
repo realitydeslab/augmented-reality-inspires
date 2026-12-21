@@ -433,6 +433,8 @@ def main() -> None:
     index = ROOT / "index.html"
     stamp = str(int(time.time()))
     index.write_text(re.sub(r'(assets/(?:app|i18n|export)\.(?:js|css)|data/entries\.js)(\?v=\d+)?"', rf'\1?v={stamp}"', index.read_text()))
+    from static_site import main as write_static  # noqa: E402  (static HTML, sitemap, llms-full.txt for crawlers)
+    write_static()
     logger.info("creators=%d works=%d dropped=%d open_leads=%d with_teaching=%d salient=%d vfx=%d with_code=%d related=%d ai=%d",
                 len(out_creators), len(kept), len(dropped), len(open_leads),
                 sum(bool(w.get("exercise_zh")) for w in kept), sum(bool(w.get("salient")) for w in kept),

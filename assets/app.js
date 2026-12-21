@@ -655,6 +655,7 @@
   });
 
   /* ---------- init ---------- */
+  $("#prerender")?.remove(); // static copy of the catalogue for crawlers without JavaScript (tools/static_site.py)
   applyStatic();
   const start = readHash();
   render();

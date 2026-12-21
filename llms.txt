@@ -2,14 +2,45 @@
 
 > A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-823 creators, 3186 works (354 visual effects, 390 with source code), updated 2026-12-20. Bilingual (English / Simplified Chinese).
+823 creators, 3186 works (354 visual effects, 390 with source code), updated 2026-12-20. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
+
+How to cite: Reality Design Lab. Reality Design Inspire: Thirty years of augmented-reality ideas. https://augmented.reality.design/ (updated 2026-12-20).
 
 ## Full catalog
 
-- [English catalog](https://augmented.reality.design/inspire.md): key creator tours, then every creator with all works
+- [English catalog](https://augmented.reality.design/inspire.md): key creator tours, salient works, AI × AR, visual effects, related art, then every creator with all works
 - [Chinese catalog](https://augmented.reality.design/inspire.zh.md): 中文版完整目录
-- [Raw data (JSON)](https://augmented.reality.design/data/entries.json)
+- [llms-full.txt](https://augmented.reality.design/llms-full.txt): the English catalog as one plain-text file
+- [Raw data (JSON)](https://augmented.reality.design/data/entries.json): every creator and work with all fields
 
 ## Website
 
-- [https://augmented.reality.design](https://augmented.reality.design): playable videos, guided tours, starring and SKILL.md export
+- [https://augmented.reality.design/](https://augmented.reality.design/): interactive gallery with playable videos, guided tours, starring and SKILL.md export; the page also carries a static summary and a list of every creator
+- [Creator pages](https://augmented.reality.design/creators/zach-lieberman/): one static page per creator at https://augmented.reality.design/creators/<id>/ with every work; each work has an anchor (#<work-id>)
+- [Sitemap](https://augmented.reality.design/sitemap.xml): every public page
+
+## Key creators
+
+- [Zach Lieberman](https://augmented.reality.design/creators/zach-lieberman/): Sound, text and the body placed in space: the origin of poetic AR.
+- [Golan Levin](https://augmented.reality.design/creators/golan-levin/): A source of interactive-art education: making voice, shadow and hands visible as form.
+- [Kyle McDonald](https://augmented.reality.design/creators/kyle-mcdonald/): The most-connected person in the network: face tracking and machine vision as artistic material.
+- [Design I/O — Theo Watson & Emily Gobeille](https://augmented.reality.design/creators/theo-watson/): The benchmark for children's interactive projection: full-body interaction, ideal for classroom re-creation.
+- [Microsoft Research — Hrvoje Benko & Andy Wilson](https://augmented.reality.design/creators/msr-benko-wilson/): Turning a whole room into a display: the research source of projected spatial AR.
+- [MIT Tangible Media Group — Hiroshi Ishii](https://augmented.reality.design/creators/mit-tangible-media/): Giving digital information a physical body: the origin of shape-changing interfaces.
+- [MIT Fluid Interfaces — Pattie Maes & Pranav Mistry](https://augmented.reality.design/creators/mit-fluid-interfaces/): Fingers and walls as the interface: wearable AR's first mass audience.
+- [Ryo Suzuki — Programmable Reality Lab](https://augmented.reality.design/creators/ryo-suzuki/): Draw a line and reality starts moving: the newest generation of AR interaction research.
+- [Ian Curtis](https://augmented.reality.design/creators/ian-curtis/): A spatial experiment every week: the 2025–26 frontier of WebAR and generated worlds.
+- [Takashi Yoshinaga](https://augmented.reality.design/creators/takashi-yoshinaga/): An AR experimenter across more than a decade and almost every device generation.
+- [Laan Labs (Chris Laan)](https://augmented.reality.design/creators/laan-labs/): The most imaginative early ARKit prototypes, several of which became products.
+- [Daito Manabe / Rhizomatiks](https://augmented.reality.design/creators/daito-manabe/): AR as live performance: dancers, drones and mixed-reality stages.
+- [Keiichi Matsuda](https://augmented.reality.design/creators/keiichi-matsuda/): A critical imagination of AR's future: the author of HYPER-REALITY.
+- [Rafael Lozano-Hemmer](https://augmented.reality.design/creators/rafael-lozano-hemmer/): Bodies, shadows and projection in public space: the “Relational Architecture” series.
+- [Universal Everything (Matt Pyke)](https://augmented.reality.design/creators/universal-everything/): Mirror-like interaction and moving form: the digital art studio with the strongest visual language.
+- [Adrien M & Claire B (Adrien Mondot & Claire Bardainne)](https://augmented.reality.design/creators/adrien-m-claire-b/): Images with weight that breathe like matter: from the juggler's stage to AR on paper and city walls.
+
+## Sections
+
+- Salient (321 works): simple works where the concept jumps out
+- AI × AR (271 works): AR where AI is central to the idea
+- Visual Effects (354 works): real-time effects from the Unity VFX community, most with source code
+- Related Art (1295 works): not AR, but inspires AR
