@@ -174,5 +174,15 @@
   "why_en": "The floor is under water until your real vacuum cleaner wipes it away.",
   "why_zh": "地板泡在水里，直到你的真吸尘器把水一道道擦掉。",
   "cat": "time"
+ },
+ "nate-mcanally--ombromanie": {
+  "why_en": "Hold out your hand and its shadow becomes the bridge.",
+  "why_zh": "伸出手，手的影子就成了桥。",
+  "cat": "shadow"
+ },
+ "ian-curtis--finger-painting-in-3d": {
+  "why_en": "Paint sticks to the pole and stretches into the air as your finger pulls away.",
+  "why_zh": "颜料粘在电线杆上，手指一拉，就在空气里拉出长丝。",
+  "cat": "draw"
  }
 }

@@ -166,6 +166,7 @@ daniel-oquelis | Daniel Oquelis | 1 works
 daniel-palacios | Daniel Palacios | 2 works
 daniel-rozin | Daniel Rozin | 13 works
 danlin-huang | Danlin Huang | 4 works
+danny-marree | Danny Marree | 1 works
 darkfield | DARKFIELD (David Rosenberg & Glen Neath) | 5 works
 darren-pearson | Darren Pearson (DARIUSTWIN) | 3 works
 david-bowen | David Bowen | 6 works
@@ -175,6 +176,7 @@ decoi-hyposurface | dECOi / Mark Goulthorpe (HypoSurface) | 1 works
 denis-kalkofen | Denis Kalkofen | 8 works
 deniz-bicer | Deniz Bicer | 2 works
 dennis-hlynsky | Dennis Hlynsky | 2 works
+developer-marcus | Developer Marcus | 1 works
 dilmer-valecillos | Dilmer Valecillos | 6 works
 dino-ignacio | Dino Ignacio | 1 works
 directive-games | Directive Games | 2 works
@@ -195,6 +197,7 @@ eadweard-muybridge | Eadweard Muybridge | 4 works
 edward-ihnatowicz | Edward Ihnatowicz | 2 works
 elevenplay-mikiko | MIKIKO / ELEVENPLAY | 9 works
 elly-oldman | Elly Oldman | 1 works
+elstonworks | ElstonWorks (Luke Elston) | 1 works
 emily-gobeille | Emily Gobeille | 17 works
 enra | enra (Nobuyuki Hanabusa) | 5 works
 enrico-rukzio | Enrico Rukzio — Ulm University HCI (Pascal Jansen) | 1 works
@@ -222,7 +225,9 @@ fernanda-de-la-torre | Fernanda De La Torre (LLMR, with Microsoft) | 1 works
 field-io | FIELD (FIELD.IO / FIELD.SYSTEMS) | 5 works
 figmin-xr | Figmin XR (Overlay) | 10 works
 filipe-peregrino | Filipe Peregrino | 1 works
+firechant | Firechant (Dream Awake Labs) | 1 works
 firedragon-game-studio | FireDragonGameStudio | 3 works
+flat-pixel | Flat Pixel | 1 works
 florencia-raffa | Florencia Raffa | 3 works
 florentijn-hofman | Florentijn Hofman | 5 works
 foofwa-d-imobilite | Foofwa d'Imobilité | 1 works
@@ -276,7 +281,7 @@ holotronica | Holotronica (Stuart Warren-Hill) | 2 works
 hsienyu-cheng | HsienYu Cheng (鄭先喻) | 2 works
 hugues-bruyere | Hugues Bruyère | 4 works
 humans-since-1982 | Humans since 1982 (Per Emanuelsson & Bastian Bischoff) | 3 works
-ian-curtis | Ian Curtis | 37 works
+ian-curtis | Ian Curtis | 38 works
 ie-robotics-ai-lab | IE Robotics & AI Lab — Eduardo Castelló Ferrer | 1 works
 ilmxlab | ILMxLAB (Lucasfilm) | 2 works
 imogen-heap | Imogen Heap | 1 works
@@ -387,7 +392,7 @@ koizumi-lab-uec | Koizumi Laboratory (UEC Tokyo) — Naoya Koizumi | 1 works
 koki-ibukuro | Koki Ibukuro (asus4) | 3 works
 koo-jeong-a | Koo Jeong A | 1 works
 kris-pilcher | Kris Pilcher | 1 works
-krunal-gediya | Krunal Gediya | 1 works
+krunal-gediya | Krunal Gediya | 2 works
 krzysztof-wodiczko | Krzysztof Wodiczko | 4 works
 ksawery-komputery | Ksawery Komputery (Ksawery Kirklewski) | 3 works
 kshitij-parashar | Kshitij Kumar Parashar (with Brian Chung, Liza Karimova & Timera) | 1 works
@@ -519,9 +524,11 @@ nancy-baker-cahill | Nancy Baker Cahill | 4 works
 nancy-holt | Nancy Holt | 4 works
 naoko-tosa | Naoko Tosa | 3 works
 naoto-hieda | Naoto Hieda | 1 works
+nate-mcanally | Nate McAnally | 1 works
 nathalie-djurberg-hans-berg | Nathalie Djurberg & Hans Berg | 2 works
 nathan-gitter | Nathan Gitter | 4 works
 nathan-shafer | Nathan Shafer | 3 works
+nazeli-sayra-kurtoglu | Nazeli Sayra Kurtoglu | 1 works
 ndreams | nDreams (Studio Near Light) | 1 works
 nebulytic | Nebulytic | 1 works
 ned-kahn | Ned Kahn | 5 works
@@ -532,6 +539,7 @@ nexus-studios | Nexus Studios | 9 works
 niantic | Niantic (John Hanke) | 18 works
 nick-cave | Nick Cave | 2 works
 nick-hardeman | Nick Hardeman | 1 works
+nick-kazakov | Nick Kazakov | 1 works
 nick-ross | Nick Ross | 1 works
 nicola-buttari | Nicola Buttari (PROFORMA Videodesign) | 1 works
 nicolas-reuter | Nicolás Reuter | 1 works
@@ -572,8 +580,10 @@ otavio-good | Otavio Good (Quest Visual) | 2 works
 otto-piene | Otto Piene | 2 works
 ouchhh | Ouchhh (Ferdi Alıcı & Eylül Duranağaç) | 1 works
 ouiro-labs | Ouiro Labs | 1 works
+ovvo-studio | OVVO Studio (Shandor Chury) | 1 works
 owen-yuwono | Owen (owenyuwono) | 3 works
 owlchemy-labs | Owlchemy Labs | 1 works
+ozgur-yessglory17 | Özgür (yessGlory17) | 1 works
 pablo-valbuena | Pablo Valbuena | 4 works
 pablo-ventura | Pablo Ventura | 4 works
 paige-piskin | Paige Piskin | 4 works
@@ -584,7 +594,7 @@ patrick-dougherty | Patrick Dougherty | 1 works
 patrick-hughes | Patrick Hughes | 1 works
 patrick-lichty | Patrick Lichty | 1 works
 paul-friedlander | Paul Friedlander | 6 works
-pavlo-tkachenko | Pavlo Tkachenko | 8 works
+pavlo-tkachenko | Pavlo Tkachenko | 9 works
 pedro-lopes | Pedro Lopes | 14 works
 peisen-xu | Peisen Xu | 1 works
 pell-ensemble | Pell Ensemble (Rebecca Evans) | 4 works
@@ -638,11 +648,13 @@ robin-seibold | Robin Seibold | 2 works
 robomex | robomex | 1 works
 rocketman-studios | Rocketman Studios | 1 works
 roelof-knol | Roelof Knol | 17 works
+roland-smeenk | Roland Smeenk | 1 works
 romain-tardy | Romain Tardy | 4 works
 rubaiat-habib-kazi | Rubaiat Habib Kazi | 4 works
 rune-skovbo-johansen | Rune Skovbo Johansen | 1 works
 ruofei-du | Ruofei Du | 12 works
 russ-maschmeyer | Russ Maschmeyer | 19 works
+ruya-baraz | Ruya Baraz | 1 works
 ryan-hickman | Ryan Hickman | 1 works
 ryan-mcleod | Ryan McLeod | 1 works
 ryo-suzuki | Ryo Suzuki — Programmable Reality Lab | 16 works
@@ -681,6 +693,7 @@ shunichi-kasahara | Shunichi Kasahara | 11 works
 sigur-ros | Sigur Rós | 1 works
 sila-sveta | Sila Sveta | 5 works
 simon-east | Simon East (Curvor / Flowfal) | 4 works
+simon-leon | Simon Leon | 1 works
 simular | Simular | 1 works
 singtaa | Singtaa | 1 works
 skullmapping | Skullmapping (Filip Sterckx & Antoon Verbeeck) | 5 works
@@ -697,7 +710,7 @@ stephen-orlando | Stephen Orlando | 1 works
 stephen-wilkes | Stephen Wilkes | 2 works
 steve-mann | Steve Mann | 10 works
 steven-harmon | Steven Harmon & Team Time Travellers | 1 works
-stijn-spanhove | Stijn Spanhove | 26 works
+stijn-spanhove | Stijn Spanhove | 27 works
 stuart-langfield | Stuart Langfield | 1 works
 studio-drift | Studio DRIFT | 12 works
 studio-roosegaarde | Studio Roosegaarde (Daan Roosegaarde) | 5 works
@@ -750,6 +763,7 @@ tonchidot | Tonchidot (Takahito Iguchi) | 3 works
 tony-oursler | Tony Oursler | 5 works
 tooster | Tooster (T3sT3ro) | 1 works
 torin-blankensmith | Torin Blankensmith | 6 works
+torin-hopkins | Torin Hopkins | 1 works
 toshio-iwai | Toshio Iwai (岩井俊雄) | 3 works
 trixi-studios | Trixi Studios (Chip Sineni) | 7 works
 troika | Troika (Eva Rucki, Conny Freyer & Sebastien Noel) | 6 works

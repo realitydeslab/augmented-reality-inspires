@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-20 · 823 creators · 3186 works
+https://augmented.reality.design · 2026-12-22 · 837 creators · 3201 works
 
 ## How an AI assistant should use this file
 
@@ -366,6 +366,7 @@ Your body is changed, extended, swapped or turned into something else.
 
 Your shadow or reflection starts to behave differently.
 
+- **Ombromanie (Lend a Hand)** — Nate McAnally (2026): Hold out your hand and its shadow becomes the bridge. https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4
 - **AR Sundial** — Max van Leeuwen (2025): A virtual sundial lit by the real sun casts a shadow that tells the true time. https://x.com/maksvanleeuwen/status/1953056369818439790
 - **Shadows of Reality** — David Lindlbauer (2025): Your private virtual windows cast real shadows on the floor, so people nearby know not to walk through them. https://www.youtube.com/watch?v=eipjYqtDhrk
 - **Chameleon** — Universal Everything (Matt Pyke) (2024): A digital creature on the street copies how passers-by move and look, like a chameleon. https://www.youtube.com/watch?v=EkGLZ_Ck_-w
@@ -580,6 +581,7 @@ Paper, drawings and everyday objects become interactive or animate.
 
 Drawing or writing directly in the air, where the mark itself is the idea.
 
+- **Finger Painting in 3D** — Ian Curtis (2026): Paint sticks to the pole and stretches into the air as your finger pulls away. https://www.youtube.com/watch?v=f67Ngmia2Us
 - **I/O Brush re-creation (Genuary)** — Torin Blankensmith (2025): Dip your hand into the real world to pick up its color and texture, then paint with it. https://x.com/blankensmithing/status/1875375318946795571
 - **Poem World (Snap Spectacles)** — Zach Lieberman, Shantell Martin (2021): A poem is laid out in space, so reading it means walking through it. https://x.com/zachlieberman/status/1408879174429949953
 - **Weird Type skate trails** — Zach Lieberman, Molmol Kuo (2020): A skateboard leaves a trail of words behind it, so a ride becomes a sentence in the air. https://x.com/zachlieberman/status/1271947807709069317
@@ -1044,6 +1046,7 @@ Vision and language models that recognise, read and explain what the camera sees
 
 - **AI Building Blocks: object detection in mixed reality** — Dilmer Valecillos (2026): Drop-in blocks make the headset name what it sees. https://www.youtube.com/watch?v=QIa6frPMcSQ
 - **AI designs LEGO from your pile** — Stijn Spanhove (2026): The AI reads what you already have and turns your own messy pile into step-by-step instructions highlighted in place. https://www.youtube.com/watch?v=yfUh9xc58JI
+- **By a Thread** — Flat Pixel (2026): Magritte's wrong caption becomes a game: the distance between a thing and its name is a thread you can pull. https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4
 - **Carveout: object understanding inside Gaussian splats** — Hugues Bruyère (2026): A scan of a real place becomes a box of named, movable objects. https://x.com/smallfly/status/2076061670322094401
 - **Generative UX × AR: Spatial Action Guide** — Takashi Yoshinaga (2026): The interface is not designed but generated: the scene itself decides which actions are offered. https://www.youtube.com/watch?v=C_CDQJI7wLk
 - **IronSight: 4D replays from Ray-Ban Meta clips** — Bilawal Sidhu (2026): First-person clips become replayable spaces you can re-enter from any angle. https://x.com/bilawalsidhu/status/2074536788853665831
@@ -1146,6 +1149,7 @@ Characters, guides and assistants that live in your space, talk and act.
 - **Smart glasses AI tour guide** — Cayden Pierce (Mentra / AugmentOS) (2026): A personal guide for any street, built in a weekend on open glasses. https://www.youtube.com/watch?v=pEm8m59k3KQ
 - **Spectacles controlling a Reachy Mini robot** — Alessio Grancini (2026): AR glasses become the remote control and face for an AI robot on your desk. https://www.youtube.com/watch?v=7-7kT0e0knQ
 - **The Rock Can Talk (RockXR)** — Ben Pearman — University of Calgary (2026): Three navigation views on one cliff: a miniature of the whole route, a line on the rock in front of you, and a voice you can ask. https://www.youtube.com/watch?v=n66Am0qpTQU
+- **This Is How I Want AI to Interrupt Me** — Developer Marcus (2026): A notification can have manners: first presence, then a glance, then words. https://www.youtube.com/watch?v=px80BklMa60
 - **AI smart glasses that order a Big Mac** — Cayden Pierce (Mentra / AugmentOS) (2025): Glasses as the remote control for an agent that acts in the world for you. https://www.youtube.com/watch?v=ILG9XfiRlPM
 - **AI wayfinding companion (Spatial 1)** — Ian Curtis (2025): An AI wayfinding companion worn on the chest that watches the road and talks to you. https://x.com/XRarchitect/status/1948817329493512337
 - **AiGet** — Shengdong Zhao — Synteraction Lab (2025): Turn idle moments into curiosity: the AI notices what you glance at and tells you something you did not know. https://www.youtube.com/watch?v=Z1WACpnZodg
@@ -1187,6 +1191,7 @@ Say or sketch it and it appears: text, voice or drawings turned into 3D content 
 - **A picture frame that is a window** — Ian Curtis (2026): A 'picture frame' on the wall is really a window into another 3D world. https://x.com/XRarchitect/status/2052418499516170377
 - **A pocket holodeck in WebAR** — Ian Curtis (2026): Each AI-generated scene is only 5 MB, so a few of them placed around you become a holodeck you can carry in your pocket. https://x.com/XRarchitect/status/2014383901268181253
 - **An LLM turns a home scan into an editable scene with a portal** — Bilawal Sidhu (2026): Multimodal LLMs may have crossed the chasm on inverse graphics: scans become worlds you can direct. https://x.com/bilawalsidhu/status/2096810261730505075
+- **Ceramic Compass** — Roland Smeenk (2026): Separate shape from surface, and the whole city becomes a palette. https://www.youtube.com/watch?v=qk01GhwsHj8
 - **CinemaWorld** — Ryo Suzuki — Programmable Reality Lab (2026): A 2D movie leaks out of the screen into your room as generated mixed reality. https://www.youtube.com/watch?v=hpujArzf9Dw
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): Try on what a word feels like: generated make-up colours appear on your own face, not on a screen. https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): Overlay an AI-designed living room on the old one at 1:1 scale, and walk into the 'future room' with a phone. https://x.com/XRarchitect/status/2076932513822617966
@@ -1314,6 +1319,7 @@ Authoring, prototyping and design tools where AI and a person make AR together.
 - **AI Agent Vision: rebuilding a photo as an XR sketch** — Figmin XR (Overlay) (2026): An AI agent that sketches in 3D next to you, starting from a photo. https://www.youtube.com/watch?v=Sbk1b6-lcK8
 - **Agent Center for Spectacles** — Snap Inc. (Snapchat Lenses) (2026): Your coding agents follow you around as floating panels. https://www.youtube.com/watch?v=U0cA-bVxLgM
 - **Arcade Hoops: a mixed-reality game built with AI in 30 days** — Dilmer Valecillos (2026): One developer plus coding agents can ship a mixed-reality game in a month. https://www.youtube.com/watch?v=eS0f7W6Y6cE
+- **CrowdForge** — Torin Hopkins (2026): People feel they are steering a show when they can see what their vote did. https://www.youtube.com/watch?v=en3Mxo6i3FQ
 - **Page Studio** — Matthew Neuffer (2026): Design a web page among life-size copies of the screens it will be seen on. https://www.youtube.com/watch?v=Z9LJQmyo1YY
 - **PlayWrite** — Autodesk Research (Fraser Anderson, Tovi Grossman, George Fitzmaurice et al.) (2026): Replace the text prompt with play: act the story out and let AI write it down. https://www.youtube.com/watch?v=RHvioD_b2Hc
 - **Spatial Studio: say an interface, see it at true size** — Be Bi (2026): Prototype interfaces at their real size, on the device and in the place where they will be used. https://www.youtube.com/watch?v=TpSow_hkot0
@@ -4421,6 +4427,15 @@ Architect-turned-XR designer known online as @XRarchitect; worked on AR at 8th W
 - What it is: A 40M-splat scan of San Francisco's Coit Tower placed in his living room, running fully on-device on Quest 3 through WebXR.
 - Technique: A 40M-splat scan runs on a standalone headset through hierarchical LoD that culls and simplifies distant splats, keeping the per-frame splat budget within mobile GPU limits.
 - Try it: Pick a high-poly model, measure the frame rate of the original and a decimated version on HoloKit or a phone, and find the limit for smooth playback. Twist: use that budget to design a scene that brings a landmark into your living room.
+
+#### Finger Painting in 3D — Ian Curtis (2026)
+- Video: https://www.youtube.com/watch?v=f67Ngmia2Us
+- Interaction: Drawing & Making, Hands & Body, Spatial Mapping
+- Platform & tech: Desktop, C++, Python, OpenCV
+- Idea: Paint that keeps its thickness: the stroke does not end at the surface, it stretches into the space between.
+- What it is: On a street corner, Ian Curtis dabs thick yellow paint onto a wooden utility pole with a bare finger, then pulls it away from the wood in long, sagging strands that hang in the air between hand and pole.
+- Technique: Finger tracking and hand segmentation place a custom fluid simulation in the footage and keep the hand in front of the paint; it is written in C++ and Python with OpenCV.
+- Try it: Track one fingertip with MediaPipe and draw a stroke made of particles joined by springs, so it stretches and sags when you pull away. Twist: give the paint a temperature, so slow strokes set and fast ones drip.
 
 #### Game Boy graphics in real life — Ian Curtis (2026)
 - Video: https://x.com/XRarchitect/status/2082706695646777746
@@ -13737,6 +13752,50 @@ Marc Downie, Shelley Eshkar and Paul Kaiser made landmark dance-and-data works w
 - Technique: Contact microphones in the table body pick up the sound of drawing, cameras read the marks, and AI agents built in Field generate responsive strokes projected in stereo 3D onto the drawing.
 - Try it: Point a phone camera at paper, detect new pen strokes with simple frame differencing, and answer each one with a mirrored or rotated virtual stroke floating above the page in AR. Twist: let the machine answer only after you stop drawing, like a conversation.
 
+### Pavlo Tkachenko
+
+*AR developer and Snap Spectacles lens creator*
+
+AR developer who builds Spectacles lenses, often with Stijn Spanhove, and won a Spectacles Community Challenge with his generative lens Bubbles.
+
+#### BPlane Adventures — Pavlo Tkachenko (2025)
+- Video: https://www.youtube.com/watch?v=f-3du7Fy3kA
+- Interaction: Gaze & Attention, Hands & Body, Play
+- Platform & tech: Headset, Snap Spectacles, Lens Studio
+- Idea: Steer a small plane by turning your head and boost it with your hand as it weaves through the space around you.
+- What it is: A relaxing flow game for Spectacles: you steer a small plane with head movements and use your hands to boost it through the space around you.
+- Technique: Head orientation steers the plane's heading, while a hand gesture triggers a speed boost, both mapped in world space around the user.
+- Try it: Use head orientation (HoloKit or the phone gyroscope) to fly a paper plane through AR rings in the room, opening your palm to speed up. Twist: generate ring positions automatically from the room's planes.
+
+#### Bubbles — Pavlo Tkachenko (2025)
+- Video: https://www.youtube.com/watch?v=TAPU-f4w7xs
+- Interaction: Drawing & Making, Hands & Body
+- Platform & tech: Headset, Snap Spectacles, Snap3D, Lens Studio
+- Idea: Type some words to generate 3D objects, then fill the space around you with them, each sealed in a bubble.
+- What it is: A Spectacles lens where you type a prompt, generate 3D models with Snap3D generative AI, and place several objects around you inside floating bubbles.
+- Technique: A text prompt is sent to a text-to-3D service, and the returned mesh is scaled into a transparent sphere container placed around the user via world tracking.
+- Try it: Generate three small objects with a text-to-3D tool and place each in a transparent bubble in AR, so an object only drops to the ground when its bubble is popped. Twist: have classmates set the prompts for each other's bubbles.
+
+#### A real fly brain loose in the living room — Pavlo Tkachenko (2026)
+- Video: https://x.com/pt_pavlo/status/2098834184999694678
+- Source code: https://github.com/PtPavloTkachenko/fly-brain-spectacles
+- Interaction: Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Spectacles, Lens Studio, connectome simulation, Metal GPU, CLAD
+- Idea: Give a virtual creature a real brain and let it sense your actual room.
+- What it is: Hologram fruit flies wander over a real table, dodge a hand that moves too fast and land on an open palm; every move comes from a simulation of the complete fruit-fly connectome reacting to the room the glasses see.
+- Technique: The MaleCNS connectome (166,700 neurons) runs as a spiking model on a Mac GPU; Spectacles supplies the fly's senses (a virtual retina, ray casts against the room, hand positions and a labelled inventory of nearby objects) and the brain's descending neurons drive the hologram's wings, legs and head.
+- Try it: Build a tiny creature in Lens Studio or WebXR whose behaviour comes only from a few simple sensor-to-motor rules (Braitenberg-vehicle style): it flees a fast-moving hand and approaches a still palm. Twist: give two creatures slightly different wiring and let classmates guess which rule each one follows.
+
+#### VectAR: air hockey against a real robot — Pavlo Tkachenko (2026)
+- Video: https://x.com/pt_pavlo/status/2078831392620765520
+- Source code: https://github.com/PtPavloTkachenko/VectAR-Airhokey
+- Interaction: Tangible Objects, Play, Hands & Body
+- Platform & tech: Headset, Spectacles, Lens Studio, Anki Vector, Python SDK, wire-pod, CLAD
+- Idea: Virtual puck, real goalie: let a physical robot play inside an AR game.
+- What it is: A glowing air-hockey rink appears on a real desk; the player flicks a virtual puck with their hand while Anki's Vector, a real palm-sized desk robot, drives across the table as the goalie.
+- Technique: A server on the Mac drives the stock Vector through its Python SDK (logged in via the community wire-pod token server) and syncs the robot's position with the lens, which runs the puck physics and hand tracking on Spectacles.
+- Try it: Put a cheap robot toy or a remote-control car on a table, track it with an image marker, and build a phone AR game where a virtual ball bounces off the real robot. Twist: let a second player steer the robot from another phone.
+
 ### Random International (Hannes Koch & Florian Ortkrass)
 
 *Art studio*
@@ -15283,50 +15342,6 @@ Studio known for architectural projection mapping, illuminated night walks (Lumi
 - What it is: For Phish's four-night residency at Sphere in Las Vegas, Moment Factory created a different show each night on the venue's wraparound LED interior, with visuals played live alongside the band's improvisation.
 - Technique: Real-time engines drive custom content on Sphere's interior display, with visual operators performing and switching scenes live (engine likely Unreal or Notch).
 - Try it: Build a shared AR concert scene in Unity with Netcode or a WebXR multiplayer template, where one student operates the visuals live from a laptop while others watch through phones. Twist: the operator can only use three knobs, forcing a clear visual language.
-
-### Pavlo Tkachenko
-
-*AR developer and Snap Spectacles lens creator*
-
-AR developer who builds Spectacles lenses, often with Stijn Spanhove, and won a Spectacles Community Challenge with his generative lens Bubbles.
-
-#### BPlane Adventures — Pavlo Tkachenko (2025)
-- Video: https://www.youtube.com/watch?v=f-3du7Fy3kA
-- Interaction: Gaze & Attention, Hands & Body, Play
-- Platform & tech: Headset, Snap Spectacles, Lens Studio
-- Idea: Steer a small plane by turning your head and boost it with your hand as it weaves through the space around you.
-- What it is: A relaxing flow game for Spectacles: you steer a small plane with head movements and use your hands to boost it through the space around you.
-- Technique: Head orientation steers the plane's heading, while a hand gesture triggers a speed boost, both mapped in world space around the user.
-- Try it: Use head orientation (HoloKit or the phone gyroscope) to fly a paper plane through AR rings in the room, opening your palm to speed up. Twist: generate ring positions automatically from the room's planes.
-
-#### Bubbles — Pavlo Tkachenko (2025)
-- Video: https://www.youtube.com/watch?v=TAPU-f4w7xs
-- Interaction: Drawing & Making, Hands & Body
-- Platform & tech: Headset, Snap Spectacles, Snap3D, Lens Studio
-- Idea: Type some words to generate 3D objects, then fill the space around you with them, each sealed in a bubble.
-- What it is: A Spectacles lens where you type a prompt, generate 3D models with Snap3D generative AI, and place several objects around you inside floating bubbles.
-- Technique: A text prompt is sent to a text-to-3D service, and the returned mesh is scaled into a transparent sphere container placed around the user via world tracking.
-- Try it: Generate three small objects with a text-to-3D tool and place each in a transparent bubble in AR, so an object only drops to the ground when its bubble is popped. Twist: have classmates set the prompts for each other's bubbles.
-
-#### A real fly brain loose in the living room — Pavlo Tkachenko (2026)
-- Video: https://x.com/pt_pavlo/status/2098834184999694678
-- Source code: https://github.com/PtPavloTkachenko/fly-brain-spectacles
-- Interaction: Hands & Body, Spatial Mapping
-- Platform & tech: Headset, Spectacles, Lens Studio, connectome simulation, Metal GPU, CLAD
-- Idea: Give a virtual creature a real brain and let it sense your actual room.
-- What it is: Hologram fruit flies wander over a real table, dodge a hand that moves too fast and land on an open palm; every move comes from a simulation of the complete fruit-fly connectome reacting to the room the glasses see.
-- Technique: The MaleCNS connectome (166,700 neurons) runs as a spiking model on a Mac GPU; Spectacles supplies the fly's senses (a virtual retina, ray casts against the room, hand positions and a labelled inventory of nearby objects) and the brain's descending neurons drive the hologram's wings, legs and head.
-- Try it: Build a tiny creature in Lens Studio or WebXR whose behaviour comes only from a few simple sensor-to-motor rules (Braitenberg-vehicle style): it flees a fast-moving hand and approaches a still palm. Twist: give two creatures slightly different wiring and let classmates guess which rule each one follows.
-
-#### VectAR: air hockey against a real robot — Pavlo Tkachenko (2026)
-- Video: https://x.com/pt_pavlo/status/2078831392620765520
-- Source code: https://github.com/PtPavloTkachenko/VectAR-Airhokey
-- Interaction: Tangible Objects, Play, Hands & Body
-- Platform & tech: Headset, Spectacles, Lens Studio, Anki Vector, Python SDK, wire-pod, CLAD
-- Idea: Virtual puck, real goalie: let a physical robot play inside an AR game.
-- What it is: A glowing air-hockey rink appears on a real desk; the player flicks a virtual puck with their hand while Anki's Vector, a real palm-sized desk robot, drives across the table as the goalie.
-- Technique: A server on the Mac drives the stock Vector through its Python SDK (logged in via the community wire-pod token server) and syncs the robot's position with the lens, which runs the puck physics and hand tracking on Spectacles.
-- Try it: Put a cheap robot toy or a remote-control car on a table, track it with an image marker, and build a phone AR game where a virtual ball bounces off the real robot. Twist: let a second player steer the robot from another phone.
 
 ### Schnelle Bunte Bilder (with kling klang klong)
 
@@ -31120,6 +31135,22 @@ Did his PhD in Jun Rekimoto's lab at the University of Tokyo, where he built dro
 - Technique: An RGB-D camera (Kinect) mounted at the side of the display captures the writer; the depth image is reprojected into a 3D scene rendered for the viewer, with modes such as a tilted board, a mirror and a stretched pointing arm.
 - Try it: Build a shared sketch canvas between two laptops in which each person's webcam silhouette is overlaid at the side where they stand, so partners see where the other is pointing. Twist: mirror the partner so it feels like writing on two sides of a glass window.
 
+### Krunal Gediya
+
+*AR developer and creative technologist (All Things Krazyy)*
+
+Mumbai-based Lens Studio developer who builds games, utilities and hardware hacks for Snapchat and Spectacles, from Color Rush and AirTouch to Remote ARsistance and the LED-dress performance Lucid Weave.
+
+#### Lucid Weave — Krunal Gediya (2026)
+- Video: https://www.youtube.com/watch?v=D1VhmXWUNAc
+- Source code: https://github.com/kgediya/lucid-weave-spectacles-esp32s3
+- Interaction: Hands & Body, Voice & Sound, Performance
+- Platform & tech: Headset, Wearable, Snap Spectacles, Lens Studio, ESP32-S3, ARGB LEDs, Supabase
+- Idea: Music you paint in the air should also be worn on the body that made it.
+- What it is: A performer sculpts melodies in the air with hand gestures; each phrase appears as a volumetric light trail in the glasses and, at the same moment, pulses across a custom LED dress the performer is wearing. Built at MIT Reality Hack 2026 by Krunal Gediya, Abraham Pacheco, Meghna S and Aishah G, it won Best Hardware there and later an open-source prize in Spectacles Community Challenge #9.
+- Technique: Spectacles hand tracking maps gesture position to the pitch and timbre of a synthesiser, while note events are relayed with low latency to an ESP32-S3 that drives addressable RGB LEDs sewn into the dress.
+- Try it: Map hand height to pitch in a WebXR or phone hand-tracking sketch and send each note over WebSocket to a microcontroller with an LED strip sewn onto a sleeve. Twist: let a second person's gestures light up the first person's garment.
+
 ### Laterna Magika (Alfréd Radok & Josef Svoboda)
 
 *Multimedia theatre (film projection combined with live performers)*
@@ -33303,6 +33334,36 @@ Daniel Oquelis built Fashion Glass for the Meta VR Start Developer Competition 2
 - Technique: Passthrough Camera Access captures the mirror region of the headset's view, Decart's real-time video model restyles that image with the chosen garment, and the result is likely drawn back over the mirror's outline; garments are picked from the rail with hand tracking.
 - Try it: Mark the four corners of a real mirror in phone AR or on a Quest, crop that region from the camera image, and run it through any image filter or style model before drawing it back inside the frame. Twist: change only the reflection's surroundings instead of the person, so the mirror shows you standing in another place.
 
+### Danny Marree
+
+*AR creator and developer*
+
+Danny Marree built Daydream for Snap SPECS with Julian Miceo Plak, Maksim Kuzlin, Baruch Geuze and Joshua Silva Maniche. It won Most Impossible at SPECS Hack Brussels 2026.
+
+#### Daydream — Danny Marree (2026)
+- Video: https://www.youtube.com/watch?v=NHcxXGeHKZY
+- Interaction: Location & City, Hands & Body, Drawing & Making
+- Platform & tech: Wearable, Snap SPECS, Lens Studio, VPS
+- Idea: Edit the small world and the big one follows, with your own giant hand as the proof.
+- What it is: Standing on a Brussels street in Snap SPECS, you see a photorealistic miniature of the same street at your feet or on your wrist. Place a word, a drawing or an AI-generated object on the miniature, and a hand from the sky sets it down at full size among the real buildings. It won Most Impossible at SPECS Hack Brussels 2026.
+- Technique: A custom visual positioning system locates the wearer in a 3D city map; the same map is drawn as a miniature, and one transform links the two so that hands and objects placed in the model reappear at street scale.
+- Try it: Build a paper or 3D-scanned model of your classroom, track a marker on it with a phone, and show the same object at full size in the real room. Twist: show the giant hand too, and let someone else stand under it.
+
+### Developer Marcus
+
+*Electrical engineer and programmer*
+
+Developer Marcus is an electrical engineer in Hong Kong who shares work in Unity, programming and hardware design, and is developing desk-companion characters.
+
+#### This Is How I Want AI to Interrupt Me — Developer Marcus (2026)
+- Video: https://www.youtube.com/watch?v=px80BklMa60
+- Interaction: Gaze & Attention, Voice & Sound
+- Platform & tech: Wearable, XREAL AURA
+- Idea: A notification can have manners: first presence, then a glance, then words.
+- What it is: Through XREAL AURA glasses, an animated character sits beside the developer's real desk. It stands up when the wearer stands and sits when they sit, looks at them, and pauses for a moment before their eyes meet and it speaks.
+- Technique: The glasses' head pose likely tells the character whether the wearer is sitting or standing and where to look; the character is anchored beside the desk and its speech is timed to eye contact.
+- Try it: Act out five ways a person could interrupt someone at work, from a cough to standing in the doorway, and turn the best one into a phone AR character that reacts to camera height. Twist: design how it should leave again.
+
 ### Dino Ignacio
 
 *Developer of Duo-Gram for iPhone Duo*
@@ -33362,6 +33423,22 @@ French illustrator who has drawn a single endless black-and-white picture, The I
 - What it is: A monumental black-and-white fresco of Elly Oldman's endless drawing covers a wall and a floor puzzle; visitors point tablets at it and the characters of her ecological fable start moving.
 - Technique: Sections of the printed drawing serve as image targets for a tablet AR app (AR by Artefacto) that overlays frame-by-frame animations by &Friends in the same line style.
 - Try it: Draw one long collaborative black-and-white strip on paper, then pick five details and make each one move in AR with Artivive or Lens Studio image markers. Twist: hide one animation that only appears when two tablets look at it together.
+
+### ElstonWorks (Luke Elston)
+
+*Maker of mixed reality, electronics and VR experiments*
+
+Luke runs ElstonWorks, a workshop channel for hands-on electronics, 3D-printed builds and mixed reality, with projects such as turning a real farm into a VR world and floating piano notes over real keys.
+
+#### Parallax — ElstonWorks (Luke Elston) (2026)
+- Video: https://www.youtube.com/watch?v=8YAy7DolqBY
+- Source code: https://github.com/Lukeelston/parallax
+- Interaction: Hands & Body, Portals & Worlds, Perception & Effects
+- Platform & tech: Desktop, Web, MediaPipe, Three.js
+- Idea: If the picture obeys your eye and your hand, the glass between you stops counting.
+- What it is: A webcam turns an ordinary monitor into a window. Lean to one side and you can see a gold ball hidden behind a wall; reach out, close your fist, and you can carry the ball out from behind it and still see it when you sit back. It runs in desktop Chrome and the code is open.
+- Technique: MediaPipe finds the eyes and hands in the webcam image; Three.js redraws the scene with an off-axis projection computed from the eye position, so the screen edges behave like a window frame.
+- Try it: Open the head-tracking example, replace the scene with a room of your own, and hide one thing that can only be seen by leaning. Twist: make the hidden thing move away from the viewer's gaze.
 
 ### Enrico Rukzio — Ulm University HCI (Pascal Jansen)
 
@@ -33545,6 +33622,37 @@ Brazilian graphic designer based in London whose London College of Communication
 - What it is: Animated words in more than 40 languages appear as AR typographic installations in real London spaces, morphing from one writing system into another.
 - Technique: Words with similar stroke counts in Google Noto fonts are paired, stroke-animated and morphed on a timeline, then anchored in place as AR scenes.
 - Try it: Collect the word 'hello' in the first languages of your classmates and animate a morph between two scripts, then place it in AR where that classmate usually sits. Twist: the word only appears when someone standing there speaks.
+
+### Firechant (Dream Awake Labs)
+
+*Creative technologist*
+
+Firechant is a creative technologist with a background in mixed reality, game development, graphics engineering, AI engineering and music production, who shares work in public on YouTube and publishes code as Dream Awake Labs.
+
+#### 10 XR Hand Interactions — Firechant (Dream Awake Labs) (2026)
+- Video: https://www.youtube.com/watch?v=BfDtdp_A694
+- Source code: https://github.com/DreamAwakeLabs/WebXR-HandInteractionsDemo
+- Interaction: Hands & Body, Play
+- Platform & tech: Headset, Web, WebXR, Three.js, Rapier
+- Idea: Sketch the gesture as a film first, then find out what the tracker can really see.
+- What it is: Ten small mixed reality demos, one gesture each, that open in a headset browser: squeeze a fist to charge a blast, pull a slingshot between two hands, pack a snowball between your palms, conduct an army, flick a puck on your desk, walk two fingers like a puppet, or clap for a shockwave. Each began as an AI-generated concept clip and was then built for real, with the code open.
+- Technique: Each gesture is a set of thresholds on the 25 hand joints that WebXR reports, such as finger curl, fingertip distance and speed; Three.js draws the scene and the Rapier engine handles the physics.
+- Try it: Pick one everyday hand movement, film it, and write the joint rule that detects it using the open demo code; test it on three classmates. Twist: list the false positives and turn the funniest one into a feature.
+
+### Flat Pixel
+
+*Augmented reality game studio*
+
+Flat Pixel is an augmented reality game studio in Paris that has worked on phones, Spectacles and SPECS. By a Thread, credited to Adrien Mgm, Candice Branchereau, Marcin Polakowski, Angéline Guignard and Morgane Tison, won Hands On at SPECS Hack Brussels 2026.
+
+#### By a Thread — Flat Pixel (2026)
+- Video: https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4
+- Interaction: Tangible Objects, Hands & Body, Play
+- Platform & tech: Wearable, Snap SPECS, Lens Studio
+- Idea: Magritte's wrong caption becomes a game: the distance between a thing and its name is a thread you can pull.
+- What it is: Pinch a real apple through Snap SPECS and the lens tells you: this is a cup. Pull, and a thread of light comes out of the apple, strung with words related to the wrong name; choose one, pull again, and work your way from CUP through juice and fruit back to APPLE in as few steps as you can. Made by the Paris studio Flat Pixel, it won Hands On at SPECS Hack Brussels 2026.
+- Technique: AI object recognition names the item and depth sensing anchors the thread to it; the length of the pinch-and-pull picks a word along the line, and each choice opens the next set of related words.
+- Try it: Put five objects on a table, give each a wrong name, and write the shortest chain of associations back to the right one on paper strips; then link the strips with string. Twist: play it in two languages and compare the chains.
 
 ### Frank & Lillian Gilbreth
 
@@ -34283,22 +34391,6 @@ New media artist and XR developer whose work covers altered reality, moving imag
 - Technique: Specs hand tracking detects pinches to anchor the two ends of each string in world space and a pluck to set it vibrating; string length likely sets the pitch, and a circle traced on a surface becomes a looping drum pad.
 - Try it: Build an AR instrument in which two taps in space stretch a string whose pitch depends on its length, and a pluck (hand tracking or a screen swipe) plays it with a visible ripple. Tune a room into a chord. Twist: tie one end to something that moves, such as a door or a classmate's hand, so that the note bends as it moves.
 
-### Krunal Gediya
-
-*AR developer and creative technologist (All Things Krazyy)*
-
-Mumbai-based Lens Studio developer who builds games, utilities and hardware hacks for Snapchat and Spectacles, from Color Rush and AirTouch to Remote ARsistance and the LED-dress performance Lucid Weave.
-
-#### Lucid Weave — Krunal Gediya (2026)
-- Video: https://www.youtube.com/watch?v=D1VhmXWUNAc
-- Source code: https://github.com/kgediya/lucid-weave-spectacles-esp32s3
-- Interaction: Hands & Body, Voice & Sound, Performance
-- Platform & tech: Headset, Wearable, Snap Spectacles, Lens Studio, ESP32-S3, ARGB LEDs, Supabase
-- Idea: Music you paint in the air should also be worn on the body that made it.
-- What it is: A performer sculpts melodies in the air with hand gestures; each phrase appears as a volumetric light trail in the glasses and, at the same moment, pulses across a custom LED dress the performer is wearing. Built at MIT Reality Hack 2026 by Krunal Gediya, Abraham Pacheco, Meghna S and Aishah G, it won Best Hardware there and later an open-source prize in Spectacles Community Challenge #9.
-- Technique: Spectacles hand tracking maps gesture position to the pitch and timbre of a synthesiser, while note events are relayed with low latency to an ESP32-S3 that drives addressable RGB LEDs sewn into the dress.
-- Try it: Map hand height to pitch in a WebXR or phone hand-tracking sketch and send each note over WebSocket to a microcontroller with an LED strip sewn onto a sleeve. Twist: let a second person's gestures light up the first person's garment.
-
 ### Kshitij Kumar Parashar (with Brian Chung, Liza Karimova & Timera)
 
 *XR developer; Specs in the City NYC 2025 team Spectacular Suspects*
@@ -34966,6 +35058,36 @@ Japanese artist known for glitchy live-coded visuals in Hydra and long-running i
 - Technique: Hydra, a browser-based video synth, takes the webcam as a source and chains feedback, displacement and colour functions typed live by the coder.
 - Try it: Open Hydra in a browser, use the webcam as source and take turns: one student dances for thirty seconds, the other changes one line of code. Twist: the dancer calls out words the coder must translate into effects.
 
+### Nate McAnally
+
+*AR developer; member of the Ombromanie team*
+
+Nate McAnally made Ombromanie (Lend a Hand) for Snap SPECS with Taru Muhonen, Oded Sharon, Sasha Menscikova and Jon Hibbins. It took second place and the People's Choice award at SPECS Hack Brussels 2026.
+
+#### Ombromanie (Lend a Hand) — Nate McAnally (2026)
+- Video: https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4
+- Interaction: Hands & Body, Play, Spatial Mapping
+- Platform & tech: Wearable, Snap SPECS, Lens Studio
+- Idea: A display that cannot draw black can still show a shadow, if you light everything around it.
+- What it is: A pop-up storybook opens on your table and throws its scene onto the wall as a shadow play. Hold your hand over the book and its shadow joins the scene: laid flat it becomes the missing bridge for a small bus, and in other chapters it reaches into the forest, the park and the city. The team built it for Snap SPECS at SPECS Hack Brussels 2026, where it came second and won the People's Choice.
+- Technique: Hand tracking drives a virtual light that casts the hand's silhouette onto a lit panel on the wall; on an additive display the shadow is simply the part left unlit, and the silhouette acts as a physical surface in each puzzle.
+- Try it: Build a one-scene shadow puzzle: use MediaPipe hand landmarks to draw your hand as a black silhouette on a bright projected backdrop, and let a small ball roll across it. Twist: solve it with two people's hands at once.
+
+### Nazeli Sayra Kurtoglu
+
+*Product designer*
+
+Nazeli Sayra Kurtoglu is a product designer in New York who designs and builds smart-glasses projects, including Wander for Meta Ray-Ban Display and FlowSight for Snap SPECS.
+
+#### Wander — Nazeli Sayra Kurtoglu (2026)
+- Video: https://www.youtube.com/watch?v=LYfUihDolRQ
+- Interaction: Location & City, Information & UI
+- Platform & tech: Wearable, Meta Ray-Ban Display, Meta UI Toolkit, Google Maps Platform
+- Idea: Navigation gets you there; the unplanned stop is what makes it a walk.
+- What it is: A city walking app for Meta Ray-Ban Display, shown on one walk through Manhattan from Herald Square to The Shed. You pick places on a map or ask for them, and the glasses guide you; when you pass a landmark you had not planned for, its story comes to you. At the end the route and the stories become a card to share.
+- Technique: The phone's position is matched with Google Maps Platform places and Wikipedia articles, and short cards built with the Meta UI Toolkit appear on the glasses when the walker comes near.
+- Try it: Walk one kilometre and write a story of at most twelve words for five places you did not plan to notice; trigger them by GPS in a simple web page with audio. Twist: let the app stay silent if you walk too fast.
+
 ### Nebulytic
 
 *One-person studio in Helsinki making mixed reality apps and WebXR experiments for Meta Quest*
@@ -35025,6 +35147,21 @@ Creative coder and openFrameworks contributor who has worked with Design I/O on 
 - What it is: Visitors move in front of two displays: on one their body grows toxic blue algae on a virtual water surface, on the other an invasive python wraps around their silhouette, while a large projection shows an anhinga flying between them.
 - Technique: Depth sensors track visitors' bodies without wearables, and openFrameworks (likely) simulates algae growth and a python rig that follows the silhouette.
 - Try it: Use webcam body segmentation to make your silhouette leave a spreading 'pollution' trail on a projected pond, and a clean-up creature that follows others. Twist: the pond only recovers when everyone stands still.
+
+### Nick Kazakov
+
+*XR creator; member of the Monsieur Chapeau team*
+
+Nick Kazakov made Monsieur Chapeau for Snap SPECS with Sever Gal and Manuel Nikolov. It won Most Grounded at SPECS Hack Brussels 2026.
+
+#### Monsieur Chapeau — Nick Kazakov (2026)
+- Video: https://blog.lenslist.co/wp-content/uploads/2026/12/Monsieur-Chapeau.mp4
+- Interaction: Portals & Worlds, Hands & Body, Play
+- Platform & tech: Wearable, Snap SPECS, Lens Studio
+- Idea: A tutorial disappears when a character needs exactly the gesture you have to learn.
+- What it is: A talking bowler hat has fallen out of Magritte's The Son of Man and into your room, and it needs help getting back. Through Snap SPECS you point at the floor and pinch to open portals that bring up a gramophone or a firework, then return the hat and the green apple to the painting hanging on a chain. Each step quietly teaches one of the glasses' gestures. It won Most Grounded at SPECS Hack Brussels 2026.
+- Technique: Hand tracking and room understanding place portals on the real floor where the player pinches; scripted voice lines, spatial audio and one new gesture per scene carry both the story and the instruction.
+- Try it: List the three gestures an AR app needs, then write a one-minute story in which a character asks for each of them for its own reasons; act it out with paper props. Twist: test it on someone and ask afterwards what they learned.
 
 ### Nick Ross
 
@@ -35223,6 +35360,21 @@ Felix Gaedtke and Gayatri Parameswaran make immersive documentaries with communi
 - What it is: A mixed reality installation about rising seas in the Solomon Islands: visitors handle water and real artifacts in the room while headsets bring in 360° video, Gaussian splats and 3D animation of Martha, Francis and Lawrence, who are protecting their homes before planned relocation. You 'inhabit their world' and then return to the room you started in.
 - Technique: Passthrough mixed reality layers 360° video, Gaussian-splat scans of island sites and 3D animation over a physical set with water and tracked props.
 - Try it: Scan a real place as a Gaussian splat (Polycam or Luma), then build a passthrough MR scene where touching a bowl of real water makes the virtual water level in the room rise. Twist: the water only recedes when two visitors hold an object together.
+
+### OVVO Studio (Shandor Chury)
+
+*Multimedia experience design studio*
+
+OVVO Studio is a creative technology studio in the Paris area that makes interactive installations, video mapping and immersive experiences, often in TouchDesigner. Shandor Chury is credited as its visual artist and interaction designer on La Mécanique Ondulatoire.
+
+#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
+- Video: https://www.youtube.com/watch?v=TjUKNgCQLL4
+- Interaction: Projection, Hands & Body, Shared & Social
+- Platform & tech: Projection, TouchDesigner, Ouster LiDAR
+- Idea: A few steps on the pavement answered by a whole building: scale is the interaction.
+- What it is: An interactive projection on the Wilder building in Montréal, shown in September and October 2023 for the 20th anniversary of the Quartier des Spectacles Partnership. People who step into a marked zone on the square attract or create shapes that spread across the monumental façade. Produced by Isotone, with visuals and interaction by OVVO Studio.
+- Technique: Two Ouster LiDAR sensors follow people in the capture zone, and TouchDesigner turns their positions into generative visuals and sound for six 40,000-lumen projectors.
+- Try it: Track people from above with one webcam, and project ripples from each position onto the largest wall you can find. Twist: let two people's ripples meet and make something neither could make alone.
 
 ### Onat Hekimoglu & Tobias Kreter
 
@@ -35569,6 +35721,21 @@ Rocketman Studios is an independent creative studio that makes hands-on VR and m
 - Technique: Hand tracking on the Quest drives pinch, catch, block and flick interactions with the small climbers; in the mixed reality mode Meta's MR Utility Kit places the canyon on the real floor or table found in the room scan.
 - Try it: Make a small AR scene in which three tiny characters climb a wall or a stack of books, and let a tracked hand interact with them in two ways: pinch to pick one up and an open palm to shelter them from a falling object. Twist: give the characters opinions, so that those you failed to catch sit on the sideline and comment on your next attempts.
 
+### Roland Smeenk
+
+*Freelance developer of augmented, virtual and mixed reality*
+
+Roland Smeenk is a freelance AR, VR and MR developer in the Netherlands. Ceramic Compass, made with Liam O'Neill, Harry Foley, Julia Halasy and Sofya Rakitina, won Most Convincing at SPECS Hack Brussels 2026.
+
+#### Ceramic Compass — Roland Smeenk (2026)
+- Video: https://www.youtube.com/watch?v=qk01GhwsHj8
+- Interaction: Tangible Objects, Drawing & Making, Portals & Worlds
+- Platform & tech: Wearable, Snap SPECS, Lens Studio, Snap Cloud
+- Idea: Separate shape from surface, and the whole city becomes a palette.
+- What it is: A Snap SPECS lens for remixing what is around you. You scan an object, collect textures from the street or the table, and combine them: a horse-shaped pot comes back in a golden, seeded crust, and a person in a pose becomes a patterned statue. A physical compass that vibrates in the hand then leads you to the portal where your pieces are on show.
+- Technique: A few photos taken from the glasses are sent to a cloud service that returns a 3D model; a texture captured elsewhere is applied to that model, and a hand-held compass with haptics gives direction without using the display.
+- Try it: Scan a small object with a phone app, photograph five surfaces on a ten-minute walk, and swap them onto the model in Blender or a web viewer. Twist: classmates must find the real surface each piece came from.
+
 ### Rune Skovbo Johansen
 
 *Indie game developer and procedural-generation researcher*
@@ -35584,6 +35751,21 @@ Indie developer behind The Cluster and LayerProcGen who invented Surface-Stable 
 - What it is: A 3D scene is rendered only with black-and-white dots that stick to the surfaces as the camera moves, while the dots keep the same size on screen through fractal subdivision.
 - Technique: A 3D dither texture of Bayer-like dot layers is sampled in surface UV space, and the shader picks the fractal level from UV derivatives so dots subdivide smoothly as surfaces get closer or farther.
 - Try it: Apply the dither shader to virtual objects in an AR Foundation scene and to the LiDAR room mesh, so the whole space turns into a stable one-bit engraving as you walk. Twist: map dot density to sound volume.
+
+### Ruya Baraz
+
+*AR designer*
+
+Ruya Baraz is an AR designer who publishes an AR design showreel and portfolio on YouTube. With Pavlo Tkachenko, Stijn Spanhove, Krunal MB Gediya and Meghna S., Baraz made Spectopatronum, which won first place at the first SPECS Hack in Brussels in December 2026.
+
+#### Spectopatronum — Ruya Baraz, Pavlo Tkachenko, Stijn Spanhove, Krunal Gediya (2026)
+- Video: https://www.youtube.com/watch?v=LiH1N-2NbRo
+- Interaction: Spatial Mapping, Hands & Body, Play
+- Platform & tech: Wearable, Snap SPECS, Lens Studio
+- Idea: Your shadow and the lamps in the room are already there; AR only has to give them roles.
+- What it is: A Snap SPECS lens in which your own shadow is the enemy. Glowing eyes open inside the shadow you cast on the wall; you pinch light from the real lamps around you, pull it into an orb and send it at the shadow figures until they dissolve. It won first place at SPECS Hack Brussels 2026.
+- Technique: The lens detects real light sources and follows the wearer's cast shadow through the glasses' cameras, then ties hand gestures to both; the eyes and orbs are likely anchored to those detected positions each frame.
+- Try it: Stand between a lamp and a wall, segment your shadow from a webcam image with a brightness threshold, and project or overlay a pair of eyes on its head. Twist: let the eyes blink only when you stand perfectly still.
 
 ### Ryan Hickman
 
@@ -35764,6 +35946,21 @@ Icelandic band that spent five years with Magic Leap Studios building Tónandi, 
 - What it is: An interactive Magic Leap soundscape in which glowing sound creatures spread across your real room; touching, gathering and waving at them with your hands layers and shapes Sigur Rós's music.
 - Technique: Room-anchored creature agents each carry a music stem or sample, and hand-tracking contact or proximity triggers, layers and modulates those audio sources.
 - Try it: Scatter five glowing AR creatures around a room, each tied to a music stem that fades in as you approach. Twist: when they are gathered together, the stems combine into a complete piece.
+
+### Simon Leon
+
+*Creative director, designer and videographer*
+
+Simon Leon is a creative director, designer, marketer and videographer who also builds lenses for Snap SPECS, among them ShotScout, a tool for planning film shots on location. Beyond the Meal, made with Natasha Gubernov, Tejas Shroff, Danny Pimentel and Steven Kaplan, took third place at SPECS Hack Brussels 2026.
+
+#### Beyond the Meal — Simon Leon (2026)
+- Video: https://blog.lenslist.co/wp-content/uploads/2026/12/Beyond-the-Meal.mp4
+- Interaction: Shared & Social, Hands & Body, Tangible Objects
+- Platform & tech: Wearable, Snap SPECS, Lens Studio
+- Idea: Sharing an illusion makes it stronger: the person across the table sees your hand change too.
+- What it is: Two people in Snap SPECS sit at one real table, and the meal turns surreal in front of both. The apple on the plate can be poked, pinched and unwound into ribbons until it is another fruit; a tree grows out of the tabletop and flowers; and the diners watch their own hands turn into carved wood wrapped in vines. Inspired by René Magritte, it came third at SPECS Hack Brussels 2026.
+- Technique: AI food recognition finds the real items on the table, hand tracking maps new materials onto the diners' hands, and a shared coordinate space keeps both headsets showing the same objects in the same places.
+- Try it: Set a table for two and write a three-course meal in which one real object per course changes into something else; prototype one change with an image-tracked plate on a phone. Twist: each diner sees a different change and has to describe it to the other.
 
 ### Simular
 
@@ -36163,6 +36360,21 @@ Programmer who built SdfManipulator, an interactive Unity editor for raymarched 
 - What it is: In the Unity editor, smooth SDF shapes are dragged, blended and carved with gizmos while the raymarched result updates live.
 - Technique: A tree of SDF primitives and operators with editor controllers is compiled into an HLSL raymarching shader through a generated ShaderLab/HLSL syntax-tree API, so each gizmo edit rewrites or re-parameterises the shader.
 - Try it: Export a scene built with SdfManipulator as a raymarched cube and place it on a table with AR Foundation, then let two fingers control the blend radius between shapes. Twist: drive one primitive with the user's hand position.
+
+### Torin Hopkins
+
+*Researcher in music and mixed reality*
+
+Torin Hopkins is the first author of CrowdForge, a concert system built with Shih-Yu Ma, Zander Trafton-Hancock, Ellen Yi-Luen Do and Luca Turchet; the project video carries the marks of the ATLAS Institute and the University of Trento.
+
+#### CrowdForge — Torin Hopkins (2026)
+- Video: https://www.youtube.com/watch?v=en3Mxo6i3FQ
+- Interaction: Performance, Shared & Social, Voice & Sound
+- Platform & tech: Headset, Projection, Phone, Meta Quest 3, Unity, Ableton Live, Llama 3.2
+- Idea: People feel they are steering a show when they can see what their vote did.
+- What it is: A live concert whose audience votes on what happens next. About every seven minutes, people in the room use their phones to choose the genre, tempo and instruments of AI-generated music, or the dancers, virtual players and setting of a projected mixed reality stage; a guitarist and a DJ then have to play along with the result. A study with 19 audience members found that being able to see their effect mattered most to feeling in control.
+- Technique: Phone votes are combined on a server and sent both to a language model fine-tuned to write multitrack MIDI, played through Ableton Live, and to a Unity scene shown from a Quest 3 wearer's point of view on a projector.
+- Try it: Run a five-minute performance in which the class votes by phone on one sound and one visual setting each minute, and show the tally on the wall. Twist: hide the tally for half of the show and ask when people felt in control.
 
 ### Tung-Yen Chou (Very Theatre)
 
@@ -36649,3 +36861,19 @@ xr masiso publishes step-by-step Quest mixed-reality tutorials.
 - What it is: A step-by-step tutorial that reads the Quest 3 passthrough cameras in Unity, then uses them for object detection and for Stable Diffusion generations based on what the headset sees.
 - Technique: A WebCamTexture from the passthrough camera is sent to a Stable Diffusion image-to-image endpoint, and the output is displayed on a panel in the room.
 - Try it: Follow a camera-access tutorial for any AR device, send one frame to an image-to-image API, and hang the result as a framed picture on your real wall. Twist: the picture updates only when someone new enters the room.
+
+### Özgür (yessGlory17)
+
+*Full-stack developer*
+
+Özgür is a full-stack developer in Türkiye who builds open-source projects as yessGlory17 and posts them on the YouTube channel Glory X Game.
+
+#### android-vision — Özgür (yessGlory17) (2026)
+- Video: https://www.youtube.com/watch?v=mBghWoLfuqE
+- Source code: https://github.com/yessGlory17/android-vision
+- Interaction: Hands & Body, Information & UI, Spatial Mapping
+- Platform & tech: Phone, Headset, ARCore, MediaPipe, OpenGL ES, Shizuku
+- Idea: The apps you already have are enough content for a headset; only the windows need inventing.
+- What it is: An Android phone in a cardboard viewer becomes a small spatial computer. The real apps on the phone open as windows floating in your room; pinch to click, drag to move them, push them away or pull them closer, and turn your palm up for a wrist menu that can fade the room into a lake. The phone's own camera does all the tracking, and the code is open.
+- Technique: ARCore supplies six-degree head tracking and planes, MediaPipe reads hands from the same camera, and Shizuku runs each app on a virtual display whose picture is mapped to a 3D window and whose touches come from the pinch.
+- Try it: Put a phone in a cardboard viewer and place three paper app windows around your desk at different distances; use them for ten minutes and note where each one ends up. Twist: design the one window that should follow you out of the room.

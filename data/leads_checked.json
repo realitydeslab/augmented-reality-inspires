@@ -928,6 +928,22 @@
   "batch": "latest-2026-12d"
  },
  {
+  "name": "Ruya Baraz — Spectopatronum (SPECS Hack Brussels '26, 1st place)",
+  "why": "Winner of the first SPECS Hack in Brussels (December 2026). The team's own 45-second video (https://www.youtube.com/watch?v=LiH1N-2NbRo) has no description and Devpost could not be read, so what the lens does is not verified. The other winners, Ombromanie (2nd place and People's Choice) and Beyond the Meal (3rd place), had no video that a YouTube search could find. Add once the project descriptions can be read.",
+  "link": "https://www.youtube.com/watch?v=LiH1N-2NbRo",
+  "found_via": "kris-pilcher",
+  "status": "covered",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Nazeli Sayra Kurtoglu — RetroSPECS and FlowSight",
+  "why": "Two more glasses projects: an AI tour guide from the Stanford XR Hackathon 2026 (xYDoSwjCl8c) and a factory dashboard for Snap SPECS (dFwQzenxFfQ). Not checked for on-device footage.",
+  "link": "https://www.youtube.com/watch?v=xYDoSwjCl8c",
+  "found_via": "nazeli-sayra-kurtoglu",
+  "status": "covered",
+  "batch": "latest-2026-12f"
+ },
+ {
   "name": "Clay Weishaar (@wabisabi / Fake Artists)",
   "why": "Influential Spark AR / Lens creator and founder of Fake Artists studio; works live mostly on Instagram, no verified video found this round.",
   "link": "https://www.youtube.com/watch?v=UPQSdOEIH6c",
@@ -1108,6 +1124,14 @@
   "why": "AI-coded Specs Lenses with strong single ideas: a ring showing where a sound comes from (2AH9xMOYwoA), salsa footprints lighting on the floor on the count (n4pGnXYn0ys), a countdown ring on the pan rim for rolling tamagoyaki (K7lrDOghO_E), taking a copy of an everyday object apart (APZkHGdODLE), a Tang-dynasty gimbal incense ball you roll and dismantle (1XNjROSSUHc). All are Lens Studio preview recordings that have not run on glasses; revisit after the hackathon results.",
   "link": "https://www.youtube.com/watch?v=2AH9xMOYwoA",
   "found_via": "snap-inc",
+  "status": "covered",
+  "batch": "platforms-2026-11b"
+ },
+ {
+  "name": "Firechant — Puttscape",
+  "why": "Multiplayer mini golf for XREAL AURA (Android XR) with hand-tracked putting, a course generated from your room and a venue mode run from a Pixel Fold. The 8-minute devlog (Twiu_hiEY4U) mixes talking head and AI-generated cutscenes; look for a short see-through gameplay clip before adding.",
+  "link": "https://www.youtube.com/watch?v=Twiu_hiEY4U",
+  "found_via": "seed",
   "status": "covered",
   "batch": "platforms-2026-11b"
  },

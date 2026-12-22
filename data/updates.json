@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-22",
+   "title_en": "22 December update",
+   "title_zh": "12 月 22 日更新",
+   "note_en": "Seven winners of the first SPECS Hack in Brussels, from Spectopatronum, where you fight your own shadow with light from the real lamps, to Ombromanie, where your hand's shadow becomes a bridge, and By a Thread, where you pull an apple back to its name. Also Ian Curtis' stretchy finger painting on a street pole; CrowdForge, a concert steered by its audience; three open-source projects (ten WebXR hand gestures, a webcam window and a cardboard spatial computer); and a desk companion that knows how to interrupt.",
+   "note_zh": "布鲁塞尔首届 SPECS Hack 的七件获奖作品：在 Spectopatronum 里，你用真实灯具的光对付自己的影子；在 Ombromanie 里，手的影子变成一座桥；在 By a Thread 里，你一路把苹果拉回它的名字。还有 Ian Curtis 在街边电线杆上拉出长丝的手指画，由观众引导的演出 CrowdForge，三个开源项目（十个 WebXR 手势、一扇摄像头窗户、一台纸板空间计算机），以及一个懂得怎样打断你的书桌伙伴。",
+   "batches": [
+    "latest-2026-12f"
+   ]
+  },
+  {
    "date": "2026-12-20",
    "title_en": "20 December update",
    "title_zh": "12 月 20 日更新",

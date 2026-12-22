@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-20 · 823 位创作者 · 3186 件作品
+https://augmented.reality.design · 2026-12-22 · 837 位创作者 · 3201 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -366,6 +366,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 你的影子或镜像开始有了自己的行为。
 
+- **Ombromanie (Lend a Hand)** — Nate McAnally (2026): 伸出手，手的影子就成了桥。 https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4
 - **AR Sundial** — Max van Leeuwen (2025): 一个被真实太阳照亮的虚拟日晷，投下的影子报出真实的时间。 https://x.com/maksvanleeuwen/status/1953056369818439790
 - **Shadows of Reality** — David Lindlbauer (2025): 你私人的虚拟窗口在地板上投下真实的影子，让身边的人知道别从中间走过。 https://www.youtube.com/watch?v=eipjYqtDhrk
 - **Chameleon** — Universal Everything (Matt Pyke) (2024): 街头的数字生物像变色龙一样，模仿路人的动作和样子。 https://www.youtube.com/watch?v=EkGLZ_Ck_-w
@@ -580,6 +581,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 直接在空中画画或写字，笔迹本身就是想法。
 
+- **Finger Painting in 3D** — Ian Curtis (2026): 颜料粘在电线杆上，手指一拉，就在空气里拉出长丝。 https://www.youtube.com/watch?v=f67Ngmia2Us
 - **I/O Brush re-creation (Genuary)** — Torin Blankensmith (2025): 把手伸进现实里蘸一下颜色和质感，再拿它来作画。 https://x.com/blankensmithing/status/1875375318946795571
 - **Poem World (Snap Spectacles)** — Zach Lieberman, Shantell Martin (2021): 一首诗被摆放在空间里，读诗就变成了在诗中行走。 https://x.com/zachlieberman/status/1408879174429949953
 - **Weird Type skate trails** — Zach Lieberman, Molmol Kuo (2020): 滑板身后拖出一串文字，一次滑行就成了空中的一句话。 https://x.com/zachlieberman/status/1271947807709069317
@@ -1044,6 +1046,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 
 - **AI Building Blocks: object detection in mixed reality** — Dilmer Valecillos (2026): 即插即用的模块，让头显说出它看到了什么。 https://www.youtube.com/watch?v=QIa6frPMcSQ
 - **AI designs LEGO from your pile** — Stijn Spanhove (2026): AI 读懂你手头已有的东西，把你自己那堆乱七八糟的积木变成就地高亮的分步说明。 https://www.youtube.com/watch?v=yfUh9xc58JI
+- **By a Thread** — Flat Pixel (2026): Magritte 的错误标签变成了游戏：东西和名字之间的距离，是一根可以拉的线。 https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4
 - **Carveout: object understanding inside Gaussian splats** — Hugues Bruyère (2026): 一次真实场所的扫描，变成一盒有名字、可以挪动的物件。 https://x.com/smallfly/status/2076061670322094401
 - **Generative UX × AR: Spatial Action Guide** — Takashi Yoshinaga (2026): 界面不是设计出来的，而是生成出来的：由眼前的场景决定能做哪些操作。 https://www.youtube.com/watch?v=C_CDQJI7wLk
 - **IronSight: 4D replays from Ray-Ban Meta clips** — Bilawal Sidhu (2026): 第一人称片段变成可以从任意角度重新进入的回放空间。 https://x.com/bilawalsidhu/status/2074536788853665831
@@ -1146,6 +1149,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Smart glasses AI tour guide** — Cayden Pierce (Mentra / AugmentOS) (2026): 为任何一条街准备的私人导游，用开放眼镜一个周末就能做出来。 https://www.youtube.com/watch?v=pEm8m59k3KQ
 - **Spectacles controlling a Reachy Mini robot** — Alessio Grancini (2026): AR 眼镜成为桌上 AI 机器人的遥控器和“脸”。 https://www.youtube.com/watch?v=7-7kT0e0knQ
 - **The Rock Can Talk (RockXR)** — Ben Pearman — University of Calgary (2026): 同一面岩壁上的三种导航视角：整条线路的微缩模型、眼前岩石上的路线，以及一个可以开口询问的声音。 https://www.youtube.com/watch?v=n66Am0qpTQU
+- **This Is How I Want AI to Interrupt Me** — Developer Marcus (2026): 通知也可以有礼貌：先在场，再看你一眼，然后才说话。 https://www.youtube.com/watch?v=px80BklMa60
 - **AI smart glasses that order a Big Mac** — Cayden Pierce (Mentra / AugmentOS) (2025): 眼镜成为一个替你在世界上办事的智能体的遥控器。 https://www.youtube.com/watch?v=ILG9XfiRlPM
 - **AI wayfinding companion (Spatial 1)** — Ian Curtis (2025): 一个挂在胸前、能看路并说话的 AI 导航伙伴。 https://x.com/XRarchitect/status/1948817329493512337
 - **AiGet** — Shengdong Zhao — Synteraction Lab (2025): 把无聊的片刻变成好奇心：AI 留意你瞥过的东西，告诉你一件你不知道的事。 https://www.youtube.com/watch?v=Z1WACpnZodg
@@ -1187,6 +1191,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **A picture frame that is a window** — Ian Curtis (2026): 墙上挂一个“相框”，里面其实是通往另一个 3D 世界的窗户。 https://x.com/XRarchitect/status/2052418499516170377
 - **A pocket holodeck in WebAR** — Ian Curtis (2026): 每个 AI 生成的场景只有 5MB，放在身边就是随身全息甲板。 https://x.com/XRarchitect/status/2014383901268181253
 - **An LLM turns a home scan into an editable scene with a portal** — Bilawal Sidhu (2026): 多模态大语言模型也许已跨过“逆向图形学”的门槛：扫描变成可以导演的世界。 https://x.com/bilawalsidhu/status/2096810261730505075
+- **Ceramic Compass** — Roland Smeenk (2026): 把形状和表面拆开，整座城市就成了调色板。 https://www.youtube.com/watch?v=qk01GhwsHj8
 - **CinemaWorld** — Ryo Suzuki — Programmable Reality Lab (2026): 一部二维电影溢出屏幕，以生成的混合现实形式进入你的房间。 https://www.youtube.com/watch?v=hpujArzf9Dw
 - **Impression-Guided Projection Mapping Makeup** — Ishikawa Watanabe Laboratory (University of Tokyo) (2026): 试戴一个词的感觉：生成的妆容颜色直接出现在你自己的脸上，而不是屏幕上。 https://www.youtube.com/watch?v=xLcoilAGIns
 - **Living room redesign as WebAR splat** — Ian Curtis (2026): 把 AI 设计的新客厅以 1:1 叠在旧客厅上，用手机走进“未来的房间”。 https://x.com/XRarchitect/status/2076932513822617966
@@ -1314,6 +1319,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **AI Agent Vision: rebuilding a photo as an XR sketch** — Figmin XR (Overlay) (2026): 一个从照片出发、在你身边画三维草图的 AI 智能体。 https://www.youtube.com/watch?v=Sbk1b6-lcK8
 - **Agent Center for Spectacles** — Snap Inc. (Snapchat Lenses) (2026): 你的编程智能体以悬浮面板的形式跟着你走。 https://www.youtube.com/watch?v=U0cA-bVxLgM
 - **Arcade Hoops: a mixed-reality game built with AI in 30 days** — Dilmer Valecillos (2026): 一个开发者加上编程智能体，一个月就能上架一款混合现实游戏。 https://www.youtube.com/watch?v=eS0f7W6Y6cE
+- **CrowdForge** — Torin Hopkins (2026): 人们看得见自己那一票带来了什么，才会觉得是自己在引导演出。 https://www.youtube.com/watch?v=en3Mxo6i3FQ
 - **Page Studio** — Matthew Neuffer (2026): 在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。 https://www.youtube.com/watch?v=Z9LJQmyo1YY
 - **PlayWrite** — Autodesk Research (Fraser Anderson, Tovi Grossman, George Fitzmaurice et al.) (2026): 用“玩”代替文字提示：把故事演出来，让 AI 把它写下来。 https://www.youtube.com/watch?v=RHvioD_b2Hc
 - **Spatial Studio: say an interface, see it at true size** — Be Bi (2026): 按真实尺寸做界面原型，放在它将被使用的设备上和场所里。 https://www.youtube.com/watch?v=TpSow_hkot0
@@ -4421,6 +4427,15 @@ Unity 日本工程师，在 GitHub 上开源了数百个实时视觉特效、深
 - 作品内容: 一份 4000 万个高斯点的旧金山科伊特塔（Coit Tower）扫描被放进他的客厅，通过 WebXR 在 Quest 3 上完全本地运行。
 - 关键技术: 这份 4000 万高斯点的扫描借助分层 LOD 在一体机头显上运行：远处的高斯点被剔除或简化，使每帧的高斯点数量保持在移动 GPU 的承受范围内。
 - 课堂练习: 选一个高面数模型，分别测试原始版和减面版在 HoloKit 或手机上的帧率，找出流畅运行的上限；变体：用这个预算上限设计一个“把地标搬进客厅”的场景。
+
+#### Finger Painting in 3D — Ian Curtis (2026)
+- 视频: https://www.youtube.com/watch?v=f67Ngmia2Us
+- 交互类型: 空间绘画与创作, 手势与身体, 空间理解
+- 平台与技术: 桌面, C++, Python, OpenCV
+- 创意点子: 让颜料保留厚度：笔触不止于表面，而是一直拉伸到中间的空气里。
+- 作品内容: 在街角的一根木电线杆旁，Ian Curtis 用手指把厚厚的黄色颜料抹上去，再把颜料从木头上拉开，拉成长长的、往下坠的丝，悬在手和电线杆之间。
+- 关键技术: 手指追踪和手部分割把一套自写的流体模拟放进画面，并让手正确地挡在颜料前面；用 C++、Python 和 OpenCV 写成。
+- 课堂练习: 用 MediaPipe 追踪一个指尖，用弹簧连接的粒子画出笔触，让它在手拉开时伸长、下坠。变体：给颜料加上温度，慢的笔触会凝固，快的会滴落。
 
 #### Game Boy graphics in real life — Ian Curtis (2026)
 - 视频: https://x.com/XRarchitect/status/2082706695646777746
@@ -13737,6 +13752,50 @@ Marc Downie、Shelley Eshkar 和 Paul Kaiser 与 Merce Cunningham、Bill T. Jone
 - 关键技术: 桌体内的接触式麦克风拾取画画的声音，摄像机读取笔迹，Field 中的 AI 代理生成回应的笔触，以立体 3D 投影到画面上。
 - 课堂练习: 用手机摄像头对准纸面，用简单的帧差法检测新笔画，并在 AR 中用一条镜像或旋转后的虚拟笔画悬浮在纸上方回应；变体：机器只在你停笔后才回应，像一场对话。
 
+### Pavlo Tkachenko
+
+*AR 开发者、Snap Spectacles 镜头创作者*
+
+AR 开发者，常与 Stijn Spanhove 合作开发 Spectacles 镜头，并凭借生成式镜头 Bubbles 赢得了 Spectacles 社区挑战赛。
+
+#### BPlane Adventures — Pavlo Tkachenko (2025)
+- 视频: https://www.youtube.com/watch?v=f-3du7Fy3kA
+- 交互类型: 注视, 手势与身体, 游戏与玩法
+- 平台与技术: 头显, Snap Spectacles, Lens Studio
+- 创意点子: 用头部转动驾驶小飞机，用手加速，在身边空间穿梭飞行。
+- 作品内容: 一款适合 Spectacles 的放松型心流游戏：用头部动作驾驶一架小飞机，再用手为它加速，穿梭于你身边的空间。
+- 关键技术: 头部朝向控制飞机的航向，手势触发加速，二者都映射在用户周围的世界空间中。
+- 课堂练习: 用头部朝向（HoloKit 或手机陀螺仪）控制一架纸飞机穿过房间里的 AR 圆环，张开手掌加速；变体：圆环摆放位置根据房间平面自动生成。
+
+#### Bubbles — Pavlo Tkachenko (2025)
+- 视频: https://www.youtube.com/watch?v=TAPU-f4w7xs
+- 交互类型: 空间绘画与创作, 手势与身体
+- 平台与技术: 头显, Snap Spectacles, Snap3D, Lens Studio
+- 创意点子: 输入文字即生成3D物体，装在泡泡里摆满你周围。
+- 作品内容: 一个 Spectacles 滤镜：输入一段提示词，用 Snap3D 生成式 AI 生成 3D 模型，再把多个物体装进漂浮的泡泡里摆在你周围。
+- 关键技术: 文本提示词被发送到文本生成 3D 服务，返回的网格被缩放后装进一个透明球体容器，并通过世界追踪放置在用户周围。
+- 课堂练习: 用文生 3D 工具生成三个小物体，在 AR 中分别放进透明泡泡，点破泡泡物体才会落地；变体：泡泡里的物体来自同学之间互相出题。
+
+#### A real fly brain loose in the living room — Pavlo Tkachenko (2026)
+- 视频: https://x.com/pt_pavlo/status/2098834184999694678
+- 源代码: https://github.com/PtPavloTkachenko/fly-brain-spectacles
+- 交互类型: 手势与身体, 空间理解
+- 平台与技术: 头显, Spectacles, Lens Studio, connectome simulation, Metal GPU, CLAD
+- 创意点子: 给虚拟生物装上一颗真实的大脑，让它感知你所在的真实房间。
+- 作品内容: 全息果蝇在真实的桌面上游走，手靠得太快时会躲开，摊开手掌它们就落在掌心；每个动作都来自完整果蝇连接组的神经模拟，对眼镜看到的房间做出反应。
+- 关键技术: MaleCNS 连接组（16.67 万个神经元）以脉冲神经网络的形式在 Mac 的 GPU 上运行；Spectacles 为果蝇提供感官（虚拟视网膜、对房间的射线检测、手的位置和附近物体的标注清单），大脑的下行神经元再驱动全息果蝇的翅膀、腿和头。
+- 课堂练习: 在 Lens Studio 或 WebXR 中做一个小生物，它的行为只来自几条简单的“感官→运动”规则（类似布赖滕贝格小车）：快速移动的手会让它逃开，静止的手掌会吸引它靠近；变体：给两只生物略有不同的“接线”，让同学猜每只遵循的是哪条规则。
+
+#### VectAR: air hockey against a real robot — Pavlo Tkachenko (2026)
+- 视频: https://x.com/pt_pavlo/status/2078831392620765520
+- 源代码: https://github.com/PtPavloTkachenko/VectAR-Airhokey
+- 交互类型: 实体物件, 游戏与玩法, 手势与身体
+- 平台与技术: 头显, Spectacles, Lens Studio, Anki Vector, Python SDK, wire-pod, CLAD
+- 创意点子: 虚拟的球、真实的守门员：让实体机器人走进 AR 游戏里一起玩。
+- 作品内容: 一张发光的空气曲棍球台出现在真实书桌上；玩家用手拨动虚拟冰球，而 Anki 的 Vector——一台掌心大小的真实桌面机器人——在桌上来回移动当守门员。
+- 关键技术: Mac 上的服务器通过 Python SDK（借助社区的 wire-pod 令牌服务器登录）控制出厂固件的 Vector，并把机器人的位置同步给 Lens；冰球物理和手部追踪在 Spectacles 上运行。
+- 课堂练习: 在桌上放一个便宜的机器人玩具或遥控车，用图像标记追踪它，做一个手机 AR 游戏，让虚拟小球从真实机器人身上弹开；变体：让另一位玩家用另一部手机操控这台机器人。
+
 ### Random International (Hannes Koch & Florian Ortkrass)
 
 *艺术工作室*
@@ -15283,50 +15342,6 @@ Disney Research 探索充满趣味和魔力的 AR：Ivan Poupyrev 的 REVEL 和 
 - 作品内容: 在 Phish 乐队于拉斯维加斯 Sphere 的四晚驻场中，Moment Factory 每晚在场馆包围式的 LED 内壁上呈现不同的演出，视觉随乐队的即兴演奏现场演绎。
 - 关键技术: 用实时引擎驱动 Sphere 内屏上的定制内容，由视觉操作者现场演奏、切换场景（引擎推测为 Unreal 或 Notch）。
 - 课堂练习: 用 Unity Netcode 或 WebXR 多人模板做一个共享 AR 音乐会场景，一位同学在笔记本上现场操控视觉，其他人用手机观看；变体：操作者只能用三个旋钮，迫使视觉语言足够清晰。
-
-### Pavlo Tkachenko
-
-*AR 开发者、Snap Spectacles 镜头创作者*
-
-AR 开发者，常与 Stijn Spanhove 合作开发 Spectacles 镜头，并凭借生成式镜头 Bubbles 赢得了 Spectacles 社区挑战赛。
-
-#### BPlane Adventures — Pavlo Tkachenko (2025)
-- 视频: https://www.youtube.com/watch?v=f-3du7Fy3kA
-- 交互类型: 注视, 手势与身体, 游戏与玩法
-- 平台与技术: 头显, Snap Spectacles, Lens Studio
-- 创意点子: 用头部转动驾驶小飞机，用手加速，在身边空间穿梭飞行。
-- 作品内容: 一款适合 Spectacles 的放松型心流游戏：用头部动作驾驶一架小飞机，再用手为它加速，穿梭于你身边的空间。
-- 关键技术: 头部朝向控制飞机的航向，手势触发加速，二者都映射在用户周围的世界空间中。
-- 课堂练习: 用头部朝向（HoloKit 或手机陀螺仪）控制一架纸飞机穿过房间里的 AR 圆环，张开手掌加速；变体：圆环摆放位置根据房间平面自动生成。
-
-#### Bubbles — Pavlo Tkachenko (2025)
-- 视频: https://www.youtube.com/watch?v=TAPU-f4w7xs
-- 交互类型: 空间绘画与创作, 手势与身体
-- 平台与技术: 头显, Snap Spectacles, Snap3D, Lens Studio
-- 创意点子: 输入文字即生成3D物体，装在泡泡里摆满你周围。
-- 作品内容: 一个 Spectacles 滤镜：输入一段提示词，用 Snap3D 生成式 AI 生成 3D 模型，再把多个物体装进漂浮的泡泡里摆在你周围。
-- 关键技术: 文本提示词被发送到文本生成 3D 服务，返回的网格被缩放后装进一个透明球体容器，并通过世界追踪放置在用户周围。
-- 课堂练习: 用文生 3D 工具生成三个小物体，在 AR 中分别放进透明泡泡，点破泡泡物体才会落地；变体：泡泡里的物体来自同学之间互相出题。
-
-#### A real fly brain loose in the living room — Pavlo Tkachenko (2026)
-- 视频: https://x.com/pt_pavlo/status/2098834184999694678
-- 源代码: https://github.com/PtPavloTkachenko/fly-brain-spectacles
-- 交互类型: 手势与身体, 空间理解
-- 平台与技术: 头显, Spectacles, Lens Studio, connectome simulation, Metal GPU, CLAD
-- 创意点子: 给虚拟生物装上一颗真实的大脑，让它感知你所在的真实房间。
-- 作品内容: 全息果蝇在真实的桌面上游走，手靠得太快时会躲开，摊开手掌它们就落在掌心；每个动作都来自完整果蝇连接组的神经模拟，对眼镜看到的房间做出反应。
-- 关键技术: MaleCNS 连接组（16.67 万个神经元）以脉冲神经网络的形式在 Mac 的 GPU 上运行；Spectacles 为果蝇提供感官（虚拟视网膜、对房间的射线检测、手的位置和附近物体的标注清单），大脑的下行神经元再驱动全息果蝇的翅膀、腿和头。
-- 课堂练习: 在 Lens Studio 或 WebXR 中做一个小生物，它的行为只来自几条简单的“感官→运动”规则（类似布赖滕贝格小车）：快速移动的手会让它逃开，静止的手掌会吸引它靠近；变体：给两只生物略有不同的“接线”，让同学猜每只遵循的是哪条规则。
-
-#### VectAR: air hockey against a real robot — Pavlo Tkachenko (2026)
-- 视频: https://x.com/pt_pavlo/status/2078831392620765520
-- 源代码: https://github.com/PtPavloTkachenko/VectAR-Airhokey
-- 交互类型: 实体物件, 游戏与玩法, 手势与身体
-- 平台与技术: 头显, Spectacles, Lens Studio, Anki Vector, Python SDK, wire-pod, CLAD
-- 创意点子: 虚拟的球、真实的守门员：让实体机器人走进 AR 游戏里一起玩。
-- 作品内容: 一张发光的空气曲棍球台出现在真实书桌上；玩家用手拨动虚拟冰球，而 Anki 的 Vector——一台掌心大小的真实桌面机器人——在桌上来回移动当守门员。
-- 关键技术: Mac 上的服务器通过 Python SDK（借助社区的 wire-pod 令牌服务器登录）控制出厂固件的 Vector，并把机器人的位置同步给 Lens；冰球物理和手部追踪在 Spectacles 上运行。
-- 课堂练习: 在桌上放一个便宜的机器人玩具或遥控车，用图像标记追踪它，做一个手机 AR 游戏，让虚拟小球从真实机器人身上弹开；变体：让另一位玩家用另一部手机操控这台机器人。
 
 ### Schnelle Bunte Bilder (with kling klang klong)
 
@@ -31120,6 +31135,22 @@ Joseph DeLappe 曾长期任教于内华达大学里诺分校，现任教于 Aber
 - 关键技术: 装在屏幕侧面的 RGB-D 相机（Kinect）捕捉书写者，深度图像被重投影到为观看者渲染的三维场景中，并提供倾斜白板、镜像、手臂延伸指向等多种模式。
 - 课堂练习: 做一个两台笔记本电脑之间的共享画板，把每个人的摄像头人像剪影叠在画布上他所站的那一侧，让双方看到对方指向哪里。变体：把对方做成镜像，感觉像隔着一扇玻璃窗两面写字。
 
+### Krunal Gediya
+
+*AR 开发者、创意技术专家（All Things Krazyy）*
+
+常驻孟买的 Lens Studio 开发者，为 Snapchat 和 Spectacles 制作游戏、实用工具和硬件实验，作品从 Color Rush、AirTouch 到 Remote ARsistance，以及 LED 连衣裙表演 Lucid Weave。
+
+#### Lucid Weave — Krunal Gediya (2026)
+- 视频: https://www.youtube.com/watch?v=D1VhmXWUNAc
+- 源代码: https://github.com/kgediya/lucid-weave-spectacles-esp32s3
+- 交互类型: 手势与身体, 声音, 表演与舞台
+- 平台与技术: 头显, 可穿戴, Snap Spectacles, Lens Studio, ESP32-S3, ARGB LEDs, Supabase
+- 创意点子: 在空中画出的音乐，也应该穿在创造它的身体上。
+- 作品内容: 表演者用手势在空中塑造旋律；每段乐句在眼镜里化作立体光迹，同时在表演者身上定制的 LED 连衣裙上脉动。作品由 Krunal Gediya、Abraham Pacheco、Meghna S 和 Aishah G 在 MIT Reality Hack 2026 完成，获最佳硬件奖，之后又获得 Spectacles Community Challenge #9 开源组奖项。
+- 关键技术: Spectacles 的手部追踪把手势位置映射为合成器的音高和音色，音符事件以低延迟转发给 ESP32-S3，由它驱动缝在裙子里的可寻址 RGB 灯带。
+- 课堂练习: 在 WebXR 或手机手部追踪草图中把手的高度映射为音高，并通过 WebSocket 把每个音符发送给带 LED 灯带的单片机，灯带缝在袖子上。变体：让第二个人的手势去点亮第一个人身上的衣服。
+
 ### Laterna Magika (Alfréd Radok & Josef Svoboda)
 
 *多媒体剧场（电影投影与现场表演者结合）*
@@ -33303,6 +33334,36 @@ Daniel Oquelis 为 2026 年 Meta VR Start 开发者比赛制作了 Fashion Glass
 - 关键技术: Passthrough Camera Access 截取头显视野中镜子所在的区域，Decart 的实时视频模型按选中的衣物重绘这部分画面，结果很可能再叠回镜子的轮廓之内；衣物通过手部追踪从衣架上选取。
 - 课堂练习: 在手机 AR 或 Quest 上标出一面真实镜子的四个角，从摄像头画面中裁出这块区域，用任意图像滤镜或风格模型处理后再画回镜框里。变体：不改人，只改倒影里的环境，让镜子显示你站在另一个地方。
 
+### Danny Marree
+
+*AR 创作者、开发者*
+
+Danny Marree 与 Julian Miceo Plak、Maksim Kuzlin、Baruch Geuze 和 Joshua Silva Maniche 一起为 Snap SPECS 做了 Daydream，在 SPECS Hack Brussels 2026 上获得“最不可能”奖。
+
+#### Daydream — Danny Marree (2026)
+- 视频: https://www.youtube.com/watch?v=NHcxXGeHKZY
+- 交互类型: 地点与城市, 手势与身体, 空间绘画与创作
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio, VPS
+- 创意点子: 改动小世界，大世界就跟着变，而那只巨手正是你自己的。
+- 作品内容: 戴着 Snap SPECS 站在布鲁塞尔街头，你的脚边或手腕上会出现同一条街的逼真微缩模型。把一个词、一笔涂鸦或一件 AI 生成的物体放到模型上，一只巨手就会从天上伸下来，把它按真实大小放在楼宇之间。作品在 SPECS Hack Brussels 2026 上获得“最不可能”奖。
+- 关键技术: 自建的视觉定位系统在三维城市地图里找到佩戴者的位置；同一份地图又画成微缩模型，两者之间用一个变换相连，放进模型里的手和物体就会以街道的尺度重新出现。
+- 课堂练习: 用纸或 3D 扫描做一个教室模型，用手机追踪放在上面的标记，并在真实房间里以原尺寸显示同一件物体。变体：把那只巨手也显示出来，让另一个人站在它下面。
+
+### Developer Marcus
+
+*电气工程师、程序员*
+
+Developer Marcus 是香港的一位电气工程师，分享 Unity、编程和硬件设计方面的作品，正在开发陪伴在书桌旁的角色。
+
+#### This Is How I Want AI to Interrupt Me — Developer Marcus (2026)
+- 视频: https://www.youtube.com/watch?v=px80BklMa60
+- 交互类型: 注视, 声音
+- 平台与技术: 可穿戴, XREAL AURA
+- 创意点子: 通知也可以有礼貌：先在场，再看你一眼，然后才说话。
+- 作品内容: 透过 XREAL AURA 眼镜，一个动画角色坐在开发者真实的书桌旁。人站起来，它也站起来；人坐下，它也坐下。它会看着人，在目光相遇之前停顿片刻，然后才开口。
+- 关键技术: 眼镜的头部位姿很可能告诉角色佩戴者是坐是站、该看向哪里；角色固定在书桌旁，说话的时机与目光接触对齐。
+- 课堂练习: 演出五种打断别人工作的方式，从轻咳一声到站在门口，再把最好的一种做成手机 AR 角色，让它对摄像头的高度作出反应。变体：设计它该怎样离开。
+
 ### Dino Ignacio
 
 *iPhone Duo 应用 Duo-Gram 的开发者*
@@ -33362,6 +33423,22 @@ Tsetserukou 的团队研究人与无人机、人与机器人的交互，把空�
 - 作品内容: Elly Oldman 的“无尽之画”被做成铺满墙面的巨型黑白壁画和地面拼图；观众把平板对准画面，她那则生态寓言里的角色便动了起来。
 - 关键技术: 印刷画面的各个局部作为平板 AR 应用（由 Artefacto 开发）的识别图，叠加 &Friends 用相同线条风格制作的逐帧动画。
 - 课堂练习: 在长卷纸上合作画一幅黑白长画，挑出五个细节，用 Artivive 或 Lens Studio 的图像识别让它们在 AR 中动起来；变体：藏一段只有两台平板同时对准才会出现的动画。
+
+### ElstonWorks (Luke Elston)
+
+*混合现实、电子与 VR 实验制作者*
+
+Luke 经营 ElstonWorks 频道，一个做电子装置、3D 打印和混合现实的工作坊。项目包括把一座真实的农场变成 VR 世界，以及让音符漂浮在真实的琴键上方。
+
+#### Parallax — ElstonWorks (Luke Elston) (2026)
+- 视频: https://www.youtube.com/watch?v=8YAy7DolqBY
+- 源代码: https://github.com/Lukeelston/parallax
+- 交互类型: 手势与身体, 传送门与世界替换, 感知与视觉艺术
+- 平台与技术: 桌面, 网页, MediaPipe, Three.js
+- 创意点子: 画面既听眼睛的，也听手的，中间那块玻璃就不算数了。
+- 作品内容: 一个摄像头把普通显示器变成了窗户。身子往一边探，就能看见藏在墙后面的金球；伸手握拳，可以把球从墙后拿出来，坐回去之后它还在那里。作品在桌面版 Chrome 里运行，代码开源。
+- 关键技术: MediaPipe 从摄像头画面里找到眼睛和手；Three.js 根据眼睛的位置计算离轴投影并重画场景，屏幕边缘就像窗框一样。
+- 课堂练习: 打开头部追踪的示例，把场景换成你自己的房间，藏一样必须探身才能看见的东西。变体：让藏着的东西主动躲开观看者的视线。
 
 ### Enrico Rukzio — Ulm University HCI (Pascal Jansen)
 
@@ -33545,6 +33622,37 @@ Fernanda De La Torre 与微软的 Cathy Mengying Fang、Han Huang、Andrzej Banb
 - 作品内容: 40 多种语言的动态文字以 AR 字体装置的形式出现在伦敦的真实空间里，从一种文字系统变形为另一种。
 - 关键技术: 把 Google Noto 字体中笔画数相近的词配对，逐笔动画并在时间线上相互变形，再作为 AR 场景锚定在现场。
 - 课堂练习: 收集同学们母语里的“你好”，做一段两种文字之间的变形动画，再用 AR 放在那位同学常坐的位置；变体：只有有人站在那里说话时，这个词才会出现。
+
+### Firechant (Dream Awake Labs)
+
+*创意技术人*
+
+Firechant 是一位创意技术人，做过混合现实、游戏开发、图形工程、AI 工程和音乐制作，在 YouTube 上公开分享制作过程，并以 Dream Awake Labs 的名义发布代码。
+
+#### 10 XR Hand Interactions — Firechant (Dream Awake Labs) (2026)
+- 视频: https://www.youtube.com/watch?v=BfDtdp_A694
+- 源代码: https://github.com/DreamAwakeLabs/WebXR-HandInteractionsDemo
+- 交互类型: 手势与身体, 游戏与玩法
+- 平台与技术: 头显, 网页, WebXR, Three.js, Rapier
+- 创意点子: 先把手势拍成一段概念片，再去弄清楚追踪器到底看得见什么。
+- 作品内容: 十个小小的混合现实演示，每个只讲一个手势，用头显浏览器就能打开：攥拳蓄力再放出冲击波，两手之间拉弹弓，在掌心里压雪球，指挥一支军队，在桌上弹冰球，让两根手指像木偶一样走路，或者拍手放出震波。每一个都从 AI 生成的概念短片开始，再真正做出来，代码开源。
+- 关键技术: 每个手势都是对 WebXR 提供的 25 个手部关节设的一组阈值，例如手指弯曲度、指尖距离和速度；Three.js 负责画面，Rapier 引擎负责物理。
+- 课堂练习: 选一个日常的手部动作，拍下来，再借助开源演示代码写出检测它的关节规则，请三位同学测试。变体：列出所有误触发，把最好笑的那个变成功能。
+
+### Flat Pixel
+
+*增强现实游戏工作室*
+
+Flat Pixel 是巴黎的一家增强现实游戏工作室，做过手机、Spectacles 和 SPECS 上的作品。署名 Adrien Mgm、Candice Branchereau、Marcin Polakowski、Angéline Guignard 和 Morgane Tison 的 By a Thread 在 SPECS Hack Brussels 2026 上获得“动手”奖。
+
+#### By a Thread — Flat Pixel (2026)
+- 视频: https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4
+- 交互类型: 实体物件, 手势与身体, 游戏与玩法
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio
+- 创意点子: Magritte 的错误标签变成了游戏：东西和名字之间的距离，是一根可以拉的线。
+- 作品内容: 透过 Snap SPECS 捏一下真实的苹果，镜头告诉你：这是一只杯子。往外拉，苹果里抽出一根光线，上面串着和这个错误名字相关的词；选一个，再拉，用尽量少的步数从 CUP 经过果汁、水果，一路走回 APPLE。作品由巴黎工作室 Flat Pixel 制作，在 SPECS Hack Brussels 2026 上获得“动手”奖。
+- 关键技术: AI 物体识别认出物品，深度感知把线固定在它上面；捏住后拉多远决定选中线上的哪个词，每次选择又展开下一组相关的词。
+- 课堂练习: 在桌上放五件东西，给每件起一个错误的名字，用纸条写出回到正确名字的最短联想链，再用绳子串起来。变体：用两种语言各玩一遍，比较两条链。
 
 ### Frank & Lillian Gilbreth
 
@@ -34283,22 +34391,6 @@ Kelly Lane 是一位画家，也教绘画。为了把画架周围常用的参考
 - 关键技术: Specs 的手部追踪识别捏合手势，把每根弦的两端固定在世界坐标里，再识别拨弦动作让它振动；弦的长度很可能决定音高，在平面上画出的圆圈则变成循环播放的鼓垫。
 - 课堂练习: 做一件 AR 乐器：在空间里点两下就拉出一根弦，音高取决于弦的长度；拨一下（手部追踪或在屏幕上滑动）就发声，并能看到弦的颤动。把一个房间调成一个和弦。变体：把弦的一端系在会动的东西上，比如一扇门或同学的手，让音高随它的移动而弯曲。
 
-### Krunal Gediya
-
-*AR 开发者、创意技术专家（All Things Krazyy）*
-
-常驻孟买的 Lens Studio 开发者，为 Snapchat 和 Spectacles 制作游戏、实用工具和硬件实验，作品从 Color Rush、AirTouch 到 Remote ARsistance，以及 LED 连衣裙表演 Lucid Weave。
-
-#### Lucid Weave — Krunal Gediya (2026)
-- 视频: https://www.youtube.com/watch?v=D1VhmXWUNAc
-- 源代码: https://github.com/kgediya/lucid-weave-spectacles-esp32s3
-- 交互类型: 手势与身体, 声音, 表演与舞台
-- 平台与技术: 头显, 可穿戴, Snap Spectacles, Lens Studio, ESP32-S3, ARGB LEDs, Supabase
-- 创意点子: 在空中画出的音乐，也应该穿在创造它的身体上。
-- 作品内容: 表演者用手势在空中塑造旋律；每段乐句在眼镜里化作立体光迹，同时在表演者身上定制的 LED 连衣裙上脉动。作品由 Krunal Gediya、Abraham Pacheco、Meghna S 和 Aishah G 在 MIT Reality Hack 2026 完成，获最佳硬件奖，之后又获得 Spectacles Community Challenge #9 开源组奖项。
-- 关键技术: Spectacles 的手部追踪把手势位置映射为合成器的音高和音色，音符事件以低延迟转发给 ESP32-S3，由它驱动缝在裙子里的可寻址 RGB 灯带。
-- 课堂练习: 在 WebXR 或手机手部追踪草图中把手的高度映射为音高，并通过 WebSocket 把每个音符发送给带 LED 灯带的单片机，灯带缝在袖子上。变体：让第二个人的手势去点亮第一个人身上的衣服。
-
 ### Kshitij Kumar Parashar (with Brian Chung, Liza Karimova & Timera)
 
 *XR 开发者；Specs in the City NYC 2025 参赛团队 Spectacular Suspects*
@@ -34966,6 +35058,36 @@ Museverse Labs 开发了 Museverse：一款把真实钢琴或电子琴连接到�
 - 关键技术: Hydra 是浏览器中的视频合成器，以摄像头为输入源，编程者现场输入反馈、位移和色彩函数链。
 - 课堂练习: 在浏览器打开 Hydra，用摄像头作为源，两人轮流：一人跳舞三十秒，另一人改一行代码；变体：舞者喊出词语，编程者必须把它变成效果。
 
+### Nate McAnally
+
+*AR 开发者；Ombromanie 团队成员*
+
+Nate McAnally 与 Taru Muhonen、Oded Sharon、Sasha Menscikova 和 Jon Hibbins 一起，为 Snap SPECS 做了 Ombromanie (Lend a Hand)。作品在 SPECS Hack Brussels 2026 上获得第二名和现场观众奖。
+
+#### Ombromanie (Lend a Hand) — Nate McAnally (2026)
+- 视频: https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4
+- 交互类型: 手势与身体, 游戏与玩法, 空间理解
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio
+- 创意点子: 画不出黑色的显示屏也能呈现影子：把影子周围照亮就行。
+- 作品内容: 一本立体书在你的桌上打开，把场景像皮影戏一样投到墙上。把手悬在书的上方，手的影子就走进画面：放平，它就是小巴士缺的那座桥；在别的章节里，它又伸进森林、公园和城市。团队在 SPECS Hack Brussels 2026 上为 Snap SPECS 做了它，获得第二名和现场观众奖。
+- 关键技术: 手部追踪配合一盏虚拟灯，把手的剪影投在墙上一块发亮的画面里；在只能加光的显示屏上，影子就是没被点亮的部分，而这个剪影在每道谜题里又是可以承重的实体。
+- 课堂练习: 做一个单场景的影子谜题：用 MediaPipe 手部关键点，把手画成明亮投影背景上的黑色剪影，让一个小球从上面滚过去。变体：必须两个人的手同时配合才能过关。
+
+### Nazeli Sayra Kurtoglu
+
+*产品设计师*
+
+Nazeli Sayra Kurtoglu 是纽约的一位产品设计师，自己设计并制作智能眼镜项目，包括 Meta Ray-Ban Display 上的 Wander 和 Snap SPECS 上的 FlowSight。
+
+#### Wander — Nazeli Sayra Kurtoglu (2026)
+- 视频: https://www.youtube.com/watch?v=LYfUihDolRQ
+- 交互类型: 地点与城市, 信息与界面
+- 平台与技术: 可穿戴, Meta Ray-Ban Display, Meta UI Toolkit, Google Maps Platform
+- 创意点子: 导航负责把你送到，计划之外的停留才让它成为一次散步。
+- 作品内容: 一个为 Meta Ray-Ban Display 做的城市漫步应用，视频记录了从 Herald Square 走到 The Shed 的一段曼哈顿路程。你在地图上选地点，或者直接开口问，眼镜就为你指路；路过计划之外的地标时，它的故事会自己找上来。走完之后，路线和收集到的故事变成一张可以分享的卡片。
+- 关键技术: 把所在位置与 Google Maps Platform 的地点和 Wikipedia 条目对应起来，走近时，用 Meta UI Toolkit 做的简短卡片就出现在眼镜上。
+- 课堂练习: 走一公里，为五个原本没打算留意的地方各写一段极短的故事，用一个简单的网页按 GPS 触发并朗读。变体：走得太快时，应用就保持沉默。
+
 ### Nebulytic
 
 *赫尔辛基的一人工作室，为 Meta Quest 制作混合现实应用和 WebXR 实验*
@@ -35025,6 +35147,21 @@ Newyellow 自称是“有一点美术能力的程序员”，喜欢做有趣的�
 - 作品内容: 观众在两块屏幕前移动：一边他们的身体会在虚拟水面上长出有毒的蓝藻，另一边一条入侵的蟒蛇缠绕住他们的剪影，中间的大投影上一只蛇鹈在两者之间飞行、游动、降落。
 - 关键技术: 深度传感器在无需穿戴设备的情况下追踪观众身体，（很可能使用）openFrameworks 模拟蓝藻生长和一条跟随剪影的蟒蛇骨骼。
 - 课堂练习: 用网络摄像头人体分割，让你的剪影在投影的池塘上留下不断扩散的“污染”痕迹，再加一只跟随其他人的清理生物；变体：只有所有人都静止不动时，池塘才会恢复。
+
+### Nick Kazakov
+
+*XR 创作者；Monsieur Chapeau 团队成员*
+
+Nick Kazakov 与 Sever Gal 和 Manuel Nikolov 一起为 Snap SPECS 做了 Monsieur Chapeau，在 SPECS Hack Brussels 2026 上获得“最接地”奖。
+
+#### Monsieur Chapeau — Nick Kazakov (2026)
+- 视频: https://blog.lenslist.co/wp-content/uploads/2026/12/Monsieur-Chapeau.mp4
+- 交互类型: 传送门与世界替换, 手势与身体, 游戏与玩法
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio
+- 创意点子: 当角色正好需要你该学的那个手势时，教程就消失了。
+- 作品内容: 一顶会说话的圆顶礼帽从 Magritte 的《The Son of Man》里掉进了你的房间，需要你帮它回去。戴着 Snap SPECS，你指向地面、捏合手指，打开一个个传送门，从里面取出留声机或烟花，最后把礼帽和青苹果送回那幅挂在链子上的画里。每一步都在不知不觉中教会你一个眼镜手势。作品在 SPECS Hack Brussels 2026 上获得“最接地”奖。
+- 关键技术: 手部追踪和空间理解把传送门开在玩家捏合时所指的真实地面上；预先写好的台词、空间音频和每场一个新手势，同时推进故事和教学。
+- 课堂练习: 列出一个 AR 应用需要的三个手势，写一个一分钟的故事，让角色出于自己的理由依次请求这三个动作，并用纸道具演出来。变体：找人试玩，事后问他们学会了什么。
 
 ### Nick Ross
 
@@ -35223,6 +35360,21 @@ Felix Gaedtke 和 Gayatri Parameswaran 与社区合作制作沉浸式纪录片�
 - 作品内容: 一件关于所罗门群岛海平面上升的混合现实装置：观众在房间里触摸水和真实器物，头显则带来 360° 视频、高斯泼溅和 3D 动画，呈现 Martha、Francis 和 Lawrence 在计划搬迁之前守护家园的故事。你先“住进他们的世界”，再回到最初的房间。
 - 关键技术: 透视式混合现实把 360° 视频、海岛场景的高斯泼溅扫描和 3D 动画叠加到一个有水和可追踪道具的实体布景上。
 - 课堂练习: 用 Polycam 或 Luma 把一个真实地点扫描成高斯泼溅，再做一个透视 MR 场景：触碰一碗真实的水，房间里的虚拟水位就会上涨。变体：只有两位观众一起捧住某个物件时，水才会退去。
+
+### OVVO Studio (Shandor Chury)
+
+*多媒体体验设计工作室*
+
+OVVO Studio 是巴黎地区的一家创意技术工作室，做互动装置、光雕投影和沉浸式体验，常用 TouchDesigner。在 La Mécanique Ondulatoire 里，Shandor Chury 署名负责视觉与互动。
+
+#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
+- 视频: https://www.youtube.com/watch?v=TjUKNgCQLL4
+- 交互类型: 投影增强, 手势与身体, 多人与社交
+- 平台与技术: 投影, TouchDesigner, Ouster LiDAR
+- 创意点子: 地上走几步，整栋楼来回应：尺度本身就是互动。
+- 作品内容: 蒙特利尔 Wilder 大楼上的互动投影，2023 年 9 月至 10 月为 Quartier des Spectacles 合作组织二十周年展出。人们走进广场上划定的区域，就会吸引或生成各种形状，在巨大的外墙上扩散开来。由 Isotone 制作，OVVO Studio 负责视觉与互动。
+- 关键技术: 两台 Ouster LiDAR 传感器跟踪感应区里的人，TouchDesigner 把他们的位置变成实时生成的画面和声音，由六台 4 万流明的投影机投出。
+- 课堂练习: 用一个摄像头从上方跟踪人的位置，把每个位置激起的涟漪投到你能找到的最大一面墙上。变体：让两个人的涟漪相遇，生出单独一个人做不出的东西。
 
 ### Onat Hekimoglu & Tobias Kreter
 
@@ -35569,6 +35721,21 @@ Rocketman Studios 是一家独立创意工作室，做需要动手的 VR 和混�
 - 关键技术: Quest 的手部追踪负责和小攀岩者之间的捏、接、挡、弹这些交互；在混合现实模式下，Meta 的 MR Utility Kit 把峡谷放到房间扫描里找到的真实地板或桌子上。
 - 课堂练习: 做一个小的 AR 场景，让三个小角色爬一面墙或一摞书，并让被追踪的手用两种方式和他们互动：捏起来提走一个，张开手掌替他们挡住落下来的东西。变体：让角色有自己的看法，没被你接住的那些坐到场边，对你接下来的表现评头论足。
 
+### Roland Smeenk
+
+*自由职业 AR、VR、MR 开发者*
+
+Roland Smeenk 是荷兰的自由职业 AR、VR 和 MR 开发者。与 Liam O'Neill、Harry Foley、Julia Halasy 和 Sofya Rakitina 合作的 Ceramic Compass 在 SPECS Hack Brussels 2026 上获得“最令人信服”奖。
+
+#### Ceramic Compass — Roland Smeenk (2026)
+- 视频: https://www.youtube.com/watch?v=qk01GhwsHj8
+- 交互类型: 实体物件, 空间绘画与创作, 传送门与世界替换
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio, Snap Cloud
+- 创意点子: 把形状和表面拆开，整座城市就成了调色板。
+- 作品内容: 一个把身边事物重新混搭的 Snap SPECS 镜头。你扫描一件物品，再从街上或桌上收集纹理，把它们合在一起：一只马形的罐子披上了一层撒着芝麻的金黄外皮，一个摆姿势的人变成了布满花纹的雕像。之后，一个握在手里会震动的实体罗盘带你走到传送门前，你的作品就陈列在那里。
+- 关键技术: 眼镜拍下的几张照片传到云端，返回一个 3D 模型；再把从别处采来的纹理贴上去；手持罗盘用震动指路，不占用显示画面。
+- 课堂练习: 用手机应用扫描一件小物品，花十分钟散步拍下五种表面，再在 Blender 或网页里把它们换到模型上。变体：同学们必须找到每件作品的纹理在现实中出自哪里。
+
 ### Rune Skovbo Johansen
 
 *独立游戏开发者、程序化生成研究者*
@@ -35584,6 +35751,21 @@ Rocketman Studios 是一家独立创意工作室，做需要动手的 VR 和混�
 - 作品内容: 三维场景只用黑白点渲染，镜头移动时这些点牢牢贴在物体表面上，同时借助分形细分让点在屏幕上保持相同大小。
 - 关键技术: 着色器在表面 UV 空间采样一张由类 Bayer 点阵层组成的三维抖动纹理，并根据 UV 导数选择分形层级，使点在表面靠近或远离时平滑细分。
 - 课堂练习: 把抖动着色器用在 AR Foundation 场景的虚拟物体和 LiDAR 房间网格上，让你走动时整个空间变成稳定的一位色版画。变体：让点的密度随声音音量变化。
+
+### Ruya Baraz
+
+*AR 设计师*
+
+Ruya Baraz 是一位 AR 设计师，在 YouTube 上发布自己的 AR 设计作品集。Baraz 与 Pavlo Tkachenko、Stijn Spanhove、Krunal MB Gediya 和 Meghna S. 一起做了 Spectopatronum，在 2026 年 12 月于布鲁塞尔举办的首届 SPECS Hack 上获得第一名。
+
+#### Spectopatronum — Ruya Baraz, Pavlo Tkachenko, Stijn Spanhove, Krunal Gediya (2026)
+- 视频: https://www.youtube.com/watch?v=LiH1N-2NbRo
+- 交互类型: 空间理解, 手势与身体, 游戏与玩法
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio
+- 创意点子: 影子和房间里的灯本来就在，AR 只需要给它们分配角色。
+- 作品内容: 一个 Snap SPECS 镜头，敌人就是你自己的影子。你投在墙上的影子里睁开一双发光的眼睛；你从身边真实的灯上捏下一点光，拉成光球，抛向那些影子，直到它们散掉。作品获得 SPECS Hack Brussels 2026 第一名。
+- 关键技术: 镜头通过眼镜的摄像头检测真实光源，并跟踪佩戴者投下的影子，再把手势和两者连起来；眼睛和光球很可能每帧都锚定在检测到的位置上。
+- 课堂练习: 站在一盏灯和一面墙之间，用亮度阈值从摄像头画面里分割出自己的影子，再给影子的头部叠上一双眼睛。变体：只有当你完全静止时，眼睛才会眨。
 
 ### Ryan Hickman
 
@@ -35764,6 +35946,21 @@ Shogo Fukushima 设计各种俏皮的界面来“掰弯”日常感知：比如�
 - 作品内容: 一个可交互的 Magic Leap 声音景观：发光的声音生物遍布你真实的房间，用手触碰、聚拢它们或朝它们挥手，就能叠加并塑造 Sigur Rós 的音乐。
 - 关键技术: 锚定在房间中的生物智能体各自携带一段音乐分轨或采样，手部追踪检测到的接触或接近会触发、叠加并调制这些音源。
 - 课堂练习: 在房间里散布 5 个会发光的 AR 生物，每个对应一段音乐分轨，靠近时该分轨淡入；变体：把它们聚到一起时音乐合成一首完整的曲子。
+
+### Simon Leon
+
+*创意总监、设计师、摄像师*
+
+Simon Leon 是创意总监、设计师、营销人和摄像师，也为 Snap SPECS 做镜头，其中 ShotScout 是一个在现场规划电影镜头的工具。Simon Leon 与 Natasha Gubernov、Tejas Shroff、Danny Pimentel 和 Steven Kaplan 合作的 Beyond the Meal 在 SPECS Hack Brussels 2026 上获得第三名。
+
+#### Beyond the Meal — Simon Leon (2026)
+- 视频: https://blog.lenslist.co/wp-content/uploads/2026/12/Beyond-the-Meal.mp4
+- 交互类型: 多人与社交, 手势与身体, 实体物件
+- 平台与技术: 可穿戴, Snap SPECS, Lens Studio
+- 创意点子: 幻觉一旦共享就更可信：坐在对面的人也看见你的手变了。
+- 作品内容: 两个戴着 Snap SPECS 的人坐在同一张真实的桌子旁，这顿饭在他们眼前一起变得超现实。盘子里的苹果可以戳、可以捏，会散成一圈圈缎带，再变成另一种水果；桌面上长出一棵树，开了花；两位食客还会看着自己的手变成缠着藤蔓的木雕。作品灵感来自 René Magritte，在 SPECS Hack Brussels 2026 上获得第三名。
+- 关键技术: AI 食物识别找到桌上的真实物品，手部追踪把新的材质贴到食客的手上，共享的坐标空间让两副眼镜在同样的位置看到同样的东西。
+- 课堂练习: 布置一张双人餐桌，写一份三道菜的菜单，每道菜里有一件真实物品变成别的东西；用手机识别盘子图案，做出其中一次变化。变体：两位食客看到的变化不同，必须互相描述。
 
 ### Simular
 
@@ -36163,6 +36360,21 @@ Tokinari Ishiyama 为 2026 年 Meta VR Start 开发者比赛制作了 Makaizo，
 - 作品内容: 在 Unity 编辑器里，用操作手柄拖动、融合和雕刻平滑的 SDF 形体，光线步进的结果实时更新。
 - 关键技术: 带编辑器控制器的 SDF 基本体和运算符树，通过自动生成的 ShaderLab/HLSL 语法树 API 编译成 HLSL 光线步进着色器，每次拖动手柄都会重写或重新设置着色器参数。
 - 课堂练习: 把 SdfManipulator 做出的场景导出成一个光线步进立方体，用 AR Foundation 放到桌面上，再让双指控制形体之间的融合半径。变体：让其中一个基本体跟随用户的手部位置。
+
+### Torin Hopkins
+
+*音乐与混合现实研究者*
+
+Torin Hopkins 是 CrowdForge 的第一作者。这套演出系统由 Hopkins 与 Shih-Yu Ma、Zander Trafton-Hancock、Ellen Yi-Luen Do 和 Luca Turchet 合作完成，项目视频上有 ATLAS Institute 和特伦托大学的标志。
+
+#### CrowdForge — Torin Hopkins (2026)
+- 视频: https://www.youtube.com/watch?v=en3Mxo6i3FQ
+- 交互类型: 表演与舞台, 多人与社交, 声音
+- 平台与技术: 头显, 投影, 手机, Meta Quest 3, Unity, Ableton Live, Llama 3.2
+- 创意点子: 人们看得见自己那一票带来了什么，才会觉得是自己在引导演出。
+- 作品内容: 一场由观众投票决定走向的现场演出。大约每七分钟，现场观众用手机选择 AI 生成音乐的风格、速度和乐器，或者选择投影出来的混合现实舞台上的舞者、虚拟乐手和场景；吉他手和 DJ 则要接住这个结果继续演。一项有 19 位观众参与的研究发现，能看见自己造成的变化，最能让人觉得自己在掌控。
+- 关键技术: 手机投票在服务器上汇总，一路送给经过微调、能写多轨 MIDI 的语言模型并在 Ableton Live 里播放，另一路送给 Unity 场景，把 Quest 3 佩戴者的视角投影出来。
+- 课堂练习: 做一场五分钟的演出，全班每分钟用手机为一个声音参数和一个画面参数投票，并把票数投在墙上。变体：后一半时间把票数藏起来，再问大家什么时候觉得自己在掌控。
 
 ### Tung-Yen Chou (Very Theatre)
 
@@ -36649,3 +36861,19 @@ xr masiso 发布一步步讲解的 Quest 混合现实教程。
 - 作品内容: 一个手把手教程：在 Unity 中读取 Quest 3 透视摄像头画面，用于物体检测，并根据头显看到的内容生成 Stable Diffusion 图像。
 - 关键技术: 把透视摄像头的 WebCamTexture 发送到 Stable Diffusion 图生图接口，输出显示在房间里的面板上。
 - 课堂练习: 照着任意 AR 设备的摄像头权限教程，发一帧画面到图生图接口，把结果作为装裱的画挂在真实墙上。变体：只有新的人走进房间时画才会更新。
+
+### Özgür (yessGlory17)
+
+*全栈开发者*
+
+Özgür 是土耳其的一位全栈开发者，以 yessGlory17 的名字做开源项目，并发布在 YouTube 频道 Glory X Game 上。
+
+#### android-vision — Özgür (yessGlory17) (2026)
+- 视频: https://www.youtube.com/watch?v=mBghWoLfuqE
+- 源代码: https://github.com/yessGlory17/android-vision
+- 交互类型: 手势与身体, 信息与界面, 空间理解
+- 平台与技术: 手机, 头显, ARCore, MediaPipe, OpenGL ES, Shizuku
+- 创意点子: 手机里已有的应用就是现成的内容，要发明的只是窗口。
+- 作品内容: 把一部安卓手机塞进纸板头显，就成了一台小小的空间计算机。手机里真正的应用变成飘在房间里的窗口：捏合是点击，拖动是移动，可以推远也可以拉近；把手掌转向自己，就会出现手腕菜单，还能让房间慢慢变成一片湖。所有追踪都靠手机自己的摄像头，代码开源。
+- 关键技术: ARCore 提供六自由度头部追踪和平面，MediaPipe 用同一个摄像头识别手，Shizuku 让每个应用运行在一块虚拟显示屏上：画面贴到三维窗口上，触摸则来自捏合手势。
+- 课堂练习: 把手机放进纸板头显，在书桌周围不同距离处摆三张纸做的应用窗口，用上十分钟，记下它们最后各自待在哪里。变体：设计唯一一个应该跟着你走出房间的窗口。

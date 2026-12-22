@@ -256,14 +256,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "Ruya Baraz — Spectopatronum (SPECS Hack Brussels '26, 1st place)",
-  "why": "Winner of the first SPECS Hack in Brussels (December 2026). The team's own 45-second video (https://www.youtube.com/watch?v=LiH1N-2NbRo) has no description and Devpost could not be read, so what the lens does is not verified. The other winners, Ombromanie (2nd place and People's Choice) and Beyond the Meal (3rd place), had no video that a YouTube search could find. Add once the project descriptions can be read.",
-  "link": "https://www.youtube.com/watch?v=LiH1N-2NbRo",
-  "found_via": "kris-pilcher",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
   "name": "Te Tee — Umbra",
   "why": "Learn AR with SPECS hackathon: trains new cath-lab nurses where to stand by letting X-ray scatter bloom on the real floor at real scale, amber to magenta where it is hot, with a replay and an assessed run. Code is public (github.com/te-tee/Umbra). The video (BUvIndKWQ-k) is recorded in the Lens Studio preview, not on glasses; add when on-device footage exists.",
   "link": "https://www.youtube.com/watch?v=BUvIndKWQ-k",
@@ -320,6 +312,54 @@
   "batch": "latest-2026-12e"
  },
  {
+  "name": "pastew — Doodle Clash MR",
+  "why": "Meta VR Start 2026 entry: a battle of pencil-drawn units on a sheet of paper lying on the real desk, with gloved hands and a cloud over the board. Three-minute video, but the text only links to Devpost, which could not be read, so the rules are not verified.",
+  "link": "https://www.youtube.com/watch?v=n9JySw81ub4",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Light Wars AR: Laser Tag Party",
+  "why": "Phone-only AR laser tag that went viral in December 2026: point phones at each other, no extra hardware. The app's own 21-second clip exists (VAi9Hciz-kU); maker and hit-detection method not confirmed yet.",
+  "link": "https://www.youtube.com/watch?v=VAi9Hciz-kU",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Geert Bevin — Glinster",
+  "why": "Musical instrument played in the air with bare hands on Apple Vision Pro, by Moog Music's director of software; also on iPad. Found only an iPad demo and a 36-minute talk with a live Vision Pro demo; add when a Vision Pro clip exists.",
+  "link": "https://uwyn.com/glinster",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Toni Dove — Sunjammer 6: A Tale Blown by a Solar Breeze",
+  "why": "Interactive installation with an augmented reality book, on show at the McNay Art Museum; only a 28-minute artist talk found so far.",
+  "link": "https://www.youtube.com/watch?v=wXrEsFlNnJM",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Solasine — Resonance Room",
+  "why": "Cymatics game played with bare hands over a Kinect in Unreal Engine 5: hand height sets the frequency, hand shape the pattern. Screen-based; consider for Related Art.",
+  "link": "https://www.youtube.com/watch?v=jqytxhaji9A",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Baron Jepson — Little Boot",
+  "why": "A 3D-animated Christmas elf that performs on a small stage in web AR; the making-of video shows only brief outdoor AR tests.",
+  "link": "https://www.youtube.com/watch?v=SSCE-Xf8ccs",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
   "name": "Mike Kim — Sunpatch",
   "why": "Learn AR with SPECS hackathon (Devpost): pinch a window and a patch on the floor shows where its sunlight lands now, on Dec 21 and on Jun 21; grab the sun and drag it along its path. Very clear idea, but the video (rxpjXDP3eac) is a Lens Studio preview, not recorded on glasses; add when on-device footage exists.",
   "link": "https://www.youtube.com/watch?v=rxpjXDP3eac",
@@ -348,14 +388,6 @@
   "why": "Spectacles Community Challenge #17 (Open Source, 1st): Specs hand tracking mirrors all 20 joints of your hand onto a Tesollo Delto DG-5F robot hand in real time. The only video is an mp4 in the GitHub README (user-attachments/assets/089905e0-afa3-4d06-90e4-105c6f981827, checks ok) that was not watched in this round; add if it shows the real robot hand.",
   "link": "https://github.com/amirmohideen/SpecsGrip",
   "found_via": "snap-inc",
-  "status": "open",
-  "batch": "platforms-2026-11b"
- },
- {
-  "name": "Firechant — Puttscape",
-  "why": "Multiplayer mini golf for XREAL AURA (Android XR) with hand-tracked putting, a course generated from your room and a venue mode run from a Pixel Fold. The 8-minute devlog (Twiu_hiEY4U) mixes talking head and AI-generated cutscenes; look for a short see-through gameplay clip before adding.",
-  "link": "https://www.youtube.com/watch?v=Twiu_hiEY4U",
-  "found_via": "seed",
   "status": "open",
   "batch": "platforms-2026-11b"
  },

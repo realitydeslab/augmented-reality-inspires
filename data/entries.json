@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-22",
  "creators": [
   {
    "id": "shengzhi-wu",
@@ -964,7 +964,7 @@
    "bio": "Architect-turned-XR designer known online as @XRarchitect; worked on AR at 8th Wall, Niantic and Niantic Spatial and now designs world-model tools at World Labs.",
    "why": "One of the most consistent public AR prototypers on X, turning each new AR capability into a short, shareable design experiment.",
    "discovered_via": "seed",
-   "work_count": 37,
+   "work_count": 38,
    "role_zh": "产品设计师、创意技术专家（XRarchitect）；World Labs 设计师",
    "bio_zh": "由建筑师转型的 XR 设计师，网名 @XRarchitect；曾先后在 8th Wall、Niantic 和 Niantic Spatial 从事 AR 工作，现于 World Labs 设计世界模型工具。",
    "why_zh": "他是 X 上最持续产出的 AR 原型创作者之一，每当 AR 出现新能力，他都会把它做成一段简短、易于传播的设计实验。",
@@ -3020,7 +3020,7 @@
    "bio": "Belgian XR developer who builds rapid AR-glasses proofs of concept for Snap Spectacles and Meta AI glasses, often pairing them with generative AI.",
    "why": "He prototypes what AR glasses plus AI can do in daily life, from a real-world ad blocker to drawings that become playable worlds.",
    "discovered_via": "seed",
-   "work_count": 26,
+   "work_count": 27,
    "role_zh": "In The Pocket XR 开发者；Snap Spectacles 创作者",
    "bio_zh": "比利时 XR 开发者，为 Snap Spectacles 和 Meta AI 眼镜快速构建 AR 眼镜概念验证，常与生成式 AI 结合。",
    "why_zh": "他为 AR 眼镜加 AI 在日常生活中的可能性制作原型，从现实世界的广告拦截器，到变成可玩世界的手绘图画。",
@@ -3042,7 +3042,7 @@
    "bio": "AR developer who builds Spectacles lenses, often with Stijn Spanhove, and won a Spectacles Community Challenge with his generative lens Bubbles.",
    "why": "His lenses make AR glasses feel playful and physical: generating objects from a prompt, or flying a plane with head movement.",
    "discovered_via": "stijn-spanhove",
-   "work_count": 8,
+   "work_count": 9,
    "role_zh": "AR 开发者、Snap Spectacles 镜头创作者",
    "bio_zh": "AR 开发者，常与 Stijn Spanhove 合作开发 Spectacles 镜头，并凭借生成式镜头 Bubbles 赢得了 Spectacles 社区挑战赛。",
    "why_zh": "他的镜头让 AR 眼镜变得好玩又富有身体感：根据提示词生成物体，或者用头部动作驾驶飞机。"
@@ -3813,6 +3813,310 @@
    "discovered_via": "seed",
    "work_count": 1,
    "added": "2026-12-20"
+  },
+  {
+   "id": "ruya-baraz",
+   "links": {
+    "youtube": "https://www.youtube.com/@ruyabaraz"
+   },
+   "connected_to": [
+    "krunal-gediya",
+    "pavlo-tkachenko",
+    "stijn-spanhove"
+   ],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Ruya Baraz",
+   "role": "AR designer",
+   "bio": "Ruya Baraz is an AR designer who publishes an AR design showreel and portfolio on YouTube. With Pavlo Tkachenko, Stijn Spanhove, Krunal MB Gediya and Meghna S., Baraz made Spectopatronum, which won first place at the first SPECS Hack in Brussels in December 2026.",
+   "why": "Helped turn the player's own shadow on the wall into the opponent, and the lamps in the room into the ammunition.",
+   "role_zh": "AR 设计师",
+   "bio_zh": "Ruya Baraz 是一位 AR 设计师，在 YouTube 上发布自己的 AR 设计作品集。Baraz 与 Pavlo Tkachenko、Stijn Spanhove、Krunal MB Gediya 和 Meghna S. 一起做了 Spectopatronum，在 2026 年 12 月于布鲁塞尔举办的首届 SPECS Hack 上获得第一名。",
+   "why_zh": "和队友一起，把玩家自己投在墙上的影子变成对手，把房间里的灯变成弹药。",
+   "discovered_via": "stijn-spanhove",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "nate-mcanally",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/nate-mcanally-%E2%9E%A1%EF%B8%8F-unitedxr-a9158aa/"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Nate McAnally",
+   "role": "AR developer; member of the Ombromanie team",
+   "bio": "Nate McAnally made Ombromanie (Lend a Hand) for Snap SPECS with Taru Muhonen, Oded Sharon, Sasha Menscikova and Jon Hibbins. It took second place and the People's Choice award at SPECS Hack Brussels 2026.",
+   "why": "Took a display that can only add light and designed a whole game about shadows for it.",
+   "role_zh": "AR 开发者；Ombromanie 团队成员",
+   "bio_zh": "Nate McAnally 与 Taru Muhonen、Oded Sharon、Sasha Menscikova 和 Jon Hibbins 一起，为 Snap SPECS 做了 Ombromanie (Lend a Hand)。作品在 SPECS Hack Brussels 2026 上获得第二名和现场观众奖。",
+   "why_zh": "面对一块只能加光的显示屏，偏偏为它设计了一整个关于影子的游戏。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "simon-leon",
+   "links": {
+    "site": "https://simonleon.com"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Simon Leon",
+   "role": "Creative director, designer and videographer",
+   "bio": "Simon Leon is a creative director, designer, marketer and videographer who also builds lenses for Snap SPECS, among them ShotScout, a tool for planning film shots on location. Beyond the Meal, made with Natasha Gubernov, Tejas Shroff, Danny Pimentel and Steven Kaplan, took third place at SPECS Hack Brussels 2026.",
+   "why": "Brings a film-maker's eye to AR glasses, from planning shots in space to staging a surreal dinner for two.",
+   "role_zh": "创意总监、设计师、摄像师",
+   "bio_zh": "Simon Leon 是创意总监、设计师、营销人和摄像师，也为 Snap SPECS 做镜头，其中 ShotScout 是一个在现场规划电影镜头的工具。Simon Leon 与 Natasha Gubernov、Tejas Shroff、Danny Pimentel 和 Steven Kaplan 合作的 Beyond the Meal 在 SPECS Hack Brussels 2026 上获得第三名。",
+   "why_zh": "把拍片人的眼光带进 AR 眼镜：既能在空间里规划镜头，也能布置一顿超现实的双人晚餐。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "roland-smeenk",
+   "links": {
+    "site": "http://www.smeenk.com",
+    "github": "https://github.com/rolandsmeenk"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Roland Smeenk",
+   "role": "Freelance developer of augmented, virtual and mixed reality",
+   "bio": "Roland Smeenk is a freelance AR, VR and MR developer in the Netherlands. Ceramic Compass, made with Liam O'Neill, Harry Foley, Julia Halasy and Sofya Rakitina, won Most Convincing at SPECS Hack Brussels 2026.",
+   "why": "Part of a team that lets you dip any object in the texture of any other object you can see.",
+   "role_zh": "自由职业 AR、VR、MR 开发者",
+   "bio_zh": "Roland Smeenk 是荷兰的自由职业 AR、VR 和 MR 开发者。与 Liam O'Neill、Harry Foley、Julia Halasy 和 Sofya Rakitina 合作的 Ceramic Compass 在 SPECS Hack Brussels 2026 上获得“最令人信服”奖。",
+   "why_zh": "和团队一起，让眼前任何一件东西都能披上另一件东西的质感。",
+   "discovered_via": "seed",
+   "based": "Netherlands",
+   "based_zh": "荷兰",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "danny-marree",
+   "links": {
+    "youtube": "https://www.youtube.com/@dannymarree"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Danny Marree",
+   "role": "AR creator and developer",
+   "bio": "Danny Marree built Daydream for Snap SPECS with Julian Miceo Plak, Maksim Kuzlin, Baruch Geuze and Joshua Silva Maniche. It won Most Impossible at SPECS Hack Brussels 2026.",
+   "why": "Lets you decorate a street by placing things on a palm-sized model of it.",
+   "role_zh": "AR 创作者、开发者",
+   "bio_zh": "Danny Marree 与 Julian Miceo Plak、Maksim Kuzlin、Baruch Geuze 和 Joshua Silva Maniche 一起为 Snap SPECS 做了 Daydream，在 SPECS Hack Brussels 2026 上获得“最不可能”奖。",
+   "why_zh": "让人在一条街的迷你模型上摆放东西，就能装点真正的街道。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "nick-kazakov",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/nickazak/"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Nick Kazakov",
+   "role": "XR creator; member of the Monsieur Chapeau team",
+   "bio": "Nick Kazakov made Monsieur Chapeau for Snap SPECS with Sever Gal and Manuel Nikolov. It won Most Grounded at SPECS Hack Brussels 2026.",
+   "why": "Hides a gesture tutorial inside a story about a lost hat.",
+   "role_zh": "XR 创作者；Monsieur Chapeau 团队成员",
+   "bio_zh": "Nick Kazakov 与 Sever Gal 和 Manuel Nikolov 一起为 Snap SPECS 做了 Monsieur Chapeau，在 SPECS Hack Brussels 2026 上获得“最接地”奖。",
+   "why_zh": "把一套手势教程藏进了一顶帽子走丢的故事里。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "flat-pixel",
+   "links": {
+    "site": "https://flatpixel.fr"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Flat Pixel",
+   "role": "Augmented reality game studio",
+   "bio": "Flat Pixel is an augmented reality game studio in Paris that has worked on phones, Spectacles and SPECS. By a Thread, credited to Adrien Mgm, Candice Branchereau, Marcin Polakowski, Angéline Guignard and Morgane Tison, won Hands On at SPECS Hack Brussels 2026.",
+   "why": "Makes the link between a thing and its name something you can pinch and pull.",
+   "role_zh": "增强现实游戏工作室",
+   "bio_zh": "Flat Pixel 是巴黎的一家增强现实游戏工作室，做过手机、Spectacles 和 SPECS 上的作品。署名 Adrien Mgm、Candice Branchereau、Marcin Polakowski、Angéline Guignard 和 Morgane Tison 的 By a Thread 在 SPECS Hack Brussels 2026 上获得“动手”奖。",
+   "why_zh": "让一件东西和它名字之间的联系，变成一根可以捏住、拉动的线。",
+   "discovered_via": "seed",
+   "based": "Paris, France",
+   "based_zh": "巴黎，法国",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "torin-hopkins",
+   "links": {
+    "paper": "https://arxiv.org/abs/2611.03389"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Torin Hopkins",
+   "role": "Researcher in music and mixed reality",
+   "bio": "Torin Hopkins is the first author of CrowdForge, a concert system built with Shih-Yu Ma, Zander Trafton-Hancock, Ellen Yi-Luen Do and Luca Turchet; the project video carries the marks of the ATLAS Institute and the University of Trento.",
+   "why": "Hands a live concert's music and stage to the votes of its audience, then measures when people actually feel in control.",
+   "role_zh": "音乐与混合现实研究者",
+   "bio_zh": "Torin Hopkins 是 CrowdForge 的第一作者。这套演出系统由 Hopkins 与 Shih-Yu Ma、Zander Trafton-Hancock、Ellen Yi-Luen Do 和 Luca Turchet 合作完成，项目视频上有 ATLAS Institute 和特伦托大学的标志。",
+   "why_zh": "把一场现场演出的音乐和舞台交给观众投票，再去测量人们什么时候真的觉得自己在掌控。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "firechant",
+   "links": {
+    "youtube": "https://www.youtube.com/@firechant",
+    "github": "https://github.com/DreamAwakeLabs"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Firechant (Dream Awake Labs)",
+   "role": "Creative technologist",
+   "bio": "Firechant is a creative technologist with a background in mixed reality, game development, graphics engineering, AI engineering and music production, who shares work in public on YouTube and publishes code as Dream Awake Labs.",
+   "why": "Treats hand gestures as a vocabulary: ten small moves, each with its own working page and open code.",
+   "role_zh": "创意技术人",
+   "bio_zh": "Firechant 是一位创意技术人，做过混合现实、游戏开发、图形工程、AI 工程和音乐制作，在 YouTube 上公开分享制作过程，并以 Dream Awake Labs 的名义发布代码。",
+   "why_zh": "把手势当成一套词汇：十个小动作，每个都有自己能运行的网页和开源代码。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "elstonworks",
+   "links": {
+    "youtube": "https://www.youtube.com/@ElstonWorks",
+    "github": "https://github.com/Lukeelston"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "ElstonWorks (Luke Elston)",
+   "role": "Maker of mixed reality, electronics and VR experiments",
+   "bio": "Luke runs ElstonWorks, a workshop channel for hands-on electronics, 3D-printed builds and mixed reality, with projects such as turning a real farm into a VR world and floating piano notes over real keys.",
+   "why": "Rebuilds a classic head-tracking illusion with one webcam, then reaches a bare hand through the screen.",
+   "role_zh": "混合现实、电子与 VR 实验制作者",
+   "bio_zh": "Luke 经营 ElstonWorks 频道，一个做电子装置、3D 打印和混合现实的工作坊。项目包括把一座真实的农场变成 VR 世界，以及让音符漂浮在真实的琴键上方。",
+   "why_zh": "只用一个摄像头重做了经典的头部追踪错觉，再让一只空手伸进屏幕里。",
+   "discovered_via": "seed",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "ozgur-yessglory17",
+   "links": {
+    "github": "https://github.com/yessGlory17",
+    "youtube": "https://www.youtube.com/@gloryxgame6736"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Özgür (yessGlory17)",
+   "role": "Full-stack developer",
+   "bio": "Özgür is a full-stack developer in Türkiye who builds open-source projects as yessGlory17 and posts them on the YouTube channel Glory X Game.",
+   "why": "Turned an ordinary Android phone and a cardboard viewer into a room full of working app windows, and opened the code.",
+   "role_zh": "全栈开发者",
+   "bio_zh": "Özgür 是土耳其的一位全栈开发者，以 yessGlory17 的名字做开源项目，并发布在 YouTube 频道 Glory X Game 上。",
+   "why_zh": "用一部普通安卓手机和一副纸板头显，让房间里飘满真正能用的应用窗口，并公开了代码。",
+   "discovered_via": "seed",
+   "based": "Çanakkale, Türkiye",
+   "based_zh": "恰纳卡莱，土耳其",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "nazeli-sayra-kurtoglu",
+   "links": {
+    "youtube": "https://www.youtube.com/@sayrakurtoglu"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Nazeli Sayra Kurtoglu",
+   "role": "Product designer",
+   "bio": "Nazeli Sayra Kurtoglu is a product designer in New York who designs and builds smart-glasses projects, including Wander for Meta Ray-Ban Display and FlowSight for Snap SPECS.",
+   "why": "Designs glasses apps around what a walker notices, not around what a screen can hold.",
+   "role_zh": "产品设计师",
+   "bio_zh": "Nazeli Sayra Kurtoglu 是纽约的一位产品设计师，自己设计并制作智能眼镜项目，包括 Meta Ray-Ban Display 上的 Wander 和 Snap SPECS 上的 FlowSight。",
+   "why_zh": "设计眼镜应用时，从走路的人会注意到什么出发，而不是从屏幕能放下什么出发。",
+   "discovered_via": "seed",
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "developer-marcus",
+   "links": {
+    "site": "https://lhkmarcus.com",
+    "youtube": "https://www.youtube.com/@developermarcus",
+    "x": "https://x.com/DeveloperMarcus"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "Developer Marcus",
+   "role": "Electrical engineer and programmer",
+   "bio": "Developer Marcus is an electrical engineer in Hong Kong who shares work in Unity, programming and hardware design, and is developing desk-companion characters.",
+   "why": "Asks how an AI should get your attention, and answers with posture and eye contact.",
+   "role_zh": "电气工程师、程序员",
+   "bio_zh": "Developer Marcus 是香港的一位电气工程师，分享 Unity、编程和硬件设计方面的作品，正在开发陪伴在书桌旁的角色。",
+   "why_zh": "追问 AI 该怎样引起人的注意，并用姿态和目光来回答。",
+   "discovered_via": "seed",
+   "based": "Hong Kong",
+   "based_zh": "香港",
+   "work_count": 1,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "ovvo-studio",
+   "links": {
+    "site": "https://ovvo.studio",
+    "youtube": "https://www.youtube.com/@ovvostudio",
+    "instagram": "https://www.instagram.com/ovvo.studio"
+   },
+   "connected_to": [],
+   "batches": [
+    "latest-2026-12f"
+   ],
+   "name": "OVVO Studio (Shandor Chury)",
+   "role": "Multimedia experience design studio",
+   "bio": "OVVO Studio is a creative technology studio in the Paris area that makes interactive installations, video mapping and immersive experiences, often in TouchDesigner. Shandor Chury is credited as its visual artist and interaction designer on La Mécanique Ondulatoire.",
+   "why": "Connects the smallest movement of a passer-by to an image the size of a building.",
+   "role_zh": "多媒体体验设计工作室",
+   "bio_zh": "OVVO Studio 是巴黎地区的一家创意技术工作室，做互动装置、光雕投影和沉浸式体验，常用 TouchDesigner。在 La Mécanique Ondulatoire 里，Shandor Chury 署名负责视觉与互动。",
+   "why_zh": "把路人最小的一个动作，连到一栋楼那么大的画面上。",
+   "discovered_via": "seed",
+   "based": "Montreuil, France",
+   "based_zh": "蒙特勒伊，法国",
+   "work_count": 1,
+   "added": "2026-12-22"
   },
   {
    "id": "niantic",
@@ -16326,7 +16630,7 @@
    "why_zh": "他不断把 Spectacles 与物理世界连接起来（智能家居、遥控车、笔记本屏幕、可穿戴灯带），获得两项 Lens Fest 2025 大奖，并多次在 Spectacles Community Challenge 中获奖。",
    "based_zh": "孟买，印度",
    "discovered_via": "snap-inc",
-   "work_count": 1,
+   "work_count": 2,
    "added": "2026-10-14"
   },
   {
@@ -19134,6 +19438,47 @@
    "added": "2026-11-23"
   },
   {
+   "id": "firechant--xr-hand-interactions",
+   "creator_ids": [
+    "firechant"
+   ],
+   "title": "10 XR Hand Interactions",
+   "year": 2026,
+   "description": "Ten small mixed reality demos, one gesture each, that open in a headset browser: squeeze a fist to charge a blast, pull a slingshot between two hands, pack a snowball between your palms, conduct an army, flick a puck on your desk, walk two fingers like a puppet, or clap for a shockwave. Each began as an AI-generated concept clip and was then built for real, with the code open.",
+   "description_zh": "十个小小的混合现实演示，每个只讲一个手势，用头显浏览器就能打开：攥拳蓄力再放出冲击波，两手之间拉弹弓，在掌心里压雪球，指挥一支军队，在桌上弹冰球，让两根手指像木偶一样走路，或者拍手放出震波。每一个都从 AI 生成的概念短片开始，再真正做出来，代码开源。",
+   "idea_en": "Sketch the gesture as a film first, then find out what the tracker can really see.",
+   "idea_zh": "先把手势拍成一段概念片，再去弄清楚追踪器到底看得见什么。",
+   "technique": "Each gesture is a set of thresholds on the 25 hand joints that WebXR reports, such as finger curl, fingertip distance and speed; Three.js draws the scene and the Rapier engine handles the physics.",
+   "technique_zh": "每个手势都是对 WebXR 提供的 25 个手部关节设的一组阈值，例如手指弯曲度、指尖距离和速度；Three.js 负责画面，Rapier 引擎负责物理。",
+   "exercise_en": "Pick one everyday hand movement, film it, and write the joint rule that detects it using the open demo code; test it on three classmates. Twist: list the false positives and turn the funniest one into a feature.",
+   "exercise_zh": "选一个日常的手部动作，拍下来，再借助开源演示代码写出检测它的关节规则，请三位同学测试。变体：列出所有误触发，把最好笑的那个变成功能。",
+   "interaction": [
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "headset",
+    "web"
+   ],
+   "tech": [
+    "WebXR",
+    "Three.js",
+    "Rapier"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BfDtdp_A694",
+    "platform": "youtube",
+    "id": "BfDtdp_A694",
+    "thumbnail": "https://i.ytimg.com/vi/BfDtdp_A694/hqdefault.jpg",
+    "video_title": "10 XR hand tracking interactions: concepts and working WebXR demos",
+    "embeddable": true
+   },
+   "source_url": "https://webxrhandinteractionsdemo.vercel.app",
+   "code_url": "https://github.com/DreamAwakeLabs/WebXR-HandInteractionsDemo",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "extend-interactive--3am-stories",
    "creator_ids": [
     "extend-interactive"
@@ -20401,6 +20746,45 @@
    "added": "2026-12-05"
   },
   {
+   "id": "simon-leon--beyond-the-meal",
+   "creator_ids": [
+    "simon-leon"
+   ],
+   "title": "Beyond the Meal",
+   "year": 2026,
+   "description": "Two people in Snap SPECS sit at one real table, and the meal turns surreal in front of both. The apple on the plate can be poked, pinched and unwound into ribbons until it is another fruit; a tree grows out of the tabletop and flowers; and the diners watch their own hands turn into carved wood wrapped in vines. Inspired by René Magritte, it came third at SPECS Hack Brussels 2026.",
+   "description_zh": "两个戴着 Snap SPECS 的人坐在同一张真实的桌子旁，这顿饭在他们眼前一起变得超现实。盘子里的苹果可以戳、可以捏，会散成一圈圈缎带，再变成另一种水果；桌面上长出一棵树，开了花；两位食客还会看着自己的手变成缠着藤蔓的木雕。作品灵感来自 René Magritte，在 SPECS Hack Brussels 2026 上获得第三名。",
+   "idea_en": "Sharing an illusion makes it stronger: the person across the table sees your hand change too.",
+   "idea_zh": "幻觉一旦共享就更可信：坐在对面的人也看见你的手变了。",
+   "technique": "AI food recognition finds the real items on the table, hand tracking maps new materials onto the diners' hands, and a shared coordinate space keeps both headsets showing the same objects in the same places.",
+   "technique_zh": "AI 食物识别找到桌上的真实物品，手部追踪把新的材质贴到食客的手上，共享的坐标空间让两副眼镜在同样的位置看到同样的东西。",
+   "exercise_en": "Set a table for two and write a three-course meal in which one real object per course changes into something else; prototype one change with an image-tracked plate on a phone. Twist: each diner sees a different change and has to describe it to the other.",
+   "exercise_zh": "布置一张双人餐桌，写一份三道菜的菜单，每道菜里有一件真实物品变成别的东西；用手机识别盘子图案，做出其中一次变化。变体：两位食客看到的变化不同，必须互相描述。",
+   "interaction": [
+    "multiplayer-social",
+    "hand-body",
+    "tangible-object"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio"
+   ],
+   "video": {
+    "platform": "mp4",
+    "id": "https://blog.lenslist.co/wp-content/uploads/2026/12/Beyond-the-Meal.mp4",
+    "url": "https://blog.lenslist.co/wp-content/uploads/2026/12/Beyond-the-Meal.mp4",
+    "thumbnail": "",
+    "video_title": "",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "ken-nakagaki--bloombeacon",
    "creator_ids": [
     "ken-nakagaki"
@@ -20521,6 +20905,46 @@
    "source_url": "https://doi.org/10.1145/3800965.3834486",
    "batch": "research-2026-11b",
    "added": "2026-11-23"
+  },
+  {
+   "id": "flat-pixel--by-a-thread",
+   "creator_ids": [
+    "flat-pixel"
+   ],
+   "title": "By a Thread",
+   "year": 2026,
+   "description": "Pinch a real apple through Snap SPECS and the lens tells you: this is a cup. Pull, and a thread of light comes out of the apple, strung with words related to the wrong name; choose one, pull again, and work your way from CUP through juice and fruit back to APPLE in as few steps as you can. Made by the Paris studio Flat Pixel, it won Hands On at SPECS Hack Brussels 2026.",
+   "description_zh": "透过 Snap SPECS 捏一下真实的苹果，镜头告诉你：这是一只杯子。往外拉，苹果里抽出一根光线，上面串着和这个错误名字相关的词；选一个，再拉，用尽量少的步数从 CUP 经过果汁、水果，一路走回 APPLE。作品由巴黎工作室 Flat Pixel 制作，在 SPECS Hack Brussels 2026 上获得“动手”奖。",
+   "idea_en": "Magritte's wrong caption becomes a game: the distance between a thing and its name is a thread you can pull.",
+   "idea_zh": "Magritte 的错误标签变成了游戏：东西和名字之间的距离，是一根可以拉的线。",
+   "technique": "AI object recognition names the item and depth sensing anchors the thread to it; the length of the pinch-and-pull picks a word along the line, and each choice opens the next set of related words.",
+   "technique_zh": "AI 物体识别认出物品，深度感知把线固定在它上面；捏住后拉多远决定选中线上的哪个词，每次选择又展开下一组相关的词。",
+   "exercise_en": "Put five objects on a table, give each a wrong name, and write the shortest chain of associations back to the right one on paper strips; then link the strips with string. Twist: play it in two languages and compare the chains.",
+   "exercise_zh": "在桌上放五件东西，给每件起一个错误的名字，用纸条写出回到正确名字的最短联想链，再用绳子串起来。变体：用两种语言各玩一遍，比较两条链。",
+   "interaction": [
+    "tangible-object",
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio"
+   ],
+   "video": {
+    "platform": "mp4",
+    "id": "https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4",
+    "url": "https://blog.lenslist.co/wp-content/uploads/2026/12/By-a-Thread.mp4",
+    "thumbnail": "",
+    "video_title": "",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "ai_cat": "understand",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "koizumi-lab-uec--cast-table",
@@ -20693,6 +21117,47 @@
    "ai_cat": "understand",
    "source_url": "https://x.com/smallfly/status/2076061670322094401",
    "batch": "ai-creators"
+  },
+  {
+   "id": "roland-smeenk--ceramic-compass",
+   "creator_ids": [
+    "roland-smeenk"
+   ],
+   "title": "Ceramic Compass",
+   "year": 2026,
+   "description": "A Snap SPECS lens for remixing what is around you. You scan an object, collect textures from the street or the table, and combine them: a horse-shaped pot comes back in a golden, seeded crust, and a person in a pose becomes a patterned statue. A physical compass that vibrates in the hand then leads you to the portal where your pieces are on show.",
+   "description_zh": "一个把身边事物重新混搭的 Snap SPECS 镜头。你扫描一件物品，再从街上或桌上收集纹理，把它们合在一起：一只马形的罐子披上了一层撒着芝麻的金黄外皮，一个摆姿势的人变成了布满花纹的雕像。之后，一个握在手里会震动的实体罗盘带你走到传送门前，你的作品就陈列在那里。",
+   "idea_en": "Separate shape from surface, and the whole city becomes a palette.",
+   "idea_zh": "把形状和表面拆开，整座城市就成了调色板。",
+   "technique": "A few photos taken from the glasses are sent to a cloud service that returns a 3D model; a texture captured elsewhere is applied to that model, and a hand-held compass with haptics gives direction without using the display.",
+   "technique_zh": "眼镜拍下的几张照片传到云端，返回一个 3D 模型；再把从别处采来的纹理贴上去；手持罗盘用震动指路，不占用显示画面。",
+   "exercise_en": "Scan a small object with a phone app, photograph five surfaces on a ten-minute walk, and swap them onto the model in Blender or a web viewer. Twist: classmates must find the real surface each piece came from.",
+   "exercise_zh": "用手机应用扫描一件小物品，花十分钟散步拍下五种表面，再在 Blender 或网页里把它们换到模型上。变体：同学们必须找到每件作品的纹理在现实中出自哪里。",
+   "interaction": [
+    "tangible-object",
+    "drawing-creation",
+    "portal-world"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio",
+    "Snap Cloud"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qk01GhwsHj8",
+    "platform": "youtube",
+    "id": "qk01GhwsHj8",
+    "thumbnail": "https://i.ytimg.com/vi/qk01GhwsHj8/hqdefault.jpg",
+    "video_title": "Specs Hackathon Brussels 2026",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "ai_cat": "generate",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "sushant-srikrish--chartrise",
@@ -21058,6 +21523,50 @@
    "batch": "r3-lens"
   },
   {
+   "id": "torin-hopkins--crowdforge",
+   "creator_ids": [
+    "torin-hopkins"
+   ],
+   "title": "CrowdForge",
+   "year": 2026,
+   "description": "A live concert whose audience votes on what happens next. About every seven minutes, people in the room use their phones to choose the genre, tempo and instruments of AI-generated music, or the dancers, virtual players and setting of a projected mixed reality stage; a guitarist and a DJ then have to play along with the result. A study with 19 audience members found that being able to see their effect mattered most to feeling in control.",
+   "description_zh": "一场由观众投票决定走向的现场演出。大约每七分钟，现场观众用手机选择 AI 生成音乐的风格、速度和乐器，或者选择投影出来的混合现实舞台上的舞者、虚拟乐手和场景；吉他手和 DJ 则要接住这个结果继续演。一项有 19 位观众参与的研究发现，能看见自己造成的变化，最能让人觉得自己在掌控。",
+   "idea_en": "People feel they are steering a show when they can see what their vote did.",
+   "idea_zh": "人们看得见自己那一票带来了什么，才会觉得是自己在引导演出。",
+   "technique": "Phone votes are combined on a server and sent both to a language model fine-tuned to write multitrack MIDI, played through Ableton Live, and to a Unity scene shown from a Quest 3 wearer's point of view on a projector.",
+   "technique_zh": "手机投票在服务器上汇总，一路送给经过微调、能写多轨 MIDI 的语言模型并在 Ableton Live 里播放，另一路送给 Unity 场景，把 Quest 3 佩戴者的视角投影出来。",
+   "exercise_en": "Run a five-minute performance in which the class votes by phone on one sound and one visual setting each minute, and show the tally on the wall. Twist: hide the tally for half of the show and ask when people felt in control.",
+   "exercise_zh": "做一场五分钟的演出，全班每分钟用手机为一个声音参数和一个画面参数投票，并把票数投在墙上。变体：后一半时间把票数藏起来，再问大家什么时候觉得自己在掌控。",
+   "interaction": [
+    "performance-stage",
+    "multiplayer-social",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset",
+    "projection",
+    "phone"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "Unity",
+    "Ableton Live",
+    "Llama 3.2"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=en3Mxo6i3FQ",
+    "platform": "youtube",
+    "id": "en3Mxo6i3FQ",
+    "thumbnail": "https://i.ytimg.com/vi/en3Mxo6i3FQ/hqdefault.jpg",
+    "video_title": "CrowdForge: AI-Mediated Mixed Reality Performance",
+    "embeddable": true
+   },
+   "source_url": "https://arxiv.org/abs/2611.03389",
+   "ai_cat": "cocreate",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "vincent-bessot--cutout-animator",
    "creator_ids": [
     "vincent-bessot"
@@ -21178,6 +21687,46 @@
    },
    "source_url": "https://maxvanleeuwen.com",
    "batch": "r4-aelab"
+  },
+  {
+   "id": "danny-marree--daydream",
+   "creator_ids": [
+    "danny-marree"
+   ],
+   "title": "Daydream",
+   "year": 2026,
+   "description": "Standing on a Brussels street in Snap SPECS, you see a photorealistic miniature of the same street at your feet or on your wrist. Place a word, a drawing or an AI-generated object on the miniature, and a hand from the sky sets it down at full size among the real buildings. It won Most Impossible at SPECS Hack Brussels 2026.",
+   "description_zh": "戴着 Snap SPECS 站在布鲁塞尔街头，你的脚边或手腕上会出现同一条街的逼真微缩模型。把一个词、一笔涂鸦或一件 AI 生成的物体放到模型上，一只巨手就会从天上伸下来，把它按真实大小放在楼宇之间。作品在 SPECS Hack Brussels 2026 上获得“最不可能”奖。",
+   "idea_en": "Edit the small world and the big one follows, with your own giant hand as the proof.",
+   "idea_zh": "改动小世界，大世界就跟着变，而那只巨手正是你自己的。",
+   "technique": "A custom visual positioning system locates the wearer in a 3D city map; the same map is drawn as a miniature, and one transform links the two so that hands and objects placed in the model reappear at street scale.",
+   "technique_zh": "自建的视觉定位系统在三维城市地图里找到佩戴者的位置；同一份地图又画成微缩模型，两者之间用一个变换相连，放进模型里的手和物体就会以街道的尺度重新出现。",
+   "exercise_en": "Build a paper or 3D-scanned model of your classroom, track a marker on it with a phone, and show the same object at full size in the real room. Twist: show the giant hand too, and let someone else stand under it.",
+   "exercise_zh": "用纸或 3D 扫描做一个教室模型，用手机追踪放在上面的标记，并在真实房间里以原尺寸显示同一件物体。变体：把那只巨手也显示出来，让另一个人站在它下面。",
+   "interaction": [
+    "location-geo",
+    "hand-body",
+    "drawing-creation"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio",
+    "VPS"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NHcxXGeHKZY",
+    "platform": "youtube",
+    "id": "NHcxXGeHKZY",
+    "thumbnail": "https://i.ytimg.com/vi/NHcxXGeHKZY/hqdefault.jpg",
+    "video_title": "Daydream SPECS",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "pixels-of-eight--desk-session",
@@ -22059,6 +22608,51 @@
     "cat": "body"
    },
    "added": "2026-12-20"
+  },
+  {
+   "id": "ian-curtis--finger-painting-in-3d",
+   "creator_ids": [
+    "ian-curtis"
+   ],
+   "title": "Finger Painting in 3D",
+   "year": 2026,
+   "description": "On a street corner, Ian Curtis dabs thick yellow paint onto a wooden utility pole with a bare finger, then pulls it away from the wood in long, sagging strands that hang in the air between hand and pole.",
+   "description_zh": "在街角的一根木电线杆旁，Ian Curtis 用手指把厚厚的黄色颜料抹上去，再把颜料从木头上拉开，拉成长长的、往下坠的丝，悬在手和电线杆之间。",
+   "idea_en": "Paint that keeps its thickness: the stroke does not end at the surface, it stretches into the space between.",
+   "idea_zh": "让颜料保留厚度：笔触不止于表面，而是一直拉伸到中间的空气里。",
+   "technique": "Finger tracking and hand segmentation place a custom fluid simulation in the footage and keep the hand in front of the paint; it is written in C++ and Python with OpenCV.",
+   "technique_zh": "手指追踪和手部分割把一套自写的流体模拟放进画面，并让手正确地挡在颜料前面；用 C++、Python 和 OpenCV 写成。",
+   "exercise_en": "Track one fingertip with MediaPipe and draw a stroke made of particles joined by springs, so it stretches and sags when you pull away. Twist: give the paint a temperature, so slow strokes set and fast ones drip.",
+   "exercise_zh": "用 MediaPipe 追踪一个指尖，用弹簧连接的粒子画出笔触，让它在手拉开时伸长、下坠。变体：给颜料加上温度，慢的笔触会凝固，快的会滴落。",
+   "interaction": [
+    "drawing-creation",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "desktop"
+   ],
+   "tech": [
+    "C++",
+    "Python",
+    "OpenCV"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=f67Ngmia2Us",
+    "platform": "youtube",
+    "id": "f67Ngmia2Us",
+    "thumbnail": "https://i.ytimg.com/vi/f67Ngmia2Us/hqdefault.jpg",
+    "video_title": "Finger Painting in 3D",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=f67Ngmia2Us",
+   "batch": "latest-2026-12f",
+   "salient": {
+    "why_en": "Paint sticks to the pole and stretches into the air as your finger pulls away.",
+    "why_zh": "颜料粘在电线杆上，手指一拉，就在空气里拉出长丝。",
+    "cat": "draw"
+   },
+   "added": "2026-12-22"
   },
   {
    "id": "keijiro-takahashi--flashglitch",
@@ -24534,6 +25128,45 @@
    "added": "2026-11-23"
   },
   {
+   "id": "nick-kazakov--monsieur-chapeau",
+   "creator_ids": [
+    "nick-kazakov"
+   ],
+   "title": "Monsieur Chapeau",
+   "year": 2026,
+   "description": "A talking bowler hat has fallen out of Magritte's The Son of Man and into your room, and it needs help getting back. Through Snap SPECS you point at the floor and pinch to open portals that bring up a gramophone or a firework, then return the hat and the green apple to the painting hanging on a chain. Each step quietly teaches one of the glasses' gestures. It won Most Grounded at SPECS Hack Brussels 2026.",
+   "description_zh": "一顶会说话的圆顶礼帽从 Magritte 的《The Son of Man》里掉进了你的房间，需要你帮它回去。戴着 Snap SPECS，你指向地面、捏合手指，打开一个个传送门，从里面取出留声机或烟花，最后把礼帽和青苹果送回那幅挂在链子上的画里。每一步都在不知不觉中教会你一个眼镜手势。作品在 SPECS Hack Brussels 2026 上获得“最接地”奖。",
+   "idea_en": "A tutorial disappears when a character needs exactly the gesture you have to learn.",
+   "idea_zh": "当角色正好需要你该学的那个手势时，教程就消失了。",
+   "technique": "Hand tracking and room understanding place portals on the real floor where the player pinches; scripted voice lines, spatial audio and one new gesture per scene carry both the story and the instruction.",
+   "technique_zh": "手部追踪和空间理解把传送门开在玩家捏合时所指的真实地面上；预先写好的台词、空间音频和每场一个新手势，同时推进故事和教学。",
+   "exercise_en": "List the three gestures an AR app needs, then write a one-minute story in which a character asks for each of them for its own reasons; act it out with paper props. Twist: test it on someone and ask afterwards what they learned.",
+   "exercise_zh": "列出一个 AR 应用需要的三个手势，写一个一分钟的故事，让角色出于自己的理由依次请求这三个动作，并用纸道具演出来。变体：找人试玩，事后问他们学会了什么。",
+   "interaction": [
+    "portal-world",
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio"
+   ],
+   "video": {
+    "platform": "mp4",
+    "id": "https://blog.lenslist.co/wp-content/uploads/2026/12/Monsieur-Chapeau.mp4",
+    "url": "https://blog.lenslist.co/wp-content/uploads/2026/12/Monsieur-Chapeau.mp4",
+    "thumbnail": "",
+    "video_title": "",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "shogo-fukushima--mountless-aerial-hmd",
    "creator_ids": [
     "shogo-fukushima"
@@ -24932,6 +25565,50 @@
    "ai_cat": "generate"
   },
   {
+   "id": "nate-mcanally--ombromanie",
+   "creator_ids": [
+    "nate-mcanally"
+   ],
+   "title": "Ombromanie (Lend a Hand)",
+   "year": 2026,
+   "description": "A pop-up storybook opens on your table and throws its scene onto the wall as a shadow play. Hold your hand over the book and its shadow joins the scene: laid flat it becomes the missing bridge for a small bus, and in other chapters it reaches into the forest, the park and the city. The team built it for Snap SPECS at SPECS Hack Brussels 2026, where it came second and won the People's Choice.",
+   "description_zh": "一本立体书在你的桌上打开，把场景像皮影戏一样投到墙上。把手悬在书的上方，手的影子就走进画面：放平，它就是小巴士缺的那座桥；在别的章节里，它又伸进森林、公园和城市。团队在 SPECS Hack Brussels 2026 上为 Snap SPECS 做了它，获得第二名和现场观众奖。",
+   "idea_en": "A display that cannot draw black can still show a shadow, if you light everything around it.",
+   "idea_zh": "画不出黑色的显示屏也能呈现影子：把影子周围照亮就行。",
+   "technique": "Hand tracking drives a virtual light that casts the hand's silhouette onto a lit panel on the wall; on an additive display the shadow is simply the part left unlit, and the silhouette acts as a physical surface in each puzzle.",
+   "technique_zh": "手部追踪配合一盏虚拟灯，把手的剪影投在墙上一块发亮的画面里；在只能加光的显示屏上，影子就是没被点亮的部分，而这个剪影在每道谜题里又是可以承重的实体。",
+   "exercise_en": "Build a one-scene shadow puzzle: use MediaPipe hand landmarks to draw your hand as a black silhouette on a bright projected backdrop, and let a small ball roll across it. Twist: solve it with two people's hands at once.",
+   "exercise_zh": "做一个单场景的影子谜题：用 MediaPipe 手部关键点，把手画成明亮投影背景上的黑色剪影，让一个小球从上面滚过去。变体：必须两个人的手同时配合才能过关。",
+   "interaction": [
+    "hand-body",
+    "game-play",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio"
+   ],
+   "video": {
+    "platform": "mp4",
+    "id": "https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4",
+    "url": "https://blog.lenslist.co/wp-content/uploads/2026/12/Ombromanie.mp4",
+    "thumbnail": "",
+    "video_title": "",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "batch": "latest-2026-12f",
+   "salient": {
+    "why_en": "Hold out your hand and its shadow becomes the bridge.",
+    "why_zh": "伸出手，手的影子就成了桥。",
+    "cat": "shadow"
+   },
+   "added": "2026-12-22"
+  },
+  {
    "id": "takashi-yoshinaga--prompt-based-ocr",
    "creator_ids": [
     "takashi-yoshinaga"
@@ -25133,6 +25810,47 @@
    "ai_cat": "cocreate",
    "batch": "latest-2026-12d",
    "added": "2026-12-19"
+  },
+  {
+   "id": "elstonworks--parallax",
+   "creator_ids": [
+    "elstonworks"
+   ],
+   "title": "Parallax",
+   "year": 2026,
+   "description": "A webcam turns an ordinary monitor into a window. Lean to one side and you can see a gold ball hidden behind a wall; reach out, close your fist, and you can carry the ball out from behind it and still see it when you sit back. It runs in desktop Chrome and the code is open.",
+   "description_zh": "一个摄像头把普通显示器变成了窗户。身子往一边探，就能看见藏在墙后面的金球；伸手握拳，可以把球从墙后拿出来，坐回去之后它还在那里。作品在桌面版 Chrome 里运行，代码开源。",
+   "idea_en": "If the picture obeys your eye and your hand, the glass between you stops counting.",
+   "idea_zh": "画面既听眼睛的，也听手的，中间那块玻璃就不算数了。",
+   "technique": "MediaPipe finds the eyes and hands in the webcam image; Three.js redraws the scene with an off-axis projection computed from the eye position, so the screen edges behave like a window frame.",
+   "technique_zh": "MediaPipe 从摄像头画面里找到眼睛和手；Three.js 根据眼睛的位置计算离轴投影并重画场景，屏幕边缘就像窗框一样。",
+   "exercise_en": "Open the head-tracking example, replace the scene with a room of your own, and hide one thing that can only be seen by leaning. Twist: make the hidden thing move away from the viewer's gaze.",
+   "exercise_zh": "打开头部追踪的示例，把场景换成你自己的房间，藏一样必须探身才能看见的东西。变体：让藏着的东西主动躲开观看者的视线。",
+   "interaction": [
+    "hand-body",
+    "portal-world",
+    "perception-art"
+   ],
+   "platform": [
+    "desktop",
+    "web"
+   ],
+   "tech": [
+    "MediaPipe",
+    "Three.js"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8YAy7DolqBY",
+    "platform": "youtube",
+    "id": "8YAy7DolqBY",
+    "thumbnail": "https://i.ytimg.com/vi/8YAy7DolqBY/hqdefault.jpg",
+    "video_title": "I Turned My Monitor Into a 3D Window Using a Webcam",
+    "embeddable": true
+   },
+   "source_url": "https://github.com/Lukeelston/parallax",
+   "code_url": "https://github.com/Lukeelston/parallax",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "firedragon-game-studio--parcel-sort-guide",
@@ -27438,6 +28156,48 @@
    "batch": "ai-creators"
   },
   {
+   "id": "ruya-baraz--spectopatronum",
+   "creator_ids": [
+    "ruya-baraz",
+    "pavlo-tkachenko",
+    "stijn-spanhove",
+    "krunal-gediya"
+   ],
+   "title": "Spectopatronum",
+   "year": 2026,
+   "description": "A Snap SPECS lens in which your own shadow is the enemy. Glowing eyes open inside the shadow you cast on the wall; you pinch light from the real lamps around you, pull it into an orb and send it at the shadow figures until they dissolve. It won first place at SPECS Hack Brussels 2026.",
+   "description_zh": "一个 Snap SPECS 镜头，敌人就是你自己的影子。你投在墙上的影子里睁开一双发光的眼睛；你从身边真实的灯上捏下一点光，拉成光球，抛向那些影子，直到它们散掉。作品获得 SPECS Hack Brussels 2026 第一名。",
+   "idea_en": "Your shadow and the lamps in the room are already there; AR only has to give them roles.",
+   "idea_zh": "影子和房间里的灯本来就在，AR 只需要给它们分配角色。",
+   "technique": "The lens detects real light sources and follows the wearer's cast shadow through the glasses' cameras, then ties hand gestures to both; the eyes and orbs are likely anchored to those detected positions each frame.",
+   "technique_zh": "镜头通过眼镜的摄像头检测真实光源，并跟踪佩戴者投下的影子，再把手势和两者连起来；眼睛和光球很可能每帧都锚定在检测到的位置上。",
+   "exercise_en": "Stand between a lamp and a wall, segment your shadow from a webcam image with a brightness threshold, and project or overlay a pair of eyes on its head. Twist: let the eyes blink only when you stand perfectly still.",
+   "exercise_zh": "站在一盏灯和一面墙之间，用亮度阈值从摄像头画面里分割出自己的影子，再给影子的头部叠上一双眼睛。变体：只有当你完全静止时，眼睛才会眨。",
+   "interaction": [
+    "spatial-mapping",
+    "hand-body",
+    "game-play"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Snap SPECS",
+    "Lens Studio"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LiH1N-2NbRo",
+    "platform": "youtube",
+    "id": "LiH1N-2NbRo",
+    "thumbnail": "https://i.ytimg.com/vi/LiH1N-2NbRo/hqdefault.jpg",
+    "video_title": "Spectopatronum",
+    "embeddable": true
+   },
+   "source_url": "https://blog.lenslist.co/2026/12/21/inside-the-first-specs-hack-bending-reality-in-brussels/",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "matt-foreman--spectrance",
    "creator_ids": [
     "matt-foreman"
@@ -28475,6 +29235,44 @@
    "added": "2026-12-20"
   },
   {
+   "id": "developer-marcus--how-ai-should-interrupt",
+   "creator_ids": [
+    "developer-marcus"
+   ],
+   "title": "This Is How I Want AI to Interrupt Me",
+   "year": 2026,
+   "description": "Through XREAL AURA glasses, an animated character sits beside the developer's real desk. It stands up when the wearer stands and sits when they sit, looks at them, and pauses for a moment before their eyes meet and it speaks.",
+   "description_zh": "透过 XREAL AURA 眼镜，一个动画角色坐在开发者真实的书桌旁。人站起来，它也站起来；人坐下，它也坐下。它会看着人，在目光相遇之前停顿片刻，然后才开口。",
+   "idea_en": "A notification can have manners: first presence, then a glance, then words.",
+   "idea_zh": "通知也可以有礼貌：先在场，再看你一眼，然后才说话。",
+   "technique": "The glasses' head pose likely tells the character whether the wearer is sitting or standing and where to look; the character is anchored beside the desk and its speech is timed to eye contact.",
+   "technique_zh": "眼镜的头部位姿很可能告诉角色佩戴者是坐是站、该看向哪里；角色固定在书桌旁，说话的时机与目光接触对齐。",
+   "exercise_en": "Act out five ways a person could interrupt someone at work, from a cough to standing in the doorway, and turn the best one into a phone AR character that reacts to camera height. Twist: design how it should leave again.",
+   "exercise_zh": "演出五种打断别人工作的方式，从轻咳一声到站在门口，再把最好的一种做成手机 AR 角色，让它对摄像头的高度作出反应。变体：设计它该怎样离开。",
+   "interaction": [
+    "gaze-attention",
+    "voice-sound"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "XREAL AURA"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=px80BklMa60",
+    "platform": "youtube",
+    "id": "px80BklMa60",
+    "thumbnail": "https://i.ytimg.com/vi/px80BklMa60/hqdefault.jpg",
+    "video_title": "This is how I want AI to interrupt me | XREAL AURA demo",
+    "embeddable": true
+   },
+   "source_url": "https://www.youtube.com/watch?v=px80BklMa60",
+   "ai_cat": "agent",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "owen-yuwono--tiamat-sph-fluid",
    "creator_ids": [
     "owen-yuwono"
@@ -29408,6 +30206,45 @@
    "added": "2026-10-14"
   },
   {
+   "id": "nazeli-sayra-kurtoglu--wander",
+   "creator_ids": [
+    "nazeli-sayra-kurtoglu"
+   ],
+   "title": "Wander",
+   "year": 2026,
+   "description": "A city walking app for Meta Ray-Ban Display, shown on one walk through Manhattan from Herald Square to The Shed. You pick places on a map or ask for them, and the glasses guide you; when you pass a landmark you had not planned for, its story comes to you. At the end the route and the stories become a card to share.",
+   "description_zh": "一个为 Meta Ray-Ban Display 做的城市漫步应用，视频记录了从 Herald Square 走到 The Shed 的一段曼哈顿路程。你在地图上选地点，或者直接开口问，眼镜就为你指路；路过计划之外的地标时，它的故事会自己找上来。走完之后，路线和收集到的故事变成一张可以分享的卡片。",
+   "idea_en": "Navigation gets you there; the unplanned stop is what makes it a walk.",
+   "idea_zh": "导航负责把你送到，计划之外的停留才让它成为一次散步。",
+   "technique": "The phone's position is matched with Google Maps Platform places and Wikipedia articles, and short cards built with the Meta UI Toolkit appear on the glasses when the walker comes near.",
+   "technique_zh": "把所在位置与 Google Maps Platform 的地点和 Wikipedia 条目对应起来，走近时，用 Meta UI Toolkit 做的简短卡片就出现在眼镜上。",
+   "exercise_en": "Walk one kilometre and write a story of at most twelve words for five places you did not plan to notice; trigger them by GPS in a simple web page with audio. Twist: let the app stay silent if you walk too fast.",
+   "exercise_zh": "走一公里，为五个原本没打算留意的地方各写一段极短的故事，用一个简单的网页按 GPS 触发并朗读。变体：走得太快时，应用就保持沉默。",
+   "interaction": [
+    "location-geo",
+    "data-information"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "Meta Ray-Ban Display",
+    "Meta UI Toolkit",
+    "Google Maps Platform"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LYfUihDolRQ",
+    "platform": "youtube",
+    "id": "LYfUihDolRQ",
+    "thumbnail": "https://i.ytimg.com/vi/LYfUihDolRQ/hqdefault.jpg",
+    "video_title": "I Built a City Tour Guide App for Meta Ray-Ban Display",
+    "embeddable": true
+   },
+   "source_url": "https://contextos-wander.vercel.app",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
+  },
+  {
    "id": "harry-banda--who-let-the-flies-in",
    "creator_ids": [
     "harry-banda"
@@ -29696,6 +30533,49 @@
    "source_url": "https://zap.works/spaces",
    "batch": "latest-2026-12c",
    "added": "2026-12-15"
+  },
+  {
+   "id": "ozgur-yessglory17--android-vision",
+   "creator_ids": [
+    "ozgur-yessglory17"
+   ],
+   "title": "android-vision",
+   "year": 2026,
+   "description": "An Android phone in a cardboard viewer becomes a small spatial computer. The real apps on the phone open as windows floating in your room; pinch to click, drag to move them, push them away or pull them closer, and turn your palm up for a wrist menu that can fade the room into a lake. The phone's own camera does all the tracking, and the code is open.",
+   "description_zh": "把一部安卓手机塞进纸板头显，就成了一台小小的空间计算机。手机里真正的应用变成飘在房间里的窗口：捏合是点击，拖动是移动，可以推远也可以拉近；把手掌转向自己，就会出现手腕菜单，还能让房间慢慢变成一片湖。所有追踪都靠手机自己的摄像头，代码开源。",
+   "idea_en": "The apps you already have are enough content for a headset; only the windows need inventing.",
+   "idea_zh": "手机里已有的应用就是现成的内容，要发明的只是窗口。",
+   "technique": "ARCore supplies six-degree head tracking and planes, MediaPipe reads hands from the same camera, and Shizuku runs each app on a virtual display whose picture is mapped to a 3D window and whose touches come from the pinch.",
+   "technique_zh": "ARCore 提供六自由度头部追踪和平面，MediaPipe 用同一个摄像头识别手，Shizuku 让每个应用运行在一块虚拟显示屏上：画面贴到三维窗口上，触摸则来自捏合手势。",
+   "exercise_en": "Put a phone in a cardboard viewer and place three paper app windows around your desk at different distances; use them for ten minutes and note where each one ends up. Twist: design the one window that should follow you out of the room.",
+   "exercise_zh": "把手机放进纸板头显，在书桌周围不同距离处摆三张纸做的应用窗口，用上十分钟，记下它们最后各自待在哪里。变体：设计唯一一个应该跟着你走出房间的窗口。",
+   "interaction": [
+    "hand-body",
+    "data-information",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "phone",
+    "headset"
+   ],
+   "tech": [
+    "ARCore",
+    "MediaPipe",
+    "OpenGL ES",
+    "Shizuku"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mBghWoLfuqE",
+    "platform": "youtube",
+    "id": "mBghWoLfuqE",
+    "thumbnail": "https://i.ytimg.com/vi/mBghWoLfuqE/hqdefault.jpg",
+    "video_title": "I Built a Vision Pro-Style Spatial Computer With a Cardboard VR Headset and an Android Phone #ar #vr",
+    "embeddable": true
+   },
+   "source_url": "https://github.com/yessGlory17/android-vision",
+   "code_url": "https://github.com/yessGlory17/android-vision",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "1024-architecture--1d-arcade",
@@ -46269,6 +47149,45 @@
    "idea_en": "An AR piece for the 'reality and illusion' issue of Kohkoku magazine that makes the printed pages move on a phone.",
    "technique_zh": "把杂志印刷页注册为追踪图像，在追踪到的页面位姿上渲染动画或 3D 元素。",
    "exercise_en": "Use 8th Wall or MindAR to recognize a poster you designed, and make its elements lift off the paper and move. Twist: when the poster is flipped, reveal a hidden second layer of content."
+  },
+  {
+   "id": "ovvo-studio--la-mecanique-ondulatoire",
+   "creator_ids": [
+    "ovvo-studio"
+   ],
+   "title": "La Mécanique Ondulatoire",
+   "year": 2023,
+   "description": "An interactive projection on the Wilder building in Montréal, shown in September and October 2023 for the 20th anniversary of the Quartier des Spectacles Partnership. People who step into a marked zone on the square attract or create shapes that spread across the monumental façade. Produced by Isotone, with visuals and interaction by OVVO Studio.",
+   "description_zh": "蒙特利尔 Wilder 大楼上的互动投影，2023 年 9 月至 10 月为 Quartier des Spectacles 合作组织二十周年展出。人们走进广场上划定的区域，就会吸引或生成各种形状，在巨大的外墙上扩散开来。由 Isotone 制作，OVVO Studio 负责视觉与互动。",
+   "idea_en": "A few steps on the pavement answered by a whole building: scale is the interaction.",
+   "idea_zh": "地上走几步，整栋楼来回应：尺度本身就是互动。",
+   "technique": "Two Ouster LiDAR sensors follow people in the capture zone, and TouchDesigner turns their positions into generative visuals and sound for six 40,000-lumen projectors.",
+   "technique_zh": "两台 Ouster LiDAR 传感器跟踪感应区里的人，TouchDesigner 把他们的位置变成实时生成的画面和声音，由六台 4 万流明的投影机投出。",
+   "exercise_en": "Track people from above with one webcam, and project ripples from each position onto the largest wall you can find. Twist: let two people's ripples meet and make something neither could make alone.",
+   "exercise_zh": "用一个摄像头从上方跟踪人的位置，把每个位置激起的涟漪投到你能找到的最大一面墙上。变体：让两个人的涟漪相遇，生出单独一个人做不出的东西。",
+   "interaction": [
+    "projection",
+    "hand-body",
+    "multiplayer-social"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "TouchDesigner",
+    "Ouster LiDAR"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TjUKNgCQLL4",
+    "platform": "youtube",
+    "id": "TjUKNgCQLL4",
+    "thumbnail": "https://i.ytimg.com/vi/TjUKNgCQLL4/hqdefault.jpg",
+    "video_title": "La Mécanique Ondulatoire · Interactive Video Mapping · Montréal",
+    "embeddable": true
+   },
+   "source_url": "https://ovvo.studio/en/mecanique",
+   "batch": "latest-2026-12f",
+   "added": "2026-12-22"
   },
   {
    "id": "paris-ar-studio--egypt-augmented",
@@ -146048,6 +146967,13 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-12-22",
+   "title_en": "22 December update",
+   "title_zh": "12 月 22 日更新",
+   "note_en": "Seven winners of the first SPECS Hack in Brussels, from Spectopatronum, where you fight your own shadow with light from the real lamps, to Ombromanie, where your hand's shadow becomes a bridge, and By a Thread, where you pull an apple back to its name. Also Ian Curtis' stretchy finger painting on a street pole; CrowdForge, a concert steered by its audience; three open-source projects (ten WebXR hand gestures, a webcam window and a cardboard spatial computer); and a desk companion that knows how to interrupt.",
+   "note_zh": "布鲁塞尔首届 SPECS Hack 的七件获奖作品：在 Spectopatronum 里，你用真实灯具的光对付自己的影子；在 Ombromanie 里，手的影子变成一座桥；在 By a Thread 里，你一路把苹果拉回它的名字。还有 Ian Curtis 在街边电线杆上拉出长丝的手指画，由观众引导的演出 CrowdForge，三个开源项目（十个 WebXR 手势、一扇摄像头窗户、一台纸板空间计算机），以及一个懂得怎样打断你的书桌伙伴。"
+  },
   {
    "date": "2026-12-20",
    "title_en": "20 December update",
