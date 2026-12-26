@@ -1,0 +1,736 @@
+{
+ "batch": "latest-2026-12g",
+ "creators": [
+  {
+   "id": "kevin-lin",
+   "name": "Kevin Lin (Linguine)",
+   "role": "Engineer and digital creative",
+   "bio": "Kevin Lin publishes engineering experiments as Linguine, many of them about music: Bad Apple redrawn with galaxies, GPS walks and real apples, and sheet music placed inside smart glasses.",
+   "why": "Builds for one real need, a pianist's eyes and hands, and lets the instrument stay the controller.",
+   "links": {
+    "site": "https://kevinlinxc.com",
+    "youtube": "https://www.youtube.com/@linguinelabs",
+    "x": "https://x.com/linguinelabs",
+    "github": "https://github.com/kevinlinxc"
+   },
+   "role_zh": "工程师、数字创作者",
+   "bio_zh": "Kevin Lin 以 Linguine 的名字发布各种工程实验，很多和音乐有关：用星系照片、GPS 步行轨迹和真苹果重画 Bad Apple，也把乐谱放进了智能眼镜。",
+   "why_zh": "从弹琴的人真正需要什么出发，让乐器本身继续当控制器。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "United States",
+   "based_zh": "美国"
+  },
+  {
+   "id": "mmita",
+   "name": "MMITA (Meet Me In The Astral)",
+   "role": "Location-based AR platform",
+   "bio": "MMITA is an AR platform from Hong Kong whose free phone app lets people place 3D content at real places and film it, or see what others have left there.",
+   "why": "Treats a whole city's holiday decorations as a stage and asks viewers to find the seam between real and added.",
+   "links": {
+    "site": "https://mmita.com",
+    "youtube": "https://www.youtube.com/@MMITA_AR",
+    "instagram": "https://www.instagram.com/mmita_ar"
+   },
+   "role_zh": "基于地点的 AR 平台",
+   "bio_zh": "MMITA 是来自香港的 AR 平台，它的免费手机应用让人把三维内容放到真实地点并拍下来，也能看到别人留在那里的东西。",
+   "why_zh": "把整座城市的节日装饰当成舞台，让观众自己去找真实和添加之间的接缝。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Hong Kong",
+   "based_zh": "香港"
+  },
+  {
+   "id": "willy-le-maitre",
+   "name": "Willy Le Maitre",
+   "role": "Media artist working with stereoscopic images",
+   "bio": "Willy Le Maitre is a Canadian media artist who explores how we see, through lenticular prints, stereoscopic projection installations, 360-degree video and VR.",
+   "why": "Brings decades of stereo image-making to passthrough, where depth itself becomes the material.",
+   "links": {
+    "site": "https://willylemaitre.com",
+    "youtube": "https://www.youtube.com/@Willy_Le_Maitre"
+   },
+   "role_zh": "以立体影像创作的媒体艺术家",
+   "bio_zh": "Willy Le Maitre 是加拿大媒体艺术家，用光栅立体画、立体投影装置、360 度影像和 VR 探究我们是怎样观看的。",
+   "why_zh": "把多年的立体影像经验带进透视式头显，让“深度”本身成为材料。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Toronto, Canada",
+   "based_zh": "加拿大多伦多"
+  },
+  {
+   "id": "deh",
+   "name": "Deh (Design Enjoyment Happiness)",
+   "role": "Publisher of small mixed reality games for Quest",
+   "bio": "Deh's YouTube channel presents a set of small mixed reality apps for Meta Quest 3 and 3S, among them Colossino: Dominoes, TailWeave: 3D Snake and Open Roof Fireworks.",
+   "why": "Takes games everyone already knows and asks what changes when the board is your own room.",
+   "links": {
+    "youtube": "https://www.youtube.com/@Design-Enjoyment-Happiness"
+   },
+   "role_zh": "Quest 小型混合现实游戏的发布者",
+   "bio_zh": "Deh 的 YouTube 频道介绍了一组为 Meta Quest 3 和 3S 做的小型混合现实应用，包括 Colossino: Dominoes、TailWeave: 3D Snake 和 Open Roof Fireworks。",
+   "why_zh": "拿人人都会玩的游戏来问：如果棋盘就是你的房间，会有什么不同？",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "emilius",
+   "name": "Emilius (emiliusvgs)",
+   "role": "AR and AI maker and educator",
+   "bio": "Emilius publishes weekly experiments that connect augmented reality with Arduino, ESP32, Raspberry Pi and smart glasses, and explains in Spanish how to build them.",
+   "why": "Gives browser AR a physical handle: a knob, a sensor or a small talking device.",
+   "links": {
+    "youtube": "https://www.youtube.com/@emiliusvgs",
+    "x": "https://twitter.com/emiliusvgs",
+    "instagram": "https://www.instagram.com/emiliusvgs"
+   },
+   "role_zh": "AR 与 AI 创客、教育者",
+   "bio_zh": "Emilius 每周发布实验，把增强现实和 Arduino、ESP32、Raspberry Pi、智能眼镜连在一起，并用西班牙语讲解怎样自己动手做。",
+   "why_zh": "给网页 AR 装上摸得着的把手：一个旋钮、一个传感器，或一台会说话的小设备。",
+   "connected_to": [],
+   "discovered_via": "seed",
+   "based": "Peru",
+   "based_zh": "秘鲁"
+  },
+  {
+   "id": "studio-plover",
+   "name": "Studio Plover",
+   "role": "Visual effects and real-time graphics studio",
+   "bio": "Studio Plover makes lens-flare tools for film compositing software and real-time pieces in TouchDesigner.",
+   "why": "Turns a film-quality cloud into something you can push with your hands.",
+   "links": {
+    "youtube": "https://www.youtube.com/@studioplover",
+    "artstation": "https://www.artstation.com/seongyt"
+   },
+   "role_zh": "视觉特效与实时图形工作室",
+   "bio_zh": "Studio Plover 为影视合成软件制作镜头光晕工具，也用 TouchDesigner 做实时作品。",
+   "why_zh": "把一朵电影质感的云，变成可以用手推来推去的东西。",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "kevin-lin--painting-with-my-piano",
+   "creator_ids": [
+    "kevin-lin"
+   ],
+   "title": "Claude Debussy x Claude Monet x Claude Code",
+   "year": 2026,
+   "description": "A pianist in an Apple Vision Pro plays Debussy on a real keyboard, and every note becomes a brushstroke, so a Monet-like painting builds up in the room while the music is played. The score floats above the keys during the performance.",
+   "description_zh": "演奏者戴着 Apple Vision Pro，在真正的键盘上弹德彪西，每个音都变成一笔，音乐进行的同时，房间里慢慢长出一幅莫奈风格的画。演奏时，乐谱就悬在琴键上方。",
+   "idea_en": "The performance leaves a painting behind: a piece of music you can look at when it is over.",
+   "idea_zh": "弹完以后留下一幅画：一首结束了还能看的曲子。",
+   "technique": "A Bluetooth MIDI keyboard sends the notes to a visionOS app, which is calibrated to the position of the real keys and turns its note visualisation into brushstrokes.",
+   "technique_zh": "蓝牙 MIDI 键盘把音符传给 visionOS 应用；应用先和真实琴键的位置校准，再把音符的可视化变成笔触。",
+   "exercise_en": "Connect a MIDI keyboard, or a phone piano app, to a browser sketch and map pitch to position, loudness to stroke width and time to colour; play one short piece and keep the image. Twist: let a second person guess the piece from the painting alone.",
+   "exercise_zh": "把 MIDI 键盘或手机钢琴应用接到一个网页小程序上，用音高决定位置、力度决定笔触粗细、时间决定颜色；弹一首短曲，把画面留下来。变体：让另一个人只看画，猜是哪首曲子。",
+   "interaction": [
+    "voice-sound",
+    "drawing-creation",
+    "tangible-object"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Apple Vision Pro",
+    "visionOS",
+    "MIDI"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vmT0NRcCMS8"
+   },
+   "source_url": "https://www.youtube.com/watch?v=vmT0NRcCMS8"
+  },
+  {
+   "id": "kevin-lin--sheet-music-smart-glasses",
+   "creator_ids": [
+    "kevin-lin"
+   ],
+   "title": "I Put Sheet Music Into Smart Glasses!",
+   "year": 2025,
+   "description": "Sheet music shown inside a pair of everyday smart glasses, so a pianist can read the score without a music stand and keep their eyes near the keys. The video tells the design story in five steps: vision, focus, resolution, spotlight and reflection.",
+   "description_zh": "把乐谱放进一副日常智能眼镜里，弹琴的人不需要谱架，视线也可以留在琴键附近。视频分五步讲述设计过程：愿景、对焦、分辨率、聚光和反思。",
+   "idea_en": "The best page for a pianist is one that is simply there wherever they look.",
+   "idea_zh": "对弹琴的人来说，最好的谱子就是看到哪里，它就在哪里。",
+   "technique": "The score is cut down into small pieces that stay readable on the glasses' tiny low-resolution display; dilation thickens the thin lines of the notation so that they survive the scaling.",
+   "technique_zh": "乐谱被切成小段，好在眼镜那块又小又低分辨率的屏幕上看清；再用膨胀处理把谱面上的细线加粗，缩小后也不会断掉。",
+   "exercise_en": "Take one line of sheet music and shrink it to a 576 by 136 pixel black-and-green image; thicken lines and drop details until a musician can still play from it at arm's length. Twist: show only the next two bars and find out how far ahead players really read.",
+   "exercise_zh": "选一行乐谱，缩成 576×136 像素的黑底绿图；加粗线条、删掉细节，直到乐手在一臂之外还能照着弹。变体：只显示接下来的两小节，看看演奏者究竟提前读多远。",
+   "interaction": [
+    "data-information",
+    "voice-sound"
+   ],
+   "platform": [
+    "wearable"
+   ],
+   "tech": [
+    "smart glasses",
+    "OpenCV",
+    "Python"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=j36u2i7PKKE"
+   },
+   "source_url": "https://github.com/kevinlinxc/AugmentedChords",
+   "code_url": "https://github.com/kevinlinxc/AugmentedChords"
+  },
+  {
+   "id": "mmita--five-are-ar-one-is-real",
+   "creator_ids": [
+    "mmita"
+   ],
+   "title": "Five of These Are AR. One Is Real.",
+   "year": 2026,
+   "description": "A snowman, a reindeer sleigh, two Christmas trees and a giant walking Santa, filmed at the Hong Kong Cultural Centre and Statue Square Garden. Five were placed live with a phone app and one is really standing there; the video asks which.",
+   "description_zh": "雪人、驯鹿雪橇、两棵圣诞树和一个会走路的巨型圣诞老人，拍摄于香港文化中心和皇后像广场花园。其中五样是用手机应用现场放上去的，一样真的立在那里；视频让你猜是哪一样。",
+   "idea_en": "Mix one real thing in with the AR, and people start to doubt all of it.",
+   "idea_zh": "在 AR 里混进一件真东西，人们就开始怀疑每一件。",
+   "technique": "The app anchors life-size and larger 3D models at chosen spots and draws them over the live phone camera; the busy festive lighting at night likely helps hide the difference.",
+   "technique_zh": "应用把真人大小甚至更大的三维模型固定在选定地点，叠在手机的实时画面上；夜晚热闹的节日灯光很可能也帮忙掩盖了差别。",
+   "exercise_en": "Film six short clips of objects around your campus, five of them AR models and one real, then test them on classmates and count the votes. Twist: use only real objects and see how many people still name a fake.",
+   "exercise_zh": "在校园里拍六段物体的短片，五个是 AR 模型，一个是真的，拿给同学投票。变体：全部用真东西，看看还有多少人能指出“假的”。",
+   "interaction": [
+    "location-geo",
+    "perception-art",
+    "game-play"
+   ],
+   "platform": [
+    "phone"
+   ],
+   "tech": [
+    "MMITA app",
+    "mobile AR"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jm8GVYB0gUg"
+   },
+   "source_url": "https://www.youtube.com/watch?v=Jm8GVYB0gUg"
+  },
+  {
+   "id": "willy-le-maitre--contextacy",
+   "creator_ids": [
+    "willy-le-maitre"
+   ],
+   "title": "Contextacy",
+   "year": 2026,
+   "description": "A multi-part work for Meta Quest 3, seen outdoors. Mesh forms wrapped in moving 3D stereo 360-degree landscape video sit among real trees and buildings and blend with the passthrough view, while the sound changes with where you stand and look.",
+   "description_zh": "为 Meta Quest 3 创作的多段作品，在户外观看。网格形体表面流动着 360 度立体风景影像，立在真实的树木和房屋之间，与透视画面融在一起；声音会随着你站在哪里、看向哪里而改变。",
+   "idea_en": "Wrap one landscape around a shape and stand it inside another landscape.",
+   "idea_zh": "把一处风景裹在形体上，再把它放进另一处风景里。",
+   "technique": "Stereo 360-degree video is used as an animated texture on 3D meshes and blended with the headset's passthrough; gaze and position steer a spatialised sound composition.",
+   "technique_zh": "立体 360 度视频作为动态贴图包在三维网格上，再与头显的透视画面混合；观看者的视线和位置控制空间化的声音作品。",
+   "exercise_en": "Record a 360-degree or panoramic video of one place and wrap it on a simple shape in a WebXR scene, then view it in AR somewhere very different. Twist: match one line of the video, such as the horizon, with a real line at the new site.",
+   "exercise_zh": "拍一段某个地点的 360 度或全景视频，在 WebXR 场景里把它包在简单的形体上，再到一个完全不同的地方用 AR 观看。变体：让视频里的一条线，比如地平线，和新地点里一条真实的线对齐。",
+   "interaction": [
+    "perception-art",
+    "spatial-mapping",
+    "voice-sound"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "stereo 360 video",
+    "spatial audio"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7i9TseL7JRE"
+   },
+   "source_url": "https://www.youtube.com/watch?v=7i9TseL7JRE"
+  },
+  {
+   "id": "deh--colossino-dominoes",
+   "creator_ids": [
+    "deh"
+   ],
+   "title": "Colossino: Dominoes",
+   "year": 2026,
+   "description": "A mixed reality domino set for Meta Quest 3 in which a piece can be 5 centimetres or 4 metres tall. In the video, a multi-storey tower is put up in an open plaza and knocked down; you can push pieces by hand, or start the fall from a distance with a laser pointer or a thrown ball.",
+   "description_zh": "Meta Quest 3 上的混合现实多米诺，一块骨牌可以是 5 厘米，也可以高达 4 米。视频里，一座多层高塔在空旷的广场上立起来，然后被推倒；你可以用手推，也可以在远处用激光指针或扔球引发倒塌。",
+   "idea_en": "The toy you know, at the size of a house, with nothing to pick up afterwards.",
+   "idea_zh": "还是熟悉的玩具，只是有房子那么大，而且倒了不用收拾。",
+   "technique": "Rigid-body physics runs on pieces placed over the passthrough view; whole structures are stored as blueprints that can be spawned and reset in one step.",
+   "technique_zh": "骨牌放在透视画面上，用刚体物理模拟；整座结构存成蓝图，一步就能生成或复原。",
+   "exercise_en": "Build a line of twenty virtual dominoes in AR Foundation or WebXR and add one slider that scales them from a finger to a doorway; note at which size people step back. Twist: use a real object as the first domino.",
+   "exercise_zh": "用 AR Foundation 或 WebXR 摆二十块虚拟骨牌，加一个滑块，让它们从手指大小变到门那么高；记下多大时人会往后退。变体：用一件真东西当第一块骨牌。",
+   "interaction": [
+    "game-play",
+    "spatial-mapping",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "hand tracking",
+    "physics"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=cN-074My3hI"
+   },
+   "source_url": "https://www.youtube.com/watch?v=cN-074My3hI"
+  },
+  {
+   "id": "deh--tailweave-3d-snake",
+   "creator_ids": [
+    "deh"
+   ],
+   "title": "TailWeave: 3D Snake",
+   "year": 2026,
+   "description": "The classic snake game played on your own room. The snake crawls over the real floor, walls, ceiling and furniture, and you steer it with a laser drag or a tap. A glowing 1:10 model of the room floats in front of you and shows the same snake live.",
+   "description_zh": "在自己房间里玩的贪吃蛇。蛇在真实的地板、墙、天花板和家具上爬，你用激光拖动或轻点来转向。面前还浮着一个发光的 1:10 房间模型，同步显示同一条蛇。",
+   "idea_en": "When the board is bigger than your view, hold a small copy of it in your hands.",
+   "idea_zh": "棋盘大到一眼看不完时，就把它的缩小版拿在手里。",
+   "technique": "The headset's room scan is divided into a grid of surface cells for the snake to move across, and the same state is drawn twice, at full size on the room and at one tenth in the diorama.",
+   "technique_zh": "头显的房间扫描被划分成表面网格，蛇就在上面移动；同一份状态画两遍，一遍是贴在房间上的原大，一遍是十分之一的小模型。",
+   "exercise_en": "Scan a room, or model one from boxes, and move a dot across floor and walls while a small copy of the room shows the same dot; time how fast people find it with and without the copy. Twist: allow steering only on the small model.",
+   "exercise_zh": "扫描一个房间，或用方块搭一个，让一个点在地板和墙上移动，旁边的小房间模型同步显示；比较有没有小模型时，人们找到这个点要多久。变体：只允许在小模型上操控。",
+   "interaction": [
+    "game-play",
+    "spatial-mapping",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "passthrough",
+    "scene mesh"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LwAVB62gYlY"
+   },
+   "source_url": "https://www.youtube.com/watch?v=LwAVB62gYlY"
+  },
+  {
+   "id": "emilius--assistant-that-controls-ar",
+   "creator_ids": [
+    "emilius"
+   ],
+   "title": "An AI Assistant That Controls Augmented Reality",
+   "year": 2026,
+   "description": "Ask a small round talking device for a planet, and the planet appears on the desk in the phone's AR view. The device is a home-made assistant on an ESP32 board; the AR scene is an ordinary web page, with no app to install.",
+   "description_zh": "对一个会说话的圆形小设备说你想看哪颗行星，它就出现在手机 AR 画面里的桌面上。设备是用 ESP32 板自制的助手，AR 场景只是一个普通网页，不用安装应用。",
+   "idea_en": "Give the assistant a hand in your room: it answers by putting something on the table.",
+   "idea_zh": "让助手能在房间里动手：它的回答，就是往桌上放一样东西。",
+   "technique": "The assistant calls a 'show planet' tool over MCP; the tool writes the request to a shared state that a three.js and WebXR page on an Android phone keeps reading, and the page swaps the model.",
+   "technique_zh": "助手通过 MCP 调用“显示行星”工具；工具把请求写进一份共享状态，Android 手机上的 three.js + WebXR 网页不断读取它，并换上对应的模型。",
+   "exercise_en": "Make a WebXR page that shows one object and reads its name from a small text file or database; change the name by voice from another device. Twist: let the object on the table ask the next question.",
+   "exercise_zh": "做一个只显示一件物体的 WebXR 页面，从一个小文本文件或数据库里读取物体名字；用另一台设备以语音修改它。变体：让桌上的物体来提出下一个问题。",
+   "interaction": [
+    "voice-sound",
+    "tangible-object",
+    "data-information"
+   ],
+   "platform": [
+    "phone",
+    "web"
+   ],
+   "tech": [
+    "ESP32",
+    "MCP",
+    "three.js",
+    "WebXR"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dvUORWDqFYI"
+   },
+   "source_url": "https://www.youtube.com/watch?v=dvUORWDqFYI",
+   "ai_cat": "agent"
+  },
+  {
+   "id": "emilius--earthquake-on-my-table",
+   "creator_ids": [
+    "emilius"
+   ],
+   "title": "Arduino and AR: I Made a City Shake on My Table",
+   "year": 2026,
+   "description": "Turn a real knob from magnitude 3.5 to 9 and an AR city on the table shakes harder and harder. A physical buzzer sounds the alarm, and safety tips appear over the parts of the city that are hit.",
+   "description_zh": "把一个真实旋钮从 3.5 级转到 9 级，桌上的 AR 城市就越晃越厉害。实体蜂鸣器拉响警报，受影响的街区上方出现避险提示。",
+   "idea_en": "A magnitude number means little until your own hand turns it up.",
+   "idea_zh": "震级只是个数字，直到你亲手把它拧上去。",
+   "technique": "A rotary sensor on an Arduino UNO Q is read as a magnitude and sent to a three.js and WebXR page on the phone, which scales the shaking of the city model; the board drives the buzzer.",
+   "technique_zh": "Arduino UNO Q 上的旋转传感器被读成震级，传给手机上的 three.js + WebXR 网页，由它决定城市模型晃动的幅度；蜂鸣器由开发板驱动。",
+   "exercise_en": "Connect one knob or phone slider to one quantity in an AR scene, such as wind, noise or water level, and let the scene react continuously. Twist: make each step feel ten times stronger and ask people to describe the difference.",
+   "exercise_zh": "把一个旋钮或手机滑块连到 AR 场景里的一个量，比如风、噪音或水位，让场景连续地变化。变体：让每一格都比前一格强十倍，请大家说说感觉有什么不同。",
+   "interaction": [
+    "tangible-object",
+    "data-information"
+   ],
+   "platform": [
+    "phone",
+    "web"
+   ],
+   "tech": [
+    "Arduino UNO Q",
+    "three.js",
+    "WebXR",
+    "ARCore"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UBtoMRU1IyM"
+   },
+   "source_url": "https://www.youtube.com/watch?v=UBtoMRU1IyM"
+  },
+  {
+   "id": "studio-plover--nimbus",
+   "creator_ids": [
+    "studio-plover"
+   ],
+   "title": "Nimbus",
+   "year": 2026,
+   "description": "A photoreal cloud on screen that you shape in the air with your hands. Push it, draw it out, let it grow into a cumulonimbus, move the sun by pinching, and clap for lightning.",
+   "description_zh": "屏幕上一朵逼真的云，可以隔空用手去塑造。推它、把它拉长，让它长成积雨云，双手一捏移动太阳，拍一下手就打雷。",
+   "idea_en": "Clapping is a good way to ask for thunder.",
+   "idea_zh": "想要雷声，拍手再合适不过。",
+   "technique": "The cloud is raymarched in a GLSL shader inside TouchDesigner, and MediaPipe hand tracking from a camera drives its shape, light and lightning.",
+   "technique_zh": "云在 TouchDesigner 里用 GLSL 着色器做光线步进渲染，摄像头加 MediaPipe 手部追踪控制它的形状、光线和闪电。",
+   "exercise_en": "Use MediaPipe in the browser to detect three gestures, push, stretch and clap, and give each one a natural effect on a simple particle cloud. To bring it into AR, place the cloud above a real table. Twist: let it rain on one real object only.",
+   "exercise_zh": "用浏览器里的 MediaPipe 识别推、拉、拍手三个手势，让每个手势对一团简单的粒子云产生自然的效果。想搬进 AR，就把云放到真实桌面上方。变体：让雨只落在某一件真东西上。",
+   "interaction": [
+    "hand-body",
+    "perception-art"
+   ],
+   "platform": [
+    "desktop"
+   ],
+   "tech": [
+    "TouchDesigner",
+    "GLSL",
+    "MediaPipe"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oGn2yM0R1pw"
+   },
+   "source_url": "https://www.youtube.com/watch?v=oGn2yM0R1pw",
+   "vfx_cat": "sdf"
+  },
+  {
+   "id": "ouiro-labs--ouiro-up",
+   "creator_ids": [
+    "ouiro-labs"
+   ],
+   "title": "Ouiro Up",
+   "year": 2026,
+   "description": "A climbing game whose tower of floating villages stands on your real table. You jump and catch ropes through seven worlds, wake sleepy houses and rescue friends, using bare hands on a virtual arcade stick and buttons or the Touch controllers.",
+   "description_zh": "一款攀登游戏，由漂浮村庄叠成的高塔就立在你真实的桌子上。你在七个世界里跳跃、抓绳子，叫醒打瞌睡的房子，救出朋友；可以空手操作虚拟街机摇杆和按钮，也可以用 Touch 手柄。",
+   "idea_en": "A platform game that scrolls upwards becomes a tower you can look up at.",
+   "idea_zh": "向上卷动的平台游戏，变成了一座可以抬头仰望的塔。",
+   "technique": "The level is a vertical 3D diorama anchored to the table in passthrough, and tracked hands work a virtual stick and buttons placed in front of it.",
+   "technique_zh": "关卡是一个竖直的三维小景，在透视画面里固定在桌面上；手部追踪操控放在它前面的虚拟摇杆和按钮。",
+   "exercise_en": "Take a 2D platform level and rebuild it from paper or blocks as a column on a table, then place a character on it in AR that jumps with one button. Twist: hide one platform so that it can be seen only from the back.",
+   "exercise_zh": "把一个二维平台关卡用纸或积木重做成桌上的一根立柱，再用 AR 放一个单键跳跃的角色上去。变体：把一个平台藏起来，只有绕到背面才看得到。",
+   "interaction": [
+    "game-play",
+    "hand-body",
+    "spatial-mapping"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "passthrough",
+    "hand tracking"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mh9V-Mm0ndo"
+   },
+   "source_url": "https://www.youtube.com/watch?v=mh9V-Mm0ndo"
+  },
+  {
+   "id": "pieter-siekerman--house-hunting-in-3d",
+   "creator_ids": [
+    "pieter-siekerman"
+   ],
+   "title": "House Hunting in 3D",
+   "year": 2026,
+   "description": "A working prototype that puts a real Amsterdam neighbourhood on your table. Look at a home to see its price, pinch to open photos and floor plans, pull the home out of its building as a 3D model, or ask the map a question. Buses and metros move along their real routes.",
+   "description_zh": "一个可以运行的原型，把阿姆斯特丹一个真实街区放到你的桌上。看向一套房子就显示价格，捏合手指打开照片和户型图，把它从楼里抽出来变成三维模型，或者直接向地图提问。公交和地铁沿着真实路线行驶。",
+   "idea_en": "A home is a place in a neighbourhood, so shop for it in the neighbourhood, not in a list.",
+   "idea_zh": "房子是街区里的一个地方，那就在街区里挑，而不是在列表里挑。",
+   "technique": "City data is imported through the maker's Reality Import platform and shown as a tabletop model in passthrough on Quest 3, with gaze to select, pinch to open and voice for questions.",
+   "technique_zh": "城市数据通过作者自己的 Reality Import 平台导入，在 Quest 3 的透视画面里显示为桌面模型；用视线选择，用捏合打开，用语音提问。",
+   "exercise_en": "Print an aerial photo of your street and use image tracking to stand simple blocks on it, each showing one fact when you point at it. Twist: add something a listing never tells you, such as noise or afternoon sun.",
+   "exercise_zh": "打印一张你家街道的航拍图，用图像追踪在上面立起简单的方块，指向哪一块就显示一条信息。变体：加上房源广告从来不说的东西，比如噪音或下午的日照。",
+   "interaction": [
+    "data-information",
+    "gaze-attention",
+    "hand-body"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest 3",
+    "Reality Import",
+    "passthrough",
+    "hand tracking"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sVQi05UVHC0"
+   },
+   "source_url": "https://realityimport.com"
+  },
+  {
+   "id": "nebulytic--material-atlas-xr",
+   "creator_ids": [
+    "nebulytic"
+   ],
+   "title": "Material Atlas XR",
+   "year": 2026,
+   "description": "A mixed reality workshop where you make 28 everyday materials with your own hands, from raw ore to a lit lamp. You pick a thing from a shelf and carry out the steps on a workbench, for example blowing glass at a small furnace.",
+   "description_zh": "一间混合现实工坊，你可以亲手做出 28 种日常材料，从矿石一直做到一盏点亮的灯。先从架子上选一样东西，再在工作台上一步步完成，比如在小炉子旁吹玻璃。",
+   "idea_en": "You understand a material when you have made it, not when you have read its label.",
+   "idea_zh": "一种材料，做过才算懂，光看标签不算。",
+   "technique": "Each material is a chain of small hand actions on virtual tools at a bench shown over the passthrough view on Quest; the finished pieces fill a shelf that works as the menu.",
+   "technique_zh": "每种材料都是一串用虚拟工具完成的小动作，工作台显示在 Quest 的透视画面上；做好的成品摆满架子，架子同时就是菜单。",
+   "exercise_en": "Choose one ordinary object and list the five steps from raw material to finished thing; build each as a single hand gesture in AR beside the real object. Twist: play the steps backwards until only the raw material is left.",
+   "exercise_zh": "选一件普通物品，列出从原料到成品的五个步骤；在真物旁边用 AR 把每一步做成一个手势。变体：倒着播放，直到只剩原料。",
+   "interaction": [
+    "hand-body",
+    "data-information",
+    "drawing-creation"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "Meta Quest",
+    "passthrough"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SYRVI057GAI"
+   },
+   "source_url": "https://www.youtube.com/watch?v=SYRVI057GAI"
+  },
+  {
+   "id": "matthew-neuffer--mr-flight-tracker",
+   "creator_ids": [
+    "matthew-neuffer"
+   ],
+   "title": "MR Flight Tracker",
+   "year": 2026,
+   "description": "Look around from the porch in a mixed reality headset and see the aircraft in range, each marked with a small plane icon and its call sign in the direction where it is flying, even behind trees and houses. Selecting one opens a card with its details.",
+   "description_zh": "戴着混合现实头显从门廊往四周看，范围内的飞机都用一个小飞机图标和呼号标在它所在的方向，被树和房子挡住也看得见。选中一架，就会打开它的信息卡。",
+   "idea_en": "The sky is full of traffic; point at it and it has names.",
+   "idea_zh": "天空里其实车水马龙；指一指，每一架就都有了名字。",
+   "technique": "Live aircraft positions are likely taken from a public flight-data feed and converted to bearing and elevation from the viewer, then drawn as labels over the passthrough view.",
+   "technique_zh": "飞机的实时位置很可能来自公开的航班数据，再换算成相对观看者的方位和仰角，作为标签画在透视画面上。",
+   "exercise_en": "Take a list of ten nearby places with coordinates, compute the bearing from where you stand and draw labels in those directions with a phone's compass. Twist: replace the places with something that moves, such as buses, ships or the space station.",
+   "exercise_zh": "列出附近十个地点的坐标，计算它们相对你所在位置的方位，用手机指南针在对应方向画出标签。变体：把地点换成会动的东西，比如公交、船或空间站。",
+   "interaction": [
+    "data-information",
+    "location-geo"
+   ],
+   "platform": [
+    "headset"
+   ],
+   "tech": [
+    "mixed reality headset",
+    "passthrough",
+    "flight data"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D-EC9RWUElc"
+   },
+   "source_url": "https://www.youtube.com/watch?v=D-EC9RWUElc"
+  },
+  {
+   "id": "ovvo-studio--symbiose",
+   "creator_ids": [
+    "ovvo-studio"
+   ],
+   "title": "Symbiose",
+   "year": 2024,
+   "description": "A touring club performance in which the movement of the crowd becomes light. LiDAR sensors follow the audience, and their motion shapes the volumetric visuals around the dance floor in real time. Created by the visual artist Milkorva and 36°, with OVVO Studio running the creative technology on tour in 2024 and 2025.",
+   "description_zh": "一场巡演的俱乐部演出，人群的动作会变成光。LiDAR 传感器跟踪观众，他们的移动实时塑造舞池周围的立体影像。由视觉艺术家 Milkorva 和 36° 创作，OVVO Studio 负责 2024 至 2025 年巡演的创意技术。",
+   "idea_en": "The crowd is the instrument: an AR concert could listen to how the whole room moves, not to one user.",
+   "idea_zh": "人群就是乐器：AR 演出可以去听整个场子怎样在动，而不只听一个用户。",
+   "technique": "Several LiDAR sensors are merged by the studio's Unitrack tracking system, which feeds Ministry, its own environment for performing volumetric visuals live.",
+   "technique_zh": "多个 LiDAR 传感器由工作室自研的 Unitrack 追踪系统合并，再送进同样自研的立体影像现场演出环境 Ministry。",
+   "exercise_en": "Use one webcam above a group to measure only how much the group moves, and let that single number drive a shared light or AR effect. Twist: reward stillness, so that the brightest moment comes when everybody stops.",
+   "exercise_zh": "在一群人上方架一个摄像头，只测量整体动了多少，用这一个数字驱动共享的灯光或 AR 效果。变体：奖励静止，让所有人停下来时最亮。",
+   "interaction": [
+    "performance-stage",
+    "hand-body",
+    "multiplayer-social"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "LiDAR",
+    "Unitrack",
+    "Ministry"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vvMHDprq5Ak"
+   },
+   "source_url": "https://ovvo.studio/en/symbiose",
+   "related_cat": "stage"
+  },
+  {
+   "id": "ovvo-studio--phase-shifts",
+   "creator_ids": [
+    "ovvo-studio"
+   ],
+   "title": "Phase Shifts",
+   "year": 2023,
+   "description": "A 3 by 3 metre printed plan of a park in Taichung lies like a table, and projected light moves over it: water gathers, runs along the landforms and drains away. Made for the Triennale di Milano with the landscape architect Catherine Mosbach, who designed the park.",
+   "description_zh": "一张 3 米见方的台中公园平面图像桌子一样平放着，投影的光在上面流动：水聚起来，顺着地形走，再慢慢排掉。作品为米兰三年展而作，与设计这座公园的景观建筑师 Catherine Mosbach 合作。",
+   "idea_en": "Print what stays still and project what flows; AR over a map can follow the same split.",
+   "idea_zh": "不动的部分印出来，流动的部分投上去；在地图上做 AR，也可以这样分工。",
+   "technique": "Generative scenes made in TouchDesigner are projected on the plan with sub-pixel alignment, so the light keeps exactly to the printed lines.",
+   "technique_zh": "用 TouchDesigner 生成的画面以亚像素精度投到平面图上，光正好贴着印刷的线条走。",
+   "exercise_en": "Print a map of your campus and animate one invisible flow on it, such as rain, people or electricity, with a small projector or image-tracked phone AR. Twist: let viewers put down a hand to block the flow.",
+   "exercise_zh": "打印一张校园地图，用小投影仪或图像追踪的手机 AR，在上面画出一种看不见的流动，比如雨水、人流或电。变体：让观众把手放上去，挡住这股流动。",
+   "interaction": [
+    "projection",
+    "data-information"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "TouchDesigner",
+    "projection mapping"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nmXCsLslxQo"
+   },
+   "source_url": "https://ovvo.studio/en/phase-shifts",
+   "related_cat": "projection"
+  },
+  {
+   "id": "ovvo-studio--mirage-nebbiu",
+   "creator_ids": [
+    "ovvo-studio"
+   ],
+   "title": "Mirage: Nebbiu",
+   "year": 2025,
+   "description": "Nine modules of hanging lights form a cloud in the middle of a hall in Bonifacio, Corsica. Images made of light points drift through it, stretch and scatter, and look different from every side as you walk around. It is inspired by the mist of the Nebbiu region.",
+   "description_zh": "在科西嘉岛博尼法乔的一座大厅里，九组悬挂的灯光组成一片云。由光点构成的影像在其中飘动、拉长、散开，绕着走，每一面看到的都不一样。灵感来自 Nebbiu 地区的雾。",
+   "idea_en": "A hologram without glasses: real points of light in real space, so everyone gets their own correct view.",
+   "idea_zh": "不用眼镜的全息：真实空间里真实的光点，所以每个人看到的角度都是对的。",
+   "technique": "Strings of individually controlled lights act as voxels, and the studio's Mirage software, developed in TouchDesigner, plays moving volumes through them.",
+   "technique_zh": "一串串可单独控制的灯充当体素，工作室用 TouchDesigner 开发的 Mirage 软件让动态的立体影像在其中播放。",
+   "exercise_en": "Build a virtual grid of 10 by 10 by 10 glowing points in AR and move a simple shape through it by switching points on and off; walk around it. Twist: lower the resolution until the shape can be read only while it moves.",
+   "exercise_zh": "在 AR 里搭一个 10×10×10 的光点阵，靠开关光点让一个简单形状穿过去，再绕着它走一圈。变体：不断降低分辨率，直到形状只有在动的时候才认得出来。",
+   "interaction": [
+    "perception-art"
+   ],
+   "platform": [
+    "projection"
+   ],
+   "tech": [
+    "LED voxels",
+    "TouchDesigner",
+    "Mirage software"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ONmvpAX5MoY"
+   },
+   "source_url": "https://ovvo.studio/en/mirage",
+   "related_cat": "light"
+  },
+  {
+   "id": "john-craig-freeman--imaging-place-miami-river",
+   "creator_ids": [
+    "john-craig-freeman"
+   ],
+   "title": "Imaging Place: Miami River",
+   "year": 2008,
+   "description": "Part of Imaging Place (1997–2008), a place-based virtual reality project made long before consumer headsets. You start from satellite and aerial images, drop down through the map and step into panoramic video of the Miami River, where global trade shapes the lives of local people.",
+   "description_zh": "Imaging Place（1997–2008）的一部分，这个以地点为核心的虚拟现实项目，远早于消费级头显。你从卫星图和航拍图出发，一层层落进地图，走进迈阿密河沿岸的全景影像，看到全球贸易怎样影响当地人的生活。",
+   "idea_en": "Fall through the map into the place: the zoom itself tells how the global meets the local.",
+   "idea_zh": "穿过地图落到现场：镜头推进本身，就在讲全球如何碰上地方。",
+   "technique": "Satellite and aerial photographs are nested as clickable layers that lead to panoramic video and three-dimensional virtual scenes of the site.",
+   "technique_zh": "卫星照片和航拍照片一层套一层，可以点击进入，最后通向现场的全景视频和三维虚拟场景。",
+   "exercise_en": "Choose a local street changed by global trade, nest three images of it from satellite to doorstep, and end with a 360-degree photo and one recorded voice. For AR, start from a printed map on the floor. Twist: let the visitor leave only by climbing back up through the layers.",
+   "exercise_zh": "选一条被全球贸易改变的本地街道，把从卫星到家门口的三张图套在一起，最后落到一张 360 度照片和一段录音。做成 AR 时，从铺在地上的地图开始。变体：参观者只能一层层爬回去才能离开。",
+   "interaction": [
+    "location-geo",
+    "portal-world"
+   ],
+   "platform": [
+    "desktop"
+   ],
+   "tech": [
+    "panoramic video",
+    "satellite imagery",
+    "virtual reality"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=msCCmGDCMsc"
+   },
+   "source_url": "https://www.youtube.com/watch?v=msCCmGDCMsc",
+   "related_cat": "immersive"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Learn AR with SPECS, Round 3 entries (December 2026)",
+   "why": "Devpost hackathon lenses uploaded 22–25 December: Still Awake (step into Hopper's Nighthawks), HighWater (flood water at true height on your walls), Walk Around the Lie, Constellation Desk, GhostBench, SnapFit, Rotate, StageCue. All recorded in the Lens Studio preview; add the winners or any that appear on real glasses.",
+   "link": "https://www.youtube.com/watch?v=mdvTgcqTKG0",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "PICO Space Program entries (December 2026)",
+   "why": "Apps for PICO OS 6 such as Potlight (each cooking pot has its own sounding timer), Bondlab (molecules built in the room) and FitPath (will the sofa make the turn). All filmed in the PICO emulator; revisit once they run on a headset.",
+   "link": "https://www.youtube.com/watch?v=aCNR67hdyy0",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Encore (nxtwebxr)",
+   "why": "WebXR concert grand in your own room with hand tracking: it plays some Satie, then hands over. Only a reviewer's video exists (uFz9Ua184P0) and the maker is not named.",
+   "link": "https://www.nxtwebxr.com/games/encore/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "@vent0908 — walking with an AI companion on XREAL AURA",
+   "why": "Park walk with an anime AI companion and floating panels, reposted by XREAL with credit (uE60fgp-WzE); find the maker's own post and name.",
+   "link": "https://www.youtube.com/watch?v=uE60fgp-WzE",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lamp & Path",
+   "why": "Bible companion published for SPECS, Meta Ray-Ban Display and the web; demo by a reviewer (Eu1JCAloETI). Maker not confirmed.",
+   "link": "https://lampandpath.app/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "MattsEye (IRL WallHacks)",
+   "why": "Quest prototype with a tabletop terrain map, vision modes and people outlined through walls, inspired by EagleEye; by a creator already in the gallery. The videos (wdUFUwulzk4, ezswB-DB0KA) have no description.",
+   "link": "https://www.youtube.com/watch?v=wdUFUwulzk4",
+   "found_via": "matthew-neuffer",
+   "status": "open"
+  },
+  {
+   "name": "Kevin Lin — Smart Glasses Laser Tag; Viewlingo",
+   "why": "Two hackathon projects from 2025: laser tag with finger guns through camera glasses, and a YC Hackathon third place that translates objects in view. Videos linked from the site.",
+   "link": "https://kevinlinxc.com",
+   "found_via": "kevin-lin",
+   "status": "open"
+  },
+  {
+   "name": "Spartinus — Duel MR",
+   "why": "Mixed reality card duel on Quest with monsters rising from the field; the December short shows mainly game renders, look for passthrough footage.",
+   "link": "https://www.youtube.com/watch?v=vfgtVsy9Ilg",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

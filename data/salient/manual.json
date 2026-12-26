@@ -184,5 +184,15 @@
   "why_en": "Paint sticks to the pole and stretches into the air as your finger pulls away.",
   "why_zh": "颜料粘在电线杆上，手指一拉，就在空气里拉出长丝。",
   "cat": "draw"
+ },
+ "mmita--five-are-ar-one-is-real": {
+  "why_en": "Six Christmas sights, one of them real: you start doubting all six.",
+  "why_zh": "六样圣诞景物，只有一样是真的，结果你六样都怀疑。",
+  "cat": "rewrite"
+ },
+ "kevin-lin--painting-with-my-piano": {
+  "why_en": "Play a real piano and every note leaves a brushstroke.",
+  "why_zh": "弹真钢琴，每个音都留下一笔颜料。",
+  "cat": "sound"
  }
 }

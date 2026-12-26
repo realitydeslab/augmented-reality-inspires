@@ -2,6 +2,16 @@
  "_note": "What's New tab. updates: newest first; each lists the batches (data/raw/<batch>.json) it added. baseline: batches from before the first listed update (not shown). The build appends any batch it has not seen to an update dated that day; give that update a title and note in both languages.",
  "updates": [
   {
+   "date": "2026-12-26",
+   "title_en": "26 December update",
+   "title_zh": "12 月 26 日更新",
+   "note_en": "A piano that paints as you play, by Kevin Lin; five AR Christmas sights in Hong Kong hidden around one real one; and Willy Le Maitre's Contextacy, which stands one landscape inside another. Also an Amsterdam neighbourhood on the table for house hunting, dominoes four metres tall, snake on your own walls, a knob that shakes an AR city, and newly uploaded archive pieces from OVVO Studio and John Craig Freeman.",
+   "note_zh": "Kevin Lin 的钢琴一边弹一边作画；香港街头五样 AR 圣诞景物里藏着一样真的；Willy Le Maitre 的 Contextacy 把一处风景立在另一处风景里。还有摆在桌上找房子的阿姆斯特丹街区、四米高的多米诺、爬在自家墙上的贪吃蛇、一拧就让 AR 城市摇晃的旋钮，以及 OVVO Studio 和 John Craig Freeman 新上传的旧作。",
+   "batches": [
+    "latest-2026-12g"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "title_en": "22 December update",
    "title_zh": "12 月 22 日更新",

@@ -944,6 +944,14 @@
   "batch": "latest-2026-12f"
  },
  {
+  "name": "Kevin Lin — Smart Glasses Laser Tag; Viewlingo",
+  "why": "Two hackathon projects from 2025: laser tag with finger guns through camera glasses, and a YC Hackathon third place that translates objects in view. Videos linked from the site.",
+  "link": "https://kevinlinxc.com",
+  "found_via": "kevin-lin",
+  "status": "covered",
+  "batch": "latest-2026-12g"
+ },
+ {
   "name": "Clay Weishaar (@wabisabi / Fake Artists)",
   "why": "Influential Spark AR / Lens creator and founder of Fake Artists studio; works live mostly on Instagram, no verified video found this round.",
   "link": "https://www.youtube.com/watch?v=UPQSdOEIH6c",
@@ -1158,6 +1166,14 @@
   "found_via": "seed",
   "status": "covered",
   "batch": "platforms-2026-11b"
+ },
+ {
+  "name": "Elsa Farrokhzadeh (urbanpeppermint) — Spatial AI DJ",
+  "why": "Spectacles Community Challenge #16 (Open Source, 3rd): an AI-generated mix you shape by dragging pucks across four decks in 3D space. Has a YouTube channel (@urbanpeppermint) but no video of this Lens yet.",
+  "link": "https://github.com/urbanpeppermint/Spatial_AI_DJ",
+  "found_via": "snap-inc",
+  "status": "covered",
+  "batch": "platforms-2026-fall"
  },
  {
   "name": "AE.T.HE.R — I Gave My AI a Body. Now She Runs My Room",

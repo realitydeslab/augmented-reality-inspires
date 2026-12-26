@@ -2,7 +2,7 @@
 
 从早期先驱到今天最有创意的增强现实创作者及其 AR 作品目录，由 Reality Design Lab 整理，作为教学的点子库。每件作品都列出视频、核心点子、关键技术和一个课堂练习。
 
-https://augmented.reality.design · 2026-12-22 · 837 位创作者 · 3201 件作品
+https://augmented.reality.design · 2026-12-26 · 843 位创作者 · 3218 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -314,6 +314,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 声音在空间里有了位置、形状或身体。
 
+- **Claude Debussy x Claude Monet x Claude Code** — Kevin Lin (Linguine) (2026): 弹真钢琴，每个音都留下一笔颜料。 https://www.youtube.com/watch?v=vmT0NRcCMS8
 - **Sound Space (SPECS x Imogen Heap)** — Imogen Heap, Snap Inc. (Snapchat Lenses) (2026): 她身体周围的空气变成一台循环录音机，用手和声音来演奏。 https://www.youtube.com/watch?v=U3TG5PbQbXo
 - **String Theory** — Kris Pilcher (2026): 在房间里的两样东西上各捏一下，它们之间的那根弦就能弹。 https://www.youtube.com/watch?v=PXP8xEvCU5o
 - **Ultrasound VR** — Universal Everything (Matt Pyke) (2026): 绘画就是作曲：你在空中画下的每一笔都变成声音，并从你落笔的位置响起。 https://www.youtube.com/watch?v=95_WMsapSuA
@@ -480,6 +481,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 把已经存在的东西抹去、替换或重新标注，往往带着观点。
 
 - **AR Cat Teaser** — Takashi Yoshinaga (2026): 猫追的是激光点；透过头显看，同一个点是一只老鼠。 https://www.youtube.com/watch?v=AiDwuAgSsY0
+- **Five of These Are AR. One Is Real.** — MMITA (Meet Me In The Astral) (2026): 六样圣诞景物，只有一样是真的，结果你六样都怀疑。 https://www.youtube.com/watch?v=Jm8GVYB0gUg
 - **La Caverne du Pont Neuf** — JR (2026): 巴黎最古老的桥消失在一座岩洞里。 https://www.youtube.com/watch?v=RngYQyEu54k
 - **Spatial Copy-Paste with Finger Framing** — Takashi Yoshinaga (2026): 用手指框住一个真实物体，它就变成可以随处粘贴的副本。 https://www.youtube.com/watch?v=TZjJ6B52NwM
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): 把故事讲出来，房间的墙就变成故事本身。 https://www.youtube.com/watch?v=ckCtta27LJQ
@@ -888,6 +890,7 @@ Adrien Mondot 原本是计算机研究者和杂耍艺人，在 2000 年代中期
 
 用距离场定义形状：平滑融合、无限细节、不可能的空间。
 
+- **Nimbus** — Studio Plover (2026): 想要雷声，拍手再合适不过。 https://www.youtube.com/watch?v=oGn2yM0R1pw
 - **SdfManipulator** — Tooster (T3sT3ro) (2024): 像捏黏土一样用距离场建模，而不用写着色器代码。 https://github.com/user-attachments/assets/f52581a2-1cf7-49b1-a8d6-941ec3a6ccc7 · 源代码: https://github.com/T3sT3ro/SdfManipulator
 - **Spark2D** — Singtaa (2024): 把每个形状都当成距离函数，描边、光晕和融合就都是现成的。 https://x.com/Singtaa/status/1837274411667444140 · 源代码: https://github.com/Singtaa/Spark2D
 - **Death Star Ray Marching Shader** — Erik Nordeus (Habrador) (2022): 两个球加一次相减，不用一个多边形就能做出标志性的形状。 https://www.youtube.com/watch?v=_MgfKdxa6lE · 源代码: https://github.com/Habrador/Unity-Advanced-Shaders-Tutorial
@@ -1136,6 +1139,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **AI Mom™** — Jiabao Li (2026): 一位带滑杆和删除键的妈妈：把 AI 藏着的念头投在墙上、放在它甜美的声音旁边，“关爱”与“表演”之间的落差就看得见了。 https://www.youtube.com/watch?v=bTqe1LXe98E
 - **AIfred** — IE Robotics & AI Lab — Eduardo Castelló Ferrer (2026): 把 AI 的回答放在笔尖旁边，而不是另一块屏幕上。 https://www.youtube.com/watch?v=713YKEyMPpI
 - **AgentHands** — Ruofei Du (2026): 给会说话的 AI 一双手，让它可以指给你看，而不是描述给你听。 https://www.youtube.com/watch?v=O4Gma0XqRgM
+- **An AI Assistant That Controls Augmented Reality** — Emilius (emiliusvgs) (2026): 让助手能在房间里动手：它的回答，就是往桌上放一样东西。 https://www.youtube.com/watch?v=dvUORWDqFYI
 - **Ask the AI Agent on My Own Machine from Even G2 Glasses** — Takashi Yoshinaga (2026): 把眼镜应用和回答你的 AI 放在同一台机器上，这样戴着眼镜提要求，界面就能当场被改写。 https://www.youtube.com/watch?v=LfU5jsH0Q88
 - **ChatMuse** — Chen Chen & Shaoze Zhou (2026): 在真实对话的侧幕里轻声提词的 AI。 https://www.youtube.com/watch?v=IMoYRhvsHsI
 - **DeskBots** — MedHue Labs (2026): 给每个 AI 智能体一个身体和桌上的一个位置，分派工作就像在带一支小小的团队。 https://www.youtube.com/watch?v=j8OfZuvWNLc
@@ -1585,6 +1589,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **SATELLITES** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2026): 雾气中一条移动的光线，就足以雕刻出一整片空间。 https://www.youtube.com/watch?v=1YHLR-DXUlM
 - **WATERLICHT** — Studio Roosegaarde (Daan Roosegaarde) (2026): 把一条看不见的水位线按真实尺度画在人们头顶的空中，海平面上升的数字就变成了一群人置身其中的体验。 https://www.youtube.com/watch?v=rMI2JHg6dLo
 - **Lucida** — Lachlan Turczan (2025): 让光变成一种可以触摸和塑形的材料。 https://www.youtube.com/watch?v=Rne2JgYM0s8
+- **Mirage: Nebbiu** — OVVO Studio (Shandor Chury) (2025): 不用眼镜的全息：真实空间里真实的光点，所以每个人看到的角度都是对的。 https://www.youtube.com/watch?v=ONmvpAX5MoY
 - **NARCISSE** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2025): 看着自己倒影移动的光。 https://www.youtube.com/watch?v=rXw_K5YlPOU
 - **Solid Light (Tate Modern)** — Anthony McCall (2024): 当光有了体积，观众就成了画面的一部分：别人的身体打断光束也是内容，共享 AR 场景也应该有这种感觉。 https://www.youtube.com/watch?v=1OVzjGO5iS4
 - **Thanet Warn(m)ing** — Aphra Shemza (2024): 站进本地六十年的变暖之中，用颜色和音量去感受它。 https://www.youtube.com/watch?v=ZT3MwIFmRx4
@@ -1715,6 +1720,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Enso on Ancient Stone Wall** — teamLab (2023): 用“没有光”来作画：一道与真实阴影融为一体的投影笔画，就成了墙的一部分。 https://www.youtube.com/watch?v=NW5tmeopG_k
 - **Improvising cellular playgrounds in Realtalk** — Dynamicland — Bret Victor & collaborators (2023): 用纸和马克笔即兴搭出会演化的细胞自动机游乐场。 https://www.youtube.com/watch?v=nT4E5HkpLjo
 - **Morphose (Cie Ultreia)** — Gamgie (Clément Rignault) (2023): 让老画溢出画框，漫到整个房间。 https://www.youtube.com/watch?v=nBenQHOFNK8
+- **Phase Shifts** — OVVO Studio (Shandor Chury) (2023): 不动的部分印出来，流动的部分投上去；在地图上做 AR，也可以这样分工。 https://www.youtube.com/watch?v=nmXCsLslxQo
 - **Re-Vision (The Treasury, Petra)** — Maxin10sity (2023): 在神圣或遗产场所，克制本身就是设计的一部分：只勾勒原有结构的光，比讲一个新故事更尊重这个地方。 https://www.youtube.com/watch?v=0VqvHN74oNA
 - **Augmented Shadow: Chasing Stars in Shadow** — Joon Moon (Joon Y. Moon / 문준용) (2022): 把桌面上的影子戏法放大成房间尺度的故事，由观众自己点亮。 https://vimeo.com/782602226
 - **Biomolecular design in Realtalk** — Dynamicland — Bret Victor & collaborators (2022): 科学家围着桌子，用纸和实物一起设计蛋白质分子。 https://www.youtube.com/watch?v=GmY_BrwWnCA
@@ -2419,6 +2425,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Encyclies** — Adrien M & Claire B (Adrien Mondot & Claire Bardainne) (2024): 影像作为第二件乐器，和钢琴家一起演奏。 https://vimeo.com/1057582668
 - **Hatsune Miku live (MIKU EXPO 2024, Vancouver)** — Crypton Future Media (Hatsune Miku live concerts) (2024): 虚拟表演者之所以“真实”，靠的是共同的节奏、灯光和观众的集体仪式；社交 AR 可以借用同样的线索（节拍、呼应、共同的灯光）。 https://www.youtube.com/watch?v=b6VhAvtekeU
 - **Monolith** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024): 舞者的身体搅动虚拟流体，就像在水中起舞。 https://www.youtube.com/watch?v=Hdep8X88SWA
+- **Symbiose** — OVVO Studio (Shandor Chury) (2024): 人群就是乐器：AR 演出可以去听整个场子怎样在动，而不只听一个用户。 https://www.youtube.com/watch?v=vvMHDprq5Ak
 - **WOW+FLUTTER** — Gibson/Martelli (Ruth Gibson & Bruno Martelli) (2024): 两座城市的舞者共用一群非人类化身的身体。 https://vimeo.com/1018110955
 - **Waterhall Mocap Performance** — Holosphere (2024): 舞者的四肢在身后留下悬在空中的彩色轨迹。 https://www.youtube.com/watch?v=_p_85sK5is4
 - **Becoming Performance in VR** — Jorge Guevara (2023): 追问：戴头显的观众需要什么，才能感受到一个只以数据形式存在的舞者。 https://www.youtube.com/watch?v=aKd1FepHuiQ
@@ -2674,6 +2681,7 @@ AI 本身就是点子的 AR：看懂场景的模型、空间里的智能体、�
 - **Din blinde passager (Your blind passenger)** — Olafur Eliasson (2010): 视野受限时，身体会靠声音和触觉导航；AR 不一定要让人看到更多，也可以拿走可见性，让人感受空间。 https://www.youtube.com/watch?v=wYxxNA_WTs8
 - **Aftermath of Obliteration of Eternity** — Yayoi Kusama (草間彌生) (2009): 按呼吸般的节奏亮起又消失的光，会被读成生与死：AR 设计者可以给虚拟物体一个短暂而可见的寿命，来承载情感。 https://www.youtube.com/watch?v=aUViLK-bBaY
 - **Your atmospheric colour atlas** — Olafur Eliasson (2009): 房间可以是一张可以走进去的色彩地图：AR 可以把颜色或声音分配到地面网格的位置上，让位置成为控制器。 https://www.youtube.com/watch?v=lRSY61HVlBM
+- **Imaging Place: Miami River** — John Craig Freeman (2008): 穿过地图落到现场：镜头推进本身，就在讲全球如何碰上地方。 https://www.youtube.com/watch?v=msCCmGDCMsc
 - **Pour Your Body Out (7354 Cubic Meters)** — Pipilotti Rist (2008): 给人一个可以躺下的地方，就改变了他们停留的时长：AR 体验如果设计身体的姿态，而不只是内容，就会更有深度。 https://www.youtube.com/watch?v=89vgdELbVyQ
 - **The Salt Satyagraha Online: Gandhi's March to Dandi** — Joseph DeLappe (2008): 房间里一个真实行走的身体，带着它的化身穿越一个共享的虚拟世界。 https://www.youtube.com/watch?v=34SxiWwOvHw
 - **Point A to B** — OpenEndedGroup (Marc Downie, Shelley Eshkar, Paul Kaiser) (2007): 把一个虚拟空间拆到两块屏幕上，让屏幕之间的空隙本身成为赛道的一部分。 https://vimeo.com/4377157
@@ -9479,6 +9487,120 @@ Snap 于 2022 年在巴黎成立的内部工作室，与卢浮宫、凡尔赛宫
 - 关键技术: 电机转动彩色光源前方的元件，使重叠的影子以减色方式混合成由摄像头画面驱动的图像（可能如此实现）。
 - 课堂练习: 用红绿蓝三盏手机灯照一个物体，观察彩色影子如何混合；变化：用舵机转动遮挡片，把摄像头亮度映射成彩色影子。
 
+### John Craig Freeman
+
+*艺术家；Emerson College 教授；Manifest.AR 创始成员*
+
+公共艺术家，用地理定位 AR 在真实地景中建造纪念碑、讲述故事，最为人知的是标记美墨边境沿线移民死亡地点的作品。
+
+#### Imaging Place: Miami River — John Craig Freeman (2008)
+- 视频: https://www.youtube.com/watch?v=msCCmGDCMsc
+- 交互类型: 地点与城市, 传送门与世界替换
+- 平台与技术: 桌面, panoramic video, satellite imagery, virtual reality
+- 创意点子: 穿过地图落到现场：镜头推进本身，就在讲全球如何碰上地方。
+- 作品内容: Imaging Place（1997–2008）的一部分，这个以地点为核心的虚拟现实项目，远早于消费级头显。你从卫星图和航拍图出发，一层层落进地图，走进迈阿密河沿岸的全景影像，看到全球贸易怎样影响当地人的生活。
+- 关键技术: 卫星照片和航拍照片一层套一层，可以点击进入，最后通向现场的全景视频和三维虚拟场景。
+- 课堂练习: 选一条被全球贸易改变的本地街道，把从卫星到家门口的三张图套在一起，最后落到一张 360 度照片和一段录音。做成 AR 时，从铺在地上的地图开始。变体：参观者只能一层层爬回去才能离开。
+
+#### Orators, Rostrums and Propaganda Stands — John Craig Freeman (2011)
+- 视频: https://www.youtube.com/watch?v=vlUhVIBjLZY
+- 交互类型: 地点与城市, 声音
+- 平台与技术: 手机, Layar, GPS
+- 创意点子: 在公共广场放置可发声的AR演讲台
+- 作品内容: 受早期苏联鼓动宣传艺术启发，作品通过 AR 在公共广场上放置虚拟演讲台，任何人都可以站上去“发言”。
+- 关键技术: 地理定位的 AR 演讲台模型被放置在公共广场上，用户可以亲身走进虚拟讲台；大概率采用 GPS 定位加指南针朝向。
+- 课堂练习: 在校园广场放一个 AR 演讲台，站上去就触发录音，把每个人的发言留在台上供后来者听；变体：演讲台只播放与当前发言相反立场的上一条录音。
+
+#### Tiananmen SquARed — John Craig Freeman (2011)
+- 视频: https://www.youtube.com/watch?v=s7JSUAJXvUY
+- 交互类型: 地点与城市, 传送门与世界替换
+- 平台与技术: 手机, Layar, GPS
+- 创意点子: 在无法展示某个被审查图像的坐标上，把它重新“安装”回去。
+- 作品内容: 1989 年天安门抗议中的“民主女神”雕像和“坦克人”以 AR 形式重现在波士顿当代艺术馆、联合广场、华尔街，也虚拟地回到天安门广场。
+- 关键技术: 把雕像和坦克人场景做成 3D 模型，作为地理定位兴趣点发布在移动 AR 浏览器中，同时放在多个坐标上；署名为 4Gentlemen 小组。
+- 课堂练习: 选一个曾被从公共场所移除的图像，用手机 AR 以原尺寸把它放回原处。变体：只在周年纪念日那天可见。
+
+#### Water wARs — John Craig Freeman (2011)
+- 视频: https://www.youtube.com/watch?v=hI-ChNSjnkM
+- 交互类型: 地点与城市, 传送门与世界替换
+- 平台与技术: 手机, Layar, GPS
+- 创意点子: 用给被排斥者的避难所，去“占领”最排外的艺术场地。
+- 作品内容: 在威尼斯双年展主展馆前，出现了一片为无证艺术家、占屋者和未来“水战争”难民搭建的虚拟棚屋展馆。
+- 关键技术: 作为 Manifest.AR 2011 年不请自来的介入行动一部分，在移动 AR 浏览器中把低多边形的棚屋模型定位在绿园城堡。
+- 课堂练习: 为某个被排斥在校园某空间外的群体设计一个 AR“非官方展馆”，放在那个空间的入口。变体：参观者可以给它加盖一间房。
+
+#### Border Memorial: Frontera de los Muertos — John Craig Freeman (2012)
+- 视频: https://www.youtube.com/watch?v=E-xFY4zS2DQ
+- 交互类型: 地点与城市
+- 平台与技术: 手机, Layar, GPS
+- 创意点子: 在移民死亡的确切地点放置AR亡灵纪念碑
+- 作品内容: 基于地理位置的 AR 骷髅塑像（灵感来自亡灵节）标记出移民在穿越美墨边境时丧生的确切地点。
+- 关键技术: 以 GPS 锚定的 Layar 对象把骷髅塑像放在有记录的移民死亡地点坐标上，把一份数据集变成一座基于地理位置的纪念碑。
+- 课堂练习: 用一份与地点相关的公开数据（交通事故点、消失的小店），在 WebAR 中每个数据点放一个小纪念物；变体：让纪念物的形态由该数据点的具体信息生成。
+
+#### EEG AR: Things We Have Lost — John Craig Freeman (2012)
+- 视频: https://www.youtube.com/watch?v=mfNXrBIyvYo
+- 交互类型: 注视, 地点与城市, 信息与界面
+- 平台与技术: 手机, 可穿戴, EEG headset, Layar
+- 创意点子: 用你的专注力，把失去的东西召唤回现实世界。
+- 作品内容: 艺术家询问路人失去了什么；戴上 EEG 脑电头环后，他们只要集中注意力，那件失物就会以 AR 形式出现在现场，从利物浦一直做到洛杉矶县立美术馆的麦克阿瑟公园。
+- 关键技术: 消费级 EEG 头环实时输出注意力数值，超过阈值时，就在移动 AR 应用中于该地理位置生成根据访谈预先建模的 3D 物体。
+- 课堂练习: 向同学征集三件“失去的东西”，建模后让它们只在专注计时结束后出现在手机 AR 中（保持不动、凝视或缓慢呼吸）。变体：接入真实的 EEG 或心率传感器。
+
+#### Hans RichtAR — John Craig Freeman, Will Pappenheimer (2013)
+- 视频: https://www.youtube.com/watch?v=B2xaxwvOEp0
+- 交互类型: 感知与视觉艺术, 地点与城市
+- 平台与技术: 手机, Layar, iPad
+- 创意点子: 让一部抽象电影逃出银幕，在美术馆里游走。
+- 作品内容: 在洛杉矶县立美术馆的 Hans Richter 展览中，iPad 画面里漂浮着受 Richter 先锋电影启发的抽象形体，在真实作品周围的展厅中游移。
+- 关键技术: 动画几何形体（很可能参照 Rhythmus 21）被放进展厅，作为地理定位或图像锚定的增强内容，用平板观看。
+- 课堂练习: 选一段短的抽象动画，把其中的形体重建为 3D 物体，借助平面检测在真实房间里飞舞。变体：让它们的节奏与房间里播放的音乐同步。
+
+#### SFMOMA AR — John Craig Freeman, Will Pappenheimer (2013)
+- 视频: https://www.youtube.com/watch?v=uWHUORR206s
+- 交互类型: 地点与城市, 传送门与世界替换
+- 平台与技术: 手机, mobile AR app, GPS
+- 创意点子: 把一座还不存在的建筑，以俏皮的幽灵形式在原址预演。
+- 作品内容: John Craig Freeman 与 Will Pappenheimer 的“应用幽灵”，把 SFMOMA 未来扩建想象成会动的建筑和艺术，观众用手机在现场观看。
+- 关键技术: 动画 3D 建筑片段和艺术品被地理定位在美术馆施工现场周围，通过带交互触发的移动 AR 应用观看。
+- 课堂练习: 选一个工地或空地，用手机 AR 做一个“这里应该盖什么”的提案。变体：每次有人点击，提案就长出新的一部分。
+
+#### School Shootings eMorial — John Craig Freeman (2013)
+- 视频: https://www.youtube.com/watch?v=lIOIW9_xHi0
+- 交互类型: 地点与城市, 信息与界面
+- 平台与技术: 手机, Layar, GPS
+- 创意点子: 把纪念碑放在做出政策决定的地方。
+- 作品内容: 与 Greg Ulmer 合作、为 Manifest.AR 在科克伦美术馆展出而作：一座献给美国校园枪击案遇难者的虚拟纪念碑，以 AR 形式出现在华盛顿、国会大厦视野之内。
+- 关键技术: 由遇难者数据组成的 3D 纪念碑被地理定位在国家广场附近，通过移动 AR 浏览器在智能手机上观看。
+- 课堂练习: 为全班关心的一个议题设计 AR 纪念碑，放在校园里做决策的建筑对面。变体：每出现一则相关新闻就增加一个元素。
+
+#### 14th & AR — John Craig Freeman (2014)
+- 视频: https://www.youtube.com/watch?v=rVzIEmdBdQs
+- 交互类型: 地点与城市, 感知与视觉艺术, 实体物件
+- 平台与技术: 手机, photogrammetry, Layar
+- 创意点子: 把被忽视的街道设施当作纪念碑来对待。
+- 作品内容: 在纽约第 14 街的 Art in Odd Places 活动中，电话亭、消防栓、报亭等普通街道设施在 AR 中被复制或变形。
+- 关键技术: 把这些街道物件的摄影测量扫描，在移动 AR 应用中定位回原处或附近，很可能附带动画变形。
+- 课堂练习: 用摄影测量扫描一个无聊的校园物件，在 AR 中把它放回原物旁边，但变得巨大、融化或成倍复制。变体：路人投票决定留下哪个版本。
+
+#### Portal to an Alternative Reality — John Craig Freeman (2017)
+- 视频: https://www.youtube.com/watch?v=bZ9fOWJPE2k
+- 交互类型: 传送门与世界替换, 地点与城市
+- 平台与技术: 手机, 头显, photogrammetry, Unity
+- 创意点子: 一个公交站变成通往另一座城市的门。
+- 作品内容: 在波士顿唐人街地铁站，一扇传送门打开，通往用摄影测量重建的武汉和圣彼得堡街景，把移民社区与遥远城市相连。
+- 关键技术: 把真实街道的摄影测量扫描放在移动 AR 应用中的传送门平面之后，观众穿过地铁入口就走进 3D 复制的街景。
+- 课堂练习: 用手机摄影测量应用扫描对某位同学家人有意义的地方，把它放在校园里的一扇 AR 门后。变体：用他们录制的声音做传送门的向导。
+
+#### Climate Change Migration Stories AR — John Craig Freeman (2023)
+- 视频: https://www.youtube.com/watch?v=wBvqwbcMUJ8
+- 交互类型: 地点与城市, 声音
+- 平台与技术: 手机, volumetric capture, AR
+- 创意点子: 气候移民以真人大小的AR形象现身讲述自己的故事
+- 作品内容: 因气候变化而流离失所的人们，以真人大小的体积 AR 肖像出现在公共空间中，讲述他们自己的故事。
+- 关键技术: 真实人物的体积视频被以真人尺寸锚定在公共空间中，借助地平面检测把他们放置在与观众相符的尺度上。
+- 课堂练习: 用手机录一段同学讲自己迁移或搬家故事的视频，抠像后做成真人大小的 AR 视频广告牌放在对应地点；变体：只在观众走近到 2 米内时才开始讲述。
+
 ### Lab212 (Béatrice Lartigue, Nicolas Guichard et al.)
 
 *艺术与设计团体（互动装置）*
@@ -9872,111 +9994,6 @@ Chris Harrison 不断发明新方法，把皮肤、墙面、桌面和各种日�
 - 作品内容: 头显或眼镜里已有的麦克风被“瞄准”到你的指尖，指尖移到哪里就听到哪里，于是敲桌子、手指划过表面、皮肤与皮肤的摩擦，或者拨动一个无源小部件，都能变成输入。作者 Daehwa Kim 与 Chris Harrison（卡内基梅隆大学 Future Interfaces Group），CHI 2026。
 - 关键技术: 根据手部追踪得到的三维指尖位置，对头显麦克风阵列做波束成形，把手指接触产生的微弱声音从环境噪声中分离出来。
 - 课堂练习: 用手机或笔记本的麦克风，借助 Teachable Machine 的音频模型识别手指在桌上的三种声音（轻敲、刮擦、叩击），并把每一种映射到一个 AR 或屏幕效果。变体：把桌子变成一套鼓，每种声音触发不同的采样。
-
-### John Craig Freeman
-
-*艺术家；Emerson College 教授；Manifest.AR 创始成员*
-
-公共艺术家，用地理定位 AR 在真实地景中建造纪念碑、讲述故事，最为人知的是标记美墨边境沿线移民死亡地点的作品。
-
-#### Orators, Rostrums and Propaganda Stands — John Craig Freeman (2011)
-- 视频: https://www.youtube.com/watch?v=vlUhVIBjLZY
-- 交互类型: 地点与城市, 声音
-- 平台与技术: 手机, Layar, GPS
-- 创意点子: 在公共广场放置可发声的AR演讲台
-- 作品内容: 受早期苏联鼓动宣传艺术启发，作品通过 AR 在公共广场上放置虚拟演讲台，任何人都可以站上去“发言”。
-- 关键技术: 地理定位的 AR 演讲台模型被放置在公共广场上，用户可以亲身走进虚拟讲台；大概率采用 GPS 定位加指南针朝向。
-- 课堂练习: 在校园广场放一个 AR 演讲台，站上去就触发录音，把每个人的发言留在台上供后来者听；变体：演讲台只播放与当前发言相反立场的上一条录音。
-
-#### Tiananmen SquARed — John Craig Freeman (2011)
-- 视频: https://www.youtube.com/watch?v=s7JSUAJXvUY
-- 交互类型: 地点与城市, 传送门与世界替换
-- 平台与技术: 手机, Layar, GPS
-- 创意点子: 在无法展示某个被审查图像的坐标上，把它重新“安装”回去。
-- 作品内容: 1989 年天安门抗议中的“民主女神”雕像和“坦克人”以 AR 形式重现在波士顿当代艺术馆、联合广场、华尔街，也虚拟地回到天安门广场。
-- 关键技术: 把雕像和坦克人场景做成 3D 模型，作为地理定位兴趣点发布在移动 AR 浏览器中，同时放在多个坐标上；署名为 4Gentlemen 小组。
-- 课堂练习: 选一个曾被从公共场所移除的图像，用手机 AR 以原尺寸把它放回原处。变体：只在周年纪念日那天可见。
-
-#### Water wARs — John Craig Freeman (2011)
-- 视频: https://www.youtube.com/watch?v=hI-ChNSjnkM
-- 交互类型: 地点与城市, 传送门与世界替换
-- 平台与技术: 手机, Layar, GPS
-- 创意点子: 用给被排斥者的避难所，去“占领”最排外的艺术场地。
-- 作品内容: 在威尼斯双年展主展馆前，出现了一片为无证艺术家、占屋者和未来“水战争”难民搭建的虚拟棚屋展馆。
-- 关键技术: 作为 Manifest.AR 2011 年不请自来的介入行动一部分，在移动 AR 浏览器中把低多边形的棚屋模型定位在绿园城堡。
-- 课堂练习: 为某个被排斥在校园某空间外的群体设计一个 AR“非官方展馆”，放在那个空间的入口。变体：参观者可以给它加盖一间房。
-
-#### Border Memorial: Frontera de los Muertos — John Craig Freeman (2012)
-- 视频: https://www.youtube.com/watch?v=E-xFY4zS2DQ
-- 交互类型: 地点与城市
-- 平台与技术: 手机, Layar, GPS
-- 创意点子: 在移民死亡的确切地点放置AR亡灵纪念碑
-- 作品内容: 基于地理位置的 AR 骷髅塑像（灵感来自亡灵节）标记出移民在穿越美墨边境时丧生的确切地点。
-- 关键技术: 以 GPS 锚定的 Layar 对象把骷髅塑像放在有记录的移民死亡地点坐标上，把一份数据集变成一座基于地理位置的纪念碑。
-- 课堂练习: 用一份与地点相关的公开数据（交通事故点、消失的小店），在 WebAR 中每个数据点放一个小纪念物；变体：让纪念物的形态由该数据点的具体信息生成。
-
-#### EEG AR: Things We Have Lost — John Craig Freeman (2012)
-- 视频: https://www.youtube.com/watch?v=mfNXrBIyvYo
-- 交互类型: 注视, 地点与城市, 信息与界面
-- 平台与技术: 手机, 可穿戴, EEG headset, Layar
-- 创意点子: 用你的专注力，把失去的东西召唤回现实世界。
-- 作品内容: 艺术家询问路人失去了什么；戴上 EEG 脑电头环后，他们只要集中注意力，那件失物就会以 AR 形式出现在现场，从利物浦一直做到洛杉矶县立美术馆的麦克阿瑟公园。
-- 关键技术: 消费级 EEG 头环实时输出注意力数值，超过阈值时，就在移动 AR 应用中于该地理位置生成根据访谈预先建模的 3D 物体。
-- 课堂练习: 向同学征集三件“失去的东西”，建模后让它们只在专注计时结束后出现在手机 AR 中（保持不动、凝视或缓慢呼吸）。变体：接入真实的 EEG 或心率传感器。
-
-#### Hans RichtAR — John Craig Freeman, Will Pappenheimer (2013)
-- 视频: https://www.youtube.com/watch?v=B2xaxwvOEp0
-- 交互类型: 感知与视觉艺术, 地点与城市
-- 平台与技术: 手机, Layar, iPad
-- 创意点子: 让一部抽象电影逃出银幕，在美术馆里游走。
-- 作品内容: 在洛杉矶县立美术馆的 Hans Richter 展览中，iPad 画面里漂浮着受 Richter 先锋电影启发的抽象形体，在真实作品周围的展厅中游移。
-- 关键技术: 动画几何形体（很可能参照 Rhythmus 21）被放进展厅，作为地理定位或图像锚定的增强内容，用平板观看。
-- 课堂练习: 选一段短的抽象动画，把其中的形体重建为 3D 物体，借助平面检测在真实房间里飞舞。变体：让它们的节奏与房间里播放的音乐同步。
-
-#### SFMOMA AR — John Craig Freeman, Will Pappenheimer (2013)
-- 视频: https://www.youtube.com/watch?v=uWHUORR206s
-- 交互类型: 地点与城市, 传送门与世界替换
-- 平台与技术: 手机, mobile AR app, GPS
-- 创意点子: 把一座还不存在的建筑，以俏皮的幽灵形式在原址预演。
-- 作品内容: John Craig Freeman 与 Will Pappenheimer 的“应用幽灵”，把 SFMOMA 未来扩建想象成会动的建筑和艺术，观众用手机在现场观看。
-- 关键技术: 动画 3D 建筑片段和艺术品被地理定位在美术馆施工现场周围，通过带交互触发的移动 AR 应用观看。
-- 课堂练习: 选一个工地或空地，用手机 AR 做一个“这里应该盖什么”的提案。变体：每次有人点击，提案就长出新的一部分。
-
-#### School Shootings eMorial — John Craig Freeman (2013)
-- 视频: https://www.youtube.com/watch?v=lIOIW9_xHi0
-- 交互类型: 地点与城市, 信息与界面
-- 平台与技术: 手机, Layar, GPS
-- 创意点子: 把纪念碑放在做出政策决定的地方。
-- 作品内容: 与 Greg Ulmer 合作、为 Manifest.AR 在科克伦美术馆展出而作：一座献给美国校园枪击案遇难者的虚拟纪念碑，以 AR 形式出现在华盛顿、国会大厦视野之内。
-- 关键技术: 由遇难者数据组成的 3D 纪念碑被地理定位在国家广场附近，通过移动 AR 浏览器在智能手机上观看。
-- 课堂练习: 为全班关心的一个议题设计 AR 纪念碑，放在校园里做决策的建筑对面。变体：每出现一则相关新闻就增加一个元素。
-
-#### 14th & AR — John Craig Freeman (2014)
-- 视频: https://www.youtube.com/watch?v=rVzIEmdBdQs
-- 交互类型: 地点与城市, 感知与视觉艺术, 实体物件
-- 平台与技术: 手机, photogrammetry, Layar
-- 创意点子: 把被忽视的街道设施当作纪念碑来对待。
-- 作品内容: 在纽约第 14 街的 Art in Odd Places 活动中，电话亭、消防栓、报亭等普通街道设施在 AR 中被复制或变形。
-- 关键技术: 把这些街道物件的摄影测量扫描，在移动 AR 应用中定位回原处或附近，很可能附带动画变形。
-- 课堂练习: 用摄影测量扫描一个无聊的校园物件，在 AR 中把它放回原物旁边，但变得巨大、融化或成倍复制。变体：路人投票决定留下哪个版本。
-
-#### Portal to an Alternative Reality — John Craig Freeman (2017)
-- 视频: https://www.youtube.com/watch?v=bZ9fOWJPE2k
-- 交互类型: 传送门与世界替换, 地点与城市
-- 平台与技术: 手机, 头显, photogrammetry, Unity
-- 创意点子: 一个公交站变成通往另一座城市的门。
-- 作品内容: 在波士顿唐人街地铁站，一扇传送门打开，通往用摄影测量重建的武汉和圣彼得堡街景，把移民社区与遥远城市相连。
-- 关键技术: 把真实街道的摄影测量扫描放在移动 AR 应用中的传送门平面之后，观众穿过地铁入口就走进 3D 复制的街景。
-- 课堂练习: 用手机摄影测量应用扫描对某位同学家人有意义的地方，把它放在校园里的一扇 AR 门后。变体：用他们录制的声音做传送门的向导。
-
-#### Climate Change Migration Stories AR — John Craig Freeman (2023)
-- 视频: https://www.youtube.com/watch?v=wBvqwbcMUJ8
-- 交互类型: 地点与城市, 声音
-- 平台与技术: 手机, volumetric capture, AR
-- 创意点子: 气候移民以真人大小的AR形象现身讲述自己的故事
-- 作品内容: 因气候变化而流离失所的人们，以真人大小的体积 AR 肖像出现在公共空间中，讲述他们自己的故事。
-- 关键技术: 真实人物的体积视频被以真人尺寸锚定在公共空间中，借助地平面检测把他们放置在与观众相符的尺度上。
-- 课堂练习: 用手机录一段同学讲自己迁移或搬家故事的视频，抠像后做成真人大小的 AR 视频广告牌放在对应地点；变体：只在观众走近到 2 米内时才开始讲述。
 
 ### Kiyoshi Kiyokawa
 
@@ -25497,6 +25514,48 @@ Naimark 曾在 MIT 建筑机器小组（参与 Aspen Moviemap）、Atari Researc
 - 关键技术: 在光学印片机上合成镜像印片、多重曝光和慢动作画面。
 - 课堂练习: 用身体追踪捕捉一个人，在 AR 中他身边生成一个镜像分身，延迟 2 秒重复他的动作；变体：分身慢慢不再模仿，开始自己即兴。
 
+### OVVO Studio (Shandor Chury)
+
+*多媒体体验设计工作室*
+
+OVVO Studio 是巴黎地区的一家创意技术工作室，做互动装置、光雕投影和沉浸式体验，常用 TouchDesigner。在 La Mécanique Ondulatoire 里，Shandor Chury 署名负责视觉与互动。
+
+#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
+- 视频: https://www.youtube.com/watch?v=TjUKNgCQLL4
+- 交互类型: 投影增强, 手势与身体, 多人与社交
+- 平台与技术: 投影, TouchDesigner, Ouster LiDAR
+- 创意点子: 地上走几步，整栋楼来回应：尺度本身就是互动。
+- 作品内容: 蒙特利尔 Wilder 大楼上的互动投影，2023 年 9 月至 10 月为 Quartier des Spectacles 合作组织二十周年展出。人们走进广场上划定的区域，就会吸引或生成各种形状，在巨大的外墙上扩散开来。由 Isotone 制作，OVVO Studio 负责视觉与互动。
+- 关键技术: 两台 Ouster LiDAR 传感器跟踪感应区里的人，TouchDesigner 把他们的位置变成实时生成的画面和声音，由六台 4 万流明的投影机投出。
+- 课堂练习: 用一个摄像头从上方跟踪人的位置，把每个位置激起的涟漪投到你能找到的最大一面墙上。变体：让两个人的涟漪相遇，生出单独一个人做不出的东西。
+
+#### Phase Shifts — OVVO Studio (Shandor Chury) (2023)
+- 视频: https://www.youtube.com/watch?v=nmXCsLslxQo
+- 交互类型: 投影增强, 信息与界面
+- 平台与技术: 投影, TouchDesigner, projection mapping
+- 创意点子: 不动的部分印出来，流动的部分投上去；在地图上做 AR，也可以这样分工。
+- 作品内容: 一张 3 米见方的台中公园平面图像桌子一样平放着，投影的光在上面流动：水聚起来，顺着地形走，再慢慢排掉。作品为米兰三年展而作，与设计这座公园的景观建筑师 Catherine Mosbach 合作。
+- 关键技术: 用 TouchDesigner 生成的画面以亚像素精度投到平面图上，光正好贴着印刷的线条走。
+- 课堂练习: 打印一张校园地图，用小投影仪或图像追踪的手机 AR，在上面画出一种看不见的流动，比如雨水、人流或电。变体：让观众把手放上去，挡住这股流动。
+
+#### Symbiose — OVVO Studio (Shandor Chury) (2024)
+- 视频: https://www.youtube.com/watch?v=vvMHDprq5Ak
+- 交互类型: 表演与舞台, 手势与身体, 多人与社交
+- 平台与技术: 投影, LiDAR, Unitrack, Ministry
+- 创意点子: 人群就是乐器：AR 演出可以去听整个场子怎样在动，而不只听一个用户。
+- 作品内容: 一场巡演的俱乐部演出，人群的动作会变成光。LiDAR 传感器跟踪观众，他们的移动实时塑造舞池周围的立体影像。由视觉艺术家 Milkorva 和 36° 创作，OVVO Studio 负责 2024 至 2025 年巡演的创意技术。
+- 关键技术: 多个 LiDAR 传感器由工作室自研的 Unitrack 追踪系统合并，再送进同样自研的立体影像现场演出环境 Ministry。
+- 课堂练习: 在一群人上方架一个摄像头，只测量整体动了多少，用这一个数字驱动共享的灯光或 AR 效果。变体：奖励静止，让所有人停下来时最亮。
+
+#### Mirage: Nebbiu — OVVO Studio (Shandor Chury) (2025)
+- 视频: https://www.youtube.com/watch?v=ONmvpAX5MoY
+- 交互类型: 感知与视觉艺术
+- 平台与技术: 投影, LED voxels, TouchDesigner, Mirage software
+- 创意点子: 不用眼镜的全息：真实空间里真实的光点，所以每个人看到的角度都是对的。
+- 作品内容: 在科西嘉岛博尼法乔的一座大厅里，九组悬挂的灯光组成一片云。由光点构成的影像在其中飘动、拉长、散开，绕着走，每一面看到的都不一样。灵感来自 Nebbiu 地区的雾。
+- 关键技术: 一串串可单独控制的灯充当体素，工作室用 TouchDesigner 开发的 Mirage 软件让动态的立体影像在其中播放。
+- 课堂练习: 在 AR 里搭一个 10×10×10 的光点阵，靠开关光点让一个简单形状穿过去，再绕着它走一圈。变体：不断降低分辨率，直到形状只有在动的时候才认得出来。
+
 ### Onix-Systems
 
 *软件公司；Unity AR/VR 开发团队*
@@ -28337,6 +28396,39 @@ Leap Motion 的小型设计研究团队持续发布手部交互实验，并打�
 - 关键技术: 实时生成的风暴画面输出到立面的低分辨率 LED 网格上，一个实体按钮触发闪电和同步的雷声。
 - 课堂练习: 用投影仪把一个 p5.js 风暴映射到教室窗户或墙上，再接一个大按钮（Makey Makey 或键盘键）触发闪电和雷声。变体：越久没人按，风暴越平静。
 
+### Matthew Neuffer
+
+*XR 开发者（neuffxr），Page Studio 和 Sneak-A-Snack 的作者*
+
+Matthew Neuffer 以 neuffxr 的名字带着两件作品参加了 2026 年 Meta VR Start 开发者比赛：混合现实建站工具 Page Studio 获得“最佳智能体交互”奖，Sneak-A-Snack 则是一款靠手影来玩的双人游戏。
+
+#### MR Flight Tracker — Matthew Neuffer (2026)
+- 视频: https://www.youtube.com/watch?v=D-EC9RWUElc
+- 交互类型: 信息与界面, 地点与城市
+- 平台与技术: 头显, mixed reality headset, passthrough, flight data
+- 创意点子: 天空里其实车水马龙；指一指，每一架就都有了名字。
+- 作品内容: 戴着混合现实头显从门廊往四周看，范围内的飞机都用一个小飞机图标和呼号标在它所在的方向，被树和房子挡住也看得见。选中一架，就会打开它的信息卡。
+- 关键技术: 飞机的实时位置很可能来自公开的航班数据，再换算成相对观看者的方位和仰角，作为标签画在透视画面上。
+- 课堂练习: 列出附近十个地点的坐标，计算它们相对你所在位置的方位，用手机指南针在对应方向画出标签。变体：把地点换成会动的东西，比如公交、船或空间站。
+
+#### Page Studio — Matthew Neuffer (2026)
+- 视频: https://www.youtube.com/watch?v=Z9LJQmyo1YY
+- 交互类型: 信息与界面, 手势与身体, 声音
+- 平台与技术: 头显, Meta Quest, mixed reality, hand tracking, voice input, generative AI
+- 创意点子: 在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。
+- 作品内容: 一款 Meta Quest 上的混合现实工具，让你坐在书桌前搭网站。你开口描述想要的网站，先生成一版草稿，再用手挪动页面的各个版块；工作的时候，同一个页面实时显示在你周围和真机一样大的虚拟手机、平板、笔记本和显示器上。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳智能体交互”奖。
+- 关键技术: 语音被转成文字，页面的结构和内容很可能由语言模型生成；实时的页面被渲染到按真实尺寸建模的虚拟设备上，页面的版块靠手部追踪来抓取和重新排序。
+- 课堂练习: 选一个网页，在 AR 里把它显示在三块和实物一样大的虚拟屏幕上：手机、平板和笔记本，摆在真实的书桌上（用 WebXR，或 Quest 上的浏览器面板）。记下每种尺寸下哪里出了问题。变体：加一条语音指令，让三块屏幕上的同一样东西同时改变，比如标题或配色。
+
+#### Sneak-A-Snack — Matthew Neuffer (2026)
+- 视频: https://www.youtube.com/watch?v=CUzi74dLO7Q
+- 交互类型: 手势与身体, 多人与社交, 游戏与玩法
+- 平台与技术: 头显, Meta Quest, hand tracking, multiplayer networking
+- 创意点子: 拿走语言，只留下手影：影子成了两个人必须一起发明的语言。
+- 作品内容: 一款双人 VR 露营游戏，手影是唯一的交流方式。一位露营者用手在帐篷壁上投出影子，另一位看影子猜意思，去拿对的零食；两个人都得保持安静，免得被抓到。这是 2026 年 Meta VR Start 开发者比赛的参赛作品。
+- 关键技术: 每位玩家被追踪到的手部骨架通过网络传给对方，在帐篷壁上渲染成影子，很可能是用一盏虚拟的灯把手的网格投影上去；游戏再判断第二位玩家拿的是哪种零食。
+- 课堂练习: 先玩一次真的：挂一块床单，后面放一盏灯，让一位同学只用手影向另一位描述五样东西。然后用手部追踪重做一遍（WebXR、Lens Studio 或 Quest），把追踪到的手画成虚拟墙面上的一块黑色剪影。变体：在 AR 里把虚拟的手影投到教室真实的墙上，让没戴头显的人也能透过手机一起猜。
+
 ### Max Weisel
 
 *Normal 联合创始人（Normcore、Nock）*
@@ -30455,6 +30547,30 @@ Daisuke Iwai 的团队研发投影仪与摄像头结合的系统，让投射出�
 - 关键技术: 激光雕刻机由一个生长模型驱动，每次在木头表面加刻一圈年轮，图像是物理地累积出来的，而不是一张完成的图。
 - 课堂练习: 用手机每隔几分钟拍一次植物、影子或一堆物品，持续一小时，然后在 AR 中把叠加的轮廓作为“年轮”环绕在真实物体周围。变体：让观众通过走近或走远来拖动时间。
 
+### Deh (Design Enjoyment Happiness)
+
+*Quest 小型混合现实游戏的发布者*
+
+Deh 的 YouTube 频道介绍了一组为 Meta Quest 3 和 3S 做的小型混合现实应用，包括 Colossino: Dominoes、TailWeave: 3D Snake 和 Open Roof Fireworks。
+
+#### Colossino: Dominoes — Deh (Design Enjoyment Happiness) (2026)
+- 视频: https://www.youtube.com/watch?v=cN-074My3hI
+- 交互类型: 游戏与玩法, 空间理解, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, passthrough, hand tracking, physics
+- 创意点子: 还是熟悉的玩具，只是有房子那么大，而且倒了不用收拾。
+- 作品内容: Meta Quest 3 上的混合现实多米诺，一块骨牌可以是 5 厘米，也可以高达 4 米。视频里，一座多层高塔在空旷的广场上立起来，然后被推倒；你可以用手推，也可以在远处用激光指针或扔球引发倒塌。
+- 关键技术: 骨牌放在透视画面上，用刚体物理模拟；整座结构存成蓝图，一步就能生成或复原。
+- 课堂练习: 用 AR Foundation 或 WebXR 摆二十块虚拟骨牌，加一个滑块，让它们从手指大小变到门那么高；记下多大时人会往后退。变体：用一件真东西当第一块骨牌。
+
+#### TailWeave: 3D Snake — Deh (Design Enjoyment Happiness) (2026)
+- 视频: https://www.youtube.com/watch?v=LwAVB62gYlY
+- 交互类型: 游戏与玩法, 空间理解, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, passthrough, scene mesh
+- 创意点子: 棋盘大到一眼看不完时，就把它的缩小版拿在手里。
+- 作品内容: 在自己房间里玩的贪吃蛇。蛇在真实的地板、墙、天花板和家具上爬，你用激光拖动或轻点来转向。面前还浮着一个发光的 1:10 房间模型，同步显示同一条蛇。
+- 关键技术: 头显的房间扫描被划分成表面网格，蛇就在上面移动；同一份状态画两遍，一遍是贴在房间上的原大，一遍是十分之一的小模型。
+- 课堂练习: 扫描一个房间，或用方块搭一个，让一个点在地板和墙上移动，旁边的小房间模型同步显示；比较有没有小模型时，人们找到这个点要多久。变体：只允许在小模型上操控。
+
 ### Deniz Bicer
 
 *创意编程者、Unity 开发者*
@@ -30576,6 +30692,30 @@ Directive Games 用 Unreal Engine 打造了桌面多人策略游戏 The Machines
 - 作品内容: 一个 4 米高的液压“生物”，形似长颈上的龙虾钳，会转向观众轻柔的声音和缓慢的动作，遇到大声喧哗或突然的手势则缩回。
 - 关键技术: 四个麦克风定位声源，多普勒雷达探测运动；飞利浦小型计算机驱动六个液压关节靠近或后退，动作平滑而有阻尼。
 - 课堂练习: 做一个长脖子的“害羞” AR 生物：用户轻声说话时它向手机探身，大声或快速移动手机（加速度计）时它缩回。变体：给它记忆，让它更信任常来的访客。
+
+### Emilius (emiliusvgs)
+
+*AR 与 AI 创客、教育者*
+
+Emilius 每周发布实验，把增强现实和 Arduino、ESP32、Raspberry Pi、智能眼镜连在一起，并用西班牙语讲解怎样自己动手做。
+
+#### An AI Assistant That Controls Augmented Reality — Emilius (emiliusvgs) (2026)
+- 视频: https://www.youtube.com/watch?v=dvUORWDqFYI
+- 交互类型: 声音, 实体物件, 信息与界面
+- 平台与技术: 手机, 网页, ESP32, MCP, three.js, WebXR
+- 创意点子: 让助手能在房间里动手：它的回答，就是往桌上放一样东西。
+- 作品内容: 对一个会说话的圆形小设备说你想看哪颗行星，它就出现在手机 AR 画面里的桌面上。设备是用 ESP32 板自制的助手，AR 场景只是一个普通网页，不用安装应用。
+- 关键技术: 助手通过 MCP 调用“显示行星”工具；工具把请求写进一份共享状态，Android 手机上的 three.js + WebXR 网页不断读取它，并换上对应的模型。
+- 课堂练习: 做一个只显示一件物体的 WebXR 页面，从一个小文本文件或数据库里读取物体名字；用另一台设备以语音修改它。变体：让桌上的物体来提出下一个问题。
+
+#### Arduino and AR: I Made a City Shake on My Table — Emilius (emiliusvgs) (2026)
+- 视频: https://www.youtube.com/watch?v=UBtoMRU1IyM
+- 交互类型: 实体物件, 信息与界面
+- 平台与技术: 手机, 网页, Arduino UNO Q, three.js, WebXR, ARCore
+- 创意点子: 震级只是个数字，直到你亲手把它拧上去。
+- 作品内容: 把一个真实旋钮从 3.5 级转到 9 级，桌上的 AR 城市就越晃越厉害。实体蜂鸣器拉响警报，受影响的街区上方出现避险提示。
+- 关键技术: Arduino UNO Q 上的旋转传感器被读成震级，传给手机上的 three.js + WebXR 网页，由它决定城市模型晃动的幅度；蜂鸣器由开发板驱动。
+- 课堂练习: 把一个旋钮或手机滑块连到 AR 场景里的一个量，比如风、噪音或水位，让场景连续地变化。变体：让每一格都比前一格强十倍，请大家说说感觉有什么不同。
 
 ### Eyez
 
@@ -31135,6 +31275,31 @@ Joseph DeLappe 曾长期任教于内华达大学里诺分校，现任教于 Aber
 - 关键技术: 装在屏幕侧面的 RGB-D 相机（Kinect）捕捉书写者，深度图像被重投影到为观看者渲染的三维场景中，并提供倾斜白板、镜像、手臂延伸指向等多种模式。
 - 课堂练习: 做一个两台笔记本电脑之间的共享画板，把每个人的摄像头人像剪影叠在画布上他所站的那一侧，让双方看到对方指向哪里。变体：把对方做成镜像，感觉像隔着一扇玻璃窗两面写字。
 
+### Kevin Lin (Linguine)
+
+*工程师、数字创作者*
+
+Kevin Lin 以 Linguine 的名字发布各种工程实验，很多和音乐有关：用星系照片、GPS 步行轨迹和真苹果重画 Bad Apple，也把乐谱放进了智能眼镜。
+
+#### I Put Sheet Music Into Smart Glasses! — Kevin Lin (Linguine) (2025)
+- 视频: https://www.youtube.com/watch?v=j36u2i7PKKE
+- 源代码: https://github.com/kevinlinxc/AugmentedChords
+- 交互类型: 信息与界面, 声音
+- 平台与技术: 可穿戴, smart glasses, OpenCV, Python
+- 创意点子: 对弹琴的人来说，最好的谱子就是看到哪里，它就在哪里。
+- 作品内容: 把乐谱放进一副日常智能眼镜里，弹琴的人不需要谱架，视线也可以留在琴键附近。视频分五步讲述设计过程：愿景、对焦、分辨率、聚光和反思。
+- 关键技术: 乐谱被切成小段，好在眼镜那块又小又低分辨率的屏幕上看清；再用膨胀处理把谱面上的细线加粗，缩小后也不会断掉。
+- 课堂练习: 选一行乐谱，缩成 576×136 像素的黑底绿图；加粗线条、删掉细节，直到乐手在一臂之外还能照着弹。变体：只显示接下来的两小节，看看演奏者究竟提前读多远。
+
+#### Claude Debussy x Claude Monet x Claude Code — Kevin Lin (Linguine) (2026)
+- 视频: https://www.youtube.com/watch?v=vmT0NRcCMS8
+- 交互类型: 声音, 空间绘画与创作, 实体物件
+- 平台与技术: 头显, Apple Vision Pro, visionOS, MIDI
+- 创意点子: 弹完以后留下一幅画：一首结束了还能看的曲子。
+- 作品内容: 演奏者戴着 Apple Vision Pro，在真正的键盘上弹德彪西，每个音都变成一笔，音乐进行的同时，房间里慢慢长出一幅莫奈风格的画。演奏时，乐谱就悬在琴键上方。
+- 关键技术: 蓝牙 MIDI 键盘把音符传给 visionOS 应用；应用先和真实琴键的位置校准，再把音符的可视化变成笔触。
+- 课堂练习: 把 MIDI 键盘或手机钢琴应用接到一个网页小程序上，用音高决定位置、力度决定笔触粗细、时间决定颜色；弹一首短曲，把画面留下来。变体：让另一个人只看画，猜是哪首曲子。
+
 ### Krunal Gediya
 
 *AR 开发者、创意技术专家（All Things Krazyy）*
@@ -31369,30 +31534,6 @@ Layar 于 2009 年推出，是首个移动 AR 浏览器，在摄像头画面上�
 - 关键技术: 对 ARKit 人脸追踪得到的、经过校准的视线估计做平滑处理，映射到网页上的链接目标，并用停留或眨眼检测触发跳转。
 - 课堂练习: 用 WebGazer.js 做一个网页，盯着某个链接 1.5 秒自动打开；变体：为一位特定用户（如手部受伤的人）设计凝视界面。
 
-### Matthew Neuffer
-
-*XR 开发者（neuffxr），Page Studio 和 Sneak-A-Snack 的作者*
-
-Matthew Neuffer 以 neuffxr 的名字带着两件作品参加了 2026 年 Meta VR Start 开发者比赛：混合现实建站工具 Page Studio 获得“最佳智能体交互”奖，Sneak-A-Snack 则是一款靠手影来玩的双人游戏。
-
-#### Page Studio — Matthew Neuffer (2026)
-- 视频: https://www.youtube.com/watch?v=Z9LJQmyo1YY
-- 交互类型: 信息与界面, 手势与身体, 声音
-- 平台与技术: 头显, Meta Quest, mixed reality, hand tracking, voice input, generative AI
-- 创意点子: 在一圈和真机一样大的屏幕中间设计网页，这些屏幕正是它将来被看到的地方。
-- 作品内容: 一款 Meta Quest 上的混合现实工具，让你坐在书桌前搭网站。你开口描述想要的网站，先生成一版草稿，再用手挪动页面的各个版块；工作的时候，同一个页面实时显示在你周围和真机一样大的虚拟手机、平板、笔记本和显示器上。它在 2026 年 Meta VR Start 开发者比赛中获得“最佳智能体交互”奖。
-- 关键技术: 语音被转成文字，页面的结构和内容很可能由语言模型生成；实时的页面被渲染到按真实尺寸建模的虚拟设备上，页面的版块靠手部追踪来抓取和重新排序。
-- 课堂练习: 选一个网页，在 AR 里把它显示在三块和实物一样大的虚拟屏幕上：手机、平板和笔记本，摆在真实的书桌上（用 WebXR，或 Quest 上的浏览器面板）。记下每种尺寸下哪里出了问题。变体：加一条语音指令，让三块屏幕上的同一样东西同时改变，比如标题或配色。
-
-#### Sneak-A-Snack — Matthew Neuffer (2026)
-- 视频: https://www.youtube.com/watch?v=CUzi74dLO7Q
-- 交互类型: 手势与身体, 多人与社交, 游戏与玩法
-- 平台与技术: 头显, Meta Quest, hand tracking, multiplayer networking
-- 创意点子: 拿走语言，只留下手影：影子成了两个人必须一起发明的语言。
-- 作品内容: 一款双人 VR 露营游戏，手影是唯一的交流方式。一位露营者用手在帐篷壁上投出影子，另一位看影子猜意思，去拿对的零食；两个人都得保持安静，免得被抓到。这是 2026 年 Meta VR Start 开发者比赛的参赛作品。
-- 关键技术: 每位玩家被追踪到的手部骨架通过网络传给对方，在帐篷壁上渲染成影子，很可能是用一盏虚拟的灯把手的网格投影上去；游戏再判断第二位玩家拿的是哪种零食。
-- 课堂练习: 先玩一次真的：挂一块床单，后面放一盏灯，让一位同学只用手影向另一位描述五样东西。然后用手部追踪重做一遍（WebXR、Lens Studio 或 Quest），把追踪到的手画成虚拟墙面上的一块黑色剪影。变体：在 AR 里把虚拟的手影投到教室真实的墙上，让没戴头显的人也能透过手机一起猜。
-
 ### Merge Labs (Merge Cube)
 
 *AR/VR 玩具与教育公司*
@@ -31567,6 +31708,30 @@ Mojang 与 Microsoft 合作打造了 Minecraft Earth（2019–2021），这是�
 - 关键技术: 锚定位置的 ARKit 场景，包含扫描自黏土风格的动画角色，并以 Hans Berg 的配乐作为空间音频。
 - 课堂练习: 在校园里选一棵真实的树或一个柜子，做一个 AR 场景：生物会从里面探出头，你一靠近又躲回去；变体：只有观众完全静止时，它们才开始讲故事。
 
+### Nebulytic
+
+*赫尔辛基的一人工作室，为 Meta Quest 制作混合现实应用和 WebXR 实验*
+
+Nebulytic 是赫尔辛基一位独立开发者的工作室，发布了 HoloBench、Anatomy Cube、Artemis 2 VR 等只用双手操作的 Quest 应用，也做 WebXR 实验。HoloBench 在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
+
+#### HoloBench — Nebulytic (2026)
+- 视频: https://www.youtube.com/watch?v=HTeLRoShSrI
+- 交互类型: 手势与身体, 信息与界面, 空间理解
+- 平台与技术: 头显, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
+- 创意点子: 科幻电影里的那张工作台，就摆在你本来工作的书桌上。
+- 作品内容: 一张全息工作台，在 Meta Quest 3 和 3S 的透视画面里出现在你真实的书桌上，只用双手操作。你可以在上面按步骤提示把机器一个零件一个零件装起来，再把它炸开成分解图或重放装配过程；捏住八种形体中的一种，转动手腕、张开手指、握紧或抬起来改变它；在一面玻璃墙后面拧阀门、把喷管拉宽，亲手运行一台甲烷液氧火箭发动机；还有一本笔记本，你开口说话，一支笔就把话写在纸页上。它在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
+- 关键技术: 用 Unity 为 Quest 的透视和手部追踪开发：工作台放好后就固定在原地，菜单固定在伸手可及的位置而不跟着头转，发动机运行的是简化的理想火箭模型，笔记本用的是在头显本机运行的 Whisper tiny 语音转文字。
+- 课堂练习: 在透视头显或手机 AR 里把一小块“工作台”平面固定在真实的桌子上，在上面做一节装配课：三到五个零件按固定顺序吸附到位，再加一个按钮把装好的东西重新炸开。变体：每一步录一句口头笔记，在设备本机转成文字，让装配过程自己留下记录。
+
+#### Material Atlas XR — Nebulytic (2026)
+- 视频: https://www.youtube.com/watch?v=SYRVI057GAI
+- 交互类型: 手势与身体, 信息与界面, 空间绘画与创作
+- 平台与技术: 头显, Meta Quest, passthrough
+- 创意点子: 一种材料，做过才算懂，光看标签不算。
+- 作品内容: 一间混合现实工坊，你可以亲手做出 28 种日常材料，从矿石一直做到一盏点亮的灯。先从架子上选一样东西，再在工作台上一步步完成，比如在小炉子旁吹玻璃。
+- 关键技术: 每种材料都是一串用虚拟工具完成的小动作，工作台显示在 Quest 的透视画面上；做好的成品摆满架子，架子同时就是菜单。
+- 课堂练习: 选一件普通物品，列出从原料到成品的五个步骤；在真物旁边用 AR 把每一步做成一个手势。变体：倒着播放，直到只剩原料。
+
 ### Nick Cave
 
 *视觉与表演艺术家，以 Soundsuits（声音服装）著称*
@@ -31687,6 +31852,30 @@ Otavio Good 创立了 Quest Visual，并开发了 Word Lens（2010）——它�
 - 关键技术: 很可能是把现场光之芭蕾装置拍摄下来，再结合电视广播的影像处理，制作成为电视而作的光影作品。
 - 课堂练习: 用手机闪光灯照射一只扎了孔的纸杯，拍一段 1 分钟的光之芭蕾，再把最好的片段在同一房间里重做成循环的 AR 光效。变体：让旋转与一首歌的节拍同步。
 
+### Ouiro Labs
+
+*独立游戏工作室*
+
+Ouiro Labs 是一家小型独立工作室，为 Meta Quest 做游戏，作品有 Salon de Monster、Igloopy，以及混合现实桌面街机系列 MRcade。
+
+#### MRcade — Ouiro Labs (2026)
+- 视频: https://www.youtube.com/watch?v=KeYeYfVsFmc
+- 交互类型: 游戏与玩法, 手势与身体, 空间理解
+- 平台与技术: 头显, Meta Quest, passthrough, hand tracking, tabletop
+- 创意点子: 把街机柜上那块平的屏幕，变成你桌上的一个三维小舞台，一边玩一边可以探头从旁边看。
+- 作品内容: Meta Quest 上的一系列复古街机游戏，它们住在你真实桌面上一个发光的小景箱里：Table Blaster 是横版射击，Table Rush 是赛车，Table Fighters 是一对一格斗。因为游戏本身是一个三维的小舞台，你可以把身子往左探，或者绕到侧面，从任何角度接着玩；景箱可以移动、转向、缩放，好配合你的桌子。用手部追踪时，你操作的是放在景箱前面桌面上的一根虚拟街机摇杆和几个按钮。
+- 关键技术: 每个游戏的横版动作都在一个箱子里按前后层次摆开，箱子在透视画面里固定在真实的桌面上，所以头一动就有真实的视差；手部追踪驱动放在桌面上的虚拟街机摇杆和按钮，手在那里有实在的东西可以搁。
+- 课堂练习: 拿一个简单的二维游戏（Pong，或一个单屏的平台跳跃游戏），把它的背景、角色和分数分到一个鞋盒大小的框里的三个前后层上，再在 AR 里把这个框放到桌上。检查一下从侧面 45 度看时游戏是否还看得懂。变体：藏一个只有探头绕到箱子侧面才看得见的奖励。
+
+#### Ouiro Up — Ouiro Labs (2026)
+- 视频: https://www.youtube.com/watch?v=mh9V-Mm0ndo
+- 交互类型: 游戏与玩法, 手势与身体, 空间理解
+- 平台与技术: 头显, Meta Quest, passthrough, hand tracking
+- 创意点子: 向上卷动的平台游戏，变成了一座可以抬头仰望的塔。
+- 作品内容: 一款攀登游戏，由漂浮村庄叠成的高塔就立在你真实的桌子上。你在七个世界里跳跃、抓绳子，叫醒打瞌睡的房子，救出朋友；可以空手操作虚拟街机摇杆和按钮，也可以用 Touch 手柄。
+- 关键技术: 关卡是一个竖直的三维小景，在透视画面里固定在桌面上；手部追踪操控放在它前面的虚拟摇杆和按钮。
+- 课堂练习: 把一个二维平台关卡用纸或积木重做成桌上的一根立柱，再用 AR 放一个单键跳跃的角色上去。变体：把一个平台藏起来，只有绕到背面才看得到。
+
 ### Peter Mohr
 
 *格拉茨工业大学视觉计算研究所研究员*
@@ -31758,6 +31947,30 @@ Otavio Good 创立了 Quest Visual，并开发了 Word Lens（2010）——它�
 - 作品内容: 为明斯特雕塑展，Huyghe 切开一座旧溜冰场的混凝土地面，露出土层、水、藻类、蜜蜂和一只孔雀；培养箱中生长的癌细胞控制着天花板面板和一层 AR 金字塔。
 - 关键技术: 传感器追踪培养箱中 HeLa 细胞的生长，并用这些数据打开天花板面板、在应用中生成增强现实形体。
 - 课堂练习: 把一个现实世界信号（植物土壤湿度传感器或鱼缸摄像头）连接到房间中 AR 形体的生成速率；变体：当信号停止变化时，AR 图层慢慢死去。
+
+### Pieter Siekerman (Siekerman Technology)
+
+*Siekerman Technology 开发者*
+
+阿姆斯特丹的开发者，利用开放城市数据在 Snap Spectacles、8th Wall、Niantic Lightship 和 ARCore 上开发地理空间 AR，作品包括开源的 Snap OS Location Tools、TransitView 和 Reality Import 平台。
+
+#### House Hunting in 3D — Pieter Siekerman (Siekerman Technology) (2026)
+- 视频: https://www.youtube.com/watch?v=sVQi05UVHC0
+- 交互类型: 信息与界面, 注视, 手势与身体
+- 平台与技术: 头显, Meta Quest 3, Reality Import, passthrough, hand tracking
+- 创意点子: 房子是街区里的一个地方，那就在街区里挑，而不是在列表里挑。
+- 作品内容: 一个可以运行的原型，把阿姆斯特丹一个真实街区放到你的桌上。看向一套房子就显示价格，捏合手指打开照片和户型图，把它从楼里抽出来变成三维模型，或者直接向地图提问。公交和地铁沿着真实路线行驶。
+- 关键技术: 城市数据通过作者自己的 Reality Import 平台导入，在 Quest 3 的透视画面里显示为桌面模型；用视线选择，用捏合打开，用语音提问。
+- 课堂练习: 打印一张你家街道的航拍图，用图像追踪在上面立起简单的方块，指向哪一块就显示一条信息。变体：加上房源广告从来不说的东西，比如噪音或下午的日照。
+
+#### TransitView — Pieter Siekerman (Siekerman Technology) (2026)
+- 视频: https://www.youtube.com/watch?v=-ovm-iNaBTI
+- 交互类型: 地点与城市, 信息与界面
+- 平台与技术: 头显, Snap Spectacles, Lens Studio, GPS, compass, open transit data
+- 创意点子: 公共交通的透视眼：在公交车拐过街角之前就看到它。
+- 作品内容: 站在车站，你能看到悬浮在街道上的时刻表和线路，还能看到即将到站的公交和电车的实时位置在 AR 中被画出来，即使它们还被楼房挡着；目前覆盖荷兰和柏林。作品获得 Spectacles Community Challenge #13 新 Lens 组第二名和 #15 更新组第一名，柏林版本还获得 XRCC Berlin 2026 Visitor Companion 赛道第一名。
+- 关键技术: GPS 和指南针朝向确定佩戴者在城市中的位置，开放交通数据提供站点、线路和车辆实时位置，每辆车按其相对佩戴者的地理方位和距离渲染出来。
+- 课堂练习: 用某个城市的开放实时公交 API，加上手机的 GPS 和指南针，在手机 AR 或 WebXR 中画出指向下一班公交的箭头和距离标签。变体：不显示画面，只用一个随公交靠近而变响的声音来表示它。
 
 ### Ping-Hsuan Han — XR Lab, National Taipei University of Technology
 
@@ -34662,6 +34875,21 @@ Ludwig Sidenmark 在兰卡斯特大学完成眼-头协同交互方向的博士�
 - 关键技术: 用激光（LiDAR）追踪脚步位置，输入 TouchDesigner 中的参数化视听系统，再投影到地面上。
 - 课堂练习: 把投影仪对准地面，用俯拍摄像头找出人的位置，在脚下生成会扩散的墨团，每个墨团播放一个音符；变体：每两分钟切换一次“缩放级别”，让同样的脚步先生成细胞、再生成星系。
 
+### MMITA (Meet Me In The Astral)
+
+*基于地点的 AR 平台*
+
+MMITA 是来自香港的 AR 平台，它的免费手机应用让人把三维内容放到真实地点并拍下来，也能看到别人留在那里的东西。
+
+#### Five of These Are AR. One Is Real. — MMITA (Meet Me In The Astral) (2026)
+- 视频: https://www.youtube.com/watch?v=Jm8GVYB0gUg
+- 交互类型: 地点与城市, 感知与视觉艺术, 游戏与玩法
+- 平台与技术: 手机, MMITA app, mobile AR
+- 创意点子: 在 AR 里混进一件真东西，人们就开始怀疑每一件。
+- 作品内容: 雪人、驯鹿雪橇、两棵圣诞树和一个会走路的巨型圣诞老人，拍摄于香港文化中心和皇后像广场花园。其中五样是用手机应用现场放上去的，一样真的立在那里；视频让你猜是哪一样。
+- 关键技术: 应用把真人大小甚至更大的三维模型固定在选定地点，叠在手机的实时画面上；夜晚热闹的节日灯光很可能也帮忙掩盖了差别。
+- 课堂练习: 在校园里拍六段物体的短片，五个是 AR 模型，一个是真的，拿给同学投票。变体：全部用真东西，看看还有多少人能指出“假的”。
+
 ### MSQRD (Masquerade Technologies)
 
 *人脸滤镜应用工作室（2015–2016），后被 Facebook 收购*
@@ -35088,21 +35316,6 @@ Nazeli Sayra Kurtoglu 是纽约的一位产品设计师，自己设计并制作�
 - 关键技术: 把所在位置与 Google Maps Platform 的地点和 Wikipedia 条目对应起来，走近时，用 Meta UI Toolkit 做的简短卡片就出现在眼镜上。
 - 课堂练习: 走一公里，为五个原本没打算留意的地方各写一段极短的故事，用一个简单的网页按 GPS 触发并朗读。变体：走得太快时，应用就保持沉默。
 
-### Nebulytic
-
-*赫尔辛基的一人工作室，为 Meta Quest 制作混合现实应用和 WebXR 实验*
-
-Nebulytic 是赫尔辛基一位独立开发者的工作室，发布了 HoloBench、Anatomy Cube、Artemis 2 VR 等只用双手操作的 Quest 应用，也做 WebXR 实验。HoloBench 在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
-
-#### HoloBench — Nebulytic (2026)
-- 视频: https://www.youtube.com/watch?v=HTeLRoShSrI
-- 交互类型: 手势与身体, 信息与界面, 空间理解
-- 平台与技术: 头显, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
-- 创意点子: 科幻电影里的那张工作台，就摆在你本来工作的书桌上。
-- 作品内容: 一张全息工作台，在 Meta Quest 3 和 3S 的透视画面里出现在你真实的书桌上，只用双手操作。你可以在上面按步骤提示把机器一个零件一个零件装起来，再把它炸开成分解图或重放装配过程；捏住八种形体中的一种，转动手腕、张开手指、握紧或抬起来改变它；在一面玻璃墙后面拧阀门、把喷管拉宽，亲手运行一台甲烷液氧火箭发动机；还有一本笔记本，你开口说话，一支笔就把话写在纸页上。它在 2026 年 Meta VR Start 开发者比赛中获得改编类效率工具冠军。
-- 关键技术: 用 Unity 为 Quest 的透视和手部追踪开发：工作台放好后就固定在原地，菜单固定在伸手可及的位置而不跟着头转，发动机运行的是简化的理想火箭模型，笔记本用的是在头显本机运行的 Whisper tiny 语音转文字。
-- 课堂练习: 在透视头显或手机 AR 里把一小块“工作台”平面固定在真实的桌子上，在上面做一节装配课：三到五个零件按固定顺序吸附到位，再加一个按钮把装好的东西重新炸开。变体：每一步录一句口头笔记，在设备本机转成文字，让装配过程自己留下记录。
-
 ### Nerobe Interactive
 
 *制作混合现实应用的独立工作室*
@@ -35361,21 +35574,6 @@ Felix Gaedtke 和 Gayatri Parameswaran 与社区合作制作沉浸式纪录片�
 - 关键技术: 透视式混合现实把 360° 视频、海岛场景的高斯泼溅扫描和 3D 动画叠加到一个有水和可追踪道具的实体布景上。
 - 课堂练习: 用 Polycam 或 Luma 把一个真实地点扫描成高斯泼溅，再做一个透视 MR 场景：触碰一碗真实的水，房间里的虚拟水位就会上涨。变体：只有两位观众一起捧住某个物件时，水才会退去。
 
-### OVVO Studio (Shandor Chury)
-
-*多媒体体验设计工作室*
-
-OVVO Studio 是巴黎地区的一家创意技术工作室，做互动装置、光雕投影和沉浸式体验，常用 TouchDesigner。在 La Mécanique Ondulatoire 里，Shandor Chury 署名负责视觉与互动。
-
-#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
-- 视频: https://www.youtube.com/watch?v=TjUKNgCQLL4
-- 交互类型: 投影增强, 手势与身体, 多人与社交
-- 平台与技术: 投影, TouchDesigner, Ouster LiDAR
-- 创意点子: 地上走几步，整栋楼来回应：尺度本身就是互动。
-- 作品内容: 蒙特利尔 Wilder 大楼上的互动投影，2023 年 9 月至 10 月为 Quartier des Spectacles 合作组织二十周年展出。人们走进广场上划定的区域，就会吸引或生成各种形状，在巨大的外墙上扩散开来。由 Isotone 制作，OVVO Studio 负责视觉与互动。
-- 关键技术: 两台 Ouster LiDAR 传感器跟踪感应区里的人，TouchDesigner 把他们的位置变成实时生成的画面和声音，由六台 4 万流明的投影机投出。
-- 课堂练习: 用一个摄像头从上方跟踪人的位置，把每个位置激起的涟漪投到你能找到的最大一面墙上。变体：让两个人的涟漪相遇，生出单独一个人做不出的东西。
-
 ### Onat Hekimoglu & Tobias Kreter
 
 *游戏设计师（Cologne Game Lab）；Klanglichter 的作者*
@@ -35405,21 +35603,6 @@ Onat Hekimoglu 与 Tobias Kreter 在科隆游戏实验室（Cologne Game Lab）�
 - 作品内容: 动态图案和“梦境”被实时投影到表演者脸上，她移动时影像始终紧贴五官。
 - 关键技术: 与 Fikirbazzenger 合作的实时人脸追踪每帧估计面部网格，再从标定过的投影仪视角重新渲染内容。
 - 课堂练习: 用摄像头人脸网格追踪，配合旁边对齐的投影仪，把简单图案投到志愿者脸上，用四个点完成标定；变体：当人闭上眼睛时，图案做出反应。
-
-### Ouiro Labs
-
-*独立游戏工作室*
-
-Ouiro Labs 是一家小型独立工作室，为 Meta Quest 做游戏，作品有 Salon de Monster、Igloopy，以及混合现实桌面街机系列 MRcade。
-
-#### MRcade — Ouiro Labs (2026)
-- 视频: https://www.youtube.com/watch?v=KeYeYfVsFmc
-- 交互类型: 游戏与玩法, 手势与身体, 空间理解
-- 平台与技术: 头显, Meta Quest, passthrough, hand tracking, tabletop
-- 创意点子: 把街机柜上那块平的屏幕，变成你桌上的一个三维小舞台，一边玩一边可以探头从旁边看。
-- 作品内容: Meta Quest 上的一系列复古街机游戏，它们住在你真实桌面上一个发光的小景箱里：Table Blaster 是横版射击，Table Rush 是赛车，Table Fighters 是一对一格斗。因为游戏本身是一个三维的小舞台，你可以把身子往左探，或者绕到侧面，从任何角度接着玩；景箱可以移动、转向、缩放，好配合你的桌子。用手部追踪时，你操作的是放在景箱前面桌面上的一根虚拟街机摇杆和几个按钮。
-- 关键技术: 每个游戏的横版动作都在一个箱子里按前后层次摆开，箱子在透视画面里固定在真实的桌面上，所以头一动就有真实的视差；手部追踪驱动放在桌面上的虚拟街机摇杆和按钮，手在那里有实在的东西可以搁。
-- 课堂练习: 拿一个简单的二维游戏（Pong，或一个单屏的平台跳跃游戏），把它的背景、角色和分数分到一个鞋盒大小的框里的三个前后层上，再在 AR 里把这个框放到桌上。检查一下从侧面 45 度看时游戏是否还看得懂。变体：藏一个只有探头绕到箱子侧面才看得见的奖励。
 
 ### Owlchemy Labs
 
@@ -35600,21 +35783,6 @@ Physio 3D 开发了一款 Vision Pro 理疗应用，把三维动作指导和实�
 - 作品内容: 一款 Vision Pro 应用在患者房间里放置三维理疗指导，并加入实时 AI 语音教练，讲解动作、回答问题、记录训练情况。
 - 关键技术: 三维动作示范锚定在混合现实中，同时一个以训练计划为上下文的语音对语音 AI 模型实时回答用户。
 - 课堂练习: 在 WebAR 中把一个做拉伸的三维动画人放在用户旁边，并接入一个知道拉伸三个步骤的语音助手。变体：用户说疼时，教练会调整动作。
-
-### Pieter Siekerman (Siekerman Technology)
-
-*Siekerman Technology 开发者*
-
-阿姆斯特丹的开发者，利用开放城市数据在 Snap Spectacles、8th Wall、Niantic Lightship 和 ARCore 上开发地理空间 AR，作品包括开源的 Snap OS Location Tools、TransitView 和 Reality Import 平台。
-
-#### TransitView — Pieter Siekerman (Siekerman Technology) (2026)
-- 视频: https://www.youtube.com/watch?v=-ovm-iNaBTI
-- 交互类型: 地点与城市, 信息与界面
-- 平台与技术: 头显, Snap Spectacles, Lens Studio, GPS, compass, open transit data
-- 创意点子: 公共交通的透视眼：在公交车拐过街角之前就看到它。
-- 作品内容: 站在车站，你能看到悬浮在街道上的时刻表和线路，还能看到即将到站的公交和电车的实时位置在 AR 中被画出来，即使它们还被楼房挡着；目前覆盖荷兰和柏林。作品获得 Spectacles Community Challenge #13 新 Lens 组第二名和 #15 更新组第一名，柏林版本还获得 XRCC Berlin 2026 Visitor Companion 赛道第一名。
-- 关键技术: GPS 和指南针朝向确定佩戴者在城市中的位置，开放交通数据提供站点、线路和车辆实时位置，每辆车按其相对佩戴者的地理方位和距离渲染出来。
-- 课堂练习: 用某个城市的开放实时公交 API，加上手机的 GPS 和指南针，在手机 AR 或 WebXR 中画出指向下一班公交的箭头和距离标签。变体：不显示画面，只用一个随公交靠近而变响的声音来表示它。
 
 ### Pixelcase
 
@@ -36084,6 +36252,21 @@ Sophia Bulgakova 用拾得材料搭建聆听装置，例如《Sonic Sprawl》，
 - 作品内容: 一个《Super Mario World》关卡被弯成一圈环绕着玩家；你原地转身跟着马里奥前进，还能伸手抓住漂浮在真实空间中的道具，再把它们丢给马里奥。
 - 关键技术: 关卡几何被包裹到以 ARKit 世界原点为中心的圆柱面上，转动手机即可卷动游戏画面，通过射线拾取可以移动道具。
 - 课堂练习: 把一个 2D 小游戏的关卡'卷'成围着玩家的一圈（在 Unity 或 Reality Composer 里），玩家原地转身来推进；加一个变化：玩家必须蹲下才能看到隐藏关。
+
+### Studio Plover
+
+*视觉特效与实时图形工作室*
+
+Studio Plover 为影视合成软件制作镜头光晕工具，也用 TouchDesigner 做实时作品。
+
+#### Nimbus — Studio Plover (2026)
+- 视频: https://www.youtube.com/watch?v=oGn2yM0R1pw
+- 交互类型: 手势与身体, 感知与视觉艺术
+- 平台与技术: 桌面, TouchDesigner, GLSL, MediaPipe
+- 创意点子: 想要雷声，拍手再合适不过。
+- 作品内容: 屏幕上一朵逼真的云，可以隔空用手去塑造。推它、把它拉长，让它长成积雨云，双手一捏移动太阳，拍一下手就打雷。
+- 关键技术: 云在 TouchDesigner 里用 GLSL 着色器做光线步进渲染，摄像头加 MediaPipe 手部追踪控制它的形状、光线和闪电。
+- 课堂练习: 用浏览器里的 MediaPipe 识别推、拉、拍手三个手势，让每个手势对一团简单的粒子云产生自然的效果。想搬进 AR，就把云放到真实桌面上方。变体：让雨只落在某一件真东西上。
 
 ### Stéphanie Sphyras
 
@@ -36555,6 +36738,21 @@ Wenbo Tao 开发 Apple Vision Pro 应用，例如用实时特效重绘房间网�
 - 作品内容: 在 Museum Voorlinden 的庭园里把手机对准天空，三架小飞机依次飞过，各拖着一条黑色横幅；连起来读是一条指令，开头是“LIFT YOUR HEAD / TO THOSE ON HIGH / THEN YELL”。作品肉眼不可见，需要扫描庄园里的二维码才能打开，是 Forsythe 个展《Choreographic Objects》的户外部分。
 - 关键技术: 用 WAVA 平台制作的在地手机 AR（该平台靠 AR 与 GPS 定位作品）：带文字横幅的三维飞机动画被锚定在庄园高空，很可能沿循环航线飞行，观众必须转动手机才能跟上它们。
 - 课堂练习: 写一条五个词以内的身体指令，再做一个手机 AR 场景（Lens Studio 或 8th Wall 世界追踪）：一架小飞机拖着它缓缓飞过校园上空，慢到读的人必须转身才能读完。变体：把句子拆到两架反向飞行的飞机上，不挪动脚步就读不全。
+
+### Willy Le Maitre
+
+*以立体影像创作的媒体艺术家*
+
+Willy Le Maitre 是加拿大媒体艺术家，用光栅立体画、立体投影装置、360 度影像和 VR 探究我们是怎样观看的。
+
+#### Contextacy — Willy Le Maitre (2026)
+- 视频: https://www.youtube.com/watch?v=7i9TseL7JRE
+- 交互类型: 感知与视觉艺术, 空间理解, 声音
+- 平台与技术: 头显, Meta Quest 3, passthrough, stereo 360 video, spatial audio
+- 创意点子: 把一处风景裹在形体上，再把它放进另一处风景里。
+- 作品内容: 为 Meta Quest 3 创作的多段作品，在户外观看。网格形体表面流动着 360 度立体风景影像，立在真实的树木和房屋之间，与透视画面融在一起；声音会随着你站在哪里、看向哪里而改变。
+- 关键技术: 立体 360 度视频作为动态贴图包在三维网格上，再与头显的透视画面混合；观看者的视线和位置控制空间化的声音作品。
+- 课堂练习: 拍一段某个地点的 360 度或全景视频，在 WebXR 场景里把它包在简单的形体上，再到一个完全不同的地方用 AR 观看。变体：让视频里的一条线，比如地平线，和新地点里一条真实的线对齐。
 
 ### Wingnut AR (Peter Jackson, Alasdair Coull)
 

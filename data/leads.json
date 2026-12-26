@@ -360,6 +360,62 @@
   "batch": "latest-2026-12f"
  },
  {
+  "name": "Learn AR with SPECS, Round 3 entries (December 2026)",
+  "why": "Devpost hackathon lenses uploaded 22–25 December: Still Awake (step into Hopper's Nighthawks), HighWater (flood water at true height on your walls), Walk Around the Lie, Constellation Desk, GhostBench, SnapFit, Rotate, StageCue. All recorded in the Lens Studio preview; add the winners or any that appear on real glasses.",
+  "link": "https://www.youtube.com/watch?v=mdvTgcqTKG0",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "PICO Space Program entries (December 2026)",
+  "why": "Apps for PICO OS 6 such as Potlight (each cooking pot has its own sounding timer), Bondlab (molecules built in the room) and FitPath (will the sofa make the turn). All filmed in the PICO emulator; revisit once they run on a headset.",
+  "link": "https://www.youtube.com/watch?v=aCNR67hdyy0",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Encore (nxtwebxr)",
+  "why": "WebXR concert grand in your own room with hand tracking: it plays some Satie, then hands over. Only a reviewer's video exists (uFz9Ua184P0) and the maker is not named.",
+  "link": "https://www.nxtwebxr.com/games/encore/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "@vent0908 — walking with an AI companion on XREAL AURA",
+  "why": "Park walk with an anime AI companion and floating panels, reposted by XREAL with credit (uE60fgp-WzE); find the maker's own post and name.",
+  "link": "https://www.youtube.com/watch?v=uE60fgp-WzE",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Lamp & Path",
+  "why": "Bible companion published for SPECS, Meta Ray-Ban Display and the web; demo by a reviewer (Eu1JCAloETI). Maker not confirmed.",
+  "link": "https://lampandpath.app/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "MattsEye (IRL WallHacks)",
+  "why": "Quest prototype with a tabletop terrain map, vision modes and people outlined through walls, inspired by EagleEye; by a creator already in the gallery. The videos (wdUFUwulzk4, ezswB-DB0KA) have no description.",
+  "link": "https://www.youtube.com/watch?v=wdUFUwulzk4",
+  "found_via": "matthew-neuffer",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Spartinus — Duel MR",
+  "why": "Mixed reality card duel on Quest with monsters rising from the field; the December short shows mainly game renders, look for passthrough footage.",
+  "link": "https://www.youtube.com/watch?v=vfgtVsy9Ilg",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
   "name": "Mike Kim — Sunpatch",
   "why": "Learn AR with SPECS hackathon (Devpost): pinch a window and a patch on the floor shows where its sunlight lands now, on Dec 21 and on Jun 21; grab the sun and drag it along its path. Very clear idea, but the video (rxpjXDP3eac) is a Lens Studio preview, not recorded on glasses; add when on-device footage exists.",
   "link": "https://www.youtube.com/watch?v=rxpjXDP3eac",
@@ -427,14 +483,6 @@
   "name": "Baruch Geuze — OpenBand",
   "why": "Spectacles Community Challenge #16 (Open Source, 1st): control Spectacles from a smartwatch with pinch and forearm gestures plus haptic feedback. Repo public; no video found (GitHub API blocked during this round).",
   "link": "https://github.com/bgeuze/openband",
-  "found_via": "snap-inc",
-  "status": "open",
-  "batch": "platforms-2026-fall"
- },
- {
-  "name": "Elsa Farrokhzadeh (urbanpeppermint) — Spatial AI DJ",
-  "why": "Spectacles Community Challenge #16 (Open Source, 3rd): an AI-generated mix you shape by dragging pucks across four decks in 3D space. Has a YouTube channel (@urbanpeppermint) but no video of this Lens yet.",
-  "link": "https://github.com/urbanpeppermint/Spatial_AI_DJ",
   "found_via": "snap-inc",
   "status": "open",
   "batch": "platforms-2026-fall"

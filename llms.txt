@@ -2,9 +2,9 @@
 
 > A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-837 creators, 3201 works (354 visual effects, 393 with source code), updated 2026-12-22. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
+843 creators, 3218 works (355 visual effects, 394 with source code), updated 2026-12-26. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
 
-How to cite: Reality Design Lab. Reality Design Inspire: Thirty years of augmented-reality ideas. https://augmented.reality.design/ (updated 2026-12-22).
+How to cite: Reality Design Lab. Reality Design Inspire: Thirty years of augmented-reality ideas. https://augmented.reality.design/ (updated 2026-12-26).
 
 ## Full catalog
 
@@ -40,7 +40,7 @@ How to cite: Reality Design Lab. Reality Design Inspire: Thirty years of augment
 
 ## Sections
 
-- Salient (323 works): simple works where the concept jumps out
-- AI × AR (275 works): AR where AI is central to the idea
-- Visual Effects (354 works): real-time effects from the Unity VFX community, most with source code
-- Related Art (1295 works): not AR, but inspires AR
+- Salient (325 works): simple works where the concept jumps out
+- AI × AR (276 works): AR where AI is central to the idea
+- Visual Effects (355 works): real-time effects from the Unity VFX community, most with source code
+- Related Art (1299 works): not AR, but inspires AR

@@ -2,7 +2,7 @@
 
 A catalog of the most creative augmented-reality creators, from the first pioneers to today, and their AR works, compiled by Reality Design Lab as idea material for teaching. Each work lists its video, core idea, key technique and a classroom exercise.
 
-https://augmented.reality.design · 2026-12-22 · 837 creators · 3201 works
+https://augmented.reality.design · 2026-12-26 · 843 creators · 3218 works
 
 ## How an AI assistant should use this file
 
@@ -314,6 +314,7 @@ Something that is always there but never seen (air, motion, data) becomes visibl
 
 Sound gets a place, a shape or a body in space.
 
+- **Claude Debussy x Claude Monet x Claude Code** — Kevin Lin (Linguine) (2026): Play a real piano and every note leaves a brushstroke. https://www.youtube.com/watch?v=vmT0NRcCMS8
 - **Sound Space (SPECS x Imogen Heap)** — Imogen Heap, Snap Inc. (Snapchat Lenses) (2026): The air around her body becomes a loop station she plays with her hands and voice. https://www.youtube.com/watch?v=U3TG5PbQbXo
 - **String Theory** — Kris Pilcher (2026): Pinch two things in the room and the string between them can be plucked. https://www.youtube.com/watch?v=PXP8xEvCU5o
 - **Ultrasound VR** — Universal Everything (Matt Pyke) (2026): Drawing becomes composing: every stroke you paint in the air turns into a sound that plays from where you drew it. https://www.youtube.com/watch?v=95_WMsapSuA
@@ -480,6 +481,7 @@ The past stays in place, replays, or leaves a visible trace.
 What is already there is erased, replaced or re-labelled, often as a statement.
 
 - **AR Cat Teaser** — Takashi Yoshinaga (2026): The cat chases a laser dot; through the headset the same dot is a mouse. https://www.youtube.com/watch?v=AiDwuAgSsY0
+- **Five of These Are AR. One Is Real.** — MMITA (Meet Me In The Astral) (2026): Six Christmas sights, one of them real: you start doubting all six. https://www.youtube.com/watch?v=Jm8GVYB0gUg
 - **La Caverne du Pont Neuf** — JR (2026): Paris's oldest bridge disappears inside a rock cave. https://www.youtube.com/watch?v=RngYQyEu54k
 - **Spatial Copy-Paste with Finger Framing** — Takashi Yoshinaga (2026): Frame a real object with your fingers and it becomes a copy you can paste anywhere. https://www.youtube.com/watch?v=TZjJ6B52NwM
 - **Storycaster** — Judith Amores, Microsoft Research — Hrvoje Benko & Andy Wilson (2026): Tell a story out loud and the walls of the room become it. https://www.youtube.com/watch?v=ckCtta27LJQ
@@ -888,6 +890,7 @@ Dissolves, holograms, glitches and materials that change what a surface looks li
 
 Shapes defined by distance fields: smooth blends, infinite detail, impossible spaces.
 
+- **Nimbus** — Studio Plover (2026): Clapping is a good way to ask for thunder. https://www.youtube.com/watch?v=oGn2yM0R1pw
 - **SdfManipulator** — Tooster (T3sT3ro) (2024): Model with distance fields the way you would with clay, without writing shader code. https://github.com/user-attachments/assets/f52581a2-1cf7-49b1-a8d6-941ec3a6ccc7 · Source code: https://github.com/T3sT3ro/SdfManipulator
 - **Spark2D** — Singtaa (2024): Treat every shape as a distance function, and outlines, glows and blends come for free. https://x.com/Singtaa/status/1837274411667444140 · Source code: https://github.com/Singtaa/Spark2D
 - **Death Star Ray Marching Shader** — Erik Nordeus (Habrador) (2022): Two spheres and a subtraction make an iconic shape without a single polygon. https://www.youtube.com/watch?v=_MgfKdxa6lE · Source code: https://github.com/Habrador/Unity-Advanced-Shaders-Tutorial
@@ -1136,6 +1139,7 @@ Characters, guides and assistants that live in your space, talk and act.
 - **AI Mom™** — Jiabao Li (2026): A mother with sliders and a delete button: showing the AI's hidden thoughts on the wall beside its sweet voice makes the gap between care and performance visible. https://www.youtube.com/watch?v=bTqe1LXe98E
 - **AIfred** — IE Robotics & AI Lab — Eduardo Castelló Ferrer (2026): Put the AI's answer where the pencil is, not on a second screen. https://www.youtube.com/watch?v=713YKEyMPpI
 - **AgentHands** — Ruofei Du (2026): Give a talking AI hands, so it can point instead of describe. https://www.youtube.com/watch?v=O4Gma0XqRgM
+- **An AI Assistant That Controls Augmented Reality** — Emilius (emiliusvgs) (2026): Give the assistant a hand in your room: it answers by putting something on the table. https://www.youtube.com/watch?v=dvUORWDqFYI
 - **Ask the AI Agent on My Own Machine from Even G2 Glasses** — Takashi Yoshinaga (2026): Host the glasses app next to the AI that answers you, so the interface can be rewritten by asking for changes while you wear it. https://www.youtube.com/watch?v=LfU5jsH0Q88
 - **ChatMuse** — Chen Chen & Shaoze Zhou (2026): An AI prompter whispering from the wings of a real conversation. https://www.youtube.com/watch?v=IMoYRhvsHsI
 - **DeskBots** — MedHue Labs (2026): Give each AI agent a body and a place on the desk, and delegating work looks like running a tiny team. https://www.youtube.com/watch?v=j8OfZuvWNLc
@@ -1585,6 +1589,7 @@ Light as a material: rooms, skies and volumes you walk into.
 - **SATELLITES** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2026): A single moving line of light in haze is enough to sculpt a whole volume of space. https://www.youtube.com/watch?v=1YHLR-DXUlM
 - **WATERLICHT** — Studio Roosegaarde (Daan Roosegaarde) (2026): Draw an invisible level in the air at full scale, above people's heads, and a number about sea-level rise becomes something a crowd stands inside. https://www.youtube.com/watch?v=rMI2JHg6dLo
 - **Lucida** — Lachlan Turczan (2025): Make light feel like a material you can touch and shape. https://www.youtube.com/watch?v=Rne2JgYM0s8
+- **Mirage: Nebbiu** — OVVO Studio (Shandor Chury) (2025): A hologram without glasses: real points of light in real space, so everyone gets their own correct view. https://www.youtube.com/watch?v=ONmvpAX5MoY
 - **NARCISSE** — NONOTAK (Noemi Schipfer & Takami Nakamoto) (2025): Light that watches its own reflection move. https://www.youtube.com/watch?v=rXw_K5YlPOU
 - **Solid Light (Tate Modern)** — Anthony McCall (2024): When light has volume, the audience becomes part of the image: other people's bodies interrupting the beam are content, which is how shared AR scenes should feel. https://www.youtube.com/watch?v=1OVzjGO5iS4
 - **Thanet Warn(m)ing** — Aphra Shemza (2024): Stand inside sixty years of local warming, felt as colour and volume. https://www.youtube.com/watch?v=ZT3MwIFmRx4
@@ -1715,6 +1720,7 @@ Images projected onto buildings, objects and bodies: the ancestor of AR overlays
 - **Enso on Ancient Stone Wall** — teamLab (2023): Paint with the absence of light: a projected stroke that merges with real shadows belongs to the wall. https://www.youtube.com/watch?v=NW5tmeopG_k
 - **Improvising cellular playgrounds in Realtalk** — Dynamicland — Bret Victor & collaborators (2023): Improvise an evolving cellular-automaton playground from paper and markers. https://www.youtube.com/watch?v=nT4E5HkpLjo
 - **Morphose (Cie Ultreia)** — Gamgie (Clément Rignault) (2023): Let old paintings spill beyond their frames onto the room. https://www.youtube.com/watch?v=nBenQHOFNK8
+- **Phase Shifts** — OVVO Studio (Shandor Chury) (2023): Print what stays still and project what flows; AR over a map can follow the same split. https://www.youtube.com/watch?v=nmXCsLslxQo
 - **Re-Vision (The Treasury, Petra)** — Maxin10sity (2023): On a sacred or heritage site, restraint is part of the design: light that only traces what is already there respects the place more than a new story would. https://www.youtube.com/watch?v=0VqvHN74oNA
 - **Augmented Shadow: Chasing Stars in Shadow** — Joon Moon (Joon Y. Moon / 문준용) (2022): Scale a tabletop shadow trick into a room-sized story that visitors light up themselves. https://vimeo.com/782602226
 - **Biomolecular design in Realtalk** — Dynamicland — Bret Victor & collaborators (2022): Scientists gather around a table and design protein molecules together with paper and physical objects. https://www.youtube.com/watch?v=GmY_BrwWnCA
@@ -2419,6 +2425,7 @@ Dance, theatre and concerts where digital imagery shares the stage with performe
 - **Encyclies** — Adrien M & Claire B (Adrien Mondot & Claire Bardainne) (2024): The image plays next to the pianist as a second instrument. https://vimeo.com/1057582668
 - **Hatsune Miku live (MIKU EXPO 2024, Vancouver)** — Crypton Future Media (Hatsune Miku live concerts) (2024): A virtual performer becomes 'real' through shared rhythm, lighting and crowd ritual; social AR can borrow the same cues (timing, call-and-response, shared lights). https://www.youtube.com/watch?v=b6VhAvtekeU
 - **Monolith** — Uncharted Limbo Collective (George Adamopoulos, Eleana Polychronaki, Chris Waters) (2024): A dancer's body stirs a virtual fluid as if dancing in water. https://www.youtube.com/watch?v=Hdep8X88SWA
+- **Symbiose** — OVVO Studio (Shandor Chury) (2024): The crowd is the instrument: an AR concert could listen to how the whole room moves, not to one user. https://www.youtube.com/watch?v=vvMHDprq5Ak
 - **WOW+FLUTTER** — Gibson/Martelli (Ruth Gibson & Bruno Martelli) (2024): Dancers in two cities share one body of non-human avatars. https://vimeo.com/1018110955
 - **Waterhall Mocap Performance** — Holosphere (2024): A dancer's limbs leave painted trails that hang in the air behind them. https://www.youtube.com/watch?v=_p_85sK5is4
 - **Becoming Performance in VR** — Jorge Guevara (2023): Ask what a headset audience needs in order to feel a dancer who is only there as data. https://www.youtube.com/watch?v=aKd1FepHuiQ
@@ -2674,6 +2681,7 @@ Rooms, domes and virtual worlds that surround you completely.
 - **Din blinde passager (Your blind passenger)** — Olafur Eliasson (2010): When sight is reduced, the body navigates by sound and touch; AR does not have to add more to see, it can also take visibility away to make people feel space. https://www.youtube.com/watch?v=wYxxNA_WTs8
 - **Aftermath of Obliteration of Eternity** — Yayoi Kusama (草間彌生) (2009): Light that appears and then vanishes on a timed breath reads as life and death; an AR designer can give virtual objects a short, visible lifespan to carry emotion. https://www.youtube.com/watch?v=aUViLK-bBaY
 - **Your atmospheric colour atlas** — Olafur Eliasson (2009): A room can be a colour map you walk through: AR can assign colour or sound to positions on a floor grid so that location becomes the controller. https://www.youtube.com/watch?v=lRSY61HVlBM
+- **Imaging Place: Miami River** — John Craig Freeman (2008): Fall through the map into the place: the zoom itself tells how the global meets the local. https://www.youtube.com/watch?v=msCCmGDCMsc
 - **Pour Your Body Out (7354 Cubic Meters)** — Pipilotti Rist (2008): Giving people a place to lie down changes how long they stay; AR experiences gain depth when they design the body's posture, not only the content. https://www.youtube.com/watch?v=89vgdELbVyQ
 - **The Salt Satyagraha Online: Gandhi's March to Dandi** — Joseph DeLappe (2008): A real body walking in a room carries its avatar through a shared virtual world. https://www.youtube.com/watch?v=34SxiWwOvHw
 - **Point A to B** — OpenEndedGroup (Marc Downie, Shelley Eshkar, Paul Kaiser) (2007): Split one virtual space across two screens so the gap itself becomes part of the course. https://vimeo.com/4377157
@@ -9479,6 +9487,120 @@ Israeli-American artist who builds 'mechanical mirrors': grids of wood, trash, p
 - Technique: Motors rotate elements in front of coloured light sources so overlapping shadows subtractively mix into an image driven by the camera feed (likely).
 - Try it: Light an object with three phone lights in red, green and blue and observe how the colored shadows mix. Twist: rotate blocking vanes with servos to map camera brightness into colored shadows.
 
+### John Craig Freeman
+
+*Artist; professor at Emerson College; Manifest.AR founding member*
+
+Public artist who uses geolocated AR to build memorials and stories in real landscapes, most famously marking migrant deaths along the US-Mexico border.
+
+#### Imaging Place: Miami River — John Craig Freeman (2008)
+- Video: https://www.youtube.com/watch?v=msCCmGDCMsc
+- Interaction: Location & City, Portals & Worlds
+- Platform & tech: Desktop, panoramic video, satellite imagery, virtual reality
+- Idea: Fall through the map into the place: the zoom itself tells how the global meets the local.
+- What it is: Part of Imaging Place (1997–2008), a place-based virtual reality project made long before consumer headsets. You start from satellite and aerial images, drop down through the map and step into panoramic video of the Miami River, where global trade shapes the lives of local people.
+- Technique: Satellite and aerial photographs are nested as clickable layers that lead to panoramic video and three-dimensional virtual scenes of the site.
+- Try it: Choose a local street changed by global trade, nest three images of it from satellite to doorstep, and end with a 360-degree photo and one recorded voice. For AR, start from a printed map on the floor. Twist: let the visitor leave only by climbing back up through the layers.
+
+#### Orators, Rostrums and Propaganda Stands — John Craig Freeman (2011)
+- Video: https://www.youtube.com/watch?v=vlUhVIBjLZY
+- Interaction: Location & City, Voice & Sound
+- Platform & tech: Phone, Layar, GPS
+- Idea: Place AR podiums in public squares that anyone can speak from.
+- What it is: Virtual orators' podiums, inspired by early Soviet agitprop, are placed in public squares via AR for anyone to 'speak' from.
+- Technique: Geolocated AR podium models are placed in public squares, with the user physically stepping into the virtual rostrum; likely GPS positioning with compass-based orientation.
+- Try it: Place an AR podium in a campus square: stepping onto it starts a recording, and each speech stays on the podium for later visitors to hear. Twist: the podium only plays back the previous recording that took the opposite position to the current speaker.
+
+#### Tiananmen SquARed — John Craig Freeman (2011)
+- Video: https://www.youtube.com/watch?v=s7JSUAJXvUY
+- Interaction: Location & City, Portals & Worlds
+- Platform & tech: Phone, Layar, GPS
+- Idea: Re-install a censored image at the exact coordinates where it cannot be shown.
+- What it is: The Goddess of Democracy statue and Tank Man from the 1989 Tiananmen protests reappear in AR at the ICA Boston, Union Square and Wall Street, and virtually in Tiananmen Square itself.
+- Technique: 3D models of the statue and the tank-and-man scene are published as geolocated points of interest in a mobile AR browser, placed at multiple coordinates at once, credited to the collective 4Gentlemen.
+- Try it: Pick an image that was removed from a public place and restore it there in phone AR at its original scale. Twist: make it visible only on an anniversary date.
+
+#### Water wARs — John Craig Freeman (2011)
+- Video: https://www.youtube.com/watch?v=hI-ChNSjnkM
+- Interaction: Location & City, Portals & Worlds
+- Platform & tech: Phone, Layar, GPS
+- Idea: Squat the most exclusive art venue with shelters for those it excludes.
+- What it is: In front of the Venice Biennale's main pavilion, virtual shanty pavilions appear for undocumented artists, squatters and future water-war refugees.
+- Technique: Low-poly shelter models are geolocated in the Giardini through a mobile AR browser, as part of Manifest.AR's uninvited 2011 intervention.
+- Try it: Design an AR 'unofficial pavilion' for a group excluded from a campus space and place it at the entrance of that space. Twist: visitors can add a room to it.
+
+#### Border Memorial: Frontera de los Muertos — John Craig Freeman (2012)
+- Video: https://www.youtube.com/watch?v=E-xFY4zS2DQ
+- Interaction: Location & City
+- Platform & tech: Phone, Layar, GPS
+- Idea: Place AR memorials of the dead at the exact spots where migrants died.
+- What it is: Geolocated AR skeletal effigies (inspired by Día de los Muertos) mark the exact places where migrants died crossing the US-Mexico border.
+- Technique: GPS-anchored Layar objects place skeletal effigies at the coordinates of recorded migrant deaths, turning a dataset into a geolocated memorial.
+- Try it: Take a public place-based dataset (traffic accident sites, shops that have disappeared) and put a small memorial at each data point in WebAR. Twist: generate each memorial's form from the specific details of its data point.
+
+#### EEG AR: Things We Have Lost — John Craig Freeman (2012)
+- Video: https://www.youtube.com/watch?v=mfNXrBIyvYo
+- Interaction: Gaze & Attention, Location & City, Information & UI
+- Platform & tech: Phone, Wearable, EEG headset, Layar
+- Idea: Summon something you lost into the world with the power of your attention.
+- What it is: People are asked what they have lost; wearing an EEG headset, they concentrate to make the lost object appear in AR at the site, from Liverpool to LACMA's MacArthur Park.
+- Technique: A consumer EEG headset streams an attention value; above a threshold, a pre-modelled 3D object from the interviews is spawned at the geolocation in a mobile AR app.
+- Try it: Collect three 'lost things' from classmates, model them, and make them appear in phone AR only after a concentration timer (hold still, stare, or breathe slowly). Twist: use a real EEG or heart-rate sensor.
+
+#### Hans RichtAR — John Craig Freeman, Will Pappenheimer (2013)
+- Video: https://www.youtube.com/watch?v=B2xaxwvOEp0
+- Interaction: Perception & Effects, Location & City
+- Platform & tech: Phone, Layar, iPad
+- Idea: Let an abstract film escape the screen and move through the museum.
+- What it is: In LACMA's Hans Richter exhibition, iPads show floating abstract forms inspired by Richter's avant-garde films moving through the gallery around the real works.
+- Technique: Animated geometric shapes, likely modelled on Rhythmus 21, are placed in the gallery as geolocated or image-anchored augments viewed on tablets.
+- Try it: Choose a short abstract animation and rebuild its shapes as 3D objects that fly around a real room with plane detection. Twist: sync their rhythm to music playing in the room.
+
+#### SFMOMA AR — John Craig Freeman, Will Pappenheimer (2013)
+- Video: https://www.youtube.com/watch?v=uWHUORR206s
+- Interaction: Location & City, Portals & Worlds
+- Platform & tech: Phone, mobile AR app, GPS
+- Idea: Preview a building that does not exist yet as a playful ghost on its site.
+- What it is: An 'app-arition' by John Craig Freeman and Will Pappenheimer reimagines SFMOMA's future expansion as animated architecture and art that visitors see on the site with a phone.
+- Technique: Animated 3D architectural fragments and artworks are geolocated around the museum construction site in a mobile AR app with interactive triggers.
+- Try it: Pick a construction site or empty lot and build a phone-AR proposal of what should be built there. Twist: the proposal grows a new part each time someone taps it.
+
+#### School Shootings eMorial — John Craig Freeman (2013)
+- Video: https://www.youtube.com/watch?v=lIOIW9_xHi0
+- Interaction: Location & City, Information & UI
+- Platform & tech: Phone, Layar, GPS
+- Idea: A memorial placed where the policy decisions are made.
+- What it is: Made with Greg Ulmer for Manifest.AR at the Corcoran, a virtual memorial for victims of US school shootings appears in AR in Washington, D.C., in sight of the Capitol.
+- Technique: A 3D memorial composed from victim data is geolocated near the National Mall and viewed on smartphones through a mobile AR browser.
+- Try it: Design an AR memorial for an issue your class cares about and place it facing the decision-making building on campus. Twist: add one element per new news report.
+
+#### 14th & AR — John Craig Freeman (2014)
+- Video: https://www.youtube.com/watch?v=rVzIEmdBdQs
+- Interaction: Location & City, Perception & Effects, Tangible Objects
+- Platform & tech: Phone, photogrammetry, Layar
+- Idea: Treat overlooked street furniture as monuments.
+- What it is: For Art in Odd Places on 14th Street, New York, ordinary street furniture such as a telephone booth, fire hydrant and newsstand is doubled or transformed in AR.
+- Technique: Photogrammetric scans of the street objects are geolocated back at or near their original spots in a mobile AR app, likely with animated distortions.
+- Try it: Scan a boring campus object with photogrammetry and re-place it in AR next to the original, but giant, melting or multiplied. Twist: passers-by vote which version stays.
+
+#### Portal to an Alternative Reality — John Craig Freeman (2017)
+- Video: https://www.youtube.com/watch?v=bZ9fOWJPE2k
+- Interaction: Portals & Worlds, Location & City
+- Platform & tech: Phone, Headset, photogrammetry, Unity
+- Idea: A transit stop becomes a doorway to another city.
+- What it is: At Boston's Chinatown subway station, a portal opens onto photogrammetric scenes of Wuhan and Saint Petersburg, linking immigrant neighbourhoods to distant cities.
+- Technique: Photogrammetry scans of real streets are placed behind a portal plane in a mobile AR app so viewers step through a subway entrance into a 3D replica.
+- Try it: Scan a place that matters to a classmate's family with a phone photogrammetry app and put it behind an AR doorway on campus. Twist: add their recorded voice as the portal's guide.
+
+#### Climate Change Migration Stories AR — John Craig Freeman (2023)
+- Video: https://www.youtube.com/watch?v=wBvqwbcMUJ8
+- Interaction: Location & City, Voice & Sound
+- Platform & tech: Phone, volumetric capture, AR
+- Idea: Climate migrants appear as life-size AR figures and tell their own stories.
+- What it is: Life-size volumetric AR portraits of people displaced by climate change appear in public space and tell their own stories.
+- Technique: Volumetric video captures of real people are anchored life-size in public space, with ground-plane detection placing them at the viewer's scale.
+- Try it: Record a classmate on a phone telling a story about migrating or moving house, key out the background, and turn it into a life-size AR video billboard at the matching location. Twist: the story starts only when a viewer comes within 2 meters.
+
 ### Lab212 (Béatrice Lartigue, Nicolas Guichard et al.)
 
 *Art and design collective (interactive installations)*
@@ -9872,111 +9994,6 @@ Chris Harrison invents new ways to turn skin, walls, tables and everyday surface
 - What it is: The microphones already in a headset or glasses are steered to listen at your fingertip wherever it goes, so tapping a desk, sliding a finger across a surface, rubbing skin on skin or flicking a passive widget becomes input. By Daehwa Kim and Chris Harrison (Future Interfaces Group, Carnegie Mellon University), CHI 2026.
 - Technique: Beamforming over the headset's microphone array, steered to the 3D fingertip position from hand tracking, isolates the faint sounds of finger contact from room noise.
 - Try it: Use a phone or laptop microphone and Teachable Machine's audio model to classify three finger sounds on a desk (tap, scratch, knock), and map each one to an AR or on-screen effect. Twist: turn the desk into a drum kit in which each sound triggers a different sample.
-
-### John Craig Freeman
-
-*Artist; professor at Emerson College; Manifest.AR founding member*
-
-Public artist who uses geolocated AR to build memorials and stories in real landscapes, most famously marking migrant deaths along the US-Mexico border.
-
-#### Orators, Rostrums and Propaganda Stands — John Craig Freeman (2011)
-- Video: https://www.youtube.com/watch?v=vlUhVIBjLZY
-- Interaction: Location & City, Voice & Sound
-- Platform & tech: Phone, Layar, GPS
-- Idea: Place AR podiums in public squares that anyone can speak from.
-- What it is: Virtual orators' podiums, inspired by early Soviet agitprop, are placed in public squares via AR for anyone to 'speak' from.
-- Technique: Geolocated AR podium models are placed in public squares, with the user physically stepping into the virtual rostrum; likely GPS positioning with compass-based orientation.
-- Try it: Place an AR podium in a campus square: stepping onto it starts a recording, and each speech stays on the podium for later visitors to hear. Twist: the podium only plays back the previous recording that took the opposite position to the current speaker.
-
-#### Tiananmen SquARed — John Craig Freeman (2011)
-- Video: https://www.youtube.com/watch?v=s7JSUAJXvUY
-- Interaction: Location & City, Portals & Worlds
-- Platform & tech: Phone, Layar, GPS
-- Idea: Re-install a censored image at the exact coordinates where it cannot be shown.
-- What it is: The Goddess of Democracy statue and Tank Man from the 1989 Tiananmen protests reappear in AR at the ICA Boston, Union Square and Wall Street, and virtually in Tiananmen Square itself.
-- Technique: 3D models of the statue and the tank-and-man scene are published as geolocated points of interest in a mobile AR browser, placed at multiple coordinates at once, credited to the collective 4Gentlemen.
-- Try it: Pick an image that was removed from a public place and restore it there in phone AR at its original scale. Twist: make it visible only on an anniversary date.
-
-#### Water wARs — John Craig Freeman (2011)
-- Video: https://www.youtube.com/watch?v=hI-ChNSjnkM
-- Interaction: Location & City, Portals & Worlds
-- Platform & tech: Phone, Layar, GPS
-- Idea: Squat the most exclusive art venue with shelters for those it excludes.
-- What it is: In front of the Venice Biennale's main pavilion, virtual shanty pavilions appear for undocumented artists, squatters and future water-war refugees.
-- Technique: Low-poly shelter models are geolocated in the Giardini through a mobile AR browser, as part of Manifest.AR's uninvited 2011 intervention.
-- Try it: Design an AR 'unofficial pavilion' for a group excluded from a campus space and place it at the entrance of that space. Twist: visitors can add a room to it.
-
-#### Border Memorial: Frontera de los Muertos — John Craig Freeman (2012)
-- Video: https://www.youtube.com/watch?v=E-xFY4zS2DQ
-- Interaction: Location & City
-- Platform & tech: Phone, Layar, GPS
-- Idea: Place AR memorials of the dead at the exact spots where migrants died.
-- What it is: Geolocated AR skeletal effigies (inspired by Día de los Muertos) mark the exact places where migrants died crossing the US-Mexico border.
-- Technique: GPS-anchored Layar objects place skeletal effigies at the coordinates of recorded migrant deaths, turning a dataset into a geolocated memorial.
-- Try it: Take a public place-based dataset (traffic accident sites, shops that have disappeared) and put a small memorial at each data point in WebAR. Twist: generate each memorial's form from the specific details of its data point.
-
-#### EEG AR: Things We Have Lost — John Craig Freeman (2012)
-- Video: https://www.youtube.com/watch?v=mfNXrBIyvYo
-- Interaction: Gaze & Attention, Location & City, Information & UI
-- Platform & tech: Phone, Wearable, EEG headset, Layar
-- Idea: Summon something you lost into the world with the power of your attention.
-- What it is: People are asked what they have lost; wearing an EEG headset, they concentrate to make the lost object appear in AR at the site, from Liverpool to LACMA's MacArthur Park.
-- Technique: A consumer EEG headset streams an attention value; above a threshold, a pre-modelled 3D object from the interviews is spawned at the geolocation in a mobile AR app.
-- Try it: Collect three 'lost things' from classmates, model them, and make them appear in phone AR only after a concentration timer (hold still, stare, or breathe slowly). Twist: use a real EEG or heart-rate sensor.
-
-#### Hans RichtAR — John Craig Freeman, Will Pappenheimer (2013)
-- Video: https://www.youtube.com/watch?v=B2xaxwvOEp0
-- Interaction: Perception & Effects, Location & City
-- Platform & tech: Phone, Layar, iPad
-- Idea: Let an abstract film escape the screen and move through the museum.
-- What it is: In LACMA's Hans Richter exhibition, iPads show floating abstract forms inspired by Richter's avant-garde films moving through the gallery around the real works.
-- Technique: Animated geometric shapes, likely modelled on Rhythmus 21, are placed in the gallery as geolocated or image-anchored augments viewed on tablets.
-- Try it: Choose a short abstract animation and rebuild its shapes as 3D objects that fly around a real room with plane detection. Twist: sync their rhythm to music playing in the room.
-
-#### SFMOMA AR — John Craig Freeman, Will Pappenheimer (2013)
-- Video: https://www.youtube.com/watch?v=uWHUORR206s
-- Interaction: Location & City, Portals & Worlds
-- Platform & tech: Phone, mobile AR app, GPS
-- Idea: Preview a building that does not exist yet as a playful ghost on its site.
-- What it is: An 'app-arition' by John Craig Freeman and Will Pappenheimer reimagines SFMOMA's future expansion as animated architecture and art that visitors see on the site with a phone.
-- Technique: Animated 3D architectural fragments and artworks are geolocated around the museum construction site in a mobile AR app with interactive triggers.
-- Try it: Pick a construction site or empty lot and build a phone-AR proposal of what should be built there. Twist: the proposal grows a new part each time someone taps it.
-
-#### School Shootings eMorial — John Craig Freeman (2013)
-- Video: https://www.youtube.com/watch?v=lIOIW9_xHi0
-- Interaction: Location & City, Information & UI
-- Platform & tech: Phone, Layar, GPS
-- Idea: A memorial placed where the policy decisions are made.
-- What it is: Made with Greg Ulmer for Manifest.AR at the Corcoran, a virtual memorial for victims of US school shootings appears in AR in Washington, D.C., in sight of the Capitol.
-- Technique: A 3D memorial composed from victim data is geolocated near the National Mall and viewed on smartphones through a mobile AR browser.
-- Try it: Design an AR memorial for an issue your class cares about and place it facing the decision-making building on campus. Twist: add one element per new news report.
-
-#### 14th & AR — John Craig Freeman (2014)
-- Video: https://www.youtube.com/watch?v=rVzIEmdBdQs
-- Interaction: Location & City, Perception & Effects, Tangible Objects
-- Platform & tech: Phone, photogrammetry, Layar
-- Idea: Treat overlooked street furniture as monuments.
-- What it is: For Art in Odd Places on 14th Street, New York, ordinary street furniture such as a telephone booth, fire hydrant and newsstand is doubled or transformed in AR.
-- Technique: Photogrammetric scans of the street objects are geolocated back at or near their original spots in a mobile AR app, likely with animated distortions.
-- Try it: Scan a boring campus object with photogrammetry and re-place it in AR next to the original, but giant, melting or multiplied. Twist: passers-by vote which version stays.
-
-#### Portal to an Alternative Reality — John Craig Freeman (2017)
-- Video: https://www.youtube.com/watch?v=bZ9fOWJPE2k
-- Interaction: Portals & Worlds, Location & City
-- Platform & tech: Phone, Headset, photogrammetry, Unity
-- Idea: A transit stop becomes a doorway to another city.
-- What it is: At Boston's Chinatown subway station, a portal opens onto photogrammetric scenes of Wuhan and Saint Petersburg, linking immigrant neighbourhoods to distant cities.
-- Technique: Photogrammetry scans of real streets are placed behind a portal plane in a mobile AR app so viewers step through a subway entrance into a 3D replica.
-- Try it: Scan a place that matters to a classmate's family with a phone photogrammetry app and put it behind an AR doorway on campus. Twist: add their recorded voice as the portal's guide.
-
-#### Climate Change Migration Stories AR — John Craig Freeman (2023)
-- Video: https://www.youtube.com/watch?v=wBvqwbcMUJ8
-- Interaction: Location & City, Voice & Sound
-- Platform & tech: Phone, volumetric capture, AR
-- Idea: Climate migrants appear as life-size AR figures and tell their own stories.
-- What it is: Life-size volumetric AR portraits of people displaced by climate change appear in public space and tell their own stories.
-- Technique: Volumetric video captures of real people are anchored life-size in public space, with ground-plane detection placing them at the viewer's scale.
-- Try it: Record a classmate on a phone telling a story about migrating or moving house, key out the background, and turn it into a life-size AR video billboard at the matching location. Twist: the story starts only when a viewer comes within 2 meters.
 
 ### Kiyoshi Kiyokawa
 
@@ -25497,6 +25514,48 @@ Scottish-Canadian animator at the NFB who painted directly on film, invented pix
 - Technique: Mirror printing, multiple exposure and slow-motion cinematography composited on an optical printer.
 - Try it: Capture a person with body tracking and spawn a mirrored clone that repeats their moves 2 seconds later beside them in AR. Twist: the clone slowly stops copying and starts improvising.
 
+### OVVO Studio (Shandor Chury)
+
+*Multimedia experience design studio*
+
+OVVO Studio is a creative technology studio in the Paris area that makes interactive installations, video mapping and immersive experiences, often in TouchDesigner. Shandor Chury is credited as its visual artist and interaction designer on La Mécanique Ondulatoire.
+
+#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
+- Video: https://www.youtube.com/watch?v=TjUKNgCQLL4
+- Interaction: Projection, Hands & Body, Shared & Social
+- Platform & tech: Projection, TouchDesigner, Ouster LiDAR
+- Idea: A few steps on the pavement answered by a whole building: scale is the interaction.
+- What it is: An interactive projection on the Wilder building in Montréal, shown in September and October 2023 for the 20th anniversary of the Quartier des Spectacles Partnership. People who step into a marked zone on the square attract or create shapes that spread across the monumental façade. Produced by Isotone, with visuals and interaction by OVVO Studio.
+- Technique: Two Ouster LiDAR sensors follow people in the capture zone, and TouchDesigner turns their positions into generative visuals and sound for six 40,000-lumen projectors.
+- Try it: Track people from above with one webcam, and project ripples from each position onto the largest wall you can find. Twist: let two people's ripples meet and make something neither could make alone.
+
+#### Phase Shifts — OVVO Studio (Shandor Chury) (2023)
+- Video: https://www.youtube.com/watch?v=nmXCsLslxQo
+- Interaction: Projection, Information & UI
+- Platform & tech: Projection, TouchDesigner, projection mapping
+- Idea: Print what stays still and project what flows; AR over a map can follow the same split.
+- What it is: A 3 by 3 metre printed plan of a park in Taichung lies like a table, and projected light moves over it: water gathers, runs along the landforms and drains away. Made for the Triennale di Milano with the landscape architect Catherine Mosbach, who designed the park.
+- Technique: Generative scenes made in TouchDesigner are projected on the plan with sub-pixel alignment, so the light keeps exactly to the printed lines.
+- Try it: Print a map of your campus and animate one invisible flow on it, such as rain, people or electricity, with a small projector or image-tracked phone AR. Twist: let viewers put down a hand to block the flow.
+
+#### Symbiose — OVVO Studio (Shandor Chury) (2024)
+- Video: https://www.youtube.com/watch?v=vvMHDprq5Ak
+- Interaction: Performance, Hands & Body, Shared & Social
+- Platform & tech: Projection, LiDAR, Unitrack, Ministry
+- Idea: The crowd is the instrument: an AR concert could listen to how the whole room moves, not to one user.
+- What it is: A touring club performance in which the movement of the crowd becomes light. LiDAR sensors follow the audience, and their motion shapes the volumetric visuals around the dance floor in real time. Created by the visual artist Milkorva and 36°, with OVVO Studio running the creative technology on tour in 2024 and 2025.
+- Technique: Several LiDAR sensors are merged by the studio's Unitrack tracking system, which feeds Ministry, its own environment for performing volumetric visuals live.
+- Try it: Use one webcam above a group to measure only how much the group moves, and let that single number drive a shared light or AR effect. Twist: reward stillness, so that the brightest moment comes when everybody stops.
+
+#### Mirage: Nebbiu — OVVO Studio (Shandor Chury) (2025)
+- Video: https://www.youtube.com/watch?v=ONmvpAX5MoY
+- Interaction: Perception & Effects
+- Platform & tech: Projection, LED voxels, TouchDesigner, Mirage software
+- Idea: A hologram without glasses: real points of light in real space, so everyone gets their own correct view.
+- What it is: Nine modules of hanging lights form a cloud in the middle of a hall in Bonifacio, Corsica. Images made of light points drift through it, stretch and scatter, and look different from every side as you walk around. It is inspired by the mist of the Nebbiu region.
+- Technique: Strings of individually controlled lights act as voxels, and the studio's Mirage software, developed in TouchDesigner, plays moving volumes through them.
+- Try it: Build a virtual grid of 10 by 10 by 10 glowing points in AR and move a simple shape through it by switching points on and off; walk around it. Twist: lower the resolution until the shape can be read only while it moves.
+
 ### Onix-Systems
 
 *Software studio; Unity AR/VR development team*
@@ -28337,6 +28396,39 @@ Canadian artist now in the UK who works with code and generative systems, author
 - Technique: A real-time generative storm is rendered to the facade's low-resolution LED grid, and a physical button triggers lightning and synchronised thunder audio.
 - Try it: Map a p5.js storm onto a classroom window or wall with a projector and wire one big button (Makey Makey or keyboard key) that triggers lightning and thunder. Twist: the storm grows calmer the longer nobody presses it.
 
+### Matthew Neuffer
+
+*XR developer (neuffxr) behind Page Studio and Sneak-A-Snack*
+
+Matthew Neuffer entered the Meta VR Start Developer Competition 2026 under the name neuffxr with two projects: Page Studio, a mixed reality website builder that won the Best Agentic Interaction award, and Sneak-A-Snack, a two-player game played with hand shadows.
+
+#### MR Flight Tracker — Matthew Neuffer (2026)
+- Video: https://www.youtube.com/watch?v=D-EC9RWUElc
+- Interaction: Information & UI, Location & City
+- Platform & tech: Headset, mixed reality headset, passthrough, flight data
+- Idea: The sky is full of traffic; point at it and it has names.
+- What it is: Look around from the porch in a mixed reality headset and see the aircraft in range, each marked with a small plane icon and its call sign in the direction where it is flying, even behind trees and houses. Selecting one opens a card with its details.
+- Technique: Live aircraft positions are likely taken from a public flight-data feed and converted to bearing and elevation from the viewer, then drawn as labels over the passthrough view.
+- Try it: Take a list of ten nearby places with coordinates, compute the bearing from where you stand and draw labels in those directions with a phone's compass. Twist: replace the places with something that moves, such as buses, ships or the space station.
+
+#### Page Studio — Matthew Neuffer (2026)
+- Video: https://www.youtube.com/watch?v=Z9LJQmyo1YY
+- Interaction: Information & UI, Hands & Body, Voice & Sound
+- Platform & tech: Headset, Meta Quest, mixed reality, hand tracking, voice input, generative AI
+- Idea: Design a web page among life-size copies of the screens it will be seen on.
+- What it is: A mixed reality tool for building a website at your desk on Meta Quest. You describe a site out loud to generate a first draft, move the sections of the page by hand, and see the same page live on virtual phones, tablets, laptops and monitors at their actual sizes around you as you work. It won the Best Agentic Interaction award at the Meta VR Start Developer Competition 2026.
+- Technique: Speech is transcribed and a language model likely generates the structure and content of the page; the live page is rendered on virtual devices modelled at real-world scale, and hand tracking is used to grab and reorder its sections.
+- Try it: Take one web page and show it in AR on three virtual screens at true physical size, a phone, a tablet and a laptop, placed on a real desk (WebXR, or browser panels on a Quest). Note what breaks at each size. Twist: add a voice command that changes one thing on all three screens at once, such as the headline or the colour theme.
+
+#### Sneak-A-Snack — Matthew Neuffer (2026)
+- Video: https://www.youtube.com/watch?v=CUzi74dLO7Q
+- Interaction: Hands & Body, Shared & Social, Play
+- Platform & tech: Headset, Meta Quest, hand tracking, multiplayer networking
+- Idea: Take away speech and leave only hand shadows: the shadow becomes a language two people have to invent together.
+- What it is: A two-player VR camp game in which hand shadows are the only way to communicate. One camper casts shadows with their hands on the wall of the tent, and the other reads them to grab the right snacks; both have to stay quiet so they are not caught. It was an entry to the Meta VR Start Developer Competition 2026.
+- Technique: Each player's tracked hand skeleton is sent over the network and rendered as a shadow on the tent wall, likely by projecting the hand mesh from a virtual lamp; the game checks which snack the second player grabs.
+- Try it: Play the game for real first: hang a sheet, put a lamp behind it and let one student describe five objects to another using hand shadows only. Then rebuild it with hand tracking in WebXR, Lens Studio or on a Quest, drawing the tracked hand as a flat black shape on a virtual wall. Twist: in AR, cast the virtual hand shadow onto a real wall of the classroom, so people without a headset can also guess through a phone.
+
 ### Max Weisel
 
 *Co-founder of Normal (Normcore, Nock)*
@@ -30455,6 +30547,30 @@ Spanish artist who builds machines that make invisible processes visible: a spin
 - Technique: A laser engraver is driven by a growth model that adds one ring at a time to the wood surface, so the image accumulates physically instead of being shown as a finished graphic.
 - Try it: Record a plant, a shadow or a pile of objects with a phone every few minutes for an hour, then place the stacked outlines as rings around the real object in AR. Twist: let viewers scrub time by walking closer or farther away.
 
+### Deh (Design Enjoyment Happiness)
+
+*Publisher of small mixed reality games for Quest*
+
+Deh's YouTube channel presents a set of small mixed reality apps for Meta Quest 3 and 3S, among them Colossino: Dominoes, TailWeave: 3D Snake and Open Roof Fireworks.
+
+#### Colossino: Dominoes — Deh (Design Enjoyment Happiness) (2026)
+- Video: https://www.youtube.com/watch?v=cN-074My3hI
+- Interaction: Play, Spatial Mapping, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, passthrough, hand tracking, physics
+- Idea: The toy you know, at the size of a house, with nothing to pick up afterwards.
+- What it is: A mixed reality domino set for Meta Quest 3 in which a piece can be 5 centimetres or 4 metres tall. In the video, a multi-storey tower is put up in an open plaza and knocked down; you can push pieces by hand, or start the fall from a distance with a laser pointer or a thrown ball.
+- Technique: Rigid-body physics runs on pieces placed over the passthrough view; whole structures are stored as blueprints that can be spawned and reset in one step.
+- Try it: Build a line of twenty virtual dominoes in AR Foundation or WebXR and add one slider that scales them from a finger to a doorway; note at which size people step back. Twist: use a real object as the first domino.
+
+#### TailWeave: 3D Snake — Deh (Design Enjoyment Happiness) (2026)
+- Video: https://www.youtube.com/watch?v=LwAVB62gYlY
+- Interaction: Play, Spatial Mapping, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, passthrough, scene mesh
+- Idea: When the board is bigger than your view, hold a small copy of it in your hands.
+- What it is: The classic snake game played on your own room. The snake crawls over the real floor, walls, ceiling and furniture, and you steer it with a laser drag or a tap. A glowing 1:10 model of the room floats in front of you and shows the same snake live.
+- Technique: The headset's room scan is divided into a grid of surface cells for the snake to move across, and the same state is drawn twice, at full size on the room and at one tenth in the diorama.
+- Try it: Scan a room, or model one from boxes, and move a dot across floor and walls while a small copy of the room shows the same dot; time how fast people find it with and without the copy. Twist: allow steering only on the small model.
+
 ### Deniz Bicer
 
 *Creative coder and Unity developer*
@@ -30576,6 +30692,30 @@ Polish-born British sculptor (1926–1988) whose Senster (1970), a 4 m hydraulic
 - What it is: A 4 m tall hydraulic creature like a lobster claw on a long neck, which turned toward quiet sounds and slow movements of visitors and recoiled from loud noise or sudden gestures.
 - Technique: Four microphones located sounds and a Doppler radar detected motion; a Philips minicomputer moved six hydraulic joints to approach or retreat, with smooth damped motion.
 - Try it: Build a shy AR creature with a long neck that leans toward the phone when the user speaks softly and pulls back when they are loud or move the phone fast (accelerometer). Twist: give it memory, so it trusts repeat visitors more.
+
+### Emilius (emiliusvgs)
+
+*AR and AI maker and educator*
+
+Emilius publishes weekly experiments that connect augmented reality with Arduino, ESP32, Raspberry Pi and smart glasses, and explains in Spanish how to build them.
+
+#### An AI Assistant That Controls Augmented Reality — Emilius (emiliusvgs) (2026)
+- Video: https://www.youtube.com/watch?v=dvUORWDqFYI
+- Interaction: Voice & Sound, Tangible Objects, Information & UI
+- Platform & tech: Phone, Web, ESP32, MCP, three.js, WebXR
+- Idea: Give the assistant a hand in your room: it answers by putting something on the table.
+- What it is: Ask a small round talking device for a planet, and the planet appears on the desk in the phone's AR view. The device is a home-made assistant on an ESP32 board; the AR scene is an ordinary web page, with no app to install.
+- Technique: The assistant calls a 'show planet' tool over MCP; the tool writes the request to a shared state that a three.js and WebXR page on an Android phone keeps reading, and the page swaps the model.
+- Try it: Make a WebXR page that shows one object and reads its name from a small text file or database; change the name by voice from another device. Twist: let the object on the table ask the next question.
+
+#### Arduino and AR: I Made a City Shake on My Table — Emilius (emiliusvgs) (2026)
+- Video: https://www.youtube.com/watch?v=UBtoMRU1IyM
+- Interaction: Tangible Objects, Information & UI
+- Platform & tech: Phone, Web, Arduino UNO Q, three.js, WebXR, ARCore
+- Idea: A magnitude number means little until your own hand turns it up.
+- What it is: Turn a real knob from magnitude 3.5 to 9 and an AR city on the table shakes harder and harder. A physical buzzer sounds the alarm, and safety tips appear over the parts of the city that are hit.
+- Technique: A rotary sensor on an Arduino UNO Q is read as a magnitude and sent to a three.js and WebXR page on the phone, which scales the shaking of the city model; the board drives the buzzer.
+- Try it: Connect one knob or phone slider to one quantity in an AR scene, such as wind, noise or water level, and let the scene react continuously. Twist: make each step feel ten times stronger and ask people to describe the difference.
 
 ### Eyez
 
@@ -31135,6 +31275,31 @@ Did his PhD in Jun Rekimoto's lab at the University of Tokyo, where he built dro
 - Technique: An RGB-D camera (Kinect) mounted at the side of the display captures the writer; the depth image is reprojected into a 3D scene rendered for the viewer, with modes such as a tilted board, a mirror and a stretched pointing arm.
 - Try it: Build a shared sketch canvas between two laptops in which each person's webcam silhouette is overlaid at the side where they stand, so partners see where the other is pointing. Twist: mirror the partner so it feels like writing on two sides of a glass window.
 
+### Kevin Lin (Linguine)
+
+*Engineer and digital creative*
+
+Kevin Lin publishes engineering experiments as Linguine, many of them about music: Bad Apple redrawn with galaxies, GPS walks and real apples, and sheet music placed inside smart glasses.
+
+#### I Put Sheet Music Into Smart Glasses! — Kevin Lin (Linguine) (2025)
+- Video: https://www.youtube.com/watch?v=j36u2i7PKKE
+- Source code: https://github.com/kevinlinxc/AugmentedChords
+- Interaction: Information & UI, Voice & Sound
+- Platform & tech: Wearable, smart glasses, OpenCV, Python
+- Idea: The best page for a pianist is one that is simply there wherever they look.
+- What it is: Sheet music shown inside a pair of everyday smart glasses, so a pianist can read the score without a music stand and keep their eyes near the keys. The video tells the design story in five steps: vision, focus, resolution, spotlight and reflection.
+- Technique: The score is cut down into small pieces that stay readable on the glasses' tiny low-resolution display; dilation thickens the thin lines of the notation so that they survive the scaling.
+- Try it: Take one line of sheet music and shrink it to a 576 by 136 pixel black-and-green image; thicken lines and drop details until a musician can still play from it at arm's length. Twist: show only the next two bars and find out how far ahead players really read.
+
+#### Claude Debussy x Claude Monet x Claude Code — Kevin Lin (Linguine) (2026)
+- Video: https://www.youtube.com/watch?v=vmT0NRcCMS8
+- Interaction: Voice & Sound, Drawing & Making, Tangible Objects
+- Platform & tech: Headset, Apple Vision Pro, visionOS, MIDI
+- Idea: The performance leaves a painting behind: a piece of music you can look at when it is over.
+- What it is: A pianist in an Apple Vision Pro plays Debussy on a real keyboard, and every note becomes a brushstroke, so a Monet-like painting builds up in the room while the music is played. The score floats above the keys during the performance.
+- Technique: A Bluetooth MIDI keyboard sends the notes to a visionOS app, which is calibrated to the position of the real keys and turns its note visualisation into brushstrokes.
+- Try it: Connect a MIDI keyboard, or a phone piano app, to a browser sketch and map pitch to position, loudness to stroke width and time to colour; play one short piece and keep the image. Twist: let a second person guess the piece from the painting alone.
+
 ### Krunal Gediya
 
 *AR developer and creative technologist (All Things Krazyy)*
@@ -31369,30 +31534,6 @@ Young iOS developer whose 2018 ARKit 2 eye-tracking prototype went viral and bec
 - Technique: Calibrated gaze estimation from ARKit face tracking is smoothed and mapped to web page link targets, with dwell or blink detection triggering navigation.
 - Try it: Build a web page with WebGazer.js that opens a link automatically after you stare at it for 1.5 seconds. Twist: design a gaze interface for one specific user (such as someone with an injured hand).
 
-### Matthew Neuffer
-
-*XR developer (neuffxr) behind Page Studio and Sneak-A-Snack*
-
-Matthew Neuffer entered the Meta VR Start Developer Competition 2026 under the name neuffxr with two projects: Page Studio, a mixed reality website builder that won the Best Agentic Interaction award, and Sneak-A-Snack, a two-player game played with hand shadows.
-
-#### Page Studio — Matthew Neuffer (2026)
-- Video: https://www.youtube.com/watch?v=Z9LJQmyo1YY
-- Interaction: Information & UI, Hands & Body, Voice & Sound
-- Platform & tech: Headset, Meta Quest, mixed reality, hand tracking, voice input, generative AI
-- Idea: Design a web page among life-size copies of the screens it will be seen on.
-- What it is: A mixed reality tool for building a website at your desk on Meta Quest. You describe a site out loud to generate a first draft, move the sections of the page by hand, and see the same page live on virtual phones, tablets, laptops and monitors at their actual sizes around you as you work. It won the Best Agentic Interaction award at the Meta VR Start Developer Competition 2026.
-- Technique: Speech is transcribed and a language model likely generates the structure and content of the page; the live page is rendered on virtual devices modelled at real-world scale, and hand tracking is used to grab and reorder its sections.
-- Try it: Take one web page and show it in AR on three virtual screens at true physical size, a phone, a tablet and a laptop, placed on a real desk (WebXR, or browser panels on a Quest). Note what breaks at each size. Twist: add a voice command that changes one thing on all three screens at once, such as the headline or the colour theme.
-
-#### Sneak-A-Snack — Matthew Neuffer (2026)
-- Video: https://www.youtube.com/watch?v=CUzi74dLO7Q
-- Interaction: Hands & Body, Shared & Social, Play
-- Platform & tech: Headset, Meta Quest, hand tracking, multiplayer networking
-- Idea: Take away speech and leave only hand shadows: the shadow becomes a language two people have to invent together.
-- What it is: A two-player VR camp game in which hand shadows are the only way to communicate. One camper casts shadows with their hands on the wall of the tent, and the other reads them to grab the right snacks; both have to stay quiet so they are not caught. It was an entry to the Meta VR Start Developer Competition 2026.
-- Technique: Each player's tracked hand skeleton is sent over the network and rendered as a shadow on the tent wall, likely by projecting the hand mesh from a virtual lamp; the game checks which snack the second player grabs.
-- Try it: Play the game for real first: hang a sheet, put a lamp behind it and let one student describe five objects to another using hand shadows only. Then rebuild it with hand tracking in WebXR, Lens Studio or on a Quest, drawing the tracked hand as a flat black shape on a virtual wall. Twist: in AR, cast the virtual hand shadow onto a real wall of the classroom, so people without a headset can also guess through a phone.
-
 ### Merge Labs (Merge Cube)
 
 *AR/VR toy and education company*
@@ -31567,6 +31708,30 @@ Swedish duo: Djurberg makes unsettling claymation worlds and Berg composes their
 - Technique: Location-anchored ARKit scene with animated, scanned clay-style characters and Hans Berg's score as spatial audio.
 - Try it: Pick a real tree or cupboard on campus and build an AR scene where creatures peek out of it and hide again when you come closer. Twist: the creatures tell a story only when the viewer stays completely still.
 
+### Nebulytic
+
+*One-person studio in Helsinki making mixed reality apps and WebXR experiments for Meta Quest*
+
+Nebulytic is the studio of a developer in Helsinki who works alone and publishes hands-only Quest apps such as HoloBench, Anatomy Cube and Artemis 2 VR, along with WebXR experiments. HoloBench won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
+
+#### HoloBench — Nebulytic (2026)
+- Video: https://www.youtube.com/watch?v=HTeLRoShSrI
+- Interaction: Hands & Body, Information & UI, Spatial Mapping
+- Platform & tech: Headset, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
+- Idea: The workbench from science-fiction films, placed on the desk you already work at.
+- What it is: A holographic workbench that appears on your real desk in passthrough on Meta Quest 3 and 3S, used with hands only. On it you assemble machines part by part with step-by-step guidance, then explode the assembly or replay the build; change eight forms by pinching one and rolling your wrist, spreading your fingers, squeezing or lifting; run a methane and liquid-oxygen rocket engine behind a glass wall by turning its valves and pulling the nozzle wider; and keep a notebook that a pen writes as you speak. It won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
+- Technique: Built in Unity for Quest passthrough and hand tracking: the bench stays locked where you place it and menus are fixed within reach instead of following the head, the engine runs a simplified ideal-rocket model, and the notebook uses Whisper tiny speech-to-text running on the headset.
+- Try it: Anchor a small bench plane to a real table in passthrough or phone AR and build one assembly lesson on it: three to five parts that snap into place in a fixed order, with a button that explodes the assembly again. Twist: record a spoken note for each step and transcribe it on the device, so the build documents itself.
+
+#### Material Atlas XR — Nebulytic (2026)
+- Video: https://www.youtube.com/watch?v=SYRVI057GAI
+- Interaction: Hands & Body, Information & UI, Drawing & Making
+- Platform & tech: Headset, Meta Quest, passthrough
+- Idea: You understand a material when you have made it, not when you have read its label.
+- What it is: A mixed reality workshop where you make 28 everyday materials with your own hands, from raw ore to a lit lamp. You pick a thing from a shelf and carry out the steps on a workbench, for example blowing glass at a small furnace.
+- Technique: Each material is a chain of small hand actions on virtual tools at a bench shown over the passthrough view on Quest; the finished pieces fill a shelf that works as the menu.
+- Try it: Choose one ordinary object and list the five steps from raw material to finished thing; build each as a single hand gesture in AR beside the real object. Twist: play the steps backwards until only the raw material is left.
+
 ### Nick Cave
 
 *Visual and performance artist, known for his Soundsuits*
@@ -31687,6 +31852,30 @@ German artist (1928–2014), co-founder of the ZERO group and later director of 
 - Technique: Likely filmed live light-ballet objects combined with broadcast-TV image processing to create a light composition made for television.
 - Try it: Film a 1-minute light ballet with a phone flashlight shining through a punched paper cup, then rebuild the best moment as a looping AR light effect anchored in the same room. Twist: sync the rotation to a song's tempo.
 
+### Ouiro Labs
+
+*Independent game studio*
+
+Ouiro Labs is a small independent studio that makes games for Meta Quest, among them Salon de Monster, Igloopy and the MRcade series of tabletop arcade games in mixed reality.
+
+#### MRcade — Ouiro Labs (2026)
+- Video: https://www.youtube.com/watch?v=KeYeYfVsFmc
+- Interaction: Play, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, passthrough, hand tracking, tabletop
+- Idea: Take the arcade cabinet's flat screen and make it a small 3D stage on your desk that you can lean around while you play.
+- What it is: A series of retro arcade games for Meta Quest that live in a small glowing diorama box on your real table: Table Blaster is a side-scrolling shoot-'em-up, Table Rush a racing game and Table Fighters a one-on-one fighting game. Because the game is a little 3D stage, you can lean to the left or walk round to the side and keep playing from any angle, and the box can be moved, turned and resized to fit the table. With hand tracking you play on a virtual arcade stick and buttons that sit on the table in front of the box.
+- Technique: Each game's side-scrolling action is staged in depth inside a box anchored to the real table in passthrough, so head movement gives real parallax; hand tracking drives a virtual arcade stick and buttons placed on the table surface, where the hand has something solid to rest on.
+- Try it: Take a simple 2D game (Pong or a one-screen platformer), spread its background, sprites and score over three depth layers inside a shoebox-sized frame, and place the frame on a table in AR. Check that the game still reads when you look from 45 degrees to the side. Twist: hide a bonus that can only be seen by leaning round the side of the box.
+
+#### Ouiro Up — Ouiro Labs (2026)
+- Video: https://www.youtube.com/watch?v=mh9V-Mm0ndo
+- Interaction: Play, Hands & Body, Spatial Mapping
+- Platform & tech: Headset, Meta Quest, passthrough, hand tracking
+- Idea: A platform game that scrolls upwards becomes a tower you can look up at.
+- What it is: A climbing game whose tower of floating villages stands on your real table. You jump and catch ropes through seven worlds, wake sleepy houses and rescue friends, using bare hands on a virtual arcade stick and buttons or the Touch controllers.
+- Technique: The level is a vertical 3D diorama anchored to the table in passthrough, and tracked hands work a virtual stick and buttons placed in front of it.
+- Try it: Take a 2D platform level and rebuild it from paper or blocks as a column on a table, then place a character on it in AR that jumps with one button. Twist: hide one platform so that it can be seen only from the back.
+
 ### Peter Mohr
 
 *Researcher, Institute of Visual Computing, Graz University of Technology*
@@ -31758,6 +31947,30 @@ French artist who builds living, self-running environments with animals, bacteri
 - What it is: For Skulptur Projekte Münster, Huyghe cut open the concrete floor of a former ice rink, revealing layers of earth, water, algae, bees and a peacock; cancer cells growing in an incubator controlled the ceiling panels and an AR layer of pyramids.
 - Technique: Sensors track the growth of HeLa cells in an incubator and use the data to open ceiling panels and spawn augmented reality forms in an app.
 - Try it: Connect a real-world signal (a plant's soil moisture sensor or a webcam of a fish tank) to the spawn rate of AR shapes in a room. Twist: when the signal stops changing, the AR layer slowly dies.
+
+### Pieter Siekerman (Siekerman Technology)
+
+*Developer at Siekerman Technology*
+
+Amsterdam developer who builds geospatial AR with open city data across Snap Spectacles, 8th Wall, Niantic Lightship and ARCore, including the open-source Snap OS Location Tools, TransitView and the Reality Import platform.
+
+#### House Hunting in 3D — Pieter Siekerman (Siekerman Technology) (2026)
+- Video: https://www.youtube.com/watch?v=sVQi05UVHC0
+- Interaction: Information & UI, Gaze & Attention, Hands & Body
+- Platform & tech: Headset, Meta Quest 3, Reality Import, passthrough, hand tracking
+- Idea: A home is a place in a neighbourhood, so shop for it in the neighbourhood, not in a list.
+- What it is: A working prototype that puts a real Amsterdam neighbourhood on your table. Look at a home to see its price, pinch to open photos and floor plans, pull the home out of its building as a 3D model, or ask the map a question. Buses and metros move along their real routes.
+- Technique: City data is imported through the maker's Reality Import platform and shown as a tabletop model in passthrough on Quest 3, with gaze to select, pinch to open and voice for questions.
+- Try it: Print an aerial photo of your street and use image tracking to stand simple blocks on it, each showing one fact when you point at it. Twist: add something a listing never tells you, such as noise or afternoon sun.
+
+#### TransitView — Pieter Siekerman (Siekerman Technology) (2026)
+- Video: https://www.youtube.com/watch?v=-ovm-iNaBTI
+- Interaction: Location & City, Information & UI
+- Platform & tech: Headset, Snap Spectacles, Lens Studio, GPS, compass, open transit data
+- Idea: X-ray vision for public transport: see the bus coming around the corner before it appears.
+- What it is: Stand at a stop and see timetables and routes floating in the street, plus the real-time positions of approaching buses and trams drawn in AR even while they are still hidden behind buildings; it covers the Netherlands and Berlin. Second place in Spectacles Community Challenge #13 and first in the Lens Update category of #15; the Berlin version won the Visitor Companion track at XRCC Berlin 2026.
+- Technique: GPS and compass heading place the wearer in the city, open transit feeds supply stops, routes and real-time vehicle positions, and each vehicle is rendered at its geographic bearing and distance from the wearer.
+- Try it: Use a city's open real-time transit API with a phone's GPS and compass to draw an arrow and distance label toward the next bus in phone AR or WebXR. Twist: show the bus only as a sound that grows louder as it approaches, with no visuals.
 
 ### Ping-Hsuan Han — XR Lab, National Taipei University of Technology
 
@@ -34662,6 +34875,21 @@ French digital artist based in Montreal who designs immersive environments and i
 - Technique: Laser (LiDAR) touch tracking of feet feeds a TouchDesigner parametric audiovisual system projected on the floor.
 - Try it: Point a projector at the floor and use a webcam from above to find people's positions; spawn ink blobs that spread where they stand and play a note per blob. Twist: switch the 'zoom level' every two minutes so the same steps create cells, then galaxies.
 
+### MMITA (Meet Me In The Astral)
+
+*Location-based AR platform*
+
+MMITA is an AR platform from Hong Kong whose free phone app lets people place 3D content at real places and film it, or see what others have left there.
+
+#### Five of These Are AR. One Is Real. — MMITA (Meet Me In The Astral) (2026)
+- Video: https://www.youtube.com/watch?v=Jm8GVYB0gUg
+- Interaction: Location & City, Perception & Effects, Play
+- Platform & tech: Phone, MMITA app, mobile AR
+- Idea: Mix one real thing in with the AR, and people start to doubt all of it.
+- What it is: A snowman, a reindeer sleigh, two Christmas trees and a giant walking Santa, filmed at the Hong Kong Cultural Centre and Statue Square Garden. Five were placed live with a phone app and one is really standing there; the video asks which.
+- Technique: The app anchors life-size and larger 3D models at chosen spots and draws them over the live phone camera; the busy festive lighting at night likely helps hide the difference.
+- Try it: Film six short clips of objects around your campus, five of them AR models and one real, then test them on classmates and count the votes. Twist: use only real objects and see how many people still name a fake.
+
 ### MSQRD (Masquerade Technologies)
 
 *Face-filter app studio (2015–2016), acquired by Facebook*
@@ -35088,21 +35316,6 @@ Nazeli Sayra Kurtoglu is a product designer in New York who designs and builds s
 - Technique: The phone's position is matched with Google Maps Platform places and Wikipedia articles, and short cards built with the Meta UI Toolkit appear on the glasses when the walker comes near.
 - Try it: Walk one kilometre and write a story of at most twelve words for five places you did not plan to notice; trigger them by GPS in a simple web page with audio. Twist: let the app stay silent if you walk too fast.
 
-### Nebulytic
-
-*One-person studio in Helsinki making mixed reality apps and WebXR experiments for Meta Quest*
-
-Nebulytic is the studio of a developer in Helsinki who works alone and publishes hands-only Quest apps such as HoloBench, Anatomy Cube and Artemis 2 VR, along with WebXR experiments. HoloBench won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
-
-#### HoloBench — Nebulytic (2026)
-- Video: https://www.youtube.com/watch?v=HTeLRoShSrI
-- Interaction: Hands & Body, Information & UI, Spatial Mapping
-- Platform & tech: Headset, Meta Quest 3, Unity, passthrough, hand tracking, Whisper speech-to-text (on device)
-- Idea: The workbench from science-fiction films, placed on the desk you already work at.
-- What it is: A holographic workbench that appears on your real desk in passthrough on Meta Quest 3 and 3S, used with hands only. On it you assemble machines part by part with step-by-step guidance, then explode the assembly or replay the build; change eight forms by pinching one and rolling your wrist, spreading your fingers, squeezing or lifting; run a methane and liquid-oxygen rocket engine behind a glass wall by turning its valves and pulling the nozzle wider; and keep a notebook that a pen writes as you speak. It won the productivity track for adapted experiences at the Meta VR Start Developer Competition 2026.
-- Technique: Built in Unity for Quest passthrough and hand tracking: the bench stays locked where you place it and menus are fixed within reach instead of following the head, the engine runs a simplified ideal-rocket model, and the notebook uses Whisper tiny speech-to-text running on the headset.
-- Try it: Anchor a small bench plane to a real table in passthrough or phone AR and build one assembly lesson on it: three to five parts that snap into place in a fixed order, with a button that explodes the assembly again. Twist: record a spoken note for each step and transcribe it on the device, so the build documents itself.
-
 ### Nerobe Interactive
 
 *Indie studio making mixed reality apps*
@@ -35361,21 +35574,6 @@ Felix Gaedtke and Gayatri Parameswaran make immersive documentaries with communi
 - Technique: Passthrough mixed reality layers 360° video, Gaussian-splat scans of island sites and 3D animation over a physical set with water and tracked props.
 - Try it: Scan a real place as a Gaussian splat (Polycam or Luma), then build a passthrough MR scene where touching a bowl of real water makes the virtual water level in the room rise. Twist: the water only recedes when two visitors hold an object together.
 
-### OVVO Studio (Shandor Chury)
-
-*Multimedia experience design studio*
-
-OVVO Studio is a creative technology studio in the Paris area that makes interactive installations, video mapping and immersive experiences, often in TouchDesigner. Shandor Chury is credited as its visual artist and interaction designer on La Mécanique Ondulatoire.
-
-#### La Mécanique Ondulatoire — OVVO Studio (Shandor Chury) (2023)
-- Video: https://www.youtube.com/watch?v=TjUKNgCQLL4
-- Interaction: Projection, Hands & Body, Shared & Social
-- Platform & tech: Projection, TouchDesigner, Ouster LiDAR
-- Idea: A few steps on the pavement answered by a whole building: scale is the interaction.
-- What it is: An interactive projection on the Wilder building in Montréal, shown in September and October 2023 for the 20th anniversary of the Quartier des Spectacles Partnership. People who step into a marked zone on the square attract or create shapes that spread across the monumental façade. Produced by Isotone, with visuals and interaction by OVVO Studio.
-- Technique: Two Ouster LiDAR sensors follow people in the capture zone, and TouchDesigner turns their positions into generative visuals and sound for six 40,000-lumen projectors.
-- Try it: Track people from above with one webcam, and project ripples from each position onto the largest wall you can find. Twist: let two people's ripples meet and make something neither could make alone.
-
 ### Onat Hekimoglu & Tobias Kreter
 
 *Game designers (Cologne Game Lab); creators of Klanglichter*
@@ -35405,21 +35603,6 @@ Studio founded by Ferdi Alıcı and Eylül Duranağaç, known for AI and data-dr
 - What it is: Animated patterns and 'dreams' are projected onto a performer's face in real time, staying locked to her features as she moves.
 - Technique: Real-time face tracking (with Fikirbazzenger) estimates the face mesh each frame and re-renders the content from the projector's calibrated viewpoint.
 - Try it: Use a webcam face-mesh tracker and a projector aligned next to it to project a simple pattern onto a volunteer's face; calibrate with four points. Twist: the pattern reacts when the person closes their eyes.
-
-### Ouiro Labs
-
-*Independent game studio*
-
-Ouiro Labs is a small independent studio that makes games for Meta Quest, among them Salon de Monster, Igloopy and the MRcade series of tabletop arcade games in mixed reality.
-
-#### MRcade — Ouiro Labs (2026)
-- Video: https://www.youtube.com/watch?v=KeYeYfVsFmc
-- Interaction: Play, Hands & Body, Spatial Mapping
-- Platform & tech: Headset, Meta Quest, passthrough, hand tracking, tabletop
-- Idea: Take the arcade cabinet's flat screen and make it a small 3D stage on your desk that you can lean around while you play.
-- What it is: A series of retro arcade games for Meta Quest that live in a small glowing diorama box on your real table: Table Blaster is a side-scrolling shoot-'em-up, Table Rush a racing game and Table Fighters a one-on-one fighting game. Because the game is a little 3D stage, you can lean to the left or walk round to the side and keep playing from any angle, and the box can be moved, turned and resized to fit the table. With hand tracking you play on a virtual arcade stick and buttons that sit on the table in front of the box.
-- Technique: Each game's side-scrolling action is staged in depth inside a box anchored to the real table in passthrough, so head movement gives real parallax; hand tracking drives a virtual arcade stick and buttons placed on the table surface, where the hand has something solid to rest on.
-- Try it: Take a simple 2D game (Pong or a one-screen platformer), spread its background, sprites and score over three depth layers inside a shoebox-sized frame, and place the frame on a table in AR. Check that the game still reads when you look from 45 degrees to the side. Twist: hide a bonus that can only be seen by leaning round the side of the box.
 
 ### Owlchemy Labs
 
@@ -35600,21 +35783,6 @@ Physio 3D makes a Vision Pro physiotherapy app that combines 3D exercise guidanc
 - What it is: A Vision Pro app places a 3D physiotherapy guide in the patient's room and adds a real-time AI voice coach that explains exercises, answers questions and tracks activity.
 - Technique: 3D exercise demonstrations are anchored in mixed reality while a speech-to-speech AI model with the training plan as context answers the user live.
 - Try it: Place an animated 3D figure doing a stretch next to the user in WebAR and connect a voice assistant that knows the three steps of the stretch. Twist: the coach adapts the exercise if the user says it hurts.
-
-### Pieter Siekerman (Siekerman Technology)
-
-*Developer at Siekerman Technology*
-
-Amsterdam developer who builds geospatial AR with open city data across Snap Spectacles, 8th Wall, Niantic Lightship and ARCore, including the open-source Snap OS Location Tools, TransitView and the Reality Import platform.
-
-#### TransitView — Pieter Siekerman (Siekerman Technology) (2026)
-- Video: https://www.youtube.com/watch?v=-ovm-iNaBTI
-- Interaction: Location & City, Information & UI
-- Platform & tech: Headset, Snap Spectacles, Lens Studio, GPS, compass, open transit data
-- Idea: X-ray vision for public transport: see the bus coming around the corner before it appears.
-- What it is: Stand at a stop and see timetables and routes floating in the street, plus the real-time positions of approaching buses and trams drawn in AR even while they are still hidden behind buildings; it covers the Netherlands and Berlin. Second place in Spectacles Community Challenge #13 and first in the Lens Update category of #15; the Berlin version won the Visitor Companion track at XRCC Berlin 2026.
-- Technique: GPS and compass heading place the wearer in the city, open transit feeds supply stops, routes and real-time vehicle positions, and each vehicle is rendered at its geographic bearing and distance from the wearer.
-- Try it: Use a city's open real-time transit API with a phone's GPS and compass to draw an arrow and distance label toward the next bus in phone AR or WebXR. Twist: show the bus only as a sound that grows louder as it approaches, with no visuals.
 
 ### Pixelcase
 
@@ -36084,6 +36252,21 @@ Film and motion director whose 2017 Super Mario AR test rethought a side-scrolle
 - What it is: A Super Mario World level is bent into a ring around the player; you turn in place to follow Mario and reach out to grab power-ups floating in real space and drop them onto him.
 - Technique: The level geometry is wrapped onto a cylinder centered on the ARKit world origin so rotating the phone scrolls the game, and a raycast pick lets you move items.
 - Try it: Wrap the level of a small 2D game into a ring around the player (in Unity or Reality Composer) so the player advances by turning in place. Twist: players must crouch to see a hidden level.
+
+### Studio Plover
+
+*Visual effects and real-time graphics studio*
+
+Studio Plover makes lens-flare tools for film compositing software and real-time pieces in TouchDesigner.
+
+#### Nimbus — Studio Plover (2026)
+- Video: https://www.youtube.com/watch?v=oGn2yM0R1pw
+- Interaction: Hands & Body, Perception & Effects
+- Platform & tech: Desktop, TouchDesigner, GLSL, MediaPipe
+- Idea: Clapping is a good way to ask for thunder.
+- What it is: A photoreal cloud on screen that you shape in the air with your hands. Push it, draw it out, let it grow into a cumulonimbus, move the sun by pinching, and clap for lightning.
+- Technique: The cloud is raymarched in a GLSL shader inside TouchDesigner, and MediaPipe hand tracking from a camera drives its shape, light and lightning.
+- Try it: Use MediaPipe in the browser to detect three gestures, push, stretch and clap, and give each one a natural effect on a simple particle cloud. To bring it into AR, place the cloud above a real table. Twist: let it rain on one real object only.
 
 ### Stéphanie Sphyras
 
@@ -36555,6 +36738,21 @@ American choreographer (born 1949) who directed Ballett Frankfurt and The Forsyt
 - What it is: Point a phone at the sky above Museum Voorlinden and three small airplanes fly past, each towing a black banner; read in sequence, the banners spell out an instruction that begins 'LIFT YOUR HEAD / TO THOSE ON HIGH / THEN YELL'. The work is invisible to the naked eye, is opened by scanning a QR code on the estate, and accompanies Forsythe's solo exhibition Choreographic Objects.
 - Technique: Site-specific phone AR made with WAVA, a platform that places works by AR and GPS: animated 3D airplanes with text banners are anchored high above the estate, likely on a looping flight path, so viewers must pan the phone to follow them.
 - Try it: Write a five-word instruction for the body, then build a phone AR scene (Lens Studio or 8th Wall world tracking) where a small plane tows it across the sky above your campus so slowly that readers must turn to finish it. Twist: split the sentence across two planes flying in opposite directions, so nobody can read it without moving their feet.
+
+### Willy Le Maitre
+
+*Media artist working with stereoscopic images*
+
+Willy Le Maitre is a Canadian media artist who explores how we see, through lenticular prints, stereoscopic projection installations, 360-degree video and VR.
+
+#### Contextacy — Willy Le Maitre (2026)
+- Video: https://www.youtube.com/watch?v=7i9TseL7JRE
+- Interaction: Perception & Effects, Spatial Mapping, Voice & Sound
+- Platform & tech: Headset, Meta Quest 3, passthrough, stereo 360 video, spatial audio
+- Idea: Wrap one landscape around a shape and stand it inside another landscape.
+- What it is: A multi-part work for Meta Quest 3, seen outdoors. Mesh forms wrapped in moving 3D stereo 360-degree landscape video sit among real trees and buildings and blend with the passthrough view, while the sound changes with where you stand and look.
+- Technique: Stereo 360-degree video is used as an animated texture on 3D meshes and blended with the headset's passthrough; gaze and position steer a spatialised sound composition.
+- Try it: Record a 360-degree or panoramic video of one place and wrap it on a simple shape in a WebXR scene, then view it in AR somewhere very different. Twist: match one line of the video, such as the horizon, with a real line at the new site.
 
 ### Wingnut AR (Peter Jackson, Alasdair Coull)
 
